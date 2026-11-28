@@ -1,6 +1,44 @@
 {
-  "atualizadoEm": "2026-11-28T13:44:59.673Z",
+  "atualizadoEm": "2026-11-28T14:15:09.253Z",
   "noticias": [
+    {
+      "t": "Lançamentos e ofertas de games da semana – 23 a 27 de novembro",
+      "d": "",
+      "link": "https://www.gameblast.com.br/2026/11/lancamentos-ofertas-games-da-semana-23-27-novembro.html",
+      "fonte": "GameBlast",
+      "data": "2026-11-28T14:02:43.000Z",
+      "c": "Ofertas",
+      "img": "",
+      "orig": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQzR1bm1TU1hHTUpUMGxzTV9kNzhndEpTV0RtSmdMOUE1ZENCOU9PcVdlUUkwc0xITWhfVWZtQzF3OHNiMzU0UGk1R0taeGJuVWFfOUpYVENtTlVyaWhsOHFycWZ5RDVJZWxKUDNMVlNQdGVDck4tZnBXQkd2VnNOLUdaQ1ZwYnhhQW9KTTY5Wmp0cXBUNEpJ?oc=5"
+    },
+    {
+      "t": "Star Wars Zero Company e mais jogos para PC com até 95% OFF na Black Friday da Steam",
+      "d": "",
+      "link": "https://www.estadao.com.br/tecmundo/voxel/star-wars-zero-company-e-mais-jogos-para-pc-com-ate-95-off-na-black-friday-da-steam/",
+      "fonte": "TecMundo",
+      "data": "2026-11-28T14:00:00.000Z",
+      "c": "Ofertas",
+      "img": "https://www.estadao.com.br/resizer/v2/ID4CNUIEQRNAXDA76BH4F2PJ2Y.jpg?quality=80&auth=9a82e3b2494e0947f55a8c0b820ad6ce5a2cc2256814bfeea3daf4c297ef0ba2&width=710"
+    },
+    {
+      "t": "Remake de The Simpsons: Hit & Run pode ter sido cancelado, diz dev",
+      "d": "",
+      "link": "https://alternativanerd.com.br/games/remake-de-the-simpsons-hit-run/",
+      "fonte": "Alternativa Nerd",
+      "data": "2026-11-28T13:56:56.000Z",
+      "c": "Geral",
+      "img": "https://uploads.alternativanerd.com.br/wp-content/uploads/2026/11/AN_The-Simpsons-Hit-Run.webp",
+      "orig": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1WdVhOaHgwaGpXU29BeVo0eXAyOV81UnRxWFRvTVd0SWthRDRRUldMZnBlN0FLRnZoYmF1MjhyU2E5OF9RV0tpUG5NZmgyUWtTMnVOWDZoS3paMk81dktmUHhwc1NtNHg3YVpKUVBnUk5jRlVZUG80?oc=5"
+    },
+    {
+      "t": "Ward, Resist e Evasive em Disney Lorcana: como responder",
+      "d": "Ward, Resist e Evasive em Disney Lorcana: o que cada palavra-chave faz e como responder com cartas do Core, com a conta de dano de cada desafio.",
+      "link": "https://flowgames.gg/ward-resist-evasive-disney-lorcana/",
+      "fonte": "Flow Games",
+      "data": "2026-11-28T13:43:01.000Z",
+      "c": "Geral",
+      "img": "https://flowgames.gg/wp-content/uploads/2026/11/imagem_2026-11-26_160407310.png"
+    },
     {
       "t": "Feed the Deep será lançado em 11 de fevereiro de 2027 para Nintendo Switch",
       "d": "",
@@ -8,7 +46,7 @@
       "fonte": "Nintendo Blast",
       "data": "2026-11-28T13:37:42.000Z",
       "c": "Consoles",
-      "img": "",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjRs7wnLOauWMI2baMYPvBkfyHntX45IPkgI70DzJ-3MvsjdLts1xjq5rq643s5K1pN345sKSlKi1LbEW5Imu589u3tvaYi6d-il5bFOdek9JWYcPM8lcVwbwK7JjjEF_DGTa5-5KkJIPebX1QFLKNPlGsjMlQukHR3Yz5KKSTOqSYafx-lFf50teZJWhY/w1200-h630-p-k-no-nu/feed_the_deep_banner.jpg",
       "orig": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZjhoT2JMX1pHVmVyYkVKeDVDWTRQX0VkOXIzRW94UjU0dmo3ZHA1T0U3YkZtR2I2OUlyODRpdkplcnpHUDFLMGV3bmViei0zcjJLVEtzdUtHbmREOUZQSW9RTHNxOURnTDJSODF6SUJXWDFaYVEwRWxLMzZLOXQwb2doMlhmc0pKYlBCVWowLTJwVXh5TWtIYjdndXQ5LVlSWEdUbF9HU280UQ?oc=5"
     },
     {
@@ -48,26 +86,6 @@
       "c": "Consoles",
       "img": "https://tl.ctcdn.com.br/_Z8lh7xvIbJpa9lqLwi6tY3tP_0=/1200x675/smart/filters:format(webp):quality(85)/1b2d037e-432e-4a5d-9ec9-8634410fada6.jpg",
       "orig": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWFZ1MGpfSzlJQlYwdllPd3RUNVJGUjNONmR5R19aZHd0MGhlYmRoaVFLNG1udUZKcGFuVjVaZkRzUTVZS2ozQlk0cEhWR3JHcFdzLTlyaXl1aVRNNWUyNDRzS2kzb0hOUlBERldBTG5wUmthTU4zUVc3UFZYVENXMldoZEVWQQ?oc=5"
-    },
-    {
-      "t": "Absolum, Warhammer e mais jogos grátis para o fim de semana",
-      "d": "",
-      "link": "https://canaltech.com.br/games/jogos-gratis-fim-de-semana-absolum-warhammer-e-mais/",
-      "fonte": "Canaltech",
-      "data": "2026-11-28T12:26:58.000Z",
-      "c": "Ofertas",
-      "img": "https://tl.ctcdn.com.br/4eHQ3-8lD9qwUVMIX4-KFeWm010=/1200x675/smart/filters:format(webp):quality(85)/b2ad36cb-eee4-4c65-94cd-9f3cf8bcb3a3.jpg",
-      "orig": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWUM3TEtHbXljQmJ1WEVUUjJLYjZLM1hTVDQ0OXJEanR1ZWNSMll3c0Q3VDlvYW9PVFhCYmd6OVlPSzNpdTFrNHpnU3pHYTFuZUNJVm01clJEMEFldjlhQk5CRlk2alN6RjVoY21vS29QU1hTRUQ2dWk4UzgxSmVvSmJpRlJ2ZVk3WWd3?oc=5"
-    },
-    {
-      "t": "Riku: de rival a Mestre da Keyblade",
-      "d": "",
-      "link": "https://www.nintendoblast.com.br/2026/11/perfil-riku-riva-mestre-da-keyblade-kingdom-hearts-switch2.html",
-      "fonte": "Nintendo Blast",
-      "data": "2026-11-28T12:02:41.000Z",
-      "c": "Geral",
-      "img": "",
-      "orig": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMVhpbXRGZEwtVl9WZGg5RzN0NUkyVWZyMU5Vdjk5eUtpSFB0SnBTR3ZfNERtZ3VuTTdRNTUxLVJIX3lpeFJkRVYtdnZjNnJKeG92SXc1M0VGYzBadlVHZ1hqZVRJMG9GRVFhTnlEdU16aTIyM2JHWVNCTHpwbUxUbTJyTHRKSms5M3V3c1Z0T0tpVk8ydUxkeDlieUpGd2hHSHdQaUpoTQ?oc=5"
     },
     {
       "t": "GTA 6: Guias, dicas, lista de códigos e tudo o que você precisa saber sobre o game da Rockstar",
@@ -261,24 +279,6 @@
       "c": "PC",
       "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/11/xsemu-emulacao-xbox-series-pc-launcher-runners-xcl-victory-kelvaroq.jpg",
       "orig": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOOFFSZ21EREJJNVdLODFEQk1jRnE3LVdwbUNSTERPT25TN1RydG1VZlREQ29FMlRNS0o3RFhYamNRTG42M0pMaWM2aEpzc0I2MVg5SDJTM2RTb3YzOXZ6UGZRa21EeEJGR0dDdVhhX0ZPektyOEFPQTVpVGFqY2lkZmN0ZTJqTGpvbUJVQmxFNVNLYm9Xby1EdnJsR3l5VWpDUXZ3M1pMNlZUbFkwYXc?oc=5"
-    },
-    {
-      "t": "Star Wars Galactic Racer fica grátis para jogar por tempo limitado",
-      "d": "Sony libera jogo para teste limitado na PS Plus Deluxe",
-      "link": "https://flowgames.gg/star-wars-galactic-racer-fica-gratis-tempo-limitado/",
-      "fonte": "Flow Games",
-      "data": "2026-11-27T18:46:02.000Z",
-      "c": "Ofertas",
-      "img": "https://flowgames.gg/wp-content/uploads/2026/11/ss_39f75ae27f9b1a9c8d2d6ed93c672e88dac75943.1920x1080.jpg"
-    },
-    {
-      "t": "53 milhões vendidos! GTA 6 segue batendo recordes",
-      "d": "GTA 6 segue firme em sua jornada para ser um sucesso colossal da Rockstar Games",
-      "link": "https://flowgames.gg/gta-6-passou-de-53-milhoes-copias-vendidas/",
-      "fonte": "Flow Games",
-      "data": "2026-11-27T17:55:53.000Z",
-      "c": "Geral",
-      "img": "https://flowgames.gg/wp-content/uploads/2026/06/ULTIMATE_EDITION_GOODTIME_GEAR_01.jpg"
     }
   ],
   "videos": [
@@ -286,7 +286,7 @@
       "id": "3oZewmz2Wjk",
       "t": "I Found an ALIEN SPACESHIP in GTA 6",
       "data": "2026-11-20T13:23:57Z",
-      "views": 179,
+      "views": 180,
       "img": "https://i.ytimg.com/vi/3oZewmz2Wjk/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=3oZewmz2Wjk"
     },
@@ -454,7 +454,7 @@
       "id": "9L9748hEUTM",
       "t": "PICTO INSANO MUITO ROUBADO FIQUE IMORTAL | EXPEDITION 33",
       "data": "2025-05-15T18:00:09Z",
-      "views": 20586,
+      "views": 20587,
       "img": "https://i.ytimg.com/vi/9L9748hEUTM/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=9L9748hEUTM"
     },
