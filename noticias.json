@@ -1,6 +1,24 @@
 {
-  "atualizadoEm": "2026-11-28T23:02:25.453Z",
+  "atualizadoEm": "2026-11-28T23:32:33.728Z",
   "noticias": [
+    {
+      "t": "GTA 6 tem easter egg de Jogos Mortais e Jigsaw que rende arma rara no jogo! Veja como conseguir",
+      "d": "",
+      "link": "https://www.estadao.com.br/tecmundo/voxel/gta-6-tem-easter-egg-de-jogos-mortais-e-jigsaw-que-rende-arma-rara-no-jogo-veja-como-conseguir/",
+      "fonte": "TecMundo",
+      "data": "2026-11-28T23:15:00.000Z",
+      "c": "Geral",
+      "img": "https://www.estadao.com.br/resizer/v2/IJPDIKI7H5CN5DVJRSRF2HZVDA.jpg?quality=80&auth=4b42b7b9215a7680ff57d61eef5a09f00d6427d811439d490820d16caa668513&width=710"
+    },
+    {
+      "t": "Novas ofertas de Black Friday chegam à Epic Games Store",
+      "d": "",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZGJ3OWlvXy1aXzFqeXU5aC1YajQtSzFjUjB0bEJxOF8xb2FjYmxzT0x6b1lpWVlIVDlFbElPZmh0OG1xdkdSbGIxLWdkX0w3SHN4c3dmek4xdXhpekpUVmJFQ3k2bmwzWEZPeGlaTmFJa1ZxRmlFdENZNXVEdmFpdWNjU0hrNFV0RFRqVV90T21xQW5qZGFKLWZZWkRzaEJ4WTlGRW44UHFNaFk?oc=5",
+      "fonte": "Drops de Jogos",
+      "data": "2026-11-28T23:03:45.000Z",
+      "c": "Ofertas",
+      "img": ""
+    },
     {
       "t": "LEGO Star Wars Firespray de Jango Fett ganha 36% de desconto na Amazon na reta final da Black Friday",
       "d": "Modelo UCS traz Jango Fett, o jovem Boba Fett e suporte para exibir a nave em voo",
@@ -85,15 +103,6 @@
       "c": "Geral",
       "img": "https://fastcompanybrasil.com/wp-content/uploads/2026/11/GTA-VI_game_personagens.jpg",
       "orig": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVEh1cllwNFFpZ1NuUUxQY2tDc3kxQkRvRnhqTnh6RFVub2RiQl9LTW1BTi1JLUwwNjlvU3lFQTFORmlsOXhlZGJBRUdPZWZGXzdsRzJfXzg5eUNlUUV6QldIRTBqaGRVZEZTU3dKZUNMVm4xQ05EdnZ5eHU3V2xBOWIyR2RWaHRjQ1Z4cWRheldlZUFOTDJuQg?oc=5"
-    },
-    {
-      "t": "Pantanal Game Show reúne setor de games em Campo Grande e mostra caminhos para empreender com jogos",
-      "d": "",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObFF3bmN0U1ZtR3pubFpNOHJwNjUyNnljem8xTlhPakVEd1BSSUJ0T29OeGlGWGp0U3B6TWZCT1pjbmpHTF9IenRQT042ZlRxYzBZd2RZOWk0OE1vSGRwRzNHQzE1c3FoM2ZjRWR5MUtVdVU4SmRiUWpES05yOUoxR2o4cFpCT29UbW9xSHYtUG4?oc=5",
-      "fonte": "A Crítica de Campo Grande",
-      "data": "2026-11-28T18:46:00.000Z",
-      "c": "Geral",
-      "img": ""
     },
     {
       "t": "GTA 6: a popular Mandy pode estar escondendo um segredo!",
@@ -267,15 +276,6 @@
       "data": "2026-11-27T22:30:00.000Z",
       "c": "Ofertas",
       "img": "https://www.estadao.com.br/resizer/v2/DKZGALGPCJNGNA6H7VLDYFCTNY.jpg?quality=80&auth=c3193361f1e526d00f273d07a05b5e23ff40647304386b9cfe1d4e42db18e09c&width=710"
-    },
-    {
-      "t": "Pikmin 4 de Nintendo Switch 2 recoloca o cérebro para trabalhar com poucas novidades",
-      "d": "",
-      "link": "https://www.estadao.com.br/tecmundo/voxel/pikmin-4-de-nintendo-switch-2-recoloca-o-cerebro-para-trabalhar-com-poucas-novidades/",
-      "fonte": "TecMundo",
-      "data": "2026-11-27T21:15:00.000Z",
-      "c": "Consoles",
-      "img": "https://www.estadao.com.br/resizer/v2/RNC36SLTZZFFHETHL5ETCTCNSY.jpg?quality=80&auth=4eb8d2224ce97acdded966d65ec850ab6b5dc7e4d76c390de076637c6b0bd388&width=710"
     }
   ],
   "videos": [
@@ -451,7 +451,7 @@
       "id": "9L9748hEUTM",
       "t": "PICTO INSANO MUITO ROUBADO FIQUE IMORTAL | EXPEDITION 33",
       "data": "2025-05-15T18:00:09Z",
-      "views": 20596,
+      "views": 20590,
       "img": "https://i.ytimg.com/vi/9L9748hEUTM/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=9L9748hEUTM"
     },
@@ -491,7 +491,7 @@
       "id": "ItfN9mTJiJY",
       "t": "ELDEN RING - COMO PEGAR A ALGEMA DE MOHG | ATUALIZADO 2025!",
       "data": "2024-07-16T15:30:04Z",
-      "views": 3741,
+      "views": 3739,
       "img": "https://i.ytimg.com/vi/ItfN9mTJiJY/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=ItfN9mTJiJY"
     }
