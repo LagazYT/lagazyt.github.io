@@ -1,6 +1,16 @@
 {
-  "atualizadoEm": "2026-11-29T12:08:48.538Z",
+  "atualizadoEm": "2026-11-29T12:38:58.502Z",
   "noticias": [
+    {
+      "t": "Por que GTA 6 não roda a 60 FPS nos consoles atuais? Entenda os limites técnicos",
+      "d": "",
+      "link": "https://canaltech.com.br/games/por-que-gta-6-nao-roda-a-60-fps-nos-consoles-atuais/",
+      "fonte": "Canaltech",
+      "data": "2026-11-29T12:30:03.000Z",
+      "c": "PC",
+      "img": "https://tl.ctcdn.com.br/o7zpzGepb-THIl06XsIkAta-tgc=/1200x675/smart/filters:format(webp):quality(85)/aa11ac35-5a80-418a-a9a9-86a328c970cf.jpg",
+      "orig": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdjJQUWxEQWVpMHRqazl5NHRIaDdjNmNWQnBOeGRodHI2YzREYlZKa2RUOWR5TjN4QUtlVFk4bkZXSWVodTVHZ0w4ckZaRXdaVTlCTjNyd3ZhNWdMS01GQWlCcUNlbEQ2amJ1dzdHNUpITlZqQWdrVFJWMWtPZ29WcXlxOTBjaVQ3WTdz?oc=5"
+    },
     {
       "t": "Criador do PlayStation acredita que o “fim da era dos consoles” pode estar próximo",
       "d": "",
@@ -19,6 +29,16 @@
       "data": "2026-11-29T12:00:31.000Z",
       "c": "Geral",
       "img": "https://sm.ign.com/ign_br/news/f/family-fri/family-friendly-fortnite-streamer-goes-viral-after-picking-u_b3k3.jpg"
+    },
+    {
+      "t": "Xbox Se Prepara para Semanada de Lançamentos: Clássicos Revisados e Aventura no Game Pass",
+      "d": "",
+      "link": "https://www.gamerscore.com.br/xbox-se-prepara-para-semanada-de-lancamentos-classicos-revisados-e-aventura-no-game-pass/",
+      "fonte": "Gamerscore Brasil",
+      "data": "2026-11-29T11:31:43.000Z",
+      "c": "Consoles",
+      "img": "https://www.gamerscore.com.br/wp-content/uploads/2026/10/xbox-novo-logo.jpg",
+      "orig": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNOWg4ZmRxMmZ2VVJXaG85ZG9QN2FJRGpXS1JJYWl0ZXNtOGc3WHhXaXBKdFNQMU1Oam5EcXpIY0xzbDljUVcxSTl2SmhlRWRCcFBrMl8yZUFKdHhuWWJ4WmZKMTlDS1UtODFpVElYQ3p3Tm5GMjZGX0lDODFlSUFwZXVFYVlob1ZfRjJjMkc3M21FNTBoUDFhWkxJa3dRZDJDMjF6cmp0QnAydUE0dDByQ0lLYVpva0Q5dkRV?oc=5"
     },
     {
       "t": "Epic Games libera novo jogo grátis no celular! Resgate agora no Android (29)",
@@ -57,26 +77,6 @@
       "data": "2026-11-29T11:00:32.000Z",
       "c": "Lançamentos",
       "img": "https://sm.ign.com/ign_br/news/y/youtuber-d/youtuber-discovers-wild-gta-6-easter-egg-cracks-code-in-just_tc1r.jpg"
-    },
-    {
-      "t": "Direito Público dos Games convive com as incertezas regulatórias",
-      "d": "",
-      "link": "https://conjur.com.br/2026-nov-29/direito-publico-dos-games-convive-com-as-incertezas-regulatorias/",
-      "fonte": "Consultor Jurídico",
-      "data": "2026-11-29T11:00:19.000Z",
-      "c": "Geral",
-      "img": "https://conjur.com.br/wp-content/uploads/2025/09/Andre-Castro-TEMPLATE-CONJUR-ICON.png",
-      "orig": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQS3JTZmFLOUFHOURlSl93d1IxUU45YXpIcDAwY3lSWFFWUGRRM3htOHNQVzFNLVptczJlZlRpc0dkalk2SHVhcnVjRTRibWQwSVJ3c3czdWt1dWNzLUMwbUJRZDBlYWdXM2hwUUpaZlVYVjRGRWU1clI5d3NTVGVEQ0xzQXJ6UjNXWHNZdHBrWUZQZDBVejdBY3JnSEIwWEhL?oc=5"
-    },
-    {
-      "t": "Em Sergipe, inscrições para formação gratuita em desenvolvimento de games com bolsas de até R$ 2 mil seguem até próximo domingo (6)",
-      "d": "",
-      "link": "https://ajn1.com.br/em-sergipe-inscricoes-para-formacao-gratuita-em-desenvolvimento-de-games-com-bolsas-de-ate-r-2-mil-seguem-ate-proximo-domingo-6/",
-      "fonte": "AJN1",
-      "data": "2026-11-29T10:33:59.000Z",
-      "c": "Geral",
-      "img": "https://ajn1.com.br/wp-content/uploads/2026/11/Residencia_em_games.jpg.jpeg",
-      "orig": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPT2xSUXhhTG9haS1NU2dlVFhBY2FfNG00N05mXzRBTjdiOFdlaVRhUzZ6QVBlRUZmXzhQV0Q3b0dqMTViUEhHQlEzdldDOG9VbHBxdUtYbmJ3ZFBLLVV6SDNJdW1MRExYbTV2MmVFZGVjWnUtYjJLZEdzM1NiYldPN0t6WGJqa1ZUeU5oRlFHUE92cmlLUHBkU3ptdUI2ZzhqTVB1dG5WcS1zLVhPQ1ozdXNEcXJRc3c0UXdRMDNwOWRZZS00X1NyU3U1U1ZGVVllVENLNWtsd25NSHRfU2h0Vk9R?oc=5"
     },
     {
       "t": "GTA 6 é elogiado por sua representação precisa da reabilitação de criminosos",
@@ -574,7 +574,7 @@
         "PS5"
       ],
       "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod34q.jpg",
-      "hype": 52,
+      "hype": 53,
       "link": "https://www.igdb.com/games/hela-of-mice-and-magic"
     },
     {
