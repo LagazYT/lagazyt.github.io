@@ -1,15 +1,14 @@
 {
-  "atualizadoEm": "2026-11-29T19:55:03.189Z",
+  "atualizadoEm": "2026-11-29T20:25:12.963Z",
   "noticias": [
     {
-      "t": "‘Hunger Games’ Box Office: ‘Sunrise on the Reaping’ Hits $419 Million Globally, Eclipsing ‘Ballad of Songbirds and Snakes’ Entire Run After Just 10 Days",
-      "d": "",
-      "link": "https://www.imdb.com/pt/news/ni66132948/?ref_",
-      "fonte": "IMDb",
-      "data": "2026-11-29T19:42:46.000Z",
-      "c": "Geral",
-      "img": "",
-      "orig": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBOR3M0UWp1c1A1SnNtNDR4U2NiTFlKX1pydndxa0pYOTh6RnJXY0s3YUMtMVphY1VDQVBJdUxVNWZoRjFid3g4OWhENTEtLWQ3RFAyTXRUT0YxSlRUSTdKMExXUi0taWN2dWc?oc=5"
+      "t": "Silent Hill 1 fica incrível com Ray Tracing",
+      "d": "Um port do primeiro Silent Hill para PC adiciona Ray Tracing e deixa seu visual bem diferente. Confira!",
+      "link": "https://flowgames.gg/silent-hill-1-fica-incrivel-com-ray-tracing/",
+      "fonte": "Flow Games",
+      "data": "2026-11-29T20:00:28.000Z",
+      "c": "PC",
+      "img": "https://flowgames.gg/wp-content/uploads/2026/11/Silent-Hill-1-com-Ray-Tracing-2.jpg"
     },
     {
       "t": "Análise: Resident Evil 2 Deluxe Edition entrega uma experiência angustiante e recompensadora",
@@ -32,26 +31,6 @@
       "orig": "https://news.google.com/rss/articles/CBMibEFVX3lxTE04Q01hWVZhVEF2emVXdW1HN2g5MkZCWEZZT1N0X3VBay12OTl4Q0FhRzRBeWZZUFFST1pYVWJna001dEhkUEEtWlF2V3B2a1hDZ1ZGeTBCZS1uQWFlS2ZfVUo3YWNCVzFmc1JuWg?oc=5"
     },
     {
-      "t": "“A maior conquista artística da história”: Diretor da CD Projekt elogia GTA 6",
-      "d": "",
-      "link": "https://www.hardware.com.br/games/diretor-cyberpunk-2-brinca-apos-se-impressionar-com-a-escala-de-gta-6/",
-      "fonte": "Hardware.com.br",
-      "data": "2026-11-29T18:56:04.000Z",
-      "c": "Geral",
-      "img": "https://www.hardware.com.br/wp-content/uploads/2026/11/fapjhxo784ah1.jpeg",
-      "orig": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPS01FQk0wS1NmRkR1WFh4ekdfbGduZFYzRXVINkZsN0tONkgxX1lnOUZyT016U2o4dlQ2ay1VeWVEbURkOTlud0p2ZXc0ZldOQzV0RjBURTVMUXNNVWFSX3doNHBXeDUzWlBPSHBfVDNFOEUzTXdWeXRjYlM3N3lOSFZKX1k0UWpaQUR1aG1EMnBLYndLTUVVRmszMkc0NFZ2R1FqX05ZOA?oc=5"
-    },
-    {
-      "t": "Yooka-Laylee Definitive Edition no Xbox: status",
-      "d": "",
-      "link": "https://www.neoteo.com/pt/playtonic-nao-anuncia-yooka-laylee-and-the-impossible-lair-definitive-edition-para-xbox",
-      "fonte": "NeoTeo",
-      "data": "2026-11-29T18:54:42.000Z",
-      "c": "Consoles",
-      "img": "https://www.nitroindex.com/opengraph/www.neoteo.com/og.png?url=https%3A%2F%2Fwww.neoteo.com%2Fpt%2Fplaytonic-nao-anuncia-yooka-laylee-and-the-impossible-lair-definitive-edition-para-xbox",
-      "orig": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMjA2QTJiNDlUWEkyM0ZFZVlPSTlGNEpxMXpzdnotU1IxVVRMR05fczFvaXBZcmt6OHdtVTFQaHNHdlpvSG9GRkpLLW9uMHlZRlV1alhTVFF5b0RicU1uUF9VakZuN0d1SXl4MHdTZG5reUpSdF80Q2l4cURnRUVNTEtVdzJjZEJSYk1CSmQxOXhIWERnMUY5Y0NfdlZ6alhRalJJbU9MUkxzTGM0UWlYNlRKUQ?oc=5"
-    },
-    {
       "t": "Jogos de PC por menos de R$ 10 em oferta de Black Friday",
       "d": "",
       "link": "https://www.adrenaline.com.br/games/pc-games/jogos-de-pc-por-menos-de-r-10-em-oferta-de-black-friday/",
@@ -62,6 +41,16 @@
       "orig": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYzFWbnNXZTE4WUM0SHV2ZG9wcFdDalExZTNpZmhxRFIycjRqejc5THBLamJzZEc3T2RJT2ZhUTZsdHF5TkhpRjE2ZHlPcldfdGlnOThnMjBrVGpHcWJkZXV0dERmM19DOGEwNmsySENNNTZLdm9iQ1MwVG4zNHZXYTFkQjFRcGh0NV9wMTI1eDdTVFZsZGlObVJ4cjBpMnVVVEhR?oc=5"
     },
     {
+      "t": "Como conseguir o melhor final em GTA 6",
+      "d": "",
+      "link": "https://www.estadao.com.br/tecmundo/voxel/como-conseguir-o-melhor-final-em-gta-6/",
+      "fonte": "Estadão",
+      "data": "2026-11-29T18:15:00.000Z",
+      "c": "Geral",
+      "img": "https://www.estadao.com.br/resizer/v2/IREPQETTWNFCJNW2ISYXFTS24Q.jpg?quality=80&auth=1b88ee280638d6dfd0203e4ae0df1de3f82a83e6b17be68877f051906c865662&width=1200&height=630&smart=true",
+      "orig": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMXVJRnlvVlE1VW9JbDk0TnhRWXdXOWVNVkRFOW0tcm91YTJZNGRnS2JPV3NjSWVnTXFNM1JFbmlMMGcwYTl5SFp3cE9LSEVxSVJCd0NSWkhSUTR6bHZ6ZkxsbzRpZXZ1Y3RDWUU0eTNUWnJjWGROTVppUXVhZmNhVkZ1eXMzSmFM0gGOAUFVX3lxTFBOWUNoUTcxempkOWJKZE52RTJBcjh3LU16X3ZVLTQxMHhaeXJYcFRFdXNnVk5GYzhxWkkyRmtYZW9NSXZGQkJ4NWhMZXl1OGRZNGN4bVNiWUNRTFQ2Rl8zaGh4YlE3U0hNSWRzQXhYanhXZTNlMF9lMkhYRU9ZVG1mNVFhZGhpV1Z3eG9NbVE?oc=5"
+    },
+    {
       "t": "Exclusivo do PlayStation 5 ganha port não oficial para PCs",
       "d": "Um exclusivo de peso do PlayStation 5 foi portado para PCs por fãs com diversas melhorias. Veja qual é!",
       "link": "https://flowgames.gg/exclusivo-do-playstation-5-ganha-port-nao-oficial-pcs/",
@@ -69,16 +58,6 @@
       "data": "2026-11-29T18:00:24.000Z",
       "c": "Consoles",
       "img": "https://www.youtube.com/embed/mhtEyUIX_rc"
-    },
-    {
-      "t": "Jogos grátis no Steam: plataforma libera Underpacked!, Code Red RTS, Online Poly e Handsy para PC",
-      "d": "",
-      "link": "https://www.mixvale.com.br/2026/11/29/jogos-gratis-no-steam-plataforma-libera-underpacked-code-red-rts-online-poly-e-handsy-para-pc/",
-      "fonte": "Mix Vale",
-      "data": "2026-11-29T17:59:36.000Z",
-      "c": "Ofertas",
-      "img": "https://www.mixvale.com.br/wp-content/uploads/2026/11/underpacked-reproducao.jpg",
-      "orig": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQYXJRN1c3RENuQ2RJYm55cEFLeWd0UnljMDZaNjFQUmpoQktlUjdRUUJ0UDduTjNCSUpTR29ta2x1RThBZGJ4eTExLUtSSllXZ3J6aEJRellIREJpNXM1QkljNEhLUWlSbmpmY0RuSmtOcFA4bENETnoxYVRILWVhSFZ3cmdYQjJGNFdRNV9iRlQtV0JRZ243TVRuQnBycS1VMGJYZHZJektiMVBwX0hlRUxIMGFhSHBCc2E1QlNEa0QwWkstbmRHRWJWYVc?oc=5"
     },
     {
       "t": "LANÇAMENTOS DA SEMANA | Rayman, Monster Hunter Wilds e mais",
@@ -280,6 +259,24 @@
       "data": "2026-11-28T18:00:49.000Z",
       "c": "Geral",
       "img": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f440.png"
+    },
+    {
+      "t": "Xbox Game Pass recebe novos jogos esta semana! Veja os lançamentos (28)",
+      "d": "",
+      "link": "https://www.estadao.com.br/tecmundo/voxel/xbox-game-pass-recebe-novos-jogos-esta-semana-veja-os-lancamentos-28/",
+      "fonte": "TecMundo",
+      "data": "2026-11-28T16:15:00.000Z",
+      "c": "Consoles",
+      "img": "https://www.estadao.com.br/resizer/v2/D4LL5CD2AVOERP534YDKTVLNNY.jpg?quality=80&auth=35a858451c11584863a10e92263c82cdb2698cf65c1395a9366b45796b81710e&width=710"
+    },
+    {
+      "t": "The Last of Us Part II ganha novo mod multiplayer no PC",
+      "d": "Novo mod traz partidas 4v4, sistema de sobrevivência em 12 semanas e mais",
+      "link": "https://flowgames.gg/the-last-of-us-part-ii-ganha-novo-mod-multiplayer-pc/",
+      "fonte": "Flow Games",
+      "data": "2026-11-28T15:00:09.000Z",
+      "c": "PC",
+      "img": "https://www.youtube.com/embed/z3GWSbrm5eI"
     }
   ],
   "videos": [
@@ -295,7 +292,7 @@
       "id": "xbr8w0tzNIQ",
       "t": "UBISOFT CONNECT SEM CONEXÃO COM A INTERNET | VEJA COMO RESOLVER!",
       "data": "2025-10-28T21:13:29Z",
-      "views": 8433,
+      "views": 8434,
       "img": "https://i.ytimg.com/vi/xbr8w0tzNIQ/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=xbr8w0tzNIQ"
     },
@@ -319,7 +316,7 @@
       "id": "-4zg_Y74HoA",
       "t": "KUSARIGAMA LENDARIA FLOR DA MORTE é MUITO DANO | ASSASSINS CREED SHADOWS!",
       "data": "2025-06-19T20:00:00Z",
-      "views": 267,
+      "views": 269,
       "img": "https://i.ytimg.com/vi/-4zg_Y74HoA/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=-4zg_Y74HoA"
     },
@@ -455,7 +452,7 @@
       "id": "GnGWWpjnYsk",
       "t": "CONSIGA TODAS HABILIDADES DO MONOCO FACILMENTE | EXPEDITION 33",
       "data": "2025-05-14T15:00:34Z",
-      "views": 4312,
+      "views": 4313,
       "img": "https://i.ytimg.com/vi/GnGWWpjnYsk/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=GnGWWpjnYsk"
     },
@@ -487,7 +484,7 @@
       "id": "ItfN9mTJiJY",
       "t": "ELDEN RING - COMO PEGAR A ALGEMA DE MOHG | ATUALIZADO 2025!",
       "data": "2024-07-16T15:30:04Z",
-      "views": 3746,
+      "views": 3750,
       "img": "https://i.ytimg.com/vi/ItfN9mTJiJY/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=ItfN9mTJiJY"
     }
