@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-11-29T21:25:30.466Z",
+  "atualizadoEm": "2026-11-29T21:55:40.670Z",
   "noticias": [
     {
       "t": "GTA 6 ou vira real? Demonstração de IA aprimora realismo gráfico do jogo",
@@ -294,7 +294,7 @@
       "id": "xbr8w0tzNIQ",
       "t": "UBISOFT CONNECT SEM CONEXÃO COM A INTERNET | VEJA COMO RESOLVER!",
       "data": "2025-10-28T21:13:29Z",
-      "views": 8433,
+      "views": 8434,
       "img": "https://i.ytimg.com/vi/xbr8w0tzNIQ/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=xbr8w0tzNIQ"
     },
@@ -454,7 +454,7 @@
       "id": "GnGWWpjnYsk",
       "t": "CONSIGA TODAS HABILIDADES DO MONOCO FACILMENTE | EXPEDITION 33",
       "data": "2025-05-14T15:00:34Z",
-      "views": 4312,
+      "views": 4313,
       "img": "https://i.ytimg.com/vi/GnGWWpjnYsk/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=GnGWWpjnYsk"
     },
@@ -486,7 +486,7 @@
       "id": "ItfN9mTJiJY",
       "t": "ELDEN RING - COMO PEGAR A ALGEMA DE MOHG | ATUALIZADO 2025!",
       "data": "2024-07-16T15:30:04Z",
-      "views": 3746,
+      "views": 3750,
       "img": "https://i.ytimg.com/vi/ItfN9mTJiJY/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=ItfN9mTJiJY"
     }
@@ -1484,6 +1484,16 @@
       "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocu24.jpg",
       "hype": 2,
       "link": "https://www.igdb.com/games/archivist-tidy-up-and-sort"
+    },
+    {
+      "t": "Rainbow Tower Defense",
+      "data": "2026-12-21",
+      "plats": [
+        "PC"
+      ],
+      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocu19.jpg",
+      "hype": 1,
+      "link": "https://www.igdb.com/games/rainbow-tower-defense"
     },
     {
       "t": "Rest Stop",
@@ -4666,16 +4676,6 @@
       "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coazw3.jpg",
       "hype": 3,
       "link": "https://www.igdb.com/games/under-heaven-or-hell"
-    },
-    {
-      "t": "Object Impermanence",
-      "data": "2026-12-31",
-      "plats": [
-        "PC"
-      ],
-      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob1li.jpg",
-      "hype": 9,
-      "link": "https://www.igdb.com/games/object-impermanence"
     }
   ],
   "musicas": []
