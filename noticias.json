@@ -1,6 +1,16 @@
 {
-  "atualizadoEm": "2026-11-29T19:24:53.681Z",
+  "atualizadoEm": "2026-11-29T19:55:03.189Z",
   "noticias": [
+    {
+      "t": "‘Hunger Games’ Box Office: ‘Sunrise on the Reaping’ Hits $419 Million Globally, Eclipsing ‘Ballad of Songbirds and Snakes’ Entire Run After Just 10 Days",
+      "d": "",
+      "link": "https://www.imdb.com/pt/news/ni66132948/?ref_",
+      "fonte": "IMDb",
+      "data": "2026-11-29T19:42:46.000Z",
+      "c": "Geral",
+      "img": "",
+      "orig": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBOR3M0UWp1c1A1SnNtNDR4U2NiTFlKX1pydndxa0pYOTh6RnJXY0s3YUMtMVphY1VDQVBJdUxVNWZoRjFid3g4OWhENTEtLWQ3RFAyTXRUT0YxSlRUSTdKMExXUi0taWN2dWc?oc=5"
+    },
     {
       "t": "Análise: Resident Evil 2 Deluxe Edition entrega uma experiência angustiante e recompensadora",
       "d": "",
@@ -59,6 +69,16 @@
       "data": "2026-11-29T18:00:24.000Z",
       "c": "Consoles",
       "img": "https://www.youtube.com/embed/mhtEyUIX_rc"
+    },
+    {
+      "t": "Jogos grátis no Steam: plataforma libera Underpacked!, Code Red RTS, Online Poly e Handsy para PC",
+      "d": "",
+      "link": "https://www.mixvale.com.br/2026/11/29/jogos-gratis-no-steam-plataforma-libera-underpacked-code-red-rts-online-poly-e-handsy-para-pc/",
+      "fonte": "Mix Vale",
+      "data": "2026-11-29T17:59:36.000Z",
+      "c": "Ofertas",
+      "img": "https://www.mixvale.com.br/wp-content/uploads/2026/11/underpacked-reproducao.jpg",
+      "orig": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQYXJRN1c3RENuQ2RJYm55cEFLeWd0UnljMDZaNjFQUmpoQktlUjdRUUJ0UDduTjNCSUpTR29ta2x1RThBZGJ4eTExLUtSSllXZ3J6aEJRellIREJpNXM1QkljNEhLUWlSbmpmY0RuSmtOcFA4bENETnoxYVRILWVhSFZ3cmdYQjJGNFdRNV9iRlQtV0JRZ243TVRuQnBycS1VMGJYZHZJektiMVBwX0hlRUxIMGFhSHBCc2E1QlNEa0QwWkstbmRHRWJWYVc?oc=5"
     },
     {
       "t": "LANÇAMENTOS DA SEMANA | Rayman, Monster Hunter Wilds e mais",
@@ -260,35 +280,9 @@
       "data": "2026-11-28T18:00:49.000Z",
       "c": "Geral",
       "img": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f440.png"
-    },
-    {
-      "t": "Xbox Game Pass recebe novos jogos esta semana! Veja os lançamentos (28)",
-      "d": "",
-      "link": "https://www.estadao.com.br/tecmundo/voxel/xbox-game-pass-recebe-novos-jogos-esta-semana-veja-os-lancamentos-28/",
-      "fonte": "TecMundo",
-      "data": "2026-11-28T16:15:00.000Z",
-      "c": "Consoles",
-      "img": "https://www.estadao.com.br/resizer/v2/D4LL5CD2AVOERP534YDKTVLNNY.jpg?quality=80&auth=35a858451c11584863a10e92263c82cdb2698cf65c1395a9366b45796b81710e&width=710"
-    },
-    {
-      "t": "The Last of Us Part II ganha novo mod multiplayer no PC",
-      "d": "Novo mod traz partidas 4v4, sistema de sobrevivência em 12 semanas e mais",
-      "link": "https://flowgames.gg/the-last-of-us-part-ii-ganha-novo-mod-multiplayer-pc/",
-      "fonte": "Flow Games",
-      "data": "2026-11-28T15:00:09.000Z",
-      "c": "PC",
-      "img": "https://www.youtube.com/embed/z3GWSbrm5eI"
     }
   ],
   "videos": [
-    {
-      "id": "3oZewmz2Wjk",
-      "t": "I Found an ALIEN SPACESHIP in GTA 6",
-      "data": "2026-11-20T13:23:57Z",
-      "views": 181,
-      "img": "https://i.ytimg.com/vi/3oZewmz2Wjk/hqdefault.jpg",
-      "link": "https://www.youtube.com/watch?v=3oZewmz2Wjk"
-    },
     {
       "id": "fu7tRT_y3is",
       "t": "GOD OF WAR 3 REMASTERED - NATIVE PC PORT RTX 5070 | 1440P 60 FPS",
@@ -453,7 +447,7 @@
       "id": "9L9748hEUTM",
       "t": "PICTO INSANO MUITO ROUBADO FIQUE IMORTAL | EXPEDITION 33",
       "data": "2025-05-15T18:00:09Z",
-      "views": 20599,
+      "views": 20600,
       "img": "https://i.ytimg.com/vi/9L9748hEUTM/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=9L9748hEUTM"
     },
