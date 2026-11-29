@@ -1,55 +1,64 @@
 {
-  "atualizadoEm": "2026-11-29T14:09:30.395Z",
+  "atualizadoEm": "2026-11-29T14:39:41.851Z",
   "noticias": [
+    {
+      "t": "Do cinema aos videogames: os filmes que ajudam a entender o universo de GTA VI",
+      "d": "",
+      "link": "https://www.acritica.com/entretenimento/do-cinema-aos-videogames-os-filmes-que-ajudam-a-entender-o-universo-de-gta-vi/",
+      "fonte": "A Crítica",
+      "data": "2026-11-29T14:36:19.000Z",
+      "c": "Geral",
+      "img": "https://www.acritica.com/wp-content/uploads/2026/11/download-12.png",
+      "orig": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORllTNWFHSHctVVVEaEJZc21sMmJKRVV4MnhoMWVVTnF1bHhTYWVpMmc0U2FLOTFlQ2h1SDEtcFZyd0VWTjhmcGFxNFpEMFptYlEtZEpETm1Zbk80SFQ5MTlpLTVVYVNHVHNWWFhueWgxdTF1ODdQRkExS1IwdHd3ZmxKeGpCbGozZ0xmZGZKdFZ0ZmwwUFUycVc4MC1RMnNEX1VVc1ZrMFJzMEV4R1JFWnV3MlZoYjJpMkE?oc=5"
+    },
+    {
+      "t": "Supermassive Games trabalha em novo terror para franquia estabelecida",
+      "d": "",
+      "link": "https://ultimaficha.com.br/2026/11/29/supermassive-games-novo-terror-psicologico/",
+      "fonte": "Última Ficha",
+      "data": "2026-11-29T14:28:34.000Z",
+      "c": "Geral",
+      "img": "",
+      "orig": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQV1lUZWlqbUhURlM3THFuVnJYQmNqa3BjbV9GWEl6ZThvWFZ0enFpQU12bUJ6WnNwS3lhOHlQdTdZaFFVNFdGZ1dUSGlTMzNqVGJGSlpqS01JNGMwcTJ0WC00ZXJ4a1NWUnJaai1rQ2kyQTZnd1Z1RlhuXzBNVkFHRm02YS1xSEot?oc=5"
+    },
+    {
+      "t": "GTA fora dos Estados Unidos? Rockstar diz que é improvável",
+      "d": "",
+      "link": "https://alternativanerd.com.br/games/gta-fora-dos-estados-unidos/",
+      "fonte": "Alternativa Nerd",
+      "data": "2026-11-29T14:27:25.000Z",
+      "c": "Geral",
+      "img": "https://uploads.alternativanerd.com.br/wp-content/uploads/2026/11/AN_Gamers-ganham-folga-para-jogar-GTA-VI-ao-doar-sangue.webp",
+      "orig": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBMOXhpc2wzc2VZMHBXTXdHQ1Y2ODMzZ1V0RmRURkZhQ3VjdWd0RnBBRkhGaDF1U3BybXBRZGVqaFVjREZ5VUtBSjN4ejZGZGFjeWFqWURxcHFJZXJNaG9aYUhOTVUzZndiZzNTbTFzZDFobzg?oc=5"
+    },
+    {
+      "t": "Capitão X será revelado no evento Sem Tempo do Fortnite",
+      "d": "",
+      "link": "https://alternativanerd.com.br/games/evento-sem-tempo-do-fortnite/",
+      "fonte": "Alternativa Nerd",
+      "data": "2026-11-29T14:27:22.000Z",
+      "c": "Eventos",
+      "img": "https://uploads.alternativanerd.com.br/wp-content/uploads/2026/11/capitao-x-sera-revelado-no-evento-sem-tempo-do-fortnite.webp",
+      "orig": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5neXNTR1pWYllJblQwR21YQzhTN2tVZUU2aTh4bkpkRHZyT0RKOVVseENld0VORm1veHRlX1ZlNHI1Yi1VZTE2NzlBWXZfRzVsakNlOTQwaTllcHlhRU1hQ3pHdjFCNHh6c3lqc09UUHRTNGtl?oc=5"
+    },
+    {
+      "t": "Criador do PlayStation revela que sua “intenção secreta” era fazer a Microsoft criar o Xbox",
+      "d": "",
+      "link": "https://www.hardware.com.br/games/playstation-microsoft-criar-o-xbox/",
+      "fonte": "Hardware.com.br",
+      "data": "2026-11-29T14:26:00.000Z",
+      "c": "Consoles",
+      "img": "https://www.hardware.com.br/wp-content/uploads/2026/11/Criador-do-PlayStation-revela-que-sua-intencao-secreta-era-fazer-a-Microsoft-criar-o-Xbox.jpg",
+      "orig": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9Ta2U5ZjlLQ2k1aWc0STZ2YnRFUDlWbnFuSFVzaDJRMTcwNW1XNUdFRnkwQjRCQnpQcFhqbWFVNXA3cmNacF9EQ3NwSThqZTNrX2ZDUkRHR0N2YXJkamNicGhRVkRxWXdVMHNTZXBtQ1JnTG44aUxOXw?oc=5"
+    },
     {
       "t": "Cyberpunk 2077 e Silent Hill 2 muito baratos, e mais! Veja as indicações de games",
       "d": "",
       "link": "https://www.estadao.com.br/tecmundo/voxel/cyberpunk-2077-e-silent-hill-2-muito-baratos-e-mais-veja-as-indicacoes-de-games/",
-      "fonte": "Estadão",
+      "fonte": "TecMundo",
       "data": "2026-11-29T14:00:00.000Z",
       "c": "Geral",
-      "img": "https://www.estadao.com.br/resizer/v2/C3TJHOILDVEQLDZ2S5DGS5WIE4.jpg?quality=80&auth=f5cda621abf0924779bee9527337779e35eeb370263a2a4a94e91831e00c5c01&width=1200&height=630&smart=true",
-      "orig": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbGlQZTVWQk15SEhTbS1ITEZmOThKazlobFVqQ2M0bVBwd3NiMi1xX1lKR1lucTJ3elpfTVdwaGw5c3R4YlpiLVFScXBZSnBPRDRWZHpKZkVDY0NYQlZkejd3eFBFRkc2b0tvX19jM3lIQUNVMzhGWGNvRDFXZElFMm8zekphcGplNWdxaFI5MmtucjdfdFpvUWFLWmJQOWt0ZEVYUUcwOGdsQzZuZVc3ZThJRmgzT3ZOaGxYRmlJNNIBxAFBVV95cUxOSmZRckVkR255UlUtNllTbUh3UVAycXFMcVlzSFp3R2xvXzJVTWFBbTdoRW1EU1Zzd1FrbFNoRUdxZXV1VHhJUlpNMjVaTXpyMzg1NXRrMUlBRGFTU19KYVZEc09JbWRHZUcxVmlPTnVfdjVzeW5ncVdxdFM4cWdxTExFcnRMeFEwOExWSXB1cnZzdGVpbHJhZDJYZU1IVTB0SG5HRDZDLXBQT21HNzBGbThlY3JhTXJ0bktwQnZJcmp2WDE0?oc=5"
-    },
-    {
-      "t": "Lançamentos físicos da semana — 30/11 a 04/12 | DRAGON QUEST MONSTERS: The Withered World, Rayman Legends Retold, Monster Hunter Wilds e mais – NintendoBoy",
-      "d": "",
-      "link": "https://nintendoboy.com.br/2026/11/lancamentos-fisicos-da-semana-30-11-a-04-12-dragon-quest-monsters-the-withered-world-rayman-legends-retold-monster-hunter-wilds-e-mais/",
-      "fonte": "NintendoBoy",
-      "data": "2026-11-29T13:37:49.000Z",
-      "c": "Consoles",
-      "img": "",
-      "orig": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNSGhBRzJrdU5GLUgxdjRFTnF0ZzgycW9uUWxERjY1TzhTSGprN1lUOU5WbDFsckhTdUI2MUZOUlQtQy02SWN0SFhJMWNWdnctYUZyTDlrRkp0ZVliSG9mdG11Nm9HYzBQQzlFa2dYNjVNMHJTNUpKV3lrZXRzZE1qX1lIc1htZ19nU2F4S1RGQndUMlJScTluSTFGdWt5WXAzLS0xaUtnUTduQ2h4Y0RBME02OTV0OTYtalF1eEt5NEFXUmdCcHNhMHpyVVA2eDNwQVNJcGt6QU9vQ1VJUUpEZlhBbkd0Q2l5NlY5eW1uc29uMmp1NjVBei1NdW1FeDQ?oc=5"
-    },
-    {
-      "t": "Picross S CLIMAX: Mil Puzzles e Nova Coleção Chegam ao Nintendo Switch e Switch 2, Comemorando Marca Histórica",
-      "d": "",
-      "link": "https://www.gamerscore.com.br/picross-s-climax-mil-puzzles-e-nova-colecao-chegam-ao-nintendo-switch-e-switch-2-comemorando-marca-historica/",
-      "fonte": "Gamerscore Brasil",
-      "data": "2026-11-29T13:33:24.000Z",
-      "c": "Consoles",
-      "img": "https://www.gamerscore.com.br/wp-content/uploads/2026/11/Picross-S-CLIMAX.jpg",
-      "orig": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQc1hGSHdScmhxTGZiU3UtT1NhYzd2YlRralhaWXd0MnRsUzRjNXJUaDdhUHNTeWtiZnQ5d29YQWFhaWl5TklMcHRVMzBkLXFyeU5LU1NrTGIzOWFVS0hKSnJWcXFNZ0NENEpsMUg1YXZtTXBVY3FRWUwzZzF0Q0xKWHYxT2hRY1ExQ0JSOG9vc0djdlBfZ01BNGpjSUwxeW1nQUU3U0hOYnpiNVpSdC13ek04aW5jZ1FreTF3X25mQWdHMUFTYWRLbUcxUXM3M0UzazRDa3F3?oc=5"
-    },
-    {
-      "t": "Como funcionam os acordos de marketing entre estúdios e fabricantes de consoles",
-      "d": "",
-      "link": "https://canaltech.com.br/games/como-funcionam-os-acordos-de-marketing-entre-estudios-e-fabricantes-de-consoles/",
-      "fonte": "Canaltech",
-      "data": "2026-11-29T13:30:00.000Z",
-      "c": "Geral",
-      "img": "https://tl.ctcdn.com.br/YYR2WizNvOLS2SVbsu_j_WoAZZc=/1200x675/smart/filters:format(webp):quality(85)/8629e1fb-d718-41c4-a24d-af056295ecf8.jpg",
-      "orig": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQM1JtRjdtanpRQjJSSzRpN29PZlhuOVFlRHNBRjZlTUpTTnpOUGo0ckR3aG83Tm9pd3VCWTVjVFRnNi10V1B3Z1ZkVE54b2xpSWl2NXVPMHM3YVJMTTRuTmFvdFF6QVdQZklVT3pEWGw2ai1NNW45VF92SGtzZFdITURNTmlIYWJ5akJEY3BDMnFnZmktaW1wRmtsbVpkYi1UWGdUUUFmSFprcXdhN0NLTQ?oc=5"
-    },
-    {
-      "t": "Entusiasta transforma PS5 Pro em “PC gamer” com water cooler após 120 horas de trabalho",
-      "d": "",
-      "link": "https://www.hardware.com.br/games/ps5-pro-em-pc-gamer/",
-      "fonte": "Hardware.com.br",
-      "data": "2026-11-29T13:27:54.000Z",
-      "c": "PC",
-      "img": "https://www.hardware.com.br/wp-content/uploads/2026/11/Entusiasta-transforma-PS5-Pro-em-PC-gamer-com-water-cooler-apos-120-horas-de-trabalho.jpg",
-      "orig": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBZTE9JaWdHb1M3bm9zQ2F3cnhCYnZULTRKdXRMWTNDYVVwR0FKdkVCUHNCa1Jia2p6U1UwZEoyNl9nYXJ2dnZvdWVTSGhoMzlteHpLRzR3MElBakxXLTNVOEFrZVo?oc=5"
+      "img": "https://www.estadao.com.br/resizer/v2/JDS2GZ6JQBNTLFLQDXFMKRJAAE.jpg?quality=80&auth=cb574b3b970cbf7325daae0f3e8ba546ed3c9d0669a7ee77661bc0bc41212d35&width=710"
     },
     {
       "t": "Comandos secretos de GTA 6 que o jogo não revela: como desvirar carro, xingar no trânsito, mostrar o dedo do meio e muito mais",
@@ -86,6 +95,16 @@
       "data": "2026-11-29T12:00:31.000Z",
       "c": "Geral",
       "img": "https://sm.ign.com/ign_br/news/f/family-fri/family-friendly-fortnite-streamer-goes-viral-after-picking-u_b3k3.jpg"
+    },
+    {
+      "t": "Steam libera mais 4 jogos grátis para animar seu domingo",
+      "d": "",
+      "link": "https://www.tudocelular.com/jogos/noticias/n268263/steam-jogos-gratis-29112026.html",
+      "fonte": "TudoCelular.com",
+      "data": "2026-11-29T11:35:50.000Z",
+      "c": "Ofertas",
+      "img": "",
+      "orig": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObDEtdmFIbkJxenEzZjJodmZtcllqZEFUa0dGN29PVDlyT3dfLTZDSHJ3TGVoMkdMQmdwS2NTSnliTzl0cGc1OHNicUpwYVRHd0xFMFhqell6Y2lmWER4THNtcndhZi14Rzh3dHZvSHhBRmdRM0ZVVVZobW5XZG5iRkpsM0ZpOHdkR1dF?oc=5"
     },
     {
       "t": "Epic Games libera novo jogo grátis no celular! Resgate agora no Android (29)",
@@ -259,25 +278,6 @@
       "c": "Ofertas",
       "img": "",
       "orig": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMHk2eFQtV2tFelc0ck1rSFlkbGRzbGNiQWt4TWdFQ0Uwc2ZXalRkSGlYdVByT0NOYm1zeXVCWlRvNFU3NDRNdnJxRHVFRERkaUpkT01EWjBIMjYxSDlfNW1zVE9GTWYyOFRUNU9RRGs3NzZMTmRNRWl5S3ZET0tPUlBQT1hEU04wX1Q4?oc=5"
-    },
-    {
-      "t": "5 jogos grátis para curtir o fim de semana no PC e consoles! (28)",
-      "d": "",
-      "link": "https://www.estadao.com.br/tecmundo/voxel/5-jogos-gratis-para-curtir-o-fim-de-semana-no-pc-e-consoles-28/",
-      "fonte": "TecMundo",
-      "data": "2026-11-28T11:00:00.000Z",
-      "c": "Ofertas",
-      "img": "https://www.estadao.com.br/resizer/v2/FJHN2PHCZFGSZNEFPTYI2UXRTY.jpg?quality=80&auth=423b533afd9d6747c9ecf1d7781adf417e41d21e6db9ca007a9fb64f81f3c329&width=710"
-    },
-    {
-      "t": "Demon's Souls Remake | Port de PC deixa você bater as botas no PC usando seu jogo de PS5!",
-      "d": "",
-      "link": "https://www.nerdmaldito.com/2026/11/demons-souls-remake-port-nativo-de-pc.html",
-      "fonte": "Nerd Maldito",
-      "data": "2026-11-28T09:54:00.000Z",
-      "c": "PC",
-      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhUXBenWQqWqND5NV59KpDJHnQPgvw4oY3pa8JGcdfwN8lveRlJju3ID-g0UDOOKe_wpMNPqXOT8Lfq38t5aiGTPmlTGjxGlVOg9LAsypqFUaxxwfPWwAlT61qSbFiG137ZUtVZmemYnQxahnx2__mPoMGrIXDdnLB3TmcKl5YhZWIyWkcsK-CrrqglmMT7/w1200-h630-p-k-no-nu/agora%20voce%20pode%20bater%20as%20botas%20tambem%20no%20PC.jpg",
-      "orig": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNczJtWFZzQ2ZOVGdMX001MWd6QU03V0hkeEhoT2VwcEcxY1k4NjJOYWtVNXk5aFY4eFFkdU1aSVNzUU1IVWNlYjJaTzJHdGV4UG9EQmx3Nm1jdGpGSjBtMkw5ZFZmWmhRb2Q5NWVZbkJYWE1oUFB5c3BnQU5FemZUWHdkelY?oc=5"
     }
   ],
   "videos": [
