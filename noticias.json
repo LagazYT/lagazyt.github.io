@@ -1,6 +1,16 @@
 {
-  "atualizadoEm": "2026-11-29T23:26:14.625Z",
+  "atualizadoEm": "2026-11-29T23:56:26.290Z",
   "noticias": [
+    {
+      "t": "Deadlock nos consoles: o jogo chega ao PS5 ou Xbox?",
+      "d": "",
+      "link": "https://games.gg/pt-BR/deadlock/guides/deadlock-nos-consoles-o-jogo-est%C3%A1-no-ps5-ou-xbox/",
+      "fonte": "games.gg",
+      "data": "2026-11-29T23:29:06.000Z",
+      "c": "Consoles",
+      "img": "https://games.gg/api/og/content/?kind=guide&key=deadlock-nos-consoles-o-jogo-est%C3%A1-no-ps5-ou-xbox&lang=pt-BR&u=tpaer2&v=3",
+      "orig": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbHpETmlQMVRMYkxJWmt2TGNnNldsTG5xSzViR25VN21mSGdsTGxSWndKMEdKdHJZeEhoT1pxWkIzUUNOSlhyb3JqeXIweVJNbFpzUTJxNzRwLXRMMFJiSVlmem5nb1F6SDRBSXhGRlJUcnpyYTNINlRHdWF4M3JKU01VZkRzTjYySU1kUF9LMkZsdHpNRm9ZVw?oc=5"
+    },
     {
       "t": "GTA 6: configurações gráficas nos consoles vazam e revelam Ray Tracing Ultra no PS5 Pro",
       "d": "",
@@ -20,16 +30,6 @@
       "c": "Consoles",
       "img": "",
       "orig": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMzRhNVM2N3JYUTlkZ2dSbV9zb0dtWXhXWnVpS3g3X0xGUExpeV9kcmRMWV9lRFJiVk5jYk56VzdkUWhnb0dQYllhX3Q5LXlXV1RVeTZ6UGxlSHJ6TWRxdDg3OU1mbV9KcGo1UUdWdklSX0NBenZUT1VrakV1TW15Wlc3NmMyS2M4em5WWFIyRlJzOHFIajJIOXB0bS1oVGl3WHN3?oc=5"
-    },
-    {
-      "t": "Lançamentos físicos até 05/Dez | Xenoblade Chronicles 3 – NS2 Edition é o destaque da semana, mais",
-      "d": "",
-      "link": "https://universonintendo.com/lancamentos-fisicos-ate-05-dez-xenoblade-chronicles-3-ns2-edition-e-o-destaque-da-semana-mais/",
-      "fonte": "Universo Nintendo",
-      "data": "2026-11-29T23:08:29.000Z",
-      "c": "Lançamentos",
-      "img": "https://universonintendo.com/wp-content/uploads/2026/06/pacote-de-melhoria-xenoblade-chronicles-3-nintendo-switch-2-edition-keyart-1ad526404ffe58f2f0808107d3282ff19ff2bb30.jpg",
-      "orig": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNT21qRmRqOUNKLWxVTjFZNm1NWjkzNlhPVXhGT0U4R2dTV0J4eEZlbnlpSmhjRUhhVy1aNzJEZ3lwY3V1amFGNFFlODVaQ1N1N3JuZGw2WUYyOXBja2l1X2RlLVo4SlVTb0QtamFoM2Fqemc4Si1mQjV5ZFAzdGxxSUpfSk1xWlZkbWVFekdwSDFtQWdycmhVWFRBTWRoWXc1TXFNald4VkVhTHlickx4N0R3TUZQeFZVUWwyWG5fdGY?oc=5"
     },
     {
       "t": "Red Dead Redemption 2 atinge pico no Steam enquanto GTA 6 não chega ao PC",
@@ -61,6 +61,16 @@
       "img": "https://www.estadao.com.br/resizer/v2/OF5KLVNF7JDSNM2JSFHJJDNIUU.jpg?quality=80&auth=b381505511bdd4283813b0ba08385526ee71e7e11b1aea0b375bc43a818c0b8d&width=710"
     },
     {
+      "t": "GIGABYTE Lança Radeon RX 9060 GAMING OC 8G com 3.120 MHz",
+      "d": "",
+      "link": "https://seletronic.com.br/gigabyte-radeon-rx-9060-gaming-oc-8g-especificacoes-clocks/",
+      "fonte": "Seletronic",
+      "data": "2026-11-29T20:55:19.000Z",
+      "c": "Lançamentos",
+      "img": "https://seletronic.com.br/wp-content/uploads/2026/11/gigabyte-radeon-rx-9060-gaming-oc-8g.jpg",
+      "orig": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcnlmY2VXSUtlTDc5TkhpbXlxVnJ2TFEwSHJlYnNnM0lYY04yRG9WX1l1ZllZMjQxUUZlYkk3SHBLMjZETTNmdWFvcnVDQXdqeGhyb3lrZGI2bVpFQjhWeXBqRTBVc2d5dWtNOWZISkdLMUR1YktTV1F0NTRGa0dWckV5MFoxeFIzRzJkaVhR?oc=5"
+    },
+    {
       "t": "Silent Hill 1 fica incrível com Ray Tracing",
       "d": "Um port do primeiro Silent Hill para PC adiciona Ray Tracing e deixa seu visual bem diferente. Confira!",
       "link": "https://flowgames.gg/silent-hill-1-fica-incrivel-com-ray-tracing/",
@@ -87,6 +97,16 @@
       "data": "2026-11-29T18:00:24.000Z",
       "c": "Consoles",
       "img": "https://www.youtube.com/embed/mhtEyUIX_rc"
+    },
+    {
+      "t": "Jogos grátis no Steam: plataforma libera Underpacked!, Code Red RTS, Online Poly e Handsy para PC",
+      "d": "",
+      "link": "https://www.mixvale.com.br/2026/11/29/jogos-gratis-no-steam-plataforma-libera-underpacked-code-red-rts-online-poly-e-handsy-para-pc/",
+      "fonte": "Mix Vale",
+      "data": "2026-11-29T17:59:36.000Z",
+      "c": "Ofertas",
+      "img": "https://www.mixvale.com.br/wp-content/uploads/2026/11/underpacked-reproducao.jpg",
+      "orig": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQYXJRN1c3RENuQ2RJYm55cEFLeWd0UnljMDZaNjFQUmpoQktlUjdRUUJ0UDduTjNCSUpTR29ta2x1RThBZGJ4eTExLUtSSllXZ3J6aEJRellIREJpNXM1QkljNEhLUWlSbmpmY0RuSmtOcFA4bENETnoxYVRILWVhSFZ3cmdYQjJGNFdRNV9iRlQtV0JRZ243TVRuQnBycS1VMGJYZHZJektiMVBwX0hlRUxIMGFhSHBCc2E1QlNEa0QwWkstbmRHRWJWYVc?oc=5"
     },
     {
       "t": "LANÇAMENTOS DA SEMANA | Rayman, Monster Hunter Wilds e mais",
@@ -199,16 +219,6 @@
       "img": "https://sm.ign.com/ign_br/news/f/family-fri/family-friendly-fortnite-streamer-goes-viral-after-picking-u_b3k3.jpg"
     },
     {
-      "t": "Steam libera mais 4 jogos grátis para animar seu domingo",
-      "d": "",
-      "link": "https://www.tudocelular.com/jogos/noticias/n268263/steam-jogos-gratis-29112026.html",
-      "fonte": "TudoCelular.com",
-      "data": "2026-11-29T11:35:50.000Z",
-      "c": "Ofertas",
-      "img": "",
-      "orig": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObDEtdmFIbkJxenEzZjJodmZtcllqZEFUa0dGN29PVDlyT3dfLTZDSHJ3TGVoMkdMQmdwS2NTSnliTzl0cGc1OHNicUpwYVRHd0xFMFhqell6Y2lmWER4THNtcndhZi14Rzh3dHZvSHhBRmdRM0ZVVVZobW5XZG5iRkpsM0ZpOHdkR1dF?oc=5"
-    },
-    {
       "t": "Epic Games libera novo jogo grátis no celular! Resgate agora no Android (29)",
       "d": "",
       "link": "https://www.estadao.com.br/tecmundo/voxel/epic-games-libera-novo-jogo-gratis-no-celular-resgate-agora-no-android-29/",
@@ -270,15 +280,6 @@
       "data": "2026-11-28T21:30:22.000Z",
       "c": "Ofertas",
       "img": "https://sm.ign.com/ign_br/screenshot/default/edicao-legacy-de-007-first-light-com-estatueta-da-arma-doura_qe6r.jpg"
-    },
-    {
-      "t": "Cyberpunk 2077 ganha mod com chuva e tempestades realistas",
-      "d": "Novo mod de Cyberpunk 2077 torna os efeitos climáticos muito mais impressionantes",
-      "link": "https://flowgames.gg/cyberpunk-2077-ganha-mod-chuva-tempestades-realistas/",
-      "fonte": "Flow Games",
-      "data": "2026-11-28T20:00:22.000Z",
-      "c": "Geral",
-      "img": "https://flowgames.gg/wp-content/uploads/2026/11/image-82.jpg"
     }
   ],
   "videos": [
@@ -694,16 +695,6 @@
       "link": "https://www.igdb.com/games/neon-and-bones"
     },
     {
-      "t": "Dull Ache",
-      "data": "2026-12-01",
-      "plats": [
-        "PC"
-      ],
-      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coddhe.jpg",
-      "hype": 1,
-      "link": "https://www.igdb.com/games/dull-ache--1"
-    },
-    {
       "t": "Night Machine",
       "data": "2026-12-02",
       "plats": [
@@ -1107,16 +1098,6 @@
       "link": "https://www.igdb.com/games/the-comyths"
     },
     {
-      "t": "Did You See That?",
-      "data": "2026-12-07",
-      "plats": [
-        "PC"
-      ],
-      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocug4.jpg",
-      "hype": 3,
-      "link": "https://www.igdb.com/games/did-you-see-that"
-    },
-    {
       "t": "Unharvest",
       "data": "2026-12-07",
       "plats": [
@@ -1446,6 +1427,16 @@
       "link": "https://www.igdb.com/games/grand-theft-auto-vice-city-stories-20th-anniversary-edition"
     },
     {
+      "t": "My Type of Goblin: A Climbing ASDFenture",
+      "data": "2026-12-15",
+      "plats": [
+        "PC"
+      ],
+      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc8z0.jpg",
+      "hype": 1,
+      "link": "https://www.igdb.com/games/my-type-of-goblin-a-climbing-asdfenture"
+    },
+    {
       "t": "Sunny Orchard",
       "data": "2026-12-15",
       "plats": [
@@ -1476,6 +1467,16 @@
       "link": "https://www.igdb.com/games/hunter-from-hell--1"
     },
     {
+      "t": "Did You See That?",
+      "data": "2026-12-16",
+      "plats": [
+        "PC"
+      ],
+      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocug4.jpg",
+      "hype": 3,
+      "link": "https://www.igdb.com/games/did-you-see-that"
+    },
+    {
       "t": "Chew Your Food",
       "data": "2026-12-17",
       "plats": [
@@ -1494,6 +1495,16 @@
       "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocu24.jpg",
       "hype": 2,
       "link": "https://www.igdb.com/games/archivist-tidy-up-and-sort"
+    },
+    {
+      "t": "Dull Ache",
+      "data": "2026-12-17",
+      "plats": [
+        "PC"
+      ],
+      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coddhe.jpg",
+      "hype": 1,
+      "link": "https://www.igdb.com/games/dull-ache--1"
     },
     {
       "t": "Bloom & Dine",
@@ -2762,16 +2773,6 @@
       "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coartq.jpg",
       "hype": 1,
       "link": "https://www.igdb.com/games/the-tale-of-mara-and-moa"
-    },
-    {
-      "t": "Airsoft Online",
-      "data": "2026-12-31",
-      "plats": [
-        "PC"
-      ],
-      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocacl.jpg",
-      "hype": 1,
-      "link": "https://www.igdb.com/games/airsoft-online"
     },
     {
       "t": "Lost in the Roots",
