@@ -1,6 +1,36 @@
 {
-  "atualizadoEm": "2026-11-29T23:56:26.290Z",
+  "atualizadoEm": "2026-11-30T00:26:34.540Z",
   "noticias": [
+    {
+      "t": "AMD suspende pedidos da placa Radeon RX 7650 GRE para fabricantes parceiras",
+      "d": "",
+      "link": "https://www.adrenaline.com.br/amd/amd-suspende-pedidos-da-placa-radeon-rx-7650-gre-para-fabricantes-parceiras/",
+      "fonte": "Adrenaline",
+      "data": "2026-11-30T00:06:00.000Z",
+      "c": "PC",
+      "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/11/amd-suspende-pedidos-da-placa-radeon-rx-7650-gre-para-fabricantes-parceiras-cover.jpg",
+      "orig": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYXExbkh0dkUwSmI0RlRsODNEeDFGVFloMG1lVHVJZDF3YWJiajZOSnFlNlRfR005eFRNT2hoLTdJbFNXZ29pLXVCZmlzcXhiYUZQMWZmNTZ3TG1VTE95VXhQeVpiRjIwMzJicEtSWXJtenVSeGxqamNNU295RFJ4cjVFWlNRemdpelBfeDJselFrREtzbzhMaFhwZzRXdWxoWS15cDJLdE1hQTctMU9B?oc=5"
+    },
+    {
+      "t": "Metaphor: ReFantazio: dicas para começar bem sua jornada para ser o rei de Euchronia",
+      "d": "",
+      "link": "https://www.nintendoblast.com.br/2026/11/metaphor-refantazio-switch-2-dicas-truques-macetes-para-iniciantes.html",
+      "fonte": "Nintendo Blast",
+      "data": "2026-11-30T00:02:58.000Z",
+      "c": "Geral",
+      "img": "",
+      "orig": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUzJ4UUxXQ2xzMFhyQXctU1JZYkoxcndZbmJkcm1JMmN5OGRyREFzUDJQWTUzTGdyMUVTMGt1eVNWVFhXY2U2UVpnbEVMazQtLWkxT2FzNm1HRXBBU2pOU0YyOS1ZV1V1UTJZUk1rS24zcWU3UFN0MzQ3RElPV25CRVppNkgtdngtaUVaYWtBRzJhM0gwN3RTQ1VlQ3l4WUticDlVaEVxT2xkX2pQMDFiUHdB?oc=5"
+    },
+    {
+      "t": "Gigabyte anuncia Radeon RX 9060 Gaming OC com 8 GB de VRAM",
+      "d": "",
+      "link": "https://www.adrenaline.com.br/amd/gigabyte-anuncia-radeon-rx-9060-gaming-oc-com-8-gb-de-vram/",
+      "fonte": "Adrenaline",
+      "data": "2026-11-29T23:56:00.000Z",
+      "c": "Lançamentos",
+      "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/11/gigabyte-anuncia-radeon-rx-9060-gaming-oc-com-8-gb-de-vram-cover.jpg",
+      "orig": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObWNGcDdNWGR4MEZ6UDlfMm5oV215WkpkMUV6U3BoMVAyQXZLOTRvazFic0VqTC1TRU14aEdNajBhOXg5UHp2ZkpVZ0dQdlJ2NUhmaGZsQ05rUWpISVZQSVA0X2V4U0xPRzFKU0pnWnZkb2hmU0RvLWxEVFhoRDh1OXZvZktUS2xuUnVXMXlHUHRWSzhPOGFLUw?oc=5"
+    },
     {
       "t": "Deadlock nos consoles: o jogo chega ao PS5 ou Xbox?",
       "d": "",
@@ -32,24 +62,14 @@
       "orig": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMzRhNVM2N3JYUTlkZ2dSbV9zb0dtWXhXWnVpS3g3X0xGUExpeV9kcmRMWV9lRFJiVk5jYk56VzdkUWhnb0dQYllhX3Q5LXlXV1RVeTZ6UGxlSHJ6TWRxdDg3OU1mbV9KcGo1UUdWdklSX0NBenZUT1VrakV1TW15Wlc3NmMyS2M4em5WWFIyRlJzOHFIajJIOXB0bS1oVGl3WHN3?oc=5"
     },
     {
-      "t": "Red Dead Redemption 2 atinge pico no Steam enquanto GTA 6 não chega ao PC",
+      "t": "Lançamentos físicos até 05/Dez | Xenoblade Chronicles 3 – NS2 Edition é o destaque da semana, mais",
       "d": "",
-      "link": "https://www.adrenaline.com.br/games/red-dead-redemption-2-atinge-pico-no-steam-enquanto-gta-6-nao-chega-ao-pc/",
-      "fonte": "Adrenaline",
-      "data": "2026-11-29T22:56:00.000Z",
-      "c": "PC",
-      "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/11/Red-Dead-2-Steam-GTA-6-PC-01.jpeg",
-      "orig": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWmoxX1JTcVZaTVd0LW9wak8taU02R2ZjWXYxN3pLSUsyRElQSDZkTWY1UzVlMTdhYXAzX0pDSlNYYkJ0LUcyMFNzVTBlUEI4elUxOUk2TWw3cFRnODNpbW90a2tDMEhiUkdCZVVIeEtwS1N6bkI5Uk5jRTAyTUxQY3lSamtOUzRjSF9aU2c1Z2RQelRMbmo4c1Z6Rk9XbWFjMHhfcHNJd3dqTERtbk1j?oc=5"
-    },
-    {
-      "t": "PowerWash Simulator 2: DLC de Barbie é adiado no Nintendo Switch 2",
-      "d": "",
-      "link": "https://projectn.com.br/powerwash-simulator-2-dlc-de-barbie-e-adiado-no-nintendo-switch-2/",
-      "fonte": "Project N",
-      "data": "2026-11-29T22:49:02.000Z",
-      "c": "Consoles",
-      "img": "https://projectn.com.br/wp-content/uploads/2026/11/PowerWash-Simulator-2-Barbie-Pack.jpg",
-      "orig": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOU2loVjcxenA2M0p1YzhTTGt3bDVvX1VBa01rQXpMZmRibVJIektqUWlXN0tYTGtqNS1zUW9RM09iWGx6LUlLM0VKWGcwMnJabEJDeTRId3BBOWpNMnJzM0xDbkxvSlVKMWVMeEF2YXlBX1ZZUGxCcmdEN1YzdlhueDJMQkxjMm1DLWxGbEQtNlVGU0tl?oc=5"
+      "link": "https://universonintendo.com/lancamentos-fisicos-ate-05-dez-xenoblade-chronicles-3-ns2-edition-e-o-destaque-da-semana-mais/",
+      "fonte": "Universo Nintendo",
+      "data": "2026-11-29T23:08:29.000Z",
+      "c": "Lançamentos",
+      "img": "https://universonintendo.com/wp-content/uploads/2026/06/pacote-de-melhoria-xenoblade-chronicles-3-nintendo-switch-2-edition-keyart-1ad526404ffe58f2f0808107d3282ff19ff2bb30.jpg",
+      "orig": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNT21qRmRqOUNKLWxVTjFZNm1NWjkzNlhPVXhGT0U4R2dTV0J4eEZlbnlpSmhjRUhhVy1aNzJEZ3lwY3V1amFGNFFlODVaQ1N1N3JuZGw2WUYyOXBja2l1X2RlLVo4SlVTb0QtamFoM2Fqemc4Si1mQjV5ZFAzdGxxSUpfSk1xWlZkbWVFekdwSDFtQWdycmhVWFRBTWRoWXc1TXFNald4VkVhTHlickx4N0R3TUZQeFZVUWwyWG5fdGY?oc=5"
     },
     {
       "t": "Rayman Legends Retold, Dragon Quest Monsters e mais! Veja os lançamentos de games da semana",
@@ -107,26 +127,6 @@
       "c": "Ofertas",
       "img": "https://www.mixvale.com.br/wp-content/uploads/2026/11/underpacked-reproducao.jpg",
       "orig": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQYXJRN1c3RENuQ2RJYm55cEFLeWd0UnljMDZaNjFQUmpoQktlUjdRUUJ0UDduTjNCSUpTR29ta2x1RThBZGJ4eTExLUtSSllXZ3J6aEJRellIREJpNXM1QkljNEhLUWlSbmpmY0RuSmtOcFA4bENETnoxYVRILWVhSFZ3cmdYQjJGNFdRNV9iRlQtV0JRZ243TVRuQnBycS1VMGJYZHZJektiMVBwX0hlRUxIMGFhSHBCc2E1QlNEa0QwWkstbmRHRWJWYVc?oc=5"
-    },
-    {
-      "t": "LANÇAMENTOS DA SEMANA | Rayman, Monster Hunter Wilds e mais",
-      "d": "",
-      "link": "https://www.adrenaline.com.br/games/lancamentos-da-semana-rayman-monster-hunter-wilds-e-mais/",
-      "fonte": "Adrenaline",
-      "data": "2026-11-29T17:33:00.000Z",
-      "c": "Lançamentos",
-      "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/09/Rayman-Legends-Retold-RTX-4080.jpeg",
-      "orig": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWm9LSzlDWFh0bEUtdXI5aGEzRVpyd1RDUWRndFdMeUFVaHZ0WDJHazI4LVphVkxRVFNSYlFwLW5ob0l0WDVPeW4xWXEzMVRhQmd5blo4U3lWR2FRREFIa2FBOHNDWFBOVkNpdWV2bDlaeGFCWHZUOElLdUNhMUd6c21tbDI4a2ZKQWhLOHlJeTJ4TEhWZmp4Vg?oc=5"
-    },
-    {
-      "t": "Jogos de PC em seus menores preços na Black Friday Nuuvem",
-      "d": "",
-      "link": "https://www.adrenaline.com.br/games/pc-games/jogos-de-pc-em-seus-menores-precos-na-black-friday-nuuvem/",
-      "fonte": "Adrenaline",
-      "data": "2026-11-29T17:14:00.000Z",
-      "c": "Ofertas",
-      "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/08/resident-evil-requiem-5.webp",
-      "orig": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcW56VzEzMTRQYV9SWmUtTVlmbl9jejV1NVJkV3l3MlU0RHdRaFFBOUZKRzFtemdMWFBDVloyUUxiV0hIbkRCZFE2M21nUTFQNEU2VHp6bmlEUlM2R21YRC1XcDR0bGpBMzlfSHVlMmFPRjJVd2ZpQkUyWmx1cDRCcUlqY05jR0g3NUtESWxRTFVrS0tYbnphVlpnLVAyenhEUi1nN3pB?oc=5"
     },
     {
       "t": "Você pode ser assaltado em GTA 6, mas jogo também permite roubar ladrões",
@@ -295,7 +295,7 @@
       "id": "xbr8w0tzNIQ",
       "t": "UBISOFT CONNECT SEM CONEXÃO COM A INTERNET | VEJA COMO RESOLVER!",
       "data": "2025-10-28T21:13:29Z",
-      "views": 8434,
+      "views": 8439,
       "img": "https://i.ytimg.com/vi/xbr8w0tzNIQ/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=xbr8w0tzNIQ"
     },
@@ -447,7 +447,7 @@
       "id": "9L9748hEUTM",
       "t": "PICTO INSANO MUITO ROUBADO FIQUE IMORTAL | EXPEDITION 33",
       "data": "2025-05-15T18:00:09Z",
-      "views": 20600,
+      "views": 20605,
       "img": "https://i.ytimg.com/vi/9L9748hEUTM/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=9L9748hEUTM"
     },
@@ -493,51 +493,6 @@
     }
   ],
   "lancamentos": [
-    {
-      "t": "GrimKeep",
-      "data": "2026-11-30",
-      "plats": [
-        "PC",
-        "PS5"
-      ],
-      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocycc.jpg",
-      "hype": 3,
-      "link": "https://www.igdb.com/games/grimkeep"
-    },
-    {
-      "t": "Hakoniwa Electric",
-      "data": "2026-11-30",
-      "plats": [
-        "PC"
-      ],
-      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc7lb.jpg",
-      "hype": 1,
-      "link": "https://www.igdb.com/games/hakoniwa-electric"
-    },
-    {
-      "t": "Perfectly Folded",
-      "data": "2026-11-30",
-      "plats": [
-        "PC"
-      ],
-      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/codahf.jpg",
-      "hype": 1,
-      "link": "https://www.igdb.com/games/perfectly-folded"
-    },
-    {
-      "t": "Winx Club: Moonlight Quest",
-      "data": "2026-11-30",
-      "plats": [
-        "Xbox",
-        "Switch 2",
-        "PC",
-        "PS5",
-        "Switch"
-      ],
-      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/codevy.jpg",
-      "hype": 1,
-      "link": "https://www.igdb.com/games/winx-club-moonlight-quest"
-    },
     {
       "t": "Knights Province",
       "data": "2026-12-01",
@@ -4677,6 +4632,46 @@
       "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaqqm.jpg",
       "hype": 4,
       "link": "https://www.igdb.com/games/dumb-ways-to-party"
+    },
+    {
+      "t": "Brainshell",
+      "data": "2026-12-31",
+      "plats": [
+        "PC"
+      ],
+      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobssm.jpg",
+      "hype": 1,
+      "link": "https://www.igdb.com/games/brainshell"
+    },
+    {
+      "t": "Descent of Lunaris",
+      "data": "2026-12-31",
+      "plats": [
+        "PC"
+      ],
+      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coarch.jpg",
+      "hype": 1,
+      "link": "https://www.igdb.com/games/descent-of-lunaris"
+    },
+    {
+      "t": "Under Heaven or Hell",
+      "data": "2026-12-31",
+      "plats": [
+        "PC"
+      ],
+      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coazw3.jpg",
+      "hype": 3,
+      "link": "https://www.igdb.com/games/under-heaven-or-hell"
+    },
+    {
+      "t": "Object Impermanence",
+      "data": "2026-12-31",
+      "plats": [
+        "PC"
+      ],
+      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob1li.jpg",
+      "hype": 9,
+      "link": "https://www.igdb.com/games/object-impermanence"
     }
   ],
   "musicas": []
