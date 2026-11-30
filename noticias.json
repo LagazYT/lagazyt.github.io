@@ -1,6 +1,16 @@
 {
-  "atualizadoEm": "2026-11-30T00:26:34.540Z",
+  "atualizadoEm": "2026-11-30T02:00:04.557Z",
   "noticias": [
+    {
+      "t": "Supermassive Games (Until Dawn, Directive 8020) trabalha num novo jogo de terror psicológico",
+      "d": "",
+      "link": "https://news.instant-gaming.com/pt/artigos/23246-supermassive-games-until-dawn-directive-8020-trabalha-num-novo-jogo-de-terror-psicologico",
+      "fonte": "Instant Gaming News",
+      "data": "2026-11-30T01:30:53.000Z",
+      "c": "Geral",
+      "img": "https://gaming-cdn.com/images/news/articles/23246/cover/supermassive-games-until-dawn-directive-8020-trabalha-num-novo-jogo-de-terror-psicologico-cover6b0bfd791883e.jpg",
+      "orig": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZUFqTFUzRmRmenhpZUtMUHlxT2xQSlJaalk5cl9sckxEUU1wWVZNUEZsOFNHV0Uxa000dzhSbXRpYktyVkROYVBXQlRBUXpvWTlCNDJNQV9zUWFwRnRFX2FLUHR1eU5SakxMcnY0TXZIODBXdy1tV2ZoR01ESTNpNXdveFFKV096Y0oyUHZSRDhPNFBVR0lITGFHUzhWeVdSUngtYTAycEZEOE9LX3FSWjlvbUJPUUdwWHdpNnhZNmtZbjdQc1IwLUtPcTdxdFRjX3RxbQ?oc=5"
+    },
     {
       "t": "AMD suspende pedidos da placa Radeon RX 7650 GRE para fabricantes parceiras",
       "d": "",
@@ -60,16 +70,6 @@
       "c": "Consoles",
       "img": "",
       "orig": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMzRhNVM2N3JYUTlkZ2dSbV9zb0dtWXhXWnVpS3g3X0xGUExpeV9kcmRMWV9lRFJiVk5jYk56VzdkUWhnb0dQYllhX3Q5LXlXV1RVeTZ6UGxlSHJ6TWRxdDg3OU1mbV9KcGo1UUdWdklSX0NBenZUT1VrakV1TW15Wlc3NmMyS2M4em5WWFIyRlJzOHFIajJIOXB0bS1oVGl3WHN3?oc=5"
-    },
-    {
-      "t": "Lançamentos físicos até 05/Dez | Xenoblade Chronicles 3 – NS2 Edition é o destaque da semana, mais",
-      "d": "",
-      "link": "https://universonintendo.com/lancamentos-fisicos-ate-05-dez-xenoblade-chronicles-3-ns2-edition-e-o-destaque-da-semana-mais/",
-      "fonte": "Universo Nintendo",
-      "data": "2026-11-29T23:08:29.000Z",
-      "c": "Lançamentos",
-      "img": "https://universonintendo.com/wp-content/uploads/2026/06/pacote-de-melhoria-xenoblade-chronicles-3-nintendo-switch-2-edition-keyart-1ad526404ffe58f2f0808107d3282ff19ff2bb30.jpg",
-      "orig": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNT21qRmRqOUNKLWxVTjFZNm1NWjkzNlhPVXhGT0U4R2dTV0J4eEZlbnlpSmhjRUhhVy1aNzJEZ3lwY3V1amFGNFFlODVaQ1N1N3JuZGw2WUYyOXBja2l1X2RlLVo4SlVTb0QtamFoM2Fqemc4Si1mQjV5ZFAzdGxxSUpfSk1xWlZkbWVFekdwSDFtQWdycmhVWFRBTWRoWXc1TXFNald4VkVhTHlickx4N0R3TUZQeFZVUWwyWG5fdGY?oc=5"
     },
     {
       "t": "Rayman Legends Retold, Dragon Quest Monsters e mais! Veja os lançamentos de games da semana",
@@ -295,7 +295,7 @@
       "id": "xbr8w0tzNIQ",
       "t": "UBISOFT CONNECT SEM CONEXÃO COM A INTERNET | VEJA COMO RESOLVER!",
       "data": "2025-10-28T21:13:29Z",
-      "views": 8439,
+      "views": 8443,
       "img": "https://i.ytimg.com/vi/xbr8w0tzNIQ/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=xbr8w0tzNIQ"
     },
@@ -1290,7 +1290,7 @@
         "PS5"
       ],
       "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocn7y.jpg",
-      "hype": 16,
+      "hype": 17,
       "link": "https://www.igdb.com/games/attack-on-titan-3"
     },
     {
