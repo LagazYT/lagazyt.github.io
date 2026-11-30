@@ -1,25 +1,73 @@
 {
-  "atualizadoEm": "2026-11-30T15:22:31.994Z",
+  "atualizadoEm": "2026-11-30T15:52:39.677Z",
   "noticias": [
     {
-      "t": "CrossFit Games vai para a Europa em 2027?",
+      "t": "5 músicas pop que voltaram a ganhar destaque graças aos games",
       "d": "",
-      "link": "https://horadoburpee.com.br/eventos/crossfit-games/crossfit-games-vai-para-a-europa-em-2027/",
-      "fonte": "Hora do Burpee",
-      "data": "2026-11-30T15:15:54.000Z",
+      "link": "https://rollingstone.com.br/rs-gaming/5-musicas-pop-que-voltaram-a-ganhar-destaque-gracas-aos-games/",
+      "fonte": "Rolling Stone Brasil",
+      "data": "2026-11-30T15:45:00.000Z",
       "c": "Geral",
-      "img": "https://horadoburpee.com.br/wp-content/uploads/2026/11/Atleta-no-Arena-Historica-ao-Por-do-Sol-1024x576.png",
-      "orig": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcGFqUHdEbWN5UlFDdXdBT1Uyb0VUZFJOY3FHU1R1a0RKQ2t3aUhyUUIyT2Ftb2JocWtuaGlXSGlmQkZzMWtIR3hRdUVjODhLSjdxclB5RjdLelR3bm9lZU1KRHF1WFQ4V3FnbWlLb2RJbEtaSlAtLWZ6TnEtamdRcWFKWUtkYjlUMHNzZldkcmVFYUdJVUlF?oc=5"
+      "img": "https://rollingstone.com.br/wp-content/uploads/2025/11/XBOX-FOTO-Andreas-Rentz-GettyImages-2231181986.jpg",
+      "orig": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeE5XU1UwNWMtSzRVUmpRekdEMzlTMDVLS3FzRXk2ZjMtVEhlSVFEZkdRamN5R01IcE9wck9INDlIR2pNc1Jzck9EN3RQcUt3QXdNbnk3cmNwb3M3alFjSm9aNmFYTG03LU56WTMya0pVTXNYc21rRndZY1dPMkVKLTVaM3NsWWVfa1o0T0h2WnhJTVVLbmttalZXNmpqb3Z3LVE?oc=5"
     },
     {
-      "t": "DRAGON QUEST Monsters: The Withered World | Review",
+      "t": "GTA 6 | Trilha sonora é a primeira dos games a chegar ao Top 1 da Billboard",
       "d": "",
-      "link": "https://alternativanerd.com.br/games/dragon-quest-monsters-the-withered-world-review/",
-      "fonte": "Alternativa Nerd",
-      "data": "2026-11-30T15:07:17.000Z",
+      "link": "https://www.omelete.com.br/gta-6/gta-6-trilha-sonora-e-a-primeira-dos-games-a-chegar-ao-top-1-da-billboard",
+      "fonte": "Omelete",
+      "data": "2026-11-30T15:43:00.000Z",
+      "c": "Lançamentos",
+      "img": "https://cdn.ome.lt/tAl0RXlJsP4Up9OqXp-sh9c_VJw=/1200x630/smart/filters:format(webp)/extras/conteudos/imagem_2026-11-30_124329254.png",
+      "orig": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTFJFb3ozUjZWdGRla0x1eHJQenpPOExMV19sc05lSHI3MmlBMGU4aDBjM2RCdHFqVWJSTHFtMm80bjRrX1NZSnZ2MHZOTlJac3FsRWNYbUhsMHN5YWhtQnNwMV9JY2dmU2hWaTNKa3hFamZGaVFQbl9nOTJvRVJvWm9zaGE0eHJjZDNMd3MzakpmSjZGY09mTlhKcUtpS2VPUVc0ckl4em9qUQ?oc=5"
+    },
+    {
+      "t": "Miticou! Jogador atinge 100% de GTA 6 em 9 dias no Xbox",
+      "d": "Jogador obteve a Conquista Mítica do jogo no Xbox, após 151 horas e 58 minutos de gameplay",
+      "link": "https://flowgames.gg/gta-6-jogador-atinge-100-do-jogo-em-9-dias-no-xbox/",
+      "fonte": "Flow Games",
+      "data": "2026-11-30T15:42:47.000Z",
+      "c": "Consoles",
+      "img": "https://flowgames.gg/wp-content/uploads/2026/08/GTAVI_6.jpg"
+    },
+    {
+      "t": "Sebastian Stan afirma que Thunderbolts “pareceu um sucesso” porque “tinha mais nuances” do que filmes recentes do MCU",
+      "d": "“Sei que foi feito com muito cuidado”",
+      "link": "https://br.ign.com/thunderbolts-1/158084/sebastian-stan-afirma-que-thunderbolts-pareceu-um-sucesso-porque-tinha-mais-nuances-do-que-filmes-re",
+      "fonte": "IGN Brasil",
+      "data": "2026-11-30T15:41:48.000Z",
       "c": "Geral",
-      "img": "https://uploads.alternativanerd.com.br/wp-content/uploads/2026/11/AN_Dragon-Quest-Monsters-The-Withered-World.webp",
-      "orig": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSldWRlNMR2xIeEwwRFRqZjcyVHYwZE0zVFc1aXBZVUstelMxTWc4c0M4UjFaUU0yV1JuTjNwTEpKM1MtdVFJcjE0MjBzRjNXQjlVVG8yZ3k4cHpGOUFJTjRIbmpiRUdQbFBVRF92WlVWcmVQcVA2dXdwN19EZUUwS09qRlg4V3pmbnh5SVlB?oc=5"
+      "img": "https://sm.ign.com/ign_br/news/s/sebastian-/sebastian-stan-says-thunderbolts-felt-like-a-success-because_tsmy.png"
+    },
+    {
+      "t": "Quer jogar GTA 6? Veja quanto custa montar o setup completo na Cyber Monday",
+      "d": "",
+      "link": "https://www.infomoney.com.br/consumo/quanto-custa-setup-gta-6-cyber-monday/",
+      "fonte": "InfoMoney",
+      "data": "2026-11-30T15:40:00.000Z",
+      "c": "Geral",
+      "img": "https://www.infomoney.com.br/wp-content/uploads/2026/11/Captura-de-tela_10-11-2026_144950_sssinstagram.com_.jpeg?fit=675%2C430&quality=70&strip=all",
+      "orig": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYWtCRzZMVWs1WUc0eGdVUVVkQTVNS2hDeXBGaF9TMjNUTV9jYXRqTU5DR0QtcUhJRWNJYjU5em4wTnhFVmpIRUgwa3R1V0VzQnZKZ05sTmU4aEVlS3ZXX2lGcXIzQzVvSGVfZVBTRUhvQWpJdEFDM3F2QWlYWXV6Z9IBhgFBVV95cUxNYXJhLUVnMHp0cVRCQ1NQZWx1Y0JoZWlLYTNOdERnVFVDZl9rOURmd25zR3BMQjJHSlY4b2ZnekIwWVYyUkRxZTUtS3cwY2w5LVZFWmdzbzR1WW0zTTQ2MHBZdXdOZHJvV3ktWmU5WWNpZ1UxV3VxYVlIbzZuaWpiek1WbWFMdw?oc=5"
+    },
+    {
+      "t": "GTA 6 no precinho: game para PS5 por menos de R$ 370 em oferta com cupom",
+      "d": "",
+      "link": "https://www.tudocelular.com/jogos/noticias/n268365/gta-6-ps5-menos-370-oferta-com-cupom.html",
+      "fonte": "TudoCelular.com",
+      "data": "2026-11-30T15:32:34.000Z",
+      "c": "Ofertas",
+      "img": "",
+      "orig": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPczloQV95ZzRFc1o1NG0yUzZNRzFwQ25xQWtIQkJMNHdZVFIxWnZMTlhYZ3ZIeFBaQUpmYnNUSXFaYmhBUkZxNkJSdXdnSnhaV0NBX2I3WTBYejJqNVNSTnBEVm1LcDBrZUZGUjVFUXZBUDNlbnBwV2M3VjFJR2hKNGlsRlJlMHBSYlVDd2VESzEwN0RaSUlB?oc=5"
+    },
+    {
+      "t": "GTA 6 recebe segunda atualização no PS5 e Xbox; veja o que muda no jogo",
+      "d": "",
+      "link": "https://querobolsa.com.br/revista/gta-6-recebe-segunda-atualizacao-no-ps5-e-xbox-veja-o-que-muda-no-jogo",
+      "fonte": "Quero Bolsa",
+      "data": "2026-11-30T15:30:56.000Z",
+      "c": "Consoles",
+      "img": "https://wordpress-cms-revista-prod-assets.quero.space/uploads/2026/11/atualizacao-gta-6.jpg",
+      "orig": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSU9rZXRHZEZTUTk0d0UxWV9KNjRlRURmRElyc0JYS2RzNnhqcEhOckFEYWx1cThKX3BBZVNubnNVWFR6dTFmaE95cmJ3T1B2c0N3YzY3b2lpSjhSa0I4b0EzaXpnMkx1NUZsbk5mSmllLURQcnBkVEVxaFdRX1k2SGRSbjYyOHlBcS1uV2RrZUowZDlDYktPN0Q2dnhPbGJjbnV2MGVwZw?oc=5"
     },
     {
       "t": "Red Dead Redemption 2 atinge novo pico de jogadores no Steam enquanto fãs da Rockstar aguardam versão para PC de GTA 6",
@@ -31,16 +79,6 @@
       "img": "https://sm.ign.com/ign_br/news/r/red-dead-r/red-dead-redemption-2-reaches-new-steam-player-peak-as-rocks_exhm.jpg"
     },
     {
-      "t": "Review | DRAGON QUEST MONSTERS: The Withered World",
-      "d": "",
-      "link": "https://nintendoboy.com.br/2026/11/review-dragon-quest-monsters-the-withered-world/",
-      "fonte": "NintendoBoy",
-      "data": "2026-11-30T15:03:52.000Z",
-      "c": "Geral",
-      "img": "",
-      "orig": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQa0xHQlpCaVh2WmhtejlqRVFGcmtiZm5MWEpodHZzVHhCNEZHMlhxYnN0V0o4aUc4YUFLbUxNSzNOVUplM04welA4OEdRaDRNNk5XdlhlbFg1ZkpTUEpTbGNWdTZLLVRHMUYwOEtXVS1MRjZjVUQ0Y1kxd05BQ3RCOTlfbl9DTjg5OW13?oc=5"
-    },
-    {
       "t": "GTA 6: a cobertura completa do Flow Games!",
       "d": "Confira a lista com todas as dezenas de matérias do Flow Games sobre GTA 6",
       "link": "https://flowgames.gg/gta-6-tudo-sobre-o-jogo-ps5-xbox-series/",
@@ -48,26 +86,6 @@
       "data": "2026-11-30T15:03:44.000Z",
       "c": "Geral",
       "img": "https://www.youtube.com/embed/Y8x_j-h_i3g"
-    },
-    {
-      "t": "Pokémon recebe novo videoclipe comemorativo de 30 anos",
-      "d": "",
-      "link": "https://www.nintendoblast.com.br/2026/11/pokemon-recebe-novo-videoclipe-comemorativo-de-30anos.html",
-      "fonte": "Nintendo Blast",
-      "data": "2026-11-30T15:03:34.000Z",
-      "c": "Geral",
-      "img": "",
-      "orig": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUThxUHBEdVp0WFNzWVVaTGtIRXloeUZuS25BeXRUTGxWZEZ6SW1DbmttWlZ2X2IyUzQySmhNSC00NjZYZm83Yy1Mc1BzeXp5OEpha19qSVNOZEgyczVsenE0ZHBlbC1rdGtudnNUcGlKYVJ3amJJZi1ONHg1aHRNeVlzcmM1TThJVXRNVWkwVllaOHlvUEVjQy1xc2lqbEhG?oc=5"
-    },
-    {
-      "t": "GTA 6 recebe atualização com correções no PS5 e Xbox",
-      "d": "",
-      "link": "https://arkade.com.br/nova-atualizacao-de-gta-6-corrige-travamentos-missoes-bloqueadas-e-bugs-de-clima-no-ps5-e-no-xbox-series-xs/",
-      "fonte": "Arkade",
-      "data": "2026-11-30T15:00:00.000Z",
-      "c": "Consoles",
-      "img": "https://arkade.com.br/wp-content/uploads/2026/11/jason-duval-e-autista-ou-tem-tept-pelos-tempos-do-exercito-vamos-falar-um-pouco.webp",
-      "orig": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNVGlTbGFJY3NzVEY2ZXN0azZXSDEzdHNJUDUwNTNWNzdDUGlRTlRXYmdsNGJSYUxldHNhQWJLcEc5czN5TzBlSngyc3djSnBfQ2FMT2Y2YlhLbG4yZWltaFVGVU1UNnp2QVh0STQ2Z1B5M3pVVkE2ZU9lMmN4Tm1CazVrc2lUb1FadnB2Y0VHR2RUek1pZHAwdlk0UkRINE90X3JZa0lPZm1vT0psVUpCa1A0MFZBakNsNHBuVTBtQ3prQ2J3dk1aeDlR?oc=5"
     },
     {
       "t": "53% OFF! Mouse gamer Redragon K1ng sai por apenas R$ 71 na Cyber Monday da Amazon",
@@ -179,15 +197,6 @@
       "img": "https://sm.ign.com/ign_br/news/g/gta-6-shat/gta-6-shatters-streaming-records-before-it-even-launches-glo_dqqj.jpg"
     },
     {
-      "t": "Drag queen de GTA 6 quase não respondeu convite da Rockstar por achar que era um golpe",
-      "d": "\"Irritar homens brancos eleitores do Trump eleva minha alma\" Entre todos os encontros aleatórios que o jogador poderá se deparar em GTA 6 , há um momento extremamente engraçado envolvendo uma drag...",
-      "link": "https://br.ign.com/grand-theft-auto-vi/158071/drag-queen-de-gta-6-quase-nao-respondeu-convite-da-rockstar-por-achar-que-era-um-golpe",
-      "fonte": "IGN Brasil",
-      "data": "2026-11-30T12:58:35.000Z",
-      "c": "Geral",
-      "img": "https://sm.ign.com/ign_br/screenshot/default/gta-20261130-092551-0000_t3f3.jpg"
-    },
-    {
       "t": "GTA 6 recebeu atualização gigantesca para corrigir bugs",
       "d": "Com uma atualização liberada nesta segunda-feira (30), a Rockstar Games corrigiu inúmeros bugs e melhorou diversas partes do GTA 6",
       "link": "https://flowgames.gg/gta-6-recebeu-atualizacao-gigantesca-corrigir-bugs/",
@@ -226,6 +235,16 @@
       "img": "https://www.estadao.com.br/resizer/v2/OF5KLVNF7JDSNM2JSFHJJDNIUU.jpg?quality=80&auth=b381505511bdd4283813b0ba08385526ee71e7e11b1aea0b375bc43a818c0b8d&width=710"
     },
     {
+      "t": "GIGABYTE Lança Radeon RX 9060 GAMING OC 8G com 3.120 MHz",
+      "d": "",
+      "link": "https://seletronic.com.br/gigabyte-radeon-rx-9060-gaming-oc-8g-especificacoes-clocks/",
+      "fonte": "Seletronic",
+      "data": "2026-11-29T20:55:19.000Z",
+      "c": "Lançamentos",
+      "img": "https://seletronic.com.br/wp-content/uploads/2026/11/gigabyte-radeon-rx-9060-gaming-oc-8g.jpg",
+      "orig": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcnlmY2VXSUtlTDc5TkhpbXlxVnJ2TFEwSHJlYnNnM0lYY04yRG9WX1l1ZllZMjQxUUZlYkk3SHBLMjZETTNmdWFvcnVDQXdqeGhyb3lrZGI2bVpFQjhWeXBqRTBVc2d5dWtNOWZISkdLMUR1YktTV1F0NTRGa0dWckV5MFoxeFIzRzJkaVhR?oc=5"
+    },
+    {
       "t": "Silent Hill 1 fica incrível com Ray Tracing",
       "d": "Um port do primeiro Silent Hill para PC adiciona Ray Tracing e deixa seu visual bem diferente. Confira!",
       "link": "https://flowgames.gg/silent-hill-1-fica-incrivel-com-ray-tracing/",
@@ -254,16 +273,6 @@
       "img": "https://www.youtube.com/embed/mhtEyUIX_rc"
     },
     {
-      "t": "LANÇAMENTOS DA SEMANA | Rayman, Monster Hunter Wilds e mais",
-      "d": "",
-      "link": "https://www.adrenaline.com.br/games/lancamentos-da-semana-rayman-monster-hunter-wilds-e-mais/",
-      "fonte": "Adrenaline",
-      "data": "2026-11-29T17:33:00.000Z",
-      "c": "Lançamentos",
-      "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/09/Rayman-Legends-Retold-RTX-4080.jpeg",
-      "orig": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWm9LSzlDWFh0bEUtdXI5aGEzRVpyd1RDUWRndFdMeUFVaHZ0WDJHazI4LVphVkxRVFNSYlFwLW5ob0l0WDVPeW4xWXEzMVRhQmd5blo4U3lWR2FRREFIa2FBOHNDWFBOVkNpdWV2bDlaeGFCWHZUOElLdUNhMUd6c21tbDI4a2ZKQWhLOHlJeTJ4TEhWZmp4Vg?oc=5"
-    },
-    {
       "t": "Você pode ser assaltado em GTA 6, mas jogo também permite roubar ladrões",
       "d": "",
       "link": "https://www.estadao.com.br/tecmundo/voxel/voce-pode-ser-assaltado-em-gta-6-mas-jogo-tambem-permite-roubar-ladroes/",
@@ -271,15 +280,6 @@
       "data": "2026-11-29T16:15:00.000Z",
       "c": "Geral",
       "img": "https://www.estadao.com.br/resizer/v2/NY2WKGHF7BGOJDDZMSWBAFKEJQ.png?quality=80&auth=34d78be8d21cbce9af271c87ff6275fe9f3a3f3a15cd2951cc8552ea4b8a7c0e&width=710"
-    },
-    {
-      "t": "Star Wars KOTOR ganha mod com lutas em tempo real",
-      "d": "Que tal unir o combate de Jedi Academy em Star Wars KOTOR? Veja o novo mod",
-      "link": "https://flowgames.gg/star-wars-kotor-ganha-mod-com-lutas-em-tempo-real/",
-      "fonte": "Flow Games",
-      "data": "2026-11-29T15:00:59.000Z",
-      "c": "Geral",
-      "img": "https://www.youtube.com/embed/LvFKnO5U8pk"
     }
   ],
   "videos": [
@@ -487,7 +487,7 @@
       "id": "ItfN9mTJiJY",
       "t": "ELDEN RING - COMO PEGAR A ALGEMA DE MOHG | ATUALIZADO 2025!",
       "data": "2024-07-16T15:30:04Z",
-      "views": 3757,
+      "views": 3756,
       "img": "https://i.ytimg.com/vi/ItfN9mTJiJY/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=ItfN9mTJiJY"
     }
