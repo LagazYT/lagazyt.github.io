@@ -1,15 +1,55 @@
 {
-  "atualizadoEm": "2026-12-01T23:01:49.802Z",
+  "atualizadoEm": "2026-12-01T23:31:59.896Z",
   "noticias": [
     {
-      "t": "Já podes votar nos melhores jogos de 2026 nos prémios do PlayStation Blog",
+      "t": "Mais da metade dos donos de PS5 e Xbox jogou GTA 6 na semana de lançamento",
       "d": "",
-      "link": "https://www.eurogamer.pt/ja-podes-votar-nos-melhores-jogos-de-2026-nos-premios-do-playstation-blog",
-      "fonte": "Eurogamer.pt",
-      "data": "2026-12-01T22:46:50.000Z",
+      "link": "https://canaltech.com.br/games/mais-da-metade-dos-donos-de-ps5-e-xbox-jogou-gta-6-na-semana-de-lancamento/",
+      "fonte": "Canaltech",
+      "data": "2026-12-01T23:20:04.000Z",
       "c": "Consoles",
-      "img": "https://assetsio.gnwcdn.com/Jogo-do-Ano-PlayStation_8rISMyP.webp?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "orig": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPazNTejM5NGZ5X3BodmpwdHN3LU5wNDY1a09jQTdKTFJzTENoUzd5YVM2Q2Zma2R3c3dKdGFfSk9oNGJUNXBuT3hBQm9nMlB6N19vNEMxSFY0TlB4dU5LaHV5dEFFOVBtNXpxXy1oTm94V2daTmdwcHhTOXZQaFZyNmNOU0JpUTRiZXJNZE5hNlZqOWNVRlF4ZUNqMXRuNEk?oc=5"
+      "img": "https://tl.ctcdn.com.br/2d8wOEwlZJP-UMYq4RROsLXKiZA=/1200x675/smart/filters:format(webp):quality(85)/5e835625-734d-4554-81fa-3d2c7f874bab.jpg",
+      "orig": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQc21MSlpCcWhUUVhyOVFPZkotQTVRSk9YaVRVSlZqRGtYSGpUNURCUEQtZDV1YXQwUXVtdnVGWE1VWnFWdjVPUXM2TTJlZl8zNUd4TWJIQmM1YjFaaTFlV3drWmo5anpRa3k2ZGFibUgwQk9lZ0JCaGNqczVTV291NVY1R3pCUGVqV0lLUXJ1Vy13VU5rYnhzVDlQOUJabGJxM0c3X1RSVHpvdw?oc=5"
+    },
+    {
+      "t": "Do Playstation 5 ao ketchup: quais os produtos mais vendidos na maior Black Friday da Amazon",
+      "d": "",
+      "link": "https://exame.com/negocios/do-playstation-5-ao-ketchup-quais-os-produtos-mais-vendidos-na-maior-black-friday-da-amazon/",
+      "fonte": "Exame",
+      "data": "2026-12-01T23:08:17.000Z",
+      "c": "Ofertas",
+      "img": "https://classic.exame.com/wp-content/uploads/2026/06/amazon_por_luizaferraz-205.jpg",
+      "orig": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPaVM0OWJ6dkgtS0pyRzljT2paLVZwVVlGX0Z4b1dRdjBvVlhGMTJ2TFlwMm9LZFVLdXRXOE95eGJpcTBhby1Ia3ZUWTdHVV9kaFJXcjBFLU11UnluWS1NM3V3cEhBWXZQUE8tRFk0X2syUzJrNmNMTFN2VUNmM2VQc2xFNk1jSmFUUlFVeENYb29wRV9nSzBLdGU4UGxZX09sLXpvV1dqTWNibm1EUnl6ZXYtZFdDSXY4ZUNj?oc=5"
+    },
+    {
+      "t": "Xbox Game Pass perde 13 jogos durante o mês de dezembro",
+      "d": "",
+      "link": "https://www.eurogamer.pt/xbox-game-pass-perde-13-jogos-durante-o-mes-de-dezembro",
+      "fonte": "Eurogamer.pt",
+      "data": "2026-12-01T23:03:50.000Z",
+      "c": "Consoles",
+      "img": "https://assetsio.gnwcdn.com/Xbox_2_JMEtbvw.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "orig": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWGtyNXNNZ2FDRmhDTEJoLU15dzU5YkttXzl3eGdLMjlSemZSVXNtaEEtSHJCMG53ZW51d2dLRDNRZ1JjNGVtY3RkMW52UTNkdlQ0S01GY2VqUHNXYW5RMW1xUV9uT3NuY3FPRE5xTHU2RU1KZW9aWEFqMXZ1TklVUU9TMEtRREU?oc=5"
+    },
+    {
+      "t": "Xbox Game Pass recebe 14 jogos e conteúdos extra de Starfield e DOOM Eternal",
+      "d": "",
+      "link": "https://www.eurogamer.pt/xbox-game-pass-recebe-14-jogos-e-conteudos-extra-de-starfield-e-doom-eternal",
+      "fonte": "Eurogamer.pt",
+      "data": "2026-12-01T22:56:30.000Z",
+      "c": "Consoles",
+      "img": "https://assetsio.gnwcdn.com/Xbox_Ks4QKSH.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "orig": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTG9WR2RjZFQ1TllWbENSaEpENVplNGZKb0I4a0RFMjJnaW84Yk9haFZVYW1IczZReHFOaFUtTHNqS2c4R3F6WkNYQy1ONUw5Y0p5bHA0NzVkWGl6bktsZXVjOU15eENic0xJUUluVmtURUp0U25oZzkyMDVyREdKM29ONDhkRlVUcFowSWlvWmU2ekpjQ1k2NWRKVTRBNW5CTW80?oc=5"
+    },
+    {
+      "t": "20 anos de PlayStation Store: como a plataforma transformou o consumo de videogames",
+      "d": "",
+      "link": "https://www.otempo.com.br/tecnologia-e-games/2026/12/1/20-anos-de-playstation-store-como-a-plataforma-transformou-o-consumo-de-videogames",
+      "fonte": "O Tempo",
+      "data": "2026-12-01T22:49:42.000Z",
+      "c": "Consoles",
+      "img": "",
+      "orig": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPYUpHNWRlbFdkMnhOekJCbDlsQlBEeEZXVnRzWmFWYnIwMDh2NUxUeFJiV2xHT3VpWVhsbFlreTM5a2k1QmIzbDFmRDhWUWYzc1B2dzVvcWRRT3FzUG5TRVRQcjFNeVlFV3RlTVJ5VlVqRG1DTVhRSGdWNEwzWnplaXN6RzNMQkJvTFIyU3VhUzE1bEhhRnVoeFRITExZcXVSYktQNjRRcGlnOGNpNm9pTFMzUmkzenh2akg2OEJ5MHVWcjlpWlNqcXlYV2wtOWRYSkUw?oc=5"
     },
     {
       "t": "The Blood of Dawnwalker e mais jogos da Steam com até 95% OFF na Nuuvem; confira",
@@ -39,24 +79,14 @@
       "img": "https://www.estadao.com.br/resizer/v2/LWHJXRBVYVA3VCBW7MNUD7BTXM.jpg?quality=80&auth=0836facf84a3203a51a6eb8566b810ec48027e775e4803bd67ae894c1488538f&width=710"
     },
     {
-      "t": "N3 – Hela: of Mice & Magic, Ball x Pit, Xbox Game Pass e Mais",
+      "t": "Desenvolvedores lançaram 5.253 jogos na Steam em novembro, o maior número já registrado, com 53% divulgando o uso de IA",
       "d": "",
-      "link": "https://nosnerds.com.br/n3-hela-of-mice-magic-ball-x-pit-xbox-game-pass-e-mais/",
-      "fonte": "Nós Nerds ⋆",
-      "data": "2026-12-01T21:29:37.000Z",
-      "c": "Consoles",
-      "img": "https://nosnerds.com.br/wp-content/uploads/2024/11/n3foto-capa.webp",
-      "orig": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQa3FkMFo4THo1eG9pUVE3QkdITG5JWHZlWmxvZlVkVl8wajZzVjAwTVc0UWNJNTVoeUxOeHViNlVNSUxGcnpKZlJFVzVFVVo5SnNlMF9QSXE5c1BlNGVXbnBUQW9Kc3B1dnFBak9yWFpZUE5xVjdvblpXdTdUYTFBeVF2dXR0Zw?oc=5"
-    },
-    {
-      "t": "GTA 6 dominou 40% de todo o tempo de jogo do PS5 e Xbox em sua estreia",
-      "d": "",
-      "link": "https://www.adrenaline.com.br/games/gta-6-dominou-40-de-todo-o-tempo-de-jogo-do-ps5-e-xbox-em-sua-estreia/",
-      "fonte": "Adrenaline",
-      "data": "2026-12-01T21:15:00.000Z",
-      "c": "Consoles",
-      "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/11/Cyberleek-Vaza-Build-GTA-6-01.jpeg",
-      "orig": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQM1h2cnVYUjNqRDk4cGpLZjAwWXAzMHdLcjFpaHF6bmc2dHJqUDJIYTVRUlhzRWpScDdNQkJHYnQwNEduUE5TLXRUdjM4akhoZDV6WXplOENYNnVQdjNBRXZqUnBfRHZVWDY3bFM3RmRyUWxMVjZQS2JYOXVzWVJVY1VNRDNpM0dKdnFIMkppR2ZhdHVoaWZxd3pqdVZlWUM4cm83SERiUVdsQQ?oc=5"
+      "link": "https://news.lavx.hu/pt-BR/article/desenvolvedores-lancaram-5-253-jogos-na-steam-em-novembro-o-maior-numero-ja-registrado-com-53-divulgando-o-uso-de-ia",
+      "fonte": "news.lavx.hu",
+      "data": "2026-12-01T21:22:40.000Z",
+      "c": "PC",
+      "img": "https://news.lavx.hu/api/media/file/developers-release-5253-games-on-steam-in-november-the-most-ever-with-53-disclosing-ai-use_gen_1796160158317-1200x630.jpg",
+      "orig": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQS3VCemkzdTFWaUtZY3UyNVpvT04tYl9zTS1XV3Z4eXRxYS0ydk9CeXFQV2d1VHVPbDlPNUl6NmtZMkY4akNXRHZLQ0RpLVRIZFhTZnQ4NlgxOXFqWEFIcWFiaGtjWGxDNDI0eHVkOE5JLXhSM2pXcVRjWVc1STFONFhlaXZKYjNia3VhVnQ0VWI0VlBEd0U2U1RTTjFPbzVrNl9VM09sX1NOMmhPNGxjNTFlQXRkckFSVDRVbm1sSFQxVUZzajNvdno2eTFON3Vfd3haNnU5eXViVDkySld0VE9fc1ZVdw?oc=5"
     },
     {
       "t": "GTA 6: Estragar esta missão do Capítulo 2 libera uma cena \"secreta\" especial",
@@ -75,16 +105,6 @@
       "data": "2026-12-01T20:58:30.000Z",
       "c": "Ofertas",
       "img": "https://flowgames.gg/wp-content/uploads/2023/08/zenless-zone-zero_obqWbPP-1.jpg"
-    },
-    {
-      "t": "Jogos de PlayStation em oferta na Promoção de Fim de Ano",
-      "d": "",
-      "link": "https://www.adrenaline.com.br/games/playstation/jogos-de-playstation-em-oferta-na-promocao-de-fim-de-ano/",
-      "fonte": "Adrenaline",
-      "data": "2026-12-01T20:57:00.000Z",
-      "c": "Ofertas",
-      "img": "https://www.adrenaline.com.br/wp-content/uploads/2025/12/Primeiro-Ministro-Reino-Unido-Demissoes-Rockstar-GTA.jpg",
-      "orig": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTkhJbWg3a0lqNWhZVHBlSldXWG1FR2JXWWVhb1Y0aHRzcXNqX0l2aFVTb1hkdWxKNHJ1SzRFSFdsc3J6b3lvc2lpMEJmT25LdWxNMk1yWkFObTBxWlYtTWIwNm5qYTh2RVFpLTJ6SzNXa3hIUmRLWk5pcG45WGJpUWs1VXZURUhjUWVmY192U1VVRmM4aVdGZU9UWV9TZ016ZHFOS2p3S2k?oc=5"
     },
     {
       "t": "Anime Reborn: veja a lista de códigos em Roblox e saiba como resgatar",
@@ -124,6 +144,16 @@
       "img": "https://flowgames.gg/wp-content/uploads/2023/05/image-2023-05-15T154215.049.jpg"
     },
     {
+      "t": "Jogos de PC em oferta por menos de R$ 15 na Promoção de Black Friday",
+      "d": "",
+      "link": "https://www.adrenaline.com.br/games/pc-games/jogos-de-pc-em-oferta-por-menos-de-r-15-na-promocao-de-black-friday/",
+      "fonte": "Adrenaline",
+      "data": "2026-12-01T19:44:00.000Z",
+      "c": "Ofertas",
+      "img": "https://www.adrenaline.com.br/wp-content/uploads/2023/08/RoboCop-Rogue-City-ganha-novo-trailer-e-e-adiado-para-novembro.jpg",
+      "orig": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaFZrdF9WX2c4Q1dOSU9CeFAxVGVkSDVaNkFVWkM4VzFoS0dDUmpJOGMyTjhlWGwtZUdHbnk3NTRCbHZfX2pTeDV4MUoybmhaMktsdVNDZFlVY2xaVDdiMkpPU0QwOThSb0JUSDZOdTIxMGR0MWUzNnJscDNBZFJ3TmoxNmplQWtMajRFSF9RMnkyZVEyUkxtS1hjYjRfRm8yNVFDaVhYRm5FUFQzUF92Z1pRbw?oc=5"
+    },
+    {
       "t": "Mouse gamer Logitech G203 LIGHTSYNC por menos de R$ 80 na Amazon",
       "d": "Modelo tem 8.000 DPI, seis botões programáveis e iluminação RGB",
       "link": "https://br.ign.com/descontos/158126/mouse-gamer-logitech-g203-lightsync-por-menos-de-r-80-na-amazon",
@@ -158,6 +188,16 @@
       "data": "2026-12-01T18:51:11.000Z",
       "c": "Geral",
       "img": "https://flowgames.gg/wp-content/uploads/2022/12/star_wars_eclipse_still_11-1-1044x435.jpg"
+    },
+    {
+      "t": "Microsoft anuncia 13 jogos que deixarão o Xbox Game Pass em dezembro",
+      "d": "",
+      "link": "https://insider-gaming.com/br/microsoft-anuncia-13-jogos-que-deixarao-o-xbox-game-pass-em-dezembro/",
+      "fonte": "Insider Gaming",
+      "data": "2026-12-01T18:50:00.000Z",
+      "c": "Consoles",
+      "img": "https://insider-gaming.com/br/wp-content/uploads/sites/2/2026/12/Design-sem-nome-3.jpg",
+      "orig": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZG94Z0pLSmFCNXgzcTVTcHdodi13dTRPeUc0MzkyNlFaNXNrblhPZk42U1VjbVJJeXZpMzRfeDdjZ0REaEdrUFdMN0NMcmZTMXpydVZMOXAzLS1sSWNqa0xfa1hGYUxsOEZXVXlTb1RMb01NbUt4QzF2Z2xnc0UwWHppSElfOW1zd3lNMHFDaEhkSzBHTmFpbVpXRUZMLXBY?oc=5"
     },
     {
       "t": "Somente hoje: remake de Ocarina of Time por menos de R$ 390 com cupom no Mercado Livre",
@@ -239,42 +279,6 @@
       "data": "2026-12-01T17:01:05.000Z",
       "c": "Ofertas",
       "img": "https://sm.ign.com/ign_br/screenshot/default/switch-2-fc-27-produto-sombra-completa-1280x720_w2db.jpg"
-    },
-    {
-      "t": "27% OFF! LEGO Marvel Laboratório do Homem de Ferro tem superdesconto na Amazon",
-      "d": "Conjunto de 384 peças recria o laboratório do herói, traz armaduras MK1, MK43 e MK6, além de Pepper Potts e Aldrich Killian",
-      "link": "https://br.ign.com/descontos/158116/27-off-lego-marvel-laboratorio-do-homem-de-ferro-tem-superdesconto-na-amazon",
-      "fonte": "IGN Brasil",
-      "data": "2026-12-01T16:28:52.000Z",
-      "c": "Ofertas",
-      "img": "https://sm.ign.com/ign_br/screenshot/default/captura-de-tela-2026-12-01-131927_4xcv.png"
-    },
-    {
-      "t": "Red Dead Redemption 2 bate recorde de jogadores na Steam após lançamento de GTA 6",
-      "d": "",
-      "link": "https://www.estadao.com.br/tecmundo/voxel/red-dead-redemption-2-bate-recorde-de-jogadores-na-steam-apos-lancamento-de-gta-6/",
-      "fonte": "TecMundo",
-      "data": "2026-11-30T23:15:00.000Z",
-      "c": "PC",
-      "img": "https://www.estadao.com.br/resizer/v2/A265Q2DAUBKNXJBWZN6IQTDW2Y.jpg?quality=80&auth=adcabbc6c761f3f41b51d604f073e11a77effe3796e18761b7978a6dfcb38cfc&width=710"
-    },
-    {
-      "t": "Android: 5 jogos grátis em alta para baixar na Play Store esta semana (30)",
-      "d": "",
-      "link": "https://www.estadao.com.br/tecmundo/voxel/android-5-jogos-gratis-em-alta-para-baixar-na-play-store-esta-semana-30/",
-      "fonte": "TecMundo",
-      "data": "2026-11-30T22:15:00.000Z",
-      "c": "Ofertas",
-      "img": "https://www.estadao.com.br/resizer/v2/RFWWFNX5G5JBBPEQSSXOEUDMSQ.jpg?quality=80&auth=d7bb48581f33c294433bca097142fbda5f52f96e6b21ee64f0635504d5d25514&width=710"
-    },
-    {
-      "t": "Os melhores notebooks para presentear neste fim de ano: veja opções para trabalho e games",
-      "d": "",
-      "link": "https://www.estadao.com.br/tecmundo/produto-e-review/os-melhores-notebooks-para-presentear-neste-fim-de-ano-veja-opcoes-para-trabalho-e-games/",
-      "fonte": "TecMundo",
-      "data": "2026-11-30T21:13:00.000Z",
-      "c": "Geral",
-      "img": "https://www.estadao.com.br/resizer/v2/KUJVAJCGK5CAPEVYFO5AKIHD4A.png?quality=80&auth=cd6ff55f1b8a57cb9cceee953b282dccd063a415bfa1b2a14a64af7c70d7869d&width=710"
     }
   ],
   "videos": [
@@ -442,7 +446,7 @@
       "id": "9L9748hEUTM",
       "t": "PICTO INSANO MUITO ROUBADO FIQUE IMORTAL | EXPEDITION 33",
       "data": "2025-05-15T18:00:09Z",
-      "views": 20628,
+      "views": 20629,
       "img": "https://i.ytimg.com/vi/9L9748hEUTM/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=9L9748hEUTM"
     },
@@ -450,7 +454,7 @@
       "id": "GnGWWpjnYsk",
       "t": "CONSIGA TODAS HABILIDADES DO MONOCO FACILMENTE | EXPEDITION 33",
       "data": "2025-05-14T15:00:34Z",
-      "views": 4315,
+      "views": 4316,
       "img": "https://i.ytimg.com/vi/GnGWWpjnYsk/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=GnGWWpjnYsk"
     },
@@ -458,7 +462,7 @@
       "id": "ugGDjTdbvpU",
       "t": "MELHOR ARMA PARA MAELLE APÓS O NERF | EXPEDITION 33!",
       "data": "2025-05-13T17:30:14Z",
-      "views": 5559,
+      "views": 5561,
       "img": "https://i.ytimg.com/vi/ugGDjTdbvpU/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=ugGDjTdbvpU"
     },
@@ -507,6 +511,18 @@
       "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod74f.jpg",
       "hype": 1,
       "link": "https://www.igdb.com/games/cannon-keep"
+    },
+    {
+      "t": "Step Theater",
+      "data": "2026-12-02",
+      "plats": [
+        "Switch 2",
+        "PC",
+        "Switch"
+      ],
+      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocvcd.jpg",
+      "hype": 1,
+      "link": "https://www.igdb.com/games/step-theater"
     },
     {
       "t": "Fantasy Blacksmith Simulator",
@@ -598,18 +614,6 @@
       "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/codday.jpg",
       "hype": 1,
       "link": "https://www.igdb.com/games/freestyle-football-2"
-    },
-    {
-      "t": "Step Theater",
-      "data": "2026-12-03",
-      "plats": [
-        "Switch 2",
-        "PC",
-        "Switch"
-      ],
-      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocvcd.jpg",
-      "hype": 1,
-      "link": "https://www.igdb.com/games/step-theater"
     },
     {
       "t": "Dragon Quest Monsters: The Withered World",
@@ -1012,7 +1016,7 @@
         "PS5"
       ],
       "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocrqy.jpg",
-      "hype": 20,
+      "hype": 21,
       "link": "https://www.igdb.com/games/guns-of-eschaton"
     },
     {
