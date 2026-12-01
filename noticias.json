@@ -1,74 +1,275 @@
 {
-  "atualizadoEm": "2026-12-01T07:36:08.335Z",
+  "atualizadoEm": "2026-12-01T21:31:23.247Z",
   "noticias": [
     {
-      "t": "Beast Games’ Monika Ronk & Jim Bent Are Engaged After Falling in Love on MrBeast’s Game Show",
+      "t": "GTA 6 dominou 40% de todo o tempo de jogo do PS5 e Xbox em sua estreia",
       "d": "",
-      "link": "https://www.imdb.com/pt/news/ni66134894/?ref_",
-      "fonte": "IMDb",
-      "data": "2026-12-01T06:40:30.000Z",
-      "c": "Geral",
-      "img": "",
-      "orig": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9mUWEybFU5Y1l6T2p3b19jc2o1VEpqUHlyek93WEFXT3dfR080ZE9zOW1tbGpDWUNuZkVtaEVnZkZZYldzTV9od3NTTEJxN3pqOVZYZTBhQkJxODFrdlpWWkMxYzRJdVowZUE?oc=5"
-    },
-    {
-      "t": "Adrian Bozman será responsável pela programação do CrossFit Games 2027",
-      "d": "",
-      "link": "https://horadoburpee.com.br/eventos/crossfit-games/adrian-bozman-sera-responsavel-pela-programacao-do-crossfit-games-2027/",
-      "fonte": "Hora do Burpee",
-      "data": "2026-12-01T06:37:57.000Z",
-      "c": "Geral",
-      "img": "https://horadoburpee.com.br/wp-content/uploads/2026/12/image.png",
-      "orig": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOYjVULVZPSnJtaWtrVVNuZ0FDX0NfTkd3cHAyV0ZmLUN5MTlzcHgzcDlMajJBRUgzWVZOX1ZnZXFHNzZoUURfdk1mYUxQdHBMVmswNU9PcEY2NVVfMVg2ck1VRFNfLURVdkJWRk9OTTJqZFhhQU1Oa0Z1SG1CeHZtbE1FdTFrZ2xCQnZUZ1l6RnlrR0hRczIteHNlM3cyUW9QSFRZMVpac2NzWkpkZC1ucHRNWXV4N29KNWh1UHRfTQ?oc=5"
-    },
-    {
-      "t": "8 Classic PlayStation Games That Are Barely Playable Today",
-      "d": "",
-      "link": "https://www.imdb.com/pt/news/ni66134848/?ref_",
-      "fonte": "IMDb",
-      "data": "2026-12-01T03:57:34.000Z",
-      "c": "Consoles",
-      "img": "",
-      "orig": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBtXzYxMTBfMFB2OFNCVXJ5MjFhWHByTl80Z0JzNzVza1RwRmlnNXZuQVdtblZQMlVkRE9OTGNyRDR5ZkNSaFhINVhqSzV1SjVEa0JPLWhiTVN5VHJiQzJaLUZrcnNWWWF5clc4?oc=5"
-    },
-    {
-      "t": "CCXP26: Nintendo leva Ocarina of Time e réplica da Espada Mestra ao estande",
-      "d": "",
-      "link": "https://revistakdea360.com.br/noticia/105716/ccxp26-nintendo-leva-ocarina-of-time-e-replica-da-espada-mestra-ao-estande",
-      "fonte": "Portal Revista Kdea 360",
-      "data": "2026-12-01T03:32:17.000Z",
-      "c": "Consoles",
-      "img": "",
-      "orig": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUGNfVHpmSjhVdXZKX0dmVkNQOThpS19PNHN2YlBzUDF1RWxlbVJfU2I0ZzdXZjhDWDhKWGJaZVVGLWpYQy0wQ0ozUlBCZjNwNk1MUlJWYVNqaF9UUzZjSVJRY055aG5FT2tUajZZWlk3SDRTUDNKa0FXdFR3Rjl3dW8zS3pZOW1QYnEwSmtPRkE0TmN5MnZibFJ3YTZWclhLM1dMYW5kemlSUmVOY1k4TU80ZW9NNGhMLWFr?oc=5"
-    },
-    {
-      "t": "GTA VI por menos de R$400! Jogo do momento para PS5 surge com desconto na Cyber Monday da Amazon",
-      "d": "Lançado em 19 de novembro, GTA VI aparece com preço reduzido para PS5 na Cyber Monday da Amazon. Confira os detalhes do jogo e garanta sua cópia pelo link da oferta! GTA VI na Cyber Monday!",
-      "link": "https://br.ign.com/descontos/158105/gta-vi-por-menos-de-r400-jogo-do-momento-para-ps5-surge-com-desconto-na-cyber-monday-da-amazon",
-      "fonte": "IGN Brasil",
-      "data": "2026-12-01T02:24:59.000Z",
-      "c": "Ofertas",
-      "img": "https://sm.ign.com/ign_br/screenshot/default/ign-21_ueys.jpg"
-    },
-    {
-      "t": "Red Bull leva desafios, games e prêmios exclusivos à CCXP26",
-      "d": "",
-      "link": "https://conexaopop.com.br/red-bull-leva-desafios-games-e-premios-exclusivos-a-ccxp26/",
-      "fonte": "Conexão POP",
-      "data": "2026-12-01T01:01:46.000Z",
-      "c": "Geral",
-      "img": "https://conexaopop.com.br/wp-content/uploads/2026/11/red-bull-1.jpg",
-      "orig": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPM1BQbHFndlF0UnlaN0ZPWlN4UzlPaVc3UV9UYkRlTE45TE5oMEw4emFwTGFTejE2TmE1RG5GXzNfTkJKeUZqTjBEWWtidWdJM3lrMmdremxuaFBYWjV5Qm9BVlI2OWpXUTV4bHdvNTRDYVZJTjVJeGNYSkhPWnRhYlBSYU9LbkV2ZFY2YTNB?oc=5"
-    },
-    {
-      "t": "Jogos em oferta na Steam com até 90% de desconto nesta semana",
-      "d": "",
-      "link": "https://www.adrenaline.com.br/games/pc-games/jogos-em-oferta-na-steam-com-ate-90-de-desconto-nesta-semana-39/",
+      "link": "https://www.adrenaline.com.br/games/gta-6-dominou-40-de-todo-o-tempo-de-jogo-do-ps5-e-xbox-em-sua-estreia/",
       "fonte": "Adrenaline",
-      "data": "2026-11-30T23:23:00.000Z",
+      "data": "2026-12-01T21:15:00.000Z",
+      "c": "Consoles",
+      "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/11/Cyberleek-Vaza-Build-GTA-6-01.jpeg",
+      "orig": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQM1h2cnVYUjNqRDk4cGpLZjAwWXAzMHdLcjFpaHF6bmc2dHJqUDJIYTVRUlhzRWpScDdNQkJHYnQwNEduUE5TLXRUdjM4akhoZDV6WXplOENYNnVQdjNBRXZqUnBfRHZVWDY3bFM3RmRyUWxMVjZQS2JYOXVzWVJVY1VNRDNpM0dKdnFIMkppR2ZhdHVoaWZxd3pqdVZlWUM4cm83SERiUVdsQQ?oc=5"
+    },
+    {
+      "t": "Lançamento de Kirby and the World Beyond é marcado para março de 2027",
+      "d": "",
+      "link": "https://alternativanerd.com.br/games/lancamento-de-kirby-and-the-world-beyond/",
+      "fonte": "Alternativa Nerd",
+      "data": "2026-12-01T21:12:02.000Z",
+      "c": "Lançamentos",
+      "img": "https://uploads.alternativanerd.com.br/wp-content/uploads/2026/12/lancamento-de-kirby-and-the-world-beyond-e-marcado-para-marco-de-2027.webp",
+      "orig": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVHhQTW9LaU5TWlp3UmtldG16TWRJVEt5N3FvNGx4VHo0WTVkV2hjR21KRFF4Q1RVWWFHTG9MeWN5Q2xuLUZCQVRCYWw5VTBrVEU5MHZjODl3LWhXRVV4VmpJYUhHZXMyd1F2a1Z4aGRLSW9FcFZLdGdCYXFUdnQ1aDgwQUY?oc=5"
+    },
+    {
+      "t": "GTA 6: Estragar esta missão do Capítulo 2 libera uma cena \"secreta\" especial",
+      "d": "Uma das melhores missões do segundo ato tem um final alternativo Quem errar na missão \"Café da Manhã Pra Viagem\" verá uma cena que provavelmente pouquíssimas pessoas conhecem.",
+      "link": "https://br.ign.com/grand-theft-auto-vi/158128/gta-6-estragar-esta-missao-do-capitulo-2-libera-uma-cena-secreta-especial",
+      "fonte": "IGN Brasil",
+      "data": "2026-12-01T21:00:35.000Z",
+      "c": "Geral",
+      "img": "https://sm.ign.com/ign_br/photo/default/gta-6-jason-and-lucia-1795799950723_71y4.jpg"
+    },
+    {
+      "t": "Zenless Zone Zero: confira a lista atualizada de códigos!",
+      "d": "Listona do portal Flow Games traz para você um montão de códigos de Zenless Zone Zero para resgatar grátis",
+      "link": "https://flowgames.gg/zenless-zone-zero-lista-codigos-atualizada-2025/",
+      "fonte": "Flow Games",
+      "data": "2026-12-01T20:58:30.000Z",
       "c": "Ofertas",
-      "img": "https://www.adrenaline.com.br/wp-content/uploads/2023/10/hot-wheels-unleashed-2-turbocharged.jpg",
-      "orig": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbm5zend6eHZWbkZYZnpnZ0lMZndxTVZWMEc3N1Fua29hN2QtQTMxM3dpWUNHN2pOcS1uUGp5Z1FhQllPS3Z1T2FZRE00anQ1T2RxT2lncHhyV19IQ2lZZWVTYmJVSGlKbVg3bk52Y0ZnWktnNkZMUWlSNGxvUlpURzcybEZUTEhBY3ltT2xTR1c0RlhRd3p6NHJuTXA3VkRCYUo3cVJjR0FTRFRKelE?oc=5"
+      "img": "https://flowgames.gg/wp-content/uploads/2023/08/zenless-zone-zero_obqWbPP-1.jpg"
+    },
+    {
+      "t": "Jogos de PlayStation em oferta na Promoção de Fim de Ano",
+      "d": "",
+      "link": "https://www.adrenaline.com.br/games/playstation/jogos-de-playstation-em-oferta-na-promocao-de-fim-de-ano/",
+      "fonte": "Adrenaline",
+      "data": "2026-12-01T20:57:00.000Z",
+      "c": "Ofertas",
+      "img": "https://www.adrenaline.com.br/wp-content/uploads/2025/12/Primeiro-Ministro-Reino-Unido-Demissoes-Rockstar-GTA.jpg",
+      "orig": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTkhJbWg3a0lqNWhZVHBlSldXWG1FR2JXWWVhb1Y0aHRzcXNqX0l2aFVTb1hkdWxKNHJ1SzRFSFdsc3J6b3lvc2lpMEJmT25LdWxNMk1yWkFObTBxWlYtTWIwNm5qYTh2RVFpLTJ6SzNXa3hIUmRLWk5pcG45WGJpUWs1VXZURUhjUWVmY192U1VVRmM4aVdGZU9UWV9TZ016ZHFOS2p3S2k?oc=5"
+    },
+    {
+      "t": "Anime Reborn: veja a lista de códigos em Roblox e saiba como resgatar",
+      "d": "Lista com todos os códigos ativos de Anime Reborn em Roblox traz uma porção de vantagens grátis",
+      "link": "https://flowgames.gg/anime-reborn-roblox-lista-codigos-atualizada/",
+      "fonte": "Flow Games",
+      "data": "2026-12-01T20:31:15.000Z",
+      "c": "Ofertas",
+      "img": "https://flowgames.gg/wp-content/uploads/2024/11/anime-reborn-codigos.jpg"
+    },
+    {
+      "t": "XBOX Game Pass recebe 11 jogos em dezembro — veja lista!",
+      "d": "",
+      "link": "https://www.adrenaline.com.br/games/xbox/xbox-game-pass-recebe-11-jogos-em-dezembro-veja-lista/",
+      "fonte": "Adrenaline",
+      "data": "2026-12-01T20:19:00.000Z",
+      "c": "Consoles",
+      "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/07/the-outlast-trials.webp",
+      "orig": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdEFlZXd2U0x6c0drcFQtRnpzWXhYaHp2QUk3LXZDZS1La3hWeXItclRFTjIzOWtqZE9saEd3RjN4aTh6eEE1am1Wa216eFM2OGd5SGNraDA0dkY3TTE5ZVJsUGtkOFdXWExWSG1tRVUxMmN6QlBvRU91bk41UHljd0JRM2J1bXZlOXpEX2pEYXlyZzJUNzI5UmNZOA?oc=5"
+    },
+    {
+      "t": "Game Pass perderá mais 13 jogos em dezembro; veja a lista",
+      "d": "Jogos serão removidos do serviço em 15 e 31 de dezembro",
+      "link": "https://flowgames.gg/game-pass-perdera-mais-13-jogos-em-dezembro/",
+      "fonte": "Flow Games",
+      "data": "2026-12-01T20:14:50.000Z",
+      "c": "Geral",
+      "img": "https://flowgames.gg/wp-content/uploads/2025/04/TGA-2023-Xbox-Game-Pass.jpg"
+    },
+    {
+      "t": "Nintendo Music recebe músicas da trilha sonora de Kirby and the Forgotten Land – Nintendo Switch 2 Edition + Star-Crossed World",
+      "d": "",
+      "link": "https://www.nintendoblast.com.br/2026/12/nintendo-music-recebe-musicas-da-trilha-sonora-de-kirby-and-the-forgotten-land-nintendo-switch-2-edition-star-crossed-world.html",
+      "fonte": "Nintendo Blast",
+      "data": "2026-12-01T20:04:15.000Z",
+      "c": "Consoles",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj69HMTk2hnkogwAtVYS6ZT0vyHGckUQd0195gyslWtBzV_L1StykgXnmLgB2l5tIciBvClFEbI3cE-mcv7NtWfBhxWM8tmm-GYxKv4DC4z-LzZxGSKNBLyWxxzr03jngs48-xHwgXzIzlHDdt0g8XVh3UasrVm3Jy06o7L4NUCQkx1dkgt3vhwwHZQpU_m/w1200-h630-p-k-no-nu/image.png",
+      "orig": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxONnF5amk1TGlzMDlhUTVYOE9rR0hkRkNvRHNfTmVUcUhXUmxwX040LUtpWGJlNXk1Q1cwb3FqN2tKVFJZUEowTGtteUZPMkRHdTFRMTdMZzV0d0gtRjNSb1RxV0RQSHcyM1RmemlYUWk5S1BPZkpqUkx1N1hhdHV2M25Vb1pNQ0dQWkZHV2lfRmtGTjJLeXoweUZOaFdKNEI4ZVFuQnNfRjdqdnBNTU1fY1VfM0Q2a0hHQWlIM1ktY2hPbWhGWmhhUlhic251UjRwTFRMVENKZlcxMjE5MThzTTQ0aVJBbjBWaXZST0JOTFU4YnVhYTBkRnRuZHNTQQ?oc=5"
+    },
+    {
+      "t": "Honkai Star Rail: lista ATUALIZADA códigos com itens grátis (dezembro 2026)",
+      "d": "Códigos mensais de Honkai Star Rail rendem itens e recursos gratuitos; resgate antes que eles expirem",
+      "link": "https://flowgames.gg/honkai-star-rail-lista-codigos-resgate-itens-gratis/",
+      "fonte": "Flow Games",
+      "data": "2026-12-01T20:03:15.000Z",
+      "c": "Ofertas",
+      "img": "https://flowgames.gg/wp-content/uploads/2023/05/image-2023-05-15T154215.049.jpg"
+    },
+    {
+      "t": "Jogos de PC em oferta por menos de R$ 15 na Promoção de Black Friday",
+      "d": "",
+      "link": "https://www.adrenaline.com.br/games/pc-games/jogos-de-pc-em-oferta-por-menos-de-r-15-na-promocao-de-black-friday/",
+      "fonte": "Adrenaline",
+      "data": "2026-12-01T19:44:00.000Z",
+      "c": "Ofertas",
+      "img": "https://www.adrenaline.com.br/wp-content/uploads/2023/08/RoboCop-Rogue-City-ganha-novo-trailer-e-e-adiado-para-novembro.jpg",
+      "orig": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaFZrdF9WX2c4Q1dOSU9CeFAxVGVkSDVaNkFVWkM4VzFoS0dDUmpJOGMyTjhlWGwtZUdHbnk3NTRCbHZfX2pTeDV4MUoybmhaMktsdVNDZFlVY2xaVDdiMkpPU0QwOThSb0JUSDZOdTIxMGR0MWUzNnJscDNBZFJ3TmoxNmplQWtMajRFSF9RMnkyZVEyUkxtS1hjYjRfRm8yNVFDaVhYRm5FUFQzUF92Z1pRbw?oc=5"
+    },
+    {
+      "t": "Mouse gamer Logitech G203 LIGHTSYNC por menos de R$ 80 na Amazon",
+      "d": "Modelo tem 8.000 DPI, seis botões programáveis e iluminação RGB",
+      "link": "https://br.ign.com/descontos/158126/mouse-gamer-logitech-g203-lightsync-por-menos-de-r-80-na-amazon",
+      "fonte": "IGN Brasil",
+      "data": "2026-12-01T19:32:37.000Z",
+      "c": "Geral",
+      "img": "https://sm.ign.com/ign_br/screenshot/default/g203-capa_bsbp.jpg"
+    },
+    {
+      "t": "Murder Mystery 2: veja a lista de códigos do Roblox em dezembro de 2026",
+      "d": "Lista completa de códigos para Murder Mystery 2 em Roblox traz muitas vantagens e recursos gratuitos",
+      "link": "https://flowgames.gg/murder-mystery-2-roblox-lista-codigos-atualizada/",
+      "fonte": "Flow Games",
+      "data": "2026-12-01T19:18:41.000Z",
+      "c": "Ofertas",
+      "img": "https://flowgames.gg/wp-content/uploads/2024/03/murder-mystery-2-codigos.jpg"
+    },
+    {
+      "t": "Game Pass tem The Precint e mais jogos em dezembro",
+      "d": "Serviço também terá novas baixas, incluindo Final Fantasy e mais 12 jogos até o fim do mês",
+      "link": "https://flowgames.gg/game-pass-tem-the-precint-e-mais-jogos-em-dezembro/",
+      "fonte": "Flow Games",
+      "data": "2026-12-01T19:13:50.000Z",
+      "c": "Geral",
+      "img": "https://flowgames.gg/wp-content/uploads/2025/04/Xbox-Game-Pass.jpg"
+    },
+    {
+      "t": "Estúdio de Star Wars Eclipse sofre com cortes",
+      "d": "A Quantic Dream, de Star Wars Eclipse, está demitindo funcionários",
+      "link": "https://flowgames.gg/star-wars-eclipse-quantic-dream-estudio-sofre-cortes/",
+      "fonte": "Flow Games",
+      "data": "2026-12-01T18:51:11.000Z",
+      "c": "Geral",
+      "img": "https://flowgames.gg/wp-content/uploads/2022/12/star_wars_eclipse_still_11-1-1044x435.jpg"
+    },
+    {
+      "t": "Microsoft anuncia 13 jogos que deixarão o Xbox Game Pass em dezembro",
+      "d": "",
+      "link": "https://insider-gaming.com/br/microsoft-anuncia-13-jogos-que-deixarao-o-xbox-game-pass-em-dezembro/",
+      "fonte": "Insider Gaming",
+      "data": "2026-12-01T18:50:00.000Z",
+      "c": "Consoles",
+      "img": "https://insider-gaming.com/br/wp-content/uploads/sites/2/2026/12/Design-sem-nome-3.jpg",
+      "orig": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZG94Z0pLSmFCNXgzcTVTcHdodi13dTRPeUc0MzkyNlFaNXNrblhPZk42U1VjbVJJeXZpMzRfeDdjZ0REaEdrUFdMN0NMcmZTMXpydVZMOXAzLS1sSWNqa0xfa1hGYUxsOEZXVXlTb1RMb01NbUt4QzF2Z2xnc0UwWHppSElfOW1zd3lNMHFDaEhkSzBHTmFpbVpXRUZMLXBY?oc=5"
+    },
+    {
+      "t": "Somente hoje: remake de Ocarina of Time por menos de R$ 390 com cupom no Mercado Livre",
+      "d": "A edição física do clássico refeito para Nintendo Switch 2 está saindo por R$ 384",
+      "link": "https://br.ign.com/descontos/158125/somente-hoje-remake-de-ocarina-of-time-por-menos-de-r-390-com-cupom-no-mercado-livre",
+      "fonte": "IGN Brasil",
+      "data": "2026-12-01T18:31:55.000Z",
+      "c": "Consoles",
+      "img": "https://sm.ign.com/ign_br/screenshot/default/ign-19_vec8.jpg"
+    },
+    {
+      "t": "Arkane: Xbox pode ter encontrado comprador para o estúdio",
+      "d": "Segundo informações de Tom Warren, o Xbox pode ter encontrado um comprador para o estúdio Arkane",
+      "link": "https://flowgames.gg/arkane-xbox-pode-ter-encontrado-comprador-estudio/",
+      "fonte": "Flow Games",
+      "data": "2026-12-01T18:21:43.000Z",
+      "c": "Consoles",
+      "img": "https://flowgames.gg/wp-content/uploads/2026/10/1500x500.jpeg"
+    },
+    {
+      "t": "Xbox Game Pass: a lista de jogos de dezembro de 2025 incluídos na assinatura",
+      "d": "",
+      "link": "https://www.sortiraparis.com/pt/o-que-fazer-em-paris/jogos-gaming/articles/281796-game-pass-as-novidades-de-dezembro-de-2026-no-xbox-pc-e-na-nuvem",
+      "fonte": "Sortir à Paris",
+      "data": "2026-12-01T18:17:06.000Z",
+      "c": "Consoles",
+      "img": "https://cdn.sortiraparis.com/images/80/88384/627071-xbox-live-gold-les-jeux-offerts-en-mars-2021-pour-la-xbox-one-et-la-xbox-360.jpg",
+      "orig": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQV0lUS3AwN1NOdTNvWUg0RUY5cW05Tk9BMFB1UXhROEM5VHhDdm9pOTJobkFjdnhiUW41Ym9kZW9pUDF3dzFoVHJlX2k5YkNnRzZOeFE4UWlHMkxHX0FHQl9SNFR6ZFNpYnNPYzVTRGtDTG1oWnYweW1oSDlUZnRiTFZ3NFdWekVpSWduU3dIN2VfTUNWeG9YbWpkaTN3clR3NktRVUhjQ3JES25SR2JPMlpkVnFrVVpVTlI1RVNXdzlSMll4d1JoYnotSGk2VU1ndGFrOXRtNFVMeXJvU2JB?oc=5"
+    },
+    {
+      "t": "Terror no talo: OD pode fazer você se borrar de medo, diz Kojima",
+      "d": "Kojima brinca e diz que cogitou incluir fraldas em edição especial de OD",
+      "link": "https://flowgames.gg/od-knock-pode-fazer-voce-se-borrar-de-medo-diz-kojima/",
+      "fonte": "Flow Games",
+      "data": "2026-12-01T18:13:12.000Z",
+      "c": "Geral",
+      "img": "https://www.youtube.com/embed/eHCqxLtwy5g"
+    },
+    {
+      "t": "Grow a Garden: veja a lista de códigos e saiba como resgatar",
+      "d": "Lista atualizada de códigos de Grow a Garden em Roblox trazem várias recompensas grátis",
+      "link": "https://flowgames.gg/grow-a-garden-lista-codigos-gratis-roblox-atualizada/",
+      "fonte": "Flow Games",
+      "data": "2026-12-01T17:38:38.000Z",
+      "c": "Ofertas",
+      "img": "https://www.youtube.com/embed/DwQjlCmvXOo"
+    },
+    {
+      "t": "Hela: of Mice & Magic, o jogo de aventura cooperativo que nos faz ver o mundo à altura de um rato",
+      "d": "",
+      "link": "https://www.sortiraparis.com/pt/o-que-fazer-em-paris/jogos-gaming/articles/359928-hela-of-mice-magic-o-jogo-de-aventura-cooperativo-que-nos-faz-ver-o-mundo-a-altura-de-um-rato",
+      "fonte": "Sortir à Paris",
+      "data": "2026-12-01T17:24:47.000Z",
+      "c": "Geral",
+      "img": "https://cdn.sortiraparis.com/images/80/66131/1347075-hela-of-mice-magic-date-de-sortie-coop-et-game-pass-pour-l-aventure-de-la-petite-souris.jpg",
+      "orig": "https://news.google.com/rss/articles/CBMihgJBVV95cUxORDlZWU5XbmE4di1SaHQ5T2prNE0tYzFhcG1oVWVub3ZyMm9UNDNmcEU5dTQ0TENYNGtQdzlDMEU4eTF0Q3BDM1d4UTBibVJIUG9ZLU1RUUlEdmRveVlnRExGb1ZUTVdVMklGTW5MNzBEYXR5TlU0R3k0eFBpRk84T2dBM2hrLW9HSGxVZHU4T0hsUHZGaUx0bUdDeXNsUjhtYW9wRHZ3aEY3WjVMNUNYckZ5Umc5WVloekE0eXV0X2tzZTlVelZXTk1OLXRmVnFxLTF0aXZhZExyMmNwRWVqM01GdFg1MklfYy0zNXpLQ1JNa3QyWUpjQUZyMGtpdkNGaV9KUmx3?oc=5"
+    },
+    {
+      "t": "Skyblivion Screenshots",
+      "d": "",
+      "link": "https://br.ign.com/the-elder-scrolls-iv-oblivion/158121/skyblivion-screenshots",
+      "fonte": "IGN Brasil",
+      "data": "2026-12-01T17:21:25.000Z",
+      "c": "Geral",
+      "img": "https://sm.ign.com/ign_br/gallery/s/skyblivion/skyblivion-screenshots_e832.jpg"
+    },
+    {
+      "t": "Após vários atrasos e 14 anos de desenvolvimento, equipe de Skyblivion afirma que remasterização criada por fãs estará pronta em 2027",
+      "d": "“Estamos muito animados em anunciar que já definimos oficialmente a data de lançamento”",
+      "link": "https://br.ign.com/the-elder-scrolls-iv-oblivion/158120/apos-varios-atrasos-e-14-anos-de-desenvolvimento-equipe-de-skyblivion-afirma-que-remasterizacao-cria",
+      "fonte": "IGN Brasil",
+      "data": "2026-12-01T17:21:25.000Z",
+      "c": "Lançamentos",
+      "img": "https://sm.ign.com/ign_br/news/a/after-mult/after-multiple-delays-and-14-years-of-development-skyblivion_rkkv.jpg"
+    },
+    {
+      "t": "Lenda de Hollywood, Michael Caine morre aos 93 anos",
+      "d": "Astro estrelou em mais de 150 filmes A lenda de Hollywood Michael Caine morreu aos 93 anos, anunciou sua família. Sir Michael estrelou mais de 150 filmes, incluindo Get Carter, The Italian Job,...",
+      "link": "https://br.ign.com/batman-o-cavaleiro-das-trevas/158122/lenda-de-hollywood-michael-caine-morre-aos-93-anos",
+      "fonte": "IGN Brasil",
+      "data": "2026-12-01T17:13:47.000Z",
+      "c": "Lançamentos",
+      "img": "https://sm.ign.com/ign_br/news/h/hollywood-/hollywood-legend-michael-caine-dies-aged-93_gp6f.jpg"
+    },
+    {
+      "t": "Rockstar confirma que GTA 6 foi desenvolvido com atualizações futuras em mente",
+      "d": "Haverá DLCs de história?",
+      "link": "https://br.ign.com/grand-theft-auto-vi/158118/rockstar-confirma-que-gta-6-foi-desenvolvido-com-atualizacoes-futuras-em-mente",
+      "fonte": "IGN Brasil",
+      "data": "2026-12-01T17:01:08.000Z",
+      "c": "Geral",
+      "img": "https://sm.ign.com/ign_br/news/r/rockstar-g/rockstar-games-confirms-gta-6-was-designed-with-future-updat_6kyk.jpg"
+    },
+    {
+      "t": "Ressaca da Black Friday: bundle do Nintendo Switch 2 com EA Sports FC 27 segue em promoção",
+      "d": "Pacote com o console e a versão digital do jogo segue em oferta na Amazon",
+      "link": "https://br.ign.com/descontos/158117/ressaca-da-black-friday-bundle-do-nintendo-switch-2-com-ea-sports-fc-27-segue-em-promocao",
+      "fonte": "IGN Brasil",
+      "data": "2026-12-01T17:01:05.000Z",
+      "c": "Ofertas",
+      "img": "https://sm.ign.com/ign_br/screenshot/default/switch-2-fc-27-produto-sombra-completa-1280x720_w2db.jpg"
+    },
+    {
+      "t": "27% OFF! LEGO Marvel Laboratório do Homem de Ferro tem superdesconto na Amazon",
+      "d": "Conjunto de 384 peças recria o laboratório do herói, traz armaduras MK1, MK43 e MK6, além de Pepper Potts e Aldrich Killian",
+      "link": "https://br.ign.com/descontos/158116/27-off-lego-marvel-laboratorio-do-homem-de-ferro-tem-superdesconto-na-amazon",
+      "fonte": "IGN Brasil",
+      "data": "2026-12-01T16:28:52.000Z",
+      "c": "Ofertas",
+      "img": "https://sm.ign.com/ign_br/screenshot/default/captura-de-tela-2026-12-01-131927_4xcv.png"
+    },
+    {
+      "t": "Para animar as festas de fim de ano! Caixa de som Mondial Party Box tem 40% OFF na Amazon",
+      "d": "Caixa de som tem 350W RMS, iluminação LED com sete modos, Bluetooth 5.0 e bateria com até 12 horas de autonomia",
+      "link": "https://br.ign.com/descontos/158115/para-animar-as-festas-de-fim-de-ano-caixa-de-som-mondial-party-box-tem-40-off-na-amazon",
+      "fonte": "IGN Brasil",
+      "data": "2026-12-01T16:08:09.000Z",
+      "c": "Geral",
+      "img": "https://sm.ign.com/ign_br/screenshot/default/apresentacao-proposta-comercial-basica-e-simples-em-tons-de_2jv2.png"
     },
     {
       "t": "Red Dead Redemption 2 bate recorde de jogadores na Steam após lançamento de GTA 6",
@@ -78,208 +279,6 @@
       "data": "2026-11-30T23:15:00.000Z",
       "c": "PC",
       "img": "https://www.estadao.com.br/resizer/v2/A265Q2DAUBKNXJBWZN6IQTDW2Y.jpg?quality=80&auth=adcabbc6c761f3f41b51d604f073e11a77effe3796e18761b7978a6dfcb38cfc&width=710"
-    },
-    {
-      "t": "Seu PC pega 60FPS no GTA 6?",
-      "d": "",
-      "link": "https://www.adrenaline.com.br/artigos/seu-pc-pega-60fps-no-gta-vi/",
-      "fonte": "Adrenaline",
-      "data": "2026-11-30T22:32:00.000Z",
-      "c": "PC",
-      "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/11/naorodagta.jpg",
-      "orig": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBRSDBOY2hsdWNiRFVFY0RkOFRRRXozYy1hRTNUZTlUWHdDbHkwaE9lMjBtZmxkc29xbF8tSDYzTWhDZmN1ZXRPOFVlOUhZU05xZWNxOFYzUllhdDlheVItcGFodm1wbVo1X25yaExqbTZQTXFR?oc=5"
-    },
-    {
-      "t": "Xbox Game Pass adiciona 5 jogos Day One em dezembro",
-      "d": "",
-      "link": "https://culpadolag.com.br/xbox-game-pass-adiciona-5-jogos-day-one-em-dezembro",
-      "fonte": "culpadolag.com.br",
-      "data": "2026-11-30T22:22:02.000Z",
-      "c": "Consoles",
-      "img": "https://culpadolag.com.br/storage/posts/22f7a417-314c-4792-ab7f-7ee10e4a612f.webp",
-      "orig": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORy1sdWFRdXJvSmZpcUR0WFJpamJkZTRPSFBveXk2Q3RqWjhGRmNRbzFyM2huNWtyLXF0a2VXbHRuakY3SVhLVnloclRJWUdieE1HUDRfaDhGNU1hekh4OWViU2loc210dENOQ1ptSGlVNnNlU0pBa0l6TXp6NmRFWmFBcw?oc=5"
-    },
-    {
-      "t": "Android: 5 jogos grátis em alta para baixar na Play Store esta semana (30)",
-      "d": "",
-      "link": "https://www.estadao.com.br/tecmundo/voxel/android-5-jogos-gratis-em-alta-para-baixar-na-play-store-esta-semana-30/",
-      "fonte": "TecMundo",
-      "data": "2026-11-30T22:15:00.000Z",
-      "c": "Ofertas",
-      "img": "https://www.estadao.com.br/resizer/v2/RFWWFNX5G5JBBPEQSSXOEUDMSQ.jpg?quality=80&auth=d7bb48581f33c294433bca097142fbda5f52f96e6b21ee64f0635504d5d25514&width=710"
-    },
-    {
-      "t": "Finalzinho de Cyber Monday: carregador portátil turbo por menos de R$ 100 no Mercado Livre",
-      "d": "Power bank da i2GO tem 10.000 mAh, visor digital e três portas",
-      "link": "https://br.ign.com/descontos/158104/finalzinho-de-cyber-monday-carregador-portatil-turbo-por-menos-de-r-100-no-mercado-livre",
-      "fonte": "IGN Brasil",
-      "data": "2026-11-30T22:03:05.000Z",
-      "c": "Geral",
-      "img": "https://sm.ign.com/ign_br/screenshot/default/i2go-probat017-capa_vcea.jpg"
-    },
-    {
-      "t": "Jogos de PC por menos de R$ 5 em oferta de Black Friday",
-      "d": "",
-      "link": "https://www.adrenaline.com.br/games/pc-games/jogos-de-pc-por-menos-de-r-5-em-oferta-de-black-friday/",
-      "fonte": "Adrenaline",
-      "data": "2026-11-30T22:00:00.000Z",
-      "c": "Ofertas",
-      "img": "https://www.adrenaline.com.br/wp-content/uploads/2025/03/bioshock-2-remastered.webp",
-      "orig": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPLWI3SmFlT3FubUVBMHE2clhfNE5kQXdNdE1wVlZtRkoxWVFlNXYxLThXSFcwTjUybzNVRTV5aFNCSldiN3c0Si1HV0llSjFuLTNvMGFtdWowcC1CNlFCUHZSUE1vdWtlc3dxcFU4SkZHc1lYaEFoLUJxSTRDdEZTY0pYSzFTMUN6TVl1YXY0dWdVME9OU2t2aWdqVkUzMHY2MUE?oc=5"
-    },
-    {
-      "t": "Cyber Monday: membros Prime ganham desconto de 25% em monitor gamer 24\" da Philips",
-      "d": "O Philips 241V8LAB tem tela de 100 Hz, som integrado e está saindo por menos de R$ 360",
-      "link": "https://br.ign.com/descontos/158102/cyber-monday-membros-prime-ganham-desconto-de-25-em-monitor-gamer-24-da-philips",
-      "fonte": "IGN Brasil",
-      "data": "2026-11-30T21:34:37.000Z",
-      "c": "Ofertas",
-      "img": "https://sm.ign.com/ign_br/screenshot/default/philips-241v8lab-produto_vtb1.jpg"
-    },
-    {
-      "t": "Hideo Kojima quer incluir fraldas na edição especial de OD por jogo ser muito assustador",
-      "d": "Tão aterroizante que você vai se cagar de medo Ao longo dos anos, vimos edições de colecionador de jogos eletrônicos bastante bizarras, mas Hideo Kojima talvez tenha superado todas elas. O...",
-      "link": "https://br.ign.com/od-knock/158103/hideo-kojima-quer-incluir-fraldas-na-edicao-especial-de-od-por-jogo-ser-muito-assustador",
-      "fonte": "IGN Brasil",
-      "data": "2026-11-30T21:28:00.000Z",
-      "c": "Geral",
-      "img": "https://sm.ign.com/ign_br/photo/default/kojima-productions-10th-anniversary-livestream-beyond-the-st_3ahg.jpg"
-    },
-    {
-      "t": "Os melhores notebooks para presentear neste fim de ano: veja opções para trabalho e games",
-      "d": "",
-      "link": "https://www.estadao.com.br/tecmundo/produto-e-review/os-melhores-notebooks-para-presentear-neste-fim-de-ano-veja-opcoes-para-trabalho-e-games/",
-      "fonte": "TecMundo",
-      "data": "2026-11-30T21:13:00.000Z",
-      "c": "Geral",
-      "img": "https://www.estadao.com.br/resizer/v2/KUJVAJCGK5CAPEVYFO5AKIHD4A.png?quality=80&auth=cd6ff55f1b8a57cb9cceee953b282dccd063a415bfa1b2a14a64af7c70d7869d&width=710"
-    },
-    {
-      "t": "Lançamentos de jogos em dezembro de 2026 - veja lista!",
-      "d": "",
-      "link": "https://www.adrenaline.com.br/games/lancamentos-de-jogos-em-dezembro-de-2026-veja-lista/",
-      "fonte": "Adrenaline",
-      "data": "2026-11-30T21:11:00.000Z",
-      "c": "Lançamentos",
-      "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/11/stage-tour.webp",
-      "orig": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdjdLa0dvMnduTHBfTnFJQ0pkYVdibHBqbWdYM0ZiUlVzMzg0OXFKYmlqenFUYVg3MzlsTTZpOWlYQlFySmpmVUhVR3JaVjQ4Yk50LWJDN29UdVdYSDNsUGV1cEtWR3BRRXM1R0Z6YjF3ai1CODZEUURFT2hMeVdKMERkc3ZOb2w0cFIxVEhHbFlSdw?oc=5"
-    },
-    {
-      "t": "\"Dá para ver o quanto ele treina\": Arnold Schwarzenegger se orgulha do filho que seguiu seus passos como fisiculturista",
-      "d": "O ex-governador da Califórnia também elogiou Joseph Baena na carreira fora da modalidade Aos 29 anos, o jovem começou a praticar fisiculturismo, deixando Arnold Schwarzenegger orgulhoso, como ele...",
-      "link": "https://br.ign.com/arnold-schwarzenegger/158094/da-para-ver-o-quanto-ele-treina-arnold-schwarzenegger-se-orgulha-do-filho-que-seguiu-seus-passos-com",
-      "fonte": "IGN Brasil",
-      "data": "2026-11-30T20:00:27.000Z",
-      "c": "Geral",
-      "img": "https://sm.ign.com/ign_br/screenshot/default/imagem_9jdz.jpg"
-    },
-    {
-      "t": "Esposa pede a cabeça do marido em World of Warcraft porque ele estava ficando acordado até tarde",
-      "d": "Respeite a hora de dormir WoW Forever continua firme e forte; embora, certamente, alguns jogadores estejam começando a se afastar, o jogo ainda mantém muita gente fisgada. Um marido na China, por...",
-      "link": "https://br.ign.com/world-of-warcraft-forever/158100/esposa-pede-a-cabeca-do-marido-em-world-of-warcraft-porque-ele-estava-ficando-acordado-ate-tarde",
-      "fonte": "IGN Brasil",
-      "data": "2026-11-30T19:57:10.000Z",
-      "c": "Geral",
-      "img": "https://sm.ign.com/ign_br/news/w/wife-sends/wife-sends-players-to-kill-husbands-character-in-wow-because_47fs.png"
-    },
-    {
-      "t": "Todos os lançamentos de jogos de dezembro de 2026",
-      "d": "Veja a lista completa de lançamentos de jogos no mês de dezembro de 2026",
-      "link": "https://flowgames.gg/lancamentos-dezembro-2026-lista-de-jogos/",
-      "fonte": "Flow Games",
-      "data": "2026-11-30T19:56:40.000Z",
-      "c": "Lançamentos",
-      "img": "https://flowgames.gg/wp-content/uploads/2026/05/assets_2026_05_1779843818_RLR_Cinematic_Heroes_060226_3PM_PT.jpg"
-    },
-    {
-      "t": "Nova patente da Nintendo sugere que jogos de DS e 3DS podem estar cada vez mais próximos para o Switch Online",
-      "d": "Vazamento passado indicava que um jogo de 3DS de Zelda poderia entrar no catálogo do Nintendo Switch Online A Nintendo registrou uma patente que sugere, segundo fãs, que jogos de DS e 3DS podem,...",
-      "link": "https://br.ign.com/nintendo/158086/nova-patente-da-nintendo-sugere-que-jogos-de-ds-e-3ds-podem-estar-cada-vez-mais-proximos-para-o-swit",
-      "fonte": "IGN Brasil",
-      "data": "2026-11-30T19:36:44.000Z",
-      "c": "Consoles",
-      "img": "https://sm.ign.com/ign_br/news/a/an-updated/an-updated-nintendo-switch-2-screen-has-reportedly-surfaced_tdjn.png"
-    },
-    {
-      "t": "Disney divulga segundo teaser de Star Wars: Starfighter (o primeiro com cenas)",
-      "d": "Filme estreia em 28 de maio de 2027 Star Wars: Starfighter chega em 28 de maio de 2027, e a Disney acaba de divulgar o segundo teaser — o primeiro a trazer cenas reais do próximo filme. O trailer...",
-      "link": "https://br.ign.com/star-wars-shawn-levy-project/158096/disney-divulga-segundo-teaser-de-star-wars-starfighter-o-primeiro-com-cenas",
-      "fonte": "IGN Brasil",
-      "data": "2026-11-30T19:26:57.000Z",
-      "c": "Lançamentos",
-      "img": "https://sm.ign.com/ign_br/news/d/disney-deb/disney-debuts-first-actual-star-wars-starfighter-trailer-sho_c756.jpg"
-    },
-    {
-      "t": "Poucas horas para garantir o seu! Headset gamer JBL Quantum 120 por apenas R$ 150 na Black da Amazon",
-      "d": "Oferta por tempo limitado é exclusiva para membros Prime",
-      "link": "https://br.ign.com/descontos/158095/poucas-horas-para-garantir-o-seu-headset-gamer-jbl-quantum-120-por-apenas-r-150-na-black-da-amazon",
-      "fonte": "IGN Brasil",
-      "data": "2026-11-30T19:15:49.000Z",
-      "c": "Ofertas",
-      "img": "https://sm.ign.com/ign_br/screenshot/default/jbl-quantum-120-ice-capa-1280x720_fk4k.jpg"
-    },
-    {
-      "t": "Carreira de 64 anos, Oscar honorário e dois dos melhores filmes da história: diretor polarizante faz 89 anos",
-      "d": "Ridley Scott recebeu prêmio honorário da Academia recentemente Seu irmão também era um diretor brilhante que fez filmes excelentes como &#x27;Maré Vermelha&#x27; e &#x27;Chamas da Vingança&#x27;.",
-      "link": "https://br.ign.com/ridley-scott/158091/carreira-de-64-anos-oscar-honorario-e-dois-dos-melhores-filmes-da-historia-diretor-polarizante-faz-8",
-      "fonte": "IGN Brasil",
-      "data": "2026-11-30T19:00:44.000Z",
-      "c": "Geral",
-      "img": "https://sm.ign.com/ign_br/screenshot/default/imagem_63f6.jpg"
-    },
-    {
-      "t": "Controles Gamesir em promoção e com desconto extra com o cupom do AliExpress",
-      "d": "",
-      "link": "https://www.estadao.com.br/tecmundo/guia-de-compras/controles-gamesir-em-promocao-e-com-desconto-extra-com-o-cupom-do-aliexpress/",
-      "fonte": "TecMundo",
-      "data": "2026-11-30T18:41:00.000Z",
-      "c": "Ofertas",
-      "img": "https://www.estadao.com.br/resizer/v2/TWO4DC4U2ZHQVJKXST3IJW4WKI.jpg?quality=80&auth=366d526baa1c0e011a7775f54b345fb770a742f8ecd722e01ff798501f5b45d1&width=710"
-    },
-    {
-      "t": "Star Wars Starfighter ganha 1º trailer e data para 2027",
-      "d": "Novo filme da franquia estrelado por Ryan Gosling chega em maio de 2027",
-      "link": "https://flowgames.gg/star-wars-starfighter-ganha-1o-trailer-data-para-2027/",
-      "fonte": "Flow Games",
-      "data": "2026-11-30T18:24:45.000Z",
-      "c": "Lançamentos",
-      "img": "https://www.youtube.com/embed/aalEHNfvaug"
-    },
-    {
-      "t": "Os lançamentos do Prime Video para dezembro de 2026",
-      "d": "Veja as séries e filmes que estreiam no Prime Video no próximo mês",
-      "link": "https://flowgames.gg/os-lancamentos-prime-video-para-dezembro-de-2026/",
-      "fonte": "Flow Games",
-      "data": "2026-11-30T17:40:31.000Z",
-      "c": "Lançamentos",
-      "img": "https://www.youtube.com/embed/ueMeGOgZUiU"
-    },
-    {
-      "t": "Os lançamentos da Netflix desta semana (30/11 a 06/12)",
-      "d": "Para esta semana, o destaque da Netflix fica com a chegada do filme \"Um Sonho de Férias\". Confira os demais lançamentos!",
-      "link": "https://flowgames.gg/os-lancamentos-da-netflix-desta-semana-30-11-a-06-12/",
-      "fonte": "Flow Games",
-      "data": "2026-11-30T17:26:11.000Z",
-      "c": "Lançamentos",
-      "img": "https://www.youtube.com/embed/oMeVvhr7GZw"
-    },
-    {
-      "t": "Saiba qual é a agenda de podcasts do Flow Games nesta semana",
-      "d": "A gente conta para você quais são os programas, temas e convidados dos próximos podcasts do Flow Games – incluindo sua data e horário",
-      "link": "https://flowgames.gg/confira-agenda-podcasts-flow-games-nesta-semana/",
-      "fonte": "Flow Games",
-      "data": "2026-11-30T16:59:54.000Z",
-      "c": "Geral",
-      "img": "https://flowgames.gg/wp-content/uploads/2023/11/image-2023-11-06T132528.896.jpg"
-    },
-    {
-      "t": "Os filmes mais pirateados da semana via torrent (23 a 29/11)",
-      "d": "Veja quais são os 10 filmes que mais foram pirateados durante a última semana via torrent",
-      "link": "https://flowgames.gg/filmes-mais-pirateados-semana-via-torrent-23-a-29-11/",
-      "fonte": "Flow Games",
-      "data": "2026-11-30T16:04:07.000Z",
-      "c": "Geral",
-      "img": "https://www.youtube.com/embed/Y-Dcn-qnnjs"
     }
   ],
   "videos": [
@@ -295,7 +294,7 @@
       "id": "xbr8w0tzNIQ",
       "t": "UBISOFT CONNECT SEM CONEXÃO COM A INTERNET | VEJA COMO RESOLVER!",
       "data": "2025-10-28T21:13:29Z",
-      "views": 8457,
+      "views": 8463,
       "img": "https://i.ytimg.com/vi/xbr8w0tzNIQ/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=xbr8w0tzNIQ"
     },
@@ -343,7 +342,7 @@
       "id": "0ZIRBuW6lqE",
       "t": "KATANA LENDARIA ZÉFIRO TURQUESA PARA O YASUKE | ASSASSINS CREED SHADOWS!",
       "data": "2025-06-16T14:00:02Z",
-      "views": 198,
+      "views": 199,
       "img": "https://i.ytimg.com/vi/0ZIRBuW6lqE/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=0ZIRBuW6lqE"
     },
@@ -407,7 +406,7 @@
       "id": "TXFvKvFD53M",
       "t": "PICTO INSANO CAUSE ATÉ 200% DE DANO NO INIMIGO | EXPEDITION 33",
       "data": "2025-05-19T14:00:46Z",
-      "views": 2969,
+      "views": 2971,
       "img": "https://i.ytimg.com/vi/TXFvKvFD53M/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=TXFvKvFD53M"
     },
@@ -447,7 +446,7 @@
       "id": "9L9748hEUTM",
       "t": "PICTO INSANO MUITO ROUBADO FIQUE IMORTAL | EXPEDITION 33",
       "data": "2025-05-15T18:00:09Z",
-      "views": 20625,
+      "views": 20628,
       "img": "https://i.ytimg.com/vi/9L9748hEUTM/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=9L9748hEUTM"
     },
@@ -455,7 +454,7 @@
       "id": "GnGWWpjnYsk",
       "t": "CONSIGA TODAS HABILIDADES DO MONOCO FACILMENTE | EXPEDITION 33",
       "data": "2025-05-14T15:00:34Z",
-      "views": 4313,
+      "views": 4315,
       "img": "https://i.ytimg.com/vi/GnGWWpjnYsk/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=GnGWWpjnYsk"
     },
@@ -463,7 +462,7 @@
       "id": "ugGDjTdbvpU",
       "t": "MELHOR ARMA PARA MAELLE APÓS O NERF | EXPEDITION 33!",
       "data": "2025-05-13T17:30:14Z",
-      "views": 5558,
+      "views": 5559,
       "img": "https://i.ytimg.com/vi/ugGDjTdbvpU/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=ugGDjTdbvpU"
     },
@@ -479,7 +478,7 @@
       "id": "0B4-LV8vwI8",
       "t": "ARMA MUITO ROUBADA PARA O MONOCO + PICTO INSANO | EXPEDITION 33!",
       "data": "2025-05-11T16:00:01Z",
-      "views": 3148,
+      "views": 3149,
       "img": "https://i.ytimg.com/vi/0B4-LV8vwI8/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=0B4-LV8vwI8"
     },
@@ -487,7 +486,7 @@
       "id": "ItfN9mTJiJY",
       "t": "ELDEN RING - COMO PEGAR A ALGEMA DE MOHG | ATUALIZADO 2025!",
       "data": "2024-07-16T15:30:04Z",
-      "views": 3758,
+      "views": 3763,
       "img": "https://i.ytimg.com/vi/ItfN9mTJiJY/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=ItfN9mTJiJY"
     }
@@ -579,7 +578,7 @@
         "PC"
       ],
       "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaaxx.jpg",
-      "hype": 37,
+      "hype": 38,
       "link": "https://www.igdb.com/games/warhammer-40000-dawn-of-war-iv"
     },
     {
@@ -1388,6 +1387,16 @@
       "link": "https://www.igdb.com/games/did-you-see-that"
     },
     {
+      "t": "Meat Engine",
+      "data": "2026-12-17",
+      "plats": [
+        "PC"
+      ],
+      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coafzm.jpg",
+      "hype": 1,
+      "link": "https://www.igdb.com/games/meat-engine"
+    },
+    {
       "t": "Chew Your Food",
       "data": "2026-12-17",
       "plats": [
@@ -1873,6 +1882,16 @@
       "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7gdh.jpg",
       "hype": 1,
       "link": "https://www.igdb.com/games/murder-on-the-stella"
+    },
+    {
+      "t": "Anomalistic Revolution",
+      "data": "2026-12-31",
+      "plats": [
+        "PC"
+      ],
+      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coauuw.jpg",
+      "hype": 1,
+      "link": "https://www.igdb.com/games/anomalistic-revolution"
     },
     {
       "t": "Nuclear Sub",
@@ -2367,16 +2386,6 @@
       "link": "https://www.igdb.com/games/hexrite"
     },
     {
-      "t": "Dead Meat",
-      "data": "2026-12-31",
-      "plats": [
-        "PC"
-      ],
-      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7848.jpg",
-      "hype": 1,
-      "link": "https://www.igdb.com/games/dead-meat"
-    },
-    {
       "t": "Music Power Up",
       "data": "2026-12-31",
       "plats": [
@@ -2769,16 +2778,6 @@
       "link": "https://www.igdb.com/games/five-laps-at-freddys"
     },
     {
-      "t": "Backrooms",
-      "data": "2026-12-31",
-      "plats": [
-        "PC"
-      ],
-      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8qnn.jpg",
-      "hype": 1,
-      "link": "https://www.igdb.com/games/backrooms--2"
-    },
-    {
       "t": "Sigils of Nightfall",
       "data": "2026-12-31",
       "plats": [
@@ -2991,16 +2990,6 @@
       "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa6o1.jpg",
       "hype": 30,
       "link": "https://www.igdb.com/games/haunted-by-femboy"
-    },
-    {
-      "t": "Nox Mortalis",
-      "data": "2026-12-31",
-      "plats": [
-        "PC"
-      ],
-      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9tph.jpg",
-      "hype": 1,
-      "link": "https://www.igdb.com/games/nox-mortalis"
     },
     {
       "t": "Scorched Warfare",
@@ -4199,6 +4188,16 @@
       "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coacsa.jpg",
       "hype": 1,
       "link": "https://www.igdb.com/games/bonemarrow"
+    },
+    {
+      "t": "The Next Stop",
+      "data": "2026-12-31",
+      "plats": [
+        "PC"
+      ],
+      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/codt67.jpg",
+      "hype": 1,
+      "link": "https://www.igdb.com/games/the-next-stop"
     },
     {
       "t": "Punch Lunch: Foodtruck Fighter",
