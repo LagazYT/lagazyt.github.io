@@ -1,6 +1,16 @@
 {
-  "atualizadoEm": "2026-12-01T07:05:59.415Z",
+  "atualizadoEm": "2026-12-01T07:36:08.335Z",
   "noticias": [
+    {
+      "t": "Beast Games’ Monika Ronk & Jim Bent Are Engaged After Falling in Love on MrBeast’s Game Show",
+      "d": "",
+      "link": "https://www.imdb.com/pt/news/ni66134894/?ref_",
+      "fonte": "IMDb",
+      "data": "2026-12-01T06:40:30.000Z",
+      "c": "Geral",
+      "img": "",
+      "orig": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9mUWEybFU5Y1l6T2p3b19jc2o1VEpqUHlyek93WEFXT3dfR080ZE9zOW1tbGpDWUNuZkVtaEVnZkZZYldzTV9od3NTTEJxN3pqOVZYZTBhQkJxODFrdlpWWkMxYzRJdVowZUE?oc=5"
+    },
     {
       "t": "Adrian Bozman será responsável pela programação do CrossFit Games 2027",
       "d": "",
@@ -49,16 +59,6 @@
       "c": "Geral",
       "img": "https://conexaopop.com.br/wp-content/uploads/2026/11/red-bull-1.jpg",
       "orig": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPM1BQbHFndlF0UnlaN0ZPWlN4UzlPaVc3UV9UYkRlTE45TE5oMEw4emFwTGFTejE2TmE1RG5GXzNfTkJKeUZqTjBEWWtidWdJM3lrMmdremxuaFBYWjV5Qm9BVlI2OWpXUTV4bHdvNTRDYVZJTjVJeGNYSkhPWnRhYlBSYU9LbkV2ZFY2YTNB?oc=5"
-    },
-    {
-      "t": "XBOX “AJUDOU”! GTA VI JÁ RODA NO PC APÓS VAZAMENTO!",
-      "d": "",
-      "link": "https://xboxers.com.br/xbox-ajudou-gta-vi-ja-roda-no-pc-apos-vazamento/",
-      "fonte": "Xboxers",
-      "data": "2026-12-01T01:00:41.000Z",
-      "c": "PC",
-      "img": "https://i0.wp.com/xboxers.com.br/wp-content/uploads/2026/11/thumbnail-bt8LwxprCJ4.jpg?fit=480%2C360&ssl=1",
-      "orig": "https://news.google.com/rss/articles/CBMie0FVX3lxTE94cU1mWUNUUExYUWZCWEQ4bFRxSkpMMGU1d0ljeWpiZEJuaHZJVE80NTI4T0o2RDlFNWRFRUthdnV2UTlMeGtwdmtxaTRyMTBRSTY2UF82cTZiYTM3TjBBcGRyd2xWbVFRdzdNVlkwLXBWU09jOUZHWWNVbw?oc=5"
     },
     {
       "t": "Jogos em oferta na Steam com até 90% de desconto nesta semana",
@@ -399,7 +399,7 @@
       "id": "pmcNtnPu_64",
       "t": "PICTO SECRETO INSANO TENHA VARIOS ESCUDOS | EXPEDITION 33",
       "data": "2025-05-20T14:01:21Z",
-      "views": 3574,
+      "views": 3575,
       "img": "https://i.ytimg.com/vi/pmcNtnPu_64/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=pmcNtnPu_64"
     },
@@ -447,7 +447,7 @@
       "id": "9L9748hEUTM",
       "t": "PICTO INSANO MUITO ROUBADO FIQUE IMORTAL | EXPEDITION 33",
       "data": "2025-05-15T18:00:09Z",
-      "views": 20618,
+      "views": 20625,
       "img": "https://i.ytimg.com/vi/9L9748hEUTM/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=9L9748hEUTM"
     },
@@ -4403,16 +4403,6 @@
       "link": "https://www.igdb.com/games/installation-19"
     },
     {
-      "t": "Teach My Little Sister How to Drive",
-      "data": "2026-12-31",
-      "plats": [
-        "PC"
-      ],
-      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocrcz.jpg",
-      "hype": 4,
-      "link": "https://www.igdb.com/games/teach-my-little-sister-how-to-drive"
-    },
-    {
       "t": "Motion Wulin",
       "data": "2026-12-31",
       "plats": [
@@ -4668,6 +4658,16 @@
       "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaviy.jpg",
       "hype": 1,
       "link": "https://www.igdb.com/games/vision-quench"
+    },
+    {
+      "t": "BunnyOps",
+      "data": "2026-12-31",
+      "plats": [
+        "PC"
+      ],
+      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coavj3.jpg",
+      "hype": 1,
+      "link": "https://www.igdb.com/games/bunnyops"
     }
   ],
   "musicas": []
