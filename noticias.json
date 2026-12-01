@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-01T06:05:39.552Z",
+  "atualizadoEm": "2026-12-01T06:35:49.311Z",
   "noticias": [
     {
       "t": "8 Classic PlayStation Games That Are Barely Playable Today",
@@ -41,6 +41,16 @@
       "orig": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPM1BQbHFndlF0UnlaN0ZPWlN4UzlPaVc3UV9UYkRlTE45TE5oMEw4emFwTGFTejE2TmE1RG5GXzNfTkJKeUZqTjBEWWtidWdJM3lrMmdremxuaFBYWjV5Qm9BVlI2OWpXUTV4bHdvNTRDYVZJTjVJeGNYSkhPWnRhYlBSYU9LbkV2ZFY2YTNB?oc=5"
     },
     {
+      "t": "XBOX “AJUDOU”! GTA VI JÁ RODA NO PC APÓS VAZAMENTO!",
+      "d": "",
+      "link": "https://xboxers.com.br/xbox-ajudou-gta-vi-ja-roda-no-pc-apos-vazamento/",
+      "fonte": "Xboxers",
+      "data": "2026-12-01T01:00:41.000Z",
+      "c": "PC",
+      "img": "https://i0.wp.com/xboxers.com.br/wp-content/uploads/2026/11/thumbnail-bt8LwxprCJ4.jpg?fit=480%2C360&ssl=1",
+      "orig": "https://news.google.com/rss/articles/CBMie0FVX3lxTE94cU1mWUNUUExYUWZCWEQ4bFRxSkpMMGU1d0ljeWpiZEJuaHZJVE80NTI4T0o2RDlFNWRFRUthdnV2UTlMeGtwdmtxaTRyMTBRSTY2UF82cTZiYTM3TjBBcGRyd2xWbVFRdzdNVlkwLXBWU09jOUZHWWNVbw?oc=5"
+    },
+    {
       "t": "GTA 6 ganha atualização com diversas correções; saiba mais",
       "d": "",
       "link": "https://www.opovo.com.br/vidaearte/guia-vidaearte/2026/11/30/gta-6-ganha-atualizacao-com-diversas-correcoes.html",
@@ -49,16 +59,6 @@
       "c": "Geral",
       "img": "https://www.opovo.com.br/_midias/jpg/2026/11/17/856x642/1_gta_9-43140200.jpg",
       "orig": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMlhOOGcyT1JPVjZsNDVVY0F4OE91Y1ZDRURCTVZ4OHExRFF1NE1IdU1QRjg5SlY1OVotQUtYVVBuSnpuRXpmOWo4dmtLaVdDdDgzYVdvQ01zY1JycXdzT2p4ZHZOcEY0OEVXOVhsYWNwSG1BUHhuaHVPVk5UWTNpOGRKVEZveHpmdW1fa0Y4c2R3aTA4NkJOZUhmbmxfOExKeVFkVmNpd2JnZ29ScE9PRlln?oc=5"
-    },
-    {
-      "t": "Amazon deve começar a vender jogos digitais da Nintendo no Brasil",
-      "d": "",
-      "link": "https://projectn.com.br/amazon-deve-comecar-a-vender-jogos-digitais-da-nintendo-no-brasil/",
-      "fonte": "Project N",
-      "data": "2026-12-01T00:51:25.000Z",
-      "c": "Consoles",
-      "img": "https://projectn.com.br/wp-content/uploads/2026/11/Zelda-Ocarina-of-Time-remake-visual-16x9-1.jpg",
-      "orig": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRXRLUVBOU2hWSnJ4YlQ1MFpfa0xwLXVGQ3RjbGpuWVhNcWZGTG0xZ0MyUlNfeXRTcENKWk5laVdTS2c1dXQycEFtaUM2SXl2MTRwemMwVDRrc1gyeTJTWEVoTlVYWVFQeHM4bGhNZjc4Ump5ZV93REdxMy0xUHBmbzJLU3RCSzdNVjJidHFxWFFZaTIw?oc=5"
     },
     {
       "t": "Jogos em oferta na Steam com até 90% de desconto nesta semana",
@@ -398,7 +398,7 @@
       "id": "pmcNtnPu_64",
       "t": "PICTO SECRETO INSANO TENHA VARIOS ESCUDOS | EXPEDITION 33",
       "data": "2025-05-20T14:01:21Z",
-      "views": 3574,
+      "views": 3575,
       "img": "https://i.ytimg.com/vi/pmcNtnPu_64/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=pmcNtnPu_64"
     },
@@ -446,7 +446,7 @@
       "id": "9L9748hEUTM",
       "t": "PICTO INSANO MUITO ROUBADO FIQUE IMORTAL | EXPEDITION 33",
       "data": "2025-05-15T18:00:09Z",
-      "views": 20618,
+      "views": 20625,
       "img": "https://i.ytimg.com/vi/9L9748hEUTM/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=9L9748hEUTM"
     },
@@ -486,7 +486,7 @@
       "id": "ItfN9mTJiJY",
       "t": "ELDEN RING - COMO PEGAR A ALGEMA DE MOHG | ATUALIZADO 2025!",
       "data": "2024-07-16T15:30:04Z",
-      "views": 3757,
+      "views": 3758,
       "img": "https://i.ytimg.com/vi/ItfN9mTJiJY/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=ItfN9mTJiJY"
     }
@@ -1954,16 +1954,6 @@
       "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod2de.jpg",
       "hype": 2,
       "link": "https://www.igdb.com/games/neebota-99-fails"
-    },
-    {
-      "t": "Legends of Castile",
-      "data": "2026-12-31",
-      "plats": [
-        "PC"
-      ],
-      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9rim.jpg",
-      "hype": 3,
-      "link": "https://www.igdb.com/games/legends-of-castile"
     },
     {
       "t": "Midnight Horde",
@@ -3597,18 +3587,6 @@
       "link": "https://www.igdb.com/games/no-straight-roads-2"
     },
     {
-      "t": "Mudang: Two Hearts",
-      "data": "2026-12-31",
-      "plats": [
-        "Xbox",
-        "PC",
-        "PS5"
-      ],
-      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9xzl.jpg",
-      "hype": 61,
-      "link": "https://www.igdb.com/games/mudang-two-hearts"
-    },
-    {
       "t": "Arcane Eats",
       "data": "2026-12-31",
       "plats": [
@@ -4665,6 +4643,29 @@
       "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/codbaw.jpg",
       "hype": 1,
       "link": "https://www.igdb.com/games/shardpunk-2"
+    },
+    {
+      "t": "Brightfall",
+      "data": "2026-12-31",
+      "plats": [
+        "Xbox",
+        "Switch 2",
+        "PC",
+        "PS5"
+      ],
+      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coav86.jpg",
+      "hype": 3,
+      "link": "https://www.igdb.com/games/brightfall"
+    },
+    {
+      "t": "Paccarat",
+      "data": "2026-12-31",
+      "plats": [
+        "PC"
+      ],
+      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coava7.jpg",
+      "hype": 1,
+      "link": "https://www.igdb.com/games/paccarat"
     }
   ],
   "musicas": []
