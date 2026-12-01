@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-01T05:35:29.973Z",
+  "atualizadoEm": "2026-12-01T06:05:39.552Z",
   "noticias": [
     {
       "t": "8 Classic PlayStation Games That Are Barely Playable Today",
@@ -88,16 +88,6 @@
       "c": "PC",
       "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/11/naorodagta.jpg",
       "orig": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBRSDBOY2hsdWNiRFVFY0RkOFRRRXozYy1hRTNUZTlUWHdDbHkwaE9lMjBtZmxkc29xbF8tSDYzTWhDZmN1ZXRPOFVlOUhZU05xZWNxOFYzUllhdDlheVItcGFodm1wbVo1X25yaExqbTZQTXFR?oc=5"
-    },
-    {
-      "t": "Xbox Game Pass adiciona 5 jogos Day One em dezembro",
-      "d": "",
-      "link": "https://culpadolag.com.br/xbox-game-pass-adiciona-5-jogos-day-one-em-dezembro",
-      "fonte": "culpadolag.com.br",
-      "data": "2026-11-30T22:22:02.000Z",
-      "c": "Consoles",
-      "img": "https://culpadolag.com.br/storage/posts/22f7a417-314c-4792-ab7f-7ee10e4a612f.webp",
-      "orig": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORy1sdWFRdXJvSmZpcUR0WFJpamJkZTRPSFBveXk2Q3RqWjhGRmNRbzFyM2huNWtyLXF0a2VXbHRuakY3SVhLVnloclRJWUdieE1HUDRfaDhGNU1hekh4OWViU2loc210dENOQ1ptSGlVNnNlU0pBa0l6TXp6NmRFWmFBcw?oc=5"
     },
     {
       "t": "Android: 5 jogos grátis em alta para baixar na Play Store esta semana (30)",
@@ -280,6 +270,15 @@
       "data": "2026-11-30T16:04:07.000Z",
       "c": "Geral",
       "img": "https://www.youtube.com/embed/Y-Dcn-qnnjs"
+    },
+    {
+      "t": "Miticou! Jogador atinge 100% de GTA 6 em 9 dias no Xbox",
+      "d": "Jogador obteve a Conquista Mítica do jogo no Xbox, após 151 horas e 58 minutos de gameplay",
+      "link": "https://flowgames.gg/gta-6-jogador-atinge-100-do-jogo-em-9-dias-no-xbox/",
+      "fonte": "Flow Games",
+      "data": "2026-11-30T15:42:47.000Z",
+      "c": "Consoles",
+      "img": "https://flowgames.gg/wp-content/uploads/2026/08/GTAVI_6.jpg"
     }
   ],
   "videos": [
@@ -295,7 +294,7 @@
       "id": "xbr8w0tzNIQ",
       "t": "UBISOFT CONNECT SEM CONEXÃO COM A INTERNET | VEJA COMO RESOLVER!",
       "data": "2025-10-28T21:13:29Z",
-      "views": 8456,
+      "views": 8457,
       "img": "https://i.ytimg.com/vi/xbr8w0tzNIQ/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=xbr8w0tzNIQ"
     },
@@ -463,7 +462,7 @@
       "id": "ugGDjTdbvpU",
       "t": "MELHOR ARMA PARA MAELLE APÓS O NERF | EXPEDITION 33!",
       "data": "2025-05-13T17:30:14Z",
-      "views": 5553,
+      "views": 5558,
       "img": "https://i.ytimg.com/vi/ugGDjTdbvpU/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=ugGDjTdbvpU"
     },
