@@ -1,6 +1,25 @@
 {
-  "atualizadoEm": "2026-12-02T22:06:58.459Z",
+  "atualizadoEm": "2026-12-02T22:37:08.915Z",
   "noticias": [
+    {
+      "t": "Steam Next Fest de fevereiro é cancelado, mas próxima edição do evento deve voltar maior e melhor",
+      "d": "",
+      "link": "https://www.estadao.com.br/tecmundo/voxel/steam-next-fest-de-fevereiro-e-cancelado-mas-proxima-edicao-do-evento-deve-voltar-maior-e-melhor/",
+      "fonte": "TecMundo",
+      "data": "2026-12-02T22:15:00.000Z",
+      "c": "PC",
+      "img": "https://www.estadao.com.br/resizer/v2/STYDFWZ7RVO4HGXVWTPSK6HHOU.jpg?quality=80&auth=84f2703ab682c99a95426e40fa7f1ee63a3be4fb282dbdc9f9131f402f579f47&width=710"
+    },
+    {
+      "t": "Xbox já deixa usar as consolas normais para criar jogos",
+      "d": "",
+      "link": "https://www.eurogamer.pt/xbox-ja-deixa-usar-as-consolas-normais-para-criar-jogos",
+      "fonte": "Eurogamer.pt",
+      "data": "2026-12-02T22:09:30.000Z",
+      "c": "Consoles",
+      "img": "https://assetsio.gnwcdn.com/asha-sharma-xbox-showcase-2026.webp?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "orig": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTTNQMGFBcUVBTGhoZ2RSQzV1WktaUGJBLUdMLTNNQ295TzRkTjRxZFVIQXpZajZVN2UyX2w0RzBjVFVCMWI5SzVrMjFKbW5SZE84bm5BbDBRRHh6Y21IQW5SLV90aDVDdTFMd0pjR2lQbnNSamFpU19iSHFnNXQ2MDk4NWlzVjA?oc=5"
+    },
     {
       "t": "Hunger Games mantém a liderança das bilheterias francesas, com 502.421 ingressos vendidos",
       "d": "",
@@ -12,13 +31,22 @@
       "orig": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOdi0tYWFPSldqVjR1UU5FSENFSWpYSlM3dXRxbmpOTFVqT3R1WHBfSEFhNHhfUXQxekprZUJ1aFFuMG1HT3VDZVphcDkxamNVS0FGbVNnajhBZmc1ZjBjS0doVUlvMW5JbFRlTHpKM1ZLQXlBUWduOTlRbFo1VG12eTVERzN1YUdqQlJDNF95SVBuVDVlZWNiRXF0Snh4NXJReVlXQUMyZFd0OUlJc1REbk4yZkFqa0g3dGNPTkhOZlRHbkdabDVNVjFRR19fa3FzN1RlV0VGSlFkZnFXWGcyNDM4aDltOFU5UTRQMA?oc=5"
     },
     {
+      "t": "Asus lança primeiros PCs com Nvidia RTX Spark por até R$ 49 mil no Brasil",
+      "d": "",
+      "link": "https://www.estadao.com.br/tecmundo/produto-e-review/asus-lanca-primeiros-pcs-com-nvidia-rtx-spark-por-ate-r-49-mil-no-brasil/",
+      "fonte": "TecMundo",
+      "data": "2026-12-02T22:00:00.000Z",
+      "c": "PC",
+      "img": "https://www.estadao.com.br/resizer/v2/JNPGV3LZJJDPFOCO7ZECYP5BDE.jpg?quality=80&auth=fc4c9800f0e0cb43c9583aa8ee974d7fe1203579d287f7ce0bec314c2601e0f8&width=710"
+    },
+    {
       "t": "Marvel's Iron Man será lançado no PlayStation 5, Xbox Series e PC",
       "d": "",
       "link": "https://www.gameblast.com.br/2026/12/marvels-iron-man-sera-lancado-no-playstation-5-xbox-series-e-pc.html",
       "fonte": "GameBlast",
       "data": "2026-12-02T21:39:51.000Z",
       "c": "PC",
-      "img": "",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjaQmyIrNrtf542dWYndXCbXlXaYpxyUxVEo4b5JR-UeyYWAc3Z_az22MeoqjgOVE62cp38TLw_qEkwNRT_knyUlFGhIeGYcRwGh7GckIVEuiyFDjqSZUMSGZJBWjwdOx56nYq_VePpYvZwBXMtwbfwcqVc4zPOqmtWa1C6xxHyhyphenhyphenh4IaSdxA7RlYDCw-U/w1200-h630-p-k-no-nu/Marvel-Iron-Man-Ann_12-02-26-1024x576.jpg",
       "orig": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeDdsOWxYa2JpMDdsOEQyaWg2Nm1oNm9hOHpSckx0WmFTZmZRVU8yWDNiZnJtLUpqeXlqMWE4S2ZocWxhRGRmekVLblRpUDE0Y0FMd2RGWUZMMTAzQnJkVE5SRmVSVzFhb25Rai1hbURTVkduaEplenNfa3EtYjlUemsyeERyTWwtbHI0NlBMNzA3N1VNNmRYd2NleXZ4Zm5Hd0ZZOXd5V24?oc=5"
     },
     {
@@ -30,26 +58,6 @@
       "c": "PC",
       "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/07/Xbox-Series-X-Subsidio-Microsoft.jpeg",
       "orig": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQamNUU0ExbGsxOXJZMWdocmN3aTNHVEFHcVNZa2hZZU51WFlVNmZFNndEMjNwOVh0eU9TZTVrdUJkMnU1SGQzVzFyTm0ydmtySnpJcnk2eWRjMXd0N0lDcFpGMThweEoydmJzSkZobm9SZTNLVXNzdnRMeXdzZTFrOHFFZG00blJLbjlyQ2JIZV83Q2JQbjBXbFloMko1XzFpUFdJS2hwLU03SWF2WWZj?oc=5"
-    },
-    {
-      "t": "BloodRush: Undying Wish | Review",
-      "d": "",
-      "link": "https://alternativanerd.com.br/games/bloodrush-undying-wish-review/",
-      "fonte": "Alternativa Nerd",
-      "data": "2026-12-02T21:19:35.000Z",
-      "c": "Geral",
-      "img": "https://uploads.alternativanerd.com.br/wp-content/uploads/2026/11/AN_BloodRush-Undying-Wish.webp",
-      "orig": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8wOW5uQjBtX2VjcS1YS3V6Z21kaE9qZjYxV1lzMk5ubWF4WjRNSEVCZl84YWRrUElUeUJ5WmRqVEFfU2xheUkxNlp0SXh6NS1IT2RycXV5ZjFpTm94d05mSmR6NEpRbnhTWlhxSTU0MkxmV1U4NHc?oc=5"
-    },
-    {
-      "t": "Path of Exile 2 estreita laços com o Brasil antes do lançamento gratuito da versão 1.0",
-      "d": "",
-      "link": "https://www.estadao.com.br/tecmundo/voxel/path-of-exile-2-fortalece-lacos-com-o-brasil-antes-do-lancamento-gratuito-da-versao-10/",
-      "fonte": "Estadão",
-      "data": "2026-12-02T21:15:00.000Z",
-      "c": "Ofertas",
-      "img": "https://www.estadao.com.br/resizer/v2/DA6LCETV4NG6HLYCIO3PDYFLXY.jpg?quality=80&auth=e506efeada7a5d48c03ea9aa7e3b45b4f17c7002e9963203ba3c3e215979d2e7&width=1200&height=630&focal=1372,530",
-      "orig": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdVhOVE9oMEZIdXdGNjNoN1I2UzRjeGVTd0gzYU9STHhmaE5UTTVXSWZxc2RJbWtyUE55SU80M0dLRWxWWUVFaDFUd0pCYmthRXBCbUM1YjR3Smh6WGdtMmt2TlkyYUVhNk1yRlFxNUxOWm9kOTZidnhpWmtNODZnb00tSzhKUy1JUUFVc2dYNTdIcFdSNnRMX0JoNkxUS0pLdW1WM1gydjB0a3cwUk1HN0VPTzFCbFp2THdMU29WYUtiY2RvU0FibNIBzgFBVV95cUxNMUhFSnlYQlhnQVV1Q3RRMml1aTVETmhfeFVLdVh0YW1pT3JOTm5Hc3dZdkY3SHM5anlybWhlOWhDOFhpckc2aGFYQjdKTk1YazRaZGVxVmFJV0VNZTdNdkNJZ3k2aVR2TkRRSTZ4UXEzU0xuQmR1NDNzd2J2Um1Nbmdvd0pjRUI4TzBCNUhUY2xmall1S3FDWE5nVEtiTTNlWWFPYWh0TDBLWklUWmlyZnFoanY2dTlrQV9Rd0R2SWZkd014LWRMQVpBbF9BZw?oc=5"
     },
     {
       "t": "Más notícias para os fãs de Red Dead Redemption: ex-desenvolvedor da Rockstar não acredita que RDR 3 será lançado depois de GTA 6",
@@ -188,16 +196,6 @@
       "data": "2026-12-02T16:51:47.000Z",
       "c": "Lançamentos",
       "img": "https://flowgames.gg/wp-content/uploads/2026/12/image-85.jpg"
-    },
-    {
-      "t": "Overclocked para PC de graça hoje - resgate agora!",
-      "d": "",
-      "link": "https://www.adrenaline.com.br/games/pc-games/overclocked-para-pc-de-graca-hoje-resgate-agora/",
-      "fonte": "Adrenaline",
-      "data": "2026-12-02T16:51:00.000Z",
-      "c": "Ofertas",
-      "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/Overclocked_-A-History-of-Violence.webp",
-      "orig": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQjlzUUJ1VF9zdjd0S3ExSnpBal8xdXlpTWpmalctQ0ZaSW93eldKcWpEMHItdC1OQXJ5ejNmdEtETG5TT1E5dFprdXltWG9wQ3pPeVNyN3V6ZHJaZ3ZuR3lxUzc5dHU0cktsSUpGak1RTk9ZUFY4ZDdhVlVfems0bDd4NXNXWjcxdmZHU1RRSXJjMVlnZ2RHNg?oc=5"
     },
     {
       "t": "Hexed e as bruxas da Disney que estão em Disney Lorcana",
