@@ -1,6 +1,26 @@
 {
-  "atualizadoEm": "2026-12-02T21:36:47.066Z",
+  "atualizadoEm": "2026-12-02T22:06:58.459Z",
   "noticias": [
+    {
+      "t": "Hunger Games mantém a liderança das bilheterias francesas, com 502.421 ingressos vendidos",
+      "d": "",
+      "link": "https://www.sortiraparis.com/pt/o-que-fazer-em-paris/cinema-serie/articles/356541-bilheteria-na-franca-hunger-games-continua-na-lideranca-a-frente-de-billie",
+      "fonte": "Sortir à Paris",
+      "data": "2026-12-02T22:05:37.000Z",
+      "c": "Geral",
+      "img": "https://cdn.sortiraparis.com/images/80/69688/1332345-salle-de-cinema-a-paris.jpg",
+      "orig": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOdi0tYWFPSldqVjR1UU5FSENFSWpYSlM3dXRxbmpOTFVqT3R1WHBfSEFhNHhfUXQxekprZUJ1aFFuMG1HT3VDZVphcDkxamNVS0FGbVNnajhBZmc1ZjBjS0doVUlvMW5JbFRlTHpKM1ZLQXlBUWduOTlRbFo1VG12eTVERzN1YUdqQlJDNF95SVBuVDVlZWNiRXF0Snh4NXJReVlXQUMyZFd0OUlJc1REbk4yZkFqa0g3dGNPTkhOZlRHbkdabDVNVjFRR19fa3FzN1RlV0VGSlFkZnFXWGcyNDM4aDltOFU5UTRQMA?oc=5"
+    },
+    {
+      "t": "Marvel's Iron Man será lançado no PlayStation 5, Xbox Series e PC",
+      "d": "",
+      "link": "https://www.gameblast.com.br/2026/12/marvels-iron-man-sera-lancado-no-playstation-5-xbox-series-e-pc.html",
+      "fonte": "GameBlast",
+      "data": "2026-12-02T21:39:51.000Z",
+      "c": "PC",
+      "img": "",
+      "orig": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeDdsOWxYa2JpMDdsOEQyaWg2Nm1oNm9hOHpSckx0WmFTZmZRVU8yWDNiZnJtLUpqeXlqMWE4S2ZocWxhRGRmekVLblRpUDE0Y0FMd2RGWUZMMTAzQnJkVE5SRmVSVzFhb25Rai1hbURTVkduaEplenNfa3EtYjlUemsyeERyTWwtbHI0NlBMNzA3N1VNNmRYd2NleXZ4Zm5Hd0ZZOXd5V24?oc=5"
+    },
     {
       "t": "Xbox ganha suporte ao AMD FSR 4.1.2 Lite e amplia recursos de devkit",
       "d": "",
@@ -12,6 +32,16 @@
       "orig": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQamNUU0ExbGsxOXJZMWdocmN3aTNHVEFHcVNZa2hZZU51WFlVNmZFNndEMjNwOVh0eU9TZTVrdUJkMnU1SGQzVzFyTm0ydmtySnpJcnk2eWRjMXd0N0lDcFpGMThweEoydmJzSkZobm9SZTNLVXNzdnRMeXdzZTFrOHFFZG00blJLbjlyQ2JIZV83Q2JQbjBXbFloMko1XzFpUFdJS2hwLU03SWF2WWZj?oc=5"
     },
     {
+      "t": "BloodRush: Undying Wish | Review",
+      "d": "",
+      "link": "https://alternativanerd.com.br/games/bloodrush-undying-wish-review/",
+      "fonte": "Alternativa Nerd",
+      "data": "2026-12-02T21:19:35.000Z",
+      "c": "Geral",
+      "img": "https://uploads.alternativanerd.com.br/wp-content/uploads/2026/11/AN_BloodRush-Undying-Wish.webp",
+      "orig": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8wOW5uQjBtX2VjcS1YS3V6Z21kaE9qZjYxV1lzMk5ubWF4WjRNSEVCZl84YWRrUElUeUJ5WmRqVEFfU2xheUkxNlp0SXh6NS1IT2RycXV5ZjFpTm94d05mSmR6NEpRbnhTWlhxSTU0MkxmV1U4NHc?oc=5"
+    },
+    {
       "t": "Path of Exile 2 estreita laços com o Brasil antes do lançamento gratuito da versão 1.0",
       "d": "",
       "link": "https://www.estadao.com.br/tecmundo/voxel/path-of-exile-2-fortalece-lacos-com-o-brasil-antes-do-lancamento-gratuito-da-versao-10/",
@@ -20,26 +50,6 @@
       "c": "Ofertas",
       "img": "https://www.estadao.com.br/resizer/v2/DA6LCETV4NG6HLYCIO3PDYFLXY.jpg?quality=80&auth=e506efeada7a5d48c03ea9aa7e3b45b4f17c7002e9963203ba3c3e215979d2e7&width=1200&height=630&focal=1372,530",
       "orig": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdVhOVE9oMEZIdXdGNjNoN1I2UzRjeGVTd0gzYU9STHhmaE5UTTVXSWZxc2RJbWtyUE55SU80M0dLRWxWWUVFaDFUd0pCYmthRXBCbUM1YjR3Smh6WGdtMmt2TlkyYUVhNk1yRlFxNUxOWm9kOTZidnhpWmtNODZnb00tSzhKUy1JUUFVc2dYNTdIcFdSNnRMX0JoNkxUS0pLdW1WM1gydjB0a3cwUk1HN0VPTzFCbFp2THdMU29WYUtiY2RvU0FibNIBzgFBVV95cUxNMUhFSnlYQlhnQVV1Q3RRMml1aTVETmhfeFVLdVh0YW1pT3JOTm5Hc3dZdkY3SHM5anlybWhlOWhDOFhpckc2aGFYQjdKTk1YazRaZGVxVmFJV0VNZTdNdkNJZ3k2aVR2TkRRSTZ4UXEzU0xuQmR1NDNzd2J2Um1Nbmdvd0pjRUI4TzBCNUhUY2xmall1S3FDWE5nVEtiTTNlWWFPYWh0TDBLWklUWmlyZnFoanY2dTlrQV9Rd0R2SWZkd014LWRMQVpBbF9BZw?oc=5"
-    },
-    {
-      "t": "Análise – Godzilla: Destroy All Monsters Melee Remastered (Switch 2)",
-      "d": "",
-      "link": "https://universonintendo.com/analise-godzilla-destroy-all-monsters-melee-remastered-switch-2/",
-      "fonte": "Universo Nintendo",
-      "data": "2026-12-02T21:06:28.000Z",
-      "c": "Consoles",
-      "img": "https://universonintendo.com/wp-content/uploads/2026/12/analise-godzila-destroy-all-monsters-melee-remastered-capa.png",
-      "orig": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQ3pjU1dqaDdGRzh6QnlEZ0YtcGNMWkEzSVN6bkItWDhoT0hPX3dIZkpUTGpjcVMybTAwVk1SRm0yYlc2dG5tN3F0WEZ2RFNEX1FaTUlWaWRiQl9JZ21BSVBnTEFYbnZxdjdsa2ZrcUN3VkZyQXhIcmxwbmpNeUtEOWszQjJXVllFdzNVcDVKRXFBN3JyMkF5Rw?oc=5"
-    },
-    {
-      "t": "State of Decay chega ao XBOX Game Preview para PC em 2 de março de 2027",
-      "d": "",
-      "link": "https://news.xbox.com/pt-br/2026/12/02/state-of-decay-chega-ao-xbox-game-preview-para-pc-em-2-de-marco-de-2027/",
-      "fonte": "XBOX Wire",
-      "data": "2026-12-02T21:03:43.000Z",
-      "c": "PC",
-      "img": "https://xboxwire.thesourcemediaassets.com/sites/8/2026/12/DTWallpaper-V4-1920x1080-1-e82dafcd47b8288d9463-88becd89e6e83f4420a1.jpg",
-      "orig": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPODhjOVEtSG5aRndYU2tlNENoakp4V0VHS2F1XzJad0ZEYURZb0x6cU5ULWhfWFA5anRnck05N1pqWUZManNtWDBzLXhNNDJMSlNaUFVlWF9aREY1NXNVZmRWRktYNDhBektyWk82ZUhSSTJVcTJUZG9CSTJtYmhSajA5Q1lreVNLLWVxVmZQcmFfQXZ6U3hBdFVkT2VsVnF3eTNQemZlNWE4aWdZcjN1Ng?oc=5"
     },
     {
       "t": "Más notícias para os fãs de Red Dead Redemption: ex-desenvolvedor da Rockstar não acredita que RDR 3 será lançado depois de GTA 6",
@@ -58,16 +68,6 @@
       "data": "2026-12-02T21:00:00.000Z",
       "c": "PC",
       "img": "https://www.estadao.com.br/resizer/v2/PXN2H72MIVESHOR7VRDICRR34Q.jpg?quality=80&auth=9a89e8eefeeb376b93d59f11c56f4d8ec6d90afc46e9c1337929a7b2479ac9f1&width=710"
-    },
-    {
-      "t": "Jogos de PlayStation em oferta por menos de R$ 10 neste Fim de Ano",
-      "d": "",
-      "link": "https://www.adrenaline.com.br/games/playstation/jogos-de-playstation-em-oferta-por-menos-de-r-10-neste-fim-de-ano/",
-      "fonte": "Adrenaline",
-      "data": "2026-12-02T21:00:00.000Z",
-      "c": "Ofertas",
-      "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/SAMURAI-SHODOWN-V-SPECIAL.webp",
-      "orig": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSmdJNUVXTzJOV05vRU50RUg4VFczdWNUNDJBUE5IRXJNR0trcVU3M1JvelNMUm9vdWk3VDBoTE5kZzRWU1pVTmtKVWtXOTdneEF2TGhGVUlOa09SdG8xTE1VQmFmMkY5dzBmTWhzVTNOdERpNWoyQkdZX3FrQ2tiYWFwZE8wM3BBblRvZDFmRV9iU1I0UDZ3QXNJOTJRQ2RsU01GbmRodzF4N0RlaGd6eTVSdnY?oc=5"
     },
     {
       "t": "GamesCare eleva mercado retrô com novo console e 2027 recheado",
