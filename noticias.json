@@ -1,12 +1,71 @@
 {
-  "atualizadoEm": "2026-12-03T21:10:32.952Z",
+  "atualizadoEm": "2026-12-03T21:40:42.962Z",
   "noticias": [
+    {
+      "t": "Blighted launches for Switch 2 in spring 2027",
+      "d": "",
+      "link": "https://universonintendo.com/blighted-chega-ao-switch-2-no-primeiro-semestre-de-2027/",
+      "fonte": "Universo Nintendo",
+      "data": "2026-12-03T21:31:56.000Z",
+      "c": "Consoles",
+      "img": "https://universonintendo.com/wp-content/uploads/2026/03/Blighted-KEYART-1.jpg",
+      "orig": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWWh6a0d0amNrTXFFMWloU0JDR2VxOUZkZkJTT3QyeVFOM0RoeVJhMGxzT1dUNXZPcXN6VmltakxIYmswbk15Zl9QX09GN09mOEdhQ2NCaFNTei02VjdET0dOY3FuOXJkYkt2QjFEblZhQmg3TmlpdjUtRndjZzRrM0VoMnExVFk1Tk1KSkhn?oc=5"
+    },
+    {
+      "t": "Fate/Extra Record receberá demo para Nintendo Switch 2 e Switch em dezembro",
+      "d": "",
+      "link": "https://projectn.com.br/fate-extra-record-recebera-demo-para-nintendo-switch-2-e-switch-em-dezembro/",
+      "fonte": "Project N",
+      "data": "2026-12-03T21:27:36.000Z",
+      "c": "Consoles",
+      "img": "https://projectn.com.br/wp-content/uploads/2026/12/Fate-Extra-Record.jpg",
+      "orig": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUnBERVBwRzlJUUwwc3UyM3pxVXlJOTVZWVpETTZlMkdrYl85bGwxekk2ckUxaHV1bTI5ZFZXQWk0bHJNYnlnSHJGTzI5cVktdHB1VlRuTU5meWMyX2l0RHc0NFYtaHBkWGVDeDRsQmJPVjd3aG9waUszRW9wMmd4UHJManZtYUZXc1JaTXRzb19kREVuakJndlFvcUtxd2drekE?oc=5"
+    },
+    {
+      "t": "Jogos de PlayStation em oferta por menos de R$ 15 neste Fim de Ano",
+      "d": "",
+      "link": "https://www.adrenaline.com.br/games/playstation/jogos-de-playstation-em-oferta-por-menos-de-r-15-neste-fim-de-ano/",
+      "fonte": "Adrenaline",
+      "data": "2026-12-03T21:18:00.000Z",
+      "c": "Ofertas",
+      "img": "https://www.adrenaline.com.br/wp-content/uploads/2024/04/doom.jpg",
+      "orig": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSy1QaU4zR0xLR0FNSmlXbFFMaTZidFBXU1lWVDJ6cXhob09SZ3BCLWl1aHhZbjYyOUg1UXZhR1A4RDVvYVBqVG5xZV9jdGYzT3p5NXc3a08xZTlaNDdWUDRiYUVCR0I4UC0wWTFCSlVaeUxKUHg5SFVnNWJnNWtmSDNOU3FIWExLQkIzY0tnNmNGekgwbTB4VHl2RzhWWThjdDVQdnV0a3Z5dW41WFdTSnZxa18?oc=5"
+    },
+    {
+      "t": "Mouse: P.I. For Hire anuncia DLC The Invincible Trio para Nintendo Switch 2",
+      "d": "",
+      "link": "https://projectn.com.br/mouse-p-i-for-hire-anuncia-dlc-the-invincible-trio-para-nintendo-switch-2/",
+      "fonte": "Project N",
+      "data": "2026-12-03T21:12:36.000Z",
+      "c": "Consoles",
+      "img": "https://projectn.com.br/wp-content/uploads/2026/12/Mouse-PI-for-Hire-Invincible.jpg",
+      "orig": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWXllMVJVdGFhUjdQMjhYb0FsLXpBUERqcFA5YmY2SWJhQmtlMGxFNUIxMzFDRVRneXZrMi15TU1CTlM3cURPYUxaOE9fX0xsbkVHbWJTa0lfa3BrQUtrOURwOWYyM3o5S2xoY0VFMUdxYWQtSkZnWlN1azZkWXd0RWZtNjMxOFM3WjdlU1BrMjkwckVaY2VDXzcwSERTeWc?oc=5"
+    },
+    {
+      "t": "CARAMBA! A ERA XBOX HELIX COMEÇOU! NOVO CONTROLE E NOVO HEADSET!",
+      "d": "",
+      "link": "https://xboxers.com.br/caramba-a-era-xbox-helix-comecou-novo-controle-e-novo-headset/",
+      "fonte": "Xboxers",
+      "data": "2026-12-03T21:11:15.000Z",
+      "c": "Consoles",
+      "img": "https://i0.wp.com/xboxers.com.br/wp-content/uploads/2026/12/thumbnail-IPGlHjEPwUk.jpg?fit=480%2C360&ssl=1",
+      "orig": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYnFMV2IyNm5Lc3k2clQxMmpDQW8zeDFtV05zeFFsY3VrMXJWNzUzeXNxQkIxSHZuZ0NFeG1GRUNGeXFzUXFqMU1CMWYyT0VweUtvZmx5Y29QNmZMRjQ1QlRCNlhoa0NWTVRaTm9GM29IU3NhNzgtRE9wTHpGdHdFaU9rblhZTW90NVFvN05B?oc=5"
+    },
+    {
+      "t": "App Store Awards 2026: Apple revela os melhores aplicativos e jogos do ano",
+      "d": "",
+      "link": "https://www.estadao.com.br/tecmundo/produto-e-review/app-store-awards-2026-apple-revela-os-melhores-aplicativos-e-jogos-do-ano/",
+      "fonte": "TecMundo",
+      "data": "2026-12-03T21:10:00.000Z",
+      "c": "Lançamentos",
+      "img": "https://www.estadao.com.br/resizer/v2/HZTI3XUJIJA5ZGSOASFUHT2FNQ.jpg?quality=80&auth=816ea88a20af8c794cd6a4d647c430409b75efdebbe80fc4c72256afc9186e1f&width=710"
+    },
     {
       "t": "Linux e RTX 5070 se destacam entre jogadores do Steam em novembro de 2026",
       "d": "",
       "link": "https://www.tudocelular.com/curiosidade/noticias/n268716/steam-linux-volta-passar-4-rtx-5070-primeiro-lugar.html",
       "fonte": "TudoCelular.com",
-      "data": "2026-12-03T20:51:01.000Z",
+      "data": "2026-12-03T20:51:12.000Z",
       "c": "PC",
       "img": "",
       "orig": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZWpxd3NoeGZrSmY1LTJpcEwzQnZWZXVPYzV6OV9tdUppdkVCTmNWcmhJLURJR3BtUEktU2gyWGhuTDlhT1dGQ2xZWUxkb2FmWkNzbDl4MGxmM1FJazk0R1AtZFlMbXBCVm5sZVAwWmxfUVMzYVM0NHJvd3lreFQzNjJUbUJmY1d3MTZXSVh3UXlNSUJmUlZiaWswTG1mU01KWFFuaVVwcVZyUWduaWwyeDd3?oc=5"
@@ -21,36 +80,6 @@
       "img": "https://www.estadao.com.br/resizer/v2/NPNKFVK4VJE2DIMXSIRYKOENB4.jpg?quality=80&auth=57f24adbd62a7d06109b78fca69e746322bb478c96f8f0da25206f06c80b5069&width=710"
     },
     {
-      "t": "Alien Trilogy: Definitive Edition é anunciado para Nintendo Switch 2 e Switch",
-      "d": "",
-      "link": "https://projectn.com.br/alien-trilogy-definitive-edition-e-anunciado-para-nintendo-switch-2-e-switch/",
-      "fonte": "Project N",
-      "data": "2026-12-03T20:39:03.000Z",
-      "c": "Consoles",
-      "img": "https://projectn.com.br/wp-content/uploads/2026/12/Alien-Trilogy-Definitive-Edition.jpg",
-      "orig": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZ1htc3VHZTc0elBXREJzUDRzSFVYNFpGNnZXVHB0a3A4dUNCUHFQeUIwOUtjejZRWjZCUlIwSVprNXZSOHEydlRGMEhtUy1aZkNuUV90ZDJxbUdtVmRUdDJWOWMwYW1NZENnU0twZTdDMXI2djVLYTFIazMzUmxKNFlMSjFDT0o3OHJiRG9RZHVnaDJROG1jUjBBdGtHa09mbjI0?oc=5"
-    },
-    {
-      "t": "PlayStation 5 (PS5) ganha novo firmware para tentar bloquear jailbreak",
-      "d": "",
-      "link": "https://www.adrenaline.com.br/games/playstation-5-ps5-ganha-novo-firmware-para-tentar-bloquear-jailbreak/",
-      "fonte": "Adrenaline",
-      "data": "2026-12-03T20:38:00.000Z",
-      "c": "Consoles",
-      "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/11/07-playstation-2-no-ps5.jpg",
-      "orig": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObnVSa0RMc3dvZ3RISWw3RUxCUTRBcUo2WkduZVEybzY5Y3dLR0xRcVU1alo1VUhjbzNCVmZCWnBUM251R2xPb21OS2I2VGI0c0NhUHllc3VQVUFZdmdhdFVfWGpNVHJGNW9FdzRGY1Nua1VJdGhMVk5RQWctQmUyMkJORFFIMzIyUW81bW5LX1h4NGpwRV85WGRILVp3Z2tjN1pVeDJMeEM?oc=5"
-    },
-    {
-      "t": "Star Wars Zero Company pode estar a caminho do Nintendo Switch 2; entenda",
-      "d": "",
-      "link": "https://www.omelete.com.br/games/star-wars-zero-company-listado-nintendo-switch-2",
-      "fonte": "Omelete",
-      "data": "2026-12-03T20:31:00.000Z",
-      "c": "Consoles",
-      "img": "https://cdn.ome.lt/UZUAnOgV-xVfmB7Kj0bMDGMwx00=/1200x630/smart/filters:format(webp)/extras/conteudos/star-wars-zero-company-sw2.webp",
-      "orig": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQVNyOTRDcGNjM3QtRm9BUWJvcDVzeXpsRDMzSG01VkZ3a29LNUxzSHpVSnJfaHhaVmItU09TZlRfSFNBSUpwN24yZlNFdDlqSEh6RjhYNkVJbUdnMnJuT3MycUtBTU90b2dRSVNFWDh5dGVWb2VEWkI5V0w3SGY2eVJHRV9zS0x4?oc=5"
-    },
-    {
       "t": "Jogos na Steam em oferta por menos de R$ 5; até 95% de desconto",
       "d": "",
       "link": "https://www.adrenaline.com.br/games/pc-games/jogos-na-steam-em-oferta-por-menos-de-r-5-ate-95-de-desconto-2/",
@@ -59,16 +88,6 @@
       "c": "Ofertas",
       "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/supraland.webp",
       "orig": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOG5ZMkV3LVFtelFDU1dsTE5HU3dpOXJySU8yMXhsRXkzQmFwUEd3Y0tIVlpGQUoyM3lMdU5yd2xPOThEUEVocjZsY3VOZ3ZvZGlZM2UyUTBSay1acktwWVAtVjZtNzFEQk9LaTNJVEREd3R4U2ZwVGZ1MGRrcDZQZHh5aVl1RVliTkpMZVVaWkVFNzZRT2lqblV2emxvSU44bTRHLUpidGk5WTVT?oc=5"
-    },
-    {
-      "t": "Resident Evil Requiem | DLC está progredindo bem em seu desenvolvimento",
-      "d": "",
-      "link": "https://www.omelete.com.br/games/resident-evil-requiem-dlc-esta-progredindo-bem-em-seu-desenvolvimento",
-      "fonte": "Omelete",
-      "data": "2026-12-03T20:23:00.000Z",
-      "c": "Geral",
-      "img": "https://cdn.ome.lt/SS4D9zMlsnbVmsd6D6iXh_I8BKo=/1200x630/smart/filters:format(webp)/extras/conteudos/imagem_2026-12-03_172259155.png",
-      "orig": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQb3BMU3dnTmVhYlRiVkRsSlVINFdjUXp3WmtHZUdnXzVEaUFjdzRNRUpwbGc1c1psVEo1RVNwVWMyYXpQRlpCTzBnemFEMjJSbHN4bGFMT3BIOExtWWtjVHFiM0tfTWt0cUh0VHM1VThsRi15OXNFRFlPN0ExcTNCUFF6Q3Q0T0ZTRk5qMm9yY2l0dHBpYmpvYkRuZHdIYUlQZ0gzbA?oc=5"
     },
     {
       "t": "The Witcher 4 vai ganhar novidades no The Game Awards 2026",
@@ -261,24 +280,6 @@
       "data": "2026-12-03T16:00:08.000Z",
       "c": "Ofertas",
       "img": "https://www.youtube.com/embed/MM09k_NgkeA"
-    },
-    {
-      "t": "Fim de ano na PS Store: veja 16 jogos por menos de R$ 80",
-      "d": "Disponível até 21 de dezembro, a nova oferta da PS Store traz diversos jogos com descontos de até 80%",
-      "link": "https://flowgames.gg/fim-de-ano-na-ps-store-16-jogos-por-menos-de-r-80/",
-      "fonte": "Flow Games",
-      "data": "2026-12-03T15:31:38.000Z",
-      "c": "Ofertas",
-      "img": "https://flowgames.gg/wp-content/uploads/2026/12/Captura-de-Tela-2026-12-03-às-12.16.53.jpg"
-    },
-    {
-      "t": "Nintendo Switch 2: componentes mais caros podem explicar Key Cards",
-      "d": "Aumento no preço dos componentes pode estar por trás dos Key Cards do Nintendo Switch 2",
-      "link": "https://flowgames.gg/nintendo-switch-2-componentes-mais-caros-key-cards/",
-      "fonte": "Flow Games",
-      "data": "2026-12-03T15:28:53.000Z",
-      "c": "Consoles",
-      "img": "https://flowgames.gg/wp-content/uploads/2025/05/Nintendo-Switch-2-Game-Share.jpg"
     }
   ],
   "videos": [
@@ -3342,16 +3343,6 @@
       "link": "https://www.igdb.com/games/no-straight-roads-2"
     },
     {
-      "t": "Arcane Eats",
-      "data": "2026-12-31",
-      "plats": [
-        "PC"
-      ],
-      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9y0s.jpg",
-      "hype": 10,
-      "link": "https://www.igdb.com/games/arcane-eats"
-    },
-    {
       "t": "SkyRig",
       "data": "2026-12-31",
       "plats": [
@@ -4635,6 +4626,16 @@
       "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob1ju.jpg",
       "hype": 1,
       "link": "https://www.igdb.com/games/radcity-a-post-apocalyptic-adventure"
+    },
+    {
+      "t": "Pollinate or Die",
+      "data": "2026-12-31",
+      "plats": [
+        "PC"
+      ],
+      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob1k3.jpg",
+      "hype": 1,
+      "link": "https://www.igdb.com/games/pollinate-or-die"
     }
   ],
   "musicas": []
