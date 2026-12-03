@@ -1,15 +1,24 @@
 {
-  "atualizadoEm": "2026-12-03T22:41:02.121Z",
+  "atualizadoEm": "2026-12-03T23:11:10.157Z",
   "noticias": [
+    {
+      "t": "Zero Hour: FPS tático chega ao PS5 e Xbox Series X|S",
+      "d": "",
+      "link": "https://ultimaficha.com.br/2026/12/03/zero-hour/",
+      "fonte": "Última Ficha",
+      "data": "2026-12-03T22:42:19.000Z",
+      "c": "PC",
+      "img": "",
+      "orig": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBkVVl0S09RVHJQWG5LdTFuTkJZakoxZklvb19TQXR0TWVnekRsZ3ptVS1YUnNPalFVT05vNl9MREJLdmhIdnUwczMxSmJsVTFXYWs0ZmdDaUhWT0I4?oc=5"
+    },
     {
       "t": "The Witcher 3 Remastered e mais jogos de Xbox com até 90% OFF; aproveite",
       "d": "",
       "link": "https://www.estadao.com.br/tecmundo/voxel/the-witcher-3-remastered-e-mais-jogos-de-xbox-com-ate-90-off-aproveite/",
-      "fonte": "Estadão",
+      "fonte": "TecMundo",
       "data": "2026-12-03T22:30:00.000Z",
       "c": "Consoles",
-      "img": "https://www.estadao.com.br/resizer/v2/C2LW3SICAJCRREWTA4SB7QFLKA.jpg?quality=80&auth=26aa8e729e7b5215e7425b1372f8118765724ab4b6b7c307b0733fe9d0f3a7ae&width=1200&height=630&smart=true",
-      "orig": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObDk5cWMyQy1pOFEtdDExYXBlcGRrbUFwQmNVbUtsc294Wk5mQVN1U3pwQkd5Ynl4emxQaHFteEZXeDRkb0JLb2N5dFF5ZGhLQ3JhdHN0eVJOYk9pWThZTzBpU25ZdlQzWkNtT2hJbV9Oak5vb1Njb1ZRejQ0STNsSmdBT1B2X0NIdnIzY0tmbkxqaFVyQnpxM19ESlN6SHh6RGcwVEpVd1pYYjJCeGlaVDdwQdIBuAFBVV95cUxNdDh3TVhEWU81enBWMDlGRldLTmlHdGdhZXlBd3pVUGw2LXM3cDNrZjdGYklFV2owX19acGFZMEFPVWZrWC1JUTJscnRrSnJHbjRYbWY0czk5NFZyWjEzSmEteHlFam44Skg2dW94OEN0MEYwYUFPUnZPOEVjY2w2U0NiTXZUdjZxakdaX3NocmQzbjZrRmttWFNlenlCbjlJYnRMSkxyTnRnY1pwZDZFWXlUUFl0cnlo?oc=5"
+      "img": "https://www.estadao.com.br/resizer/v2/GZ2QE5COVBKXNKOW6FKT6JGAVM.jpg?quality=80&auth=015c53008ec6d4523f14711d3f0b694cb1f577f6181b50fce7813a797cb466fa&width=710"
     },
     {
       "t": "Epic Games Store libera jogo de graça nesta quinta; resgate agora",
@@ -40,16 +49,6 @@
       "c": "Consoles",
       "img": "https://xboxers.com.br/wp-content/uploads/2026/12/embed_1-768x432.gif",
       "orig": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5DOEl1VWd0SFVzQ0JBWHFfU3ktVTNNU1BIdnN1cGdIZkZvS0xVUDJaeDJVaG84WklmR1pXdzU5a1E3SEhvWHZ5OFZ0REJaS1ktRDEycHVtV3NCZmwzZmRwMEJ5dmhOQXFiU09DMVk1bjJZbzlqQjR5TXotZnA?oc=5"
-    },
-    {
-      "t": "Frostrail chega ao Xbox Game Pass em 21 de janeiro de 2027",
-      "d": "",
-      "link": "https://xboxers.com.br/frostrail-chega-ao-xbox-game-pass-em-21-de-janeiro-de-2027/",
-      "fonte": "Xboxers",
-      "data": "2026-12-03T22:20:06.000Z",
-      "c": "Consoles",
-      "img": "https://i0.wp.com/xboxers.com.br/wp-content/uploads/2026/12/embed_1-6.jpg?fit=1200%2C675&ssl=1",
-      "orig": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMFJvT1NOU2Q5VjNuT2hnVW5mNklieVNMUUo2VDRnQld1QmFXaTJkVTcxZUdKWWNVZl9MVXdTWi1HNG00Mk1Wd01fRE9MTlZ4emF0alpIckNLU2ZUTTU1MndGS0tHNmpIdmxaajJoV1ptNngtR3lzbDRpZ25QZElDR09obXNqdVJfSnc?oc=5"
     },
     {
       "t": "App Store Awards 2026: Apple revela os melhores aplicativos e jogos do ano",
@@ -2309,16 +2308,6 @@
       "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobtli.jpg",
       "hype": 18,
       "link": "https://www.igdb.com/games/enginefall"
-    },
-    {
-      "t": "Dungeon Automata",
-      "data": "2026-12-31",
-      "plats": [
-        "PC"
-      ],
-      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocwn5.jpg",
-      "hype": 2,
-      "link": "https://www.igdb.com/games/dungeon-automata--1"
     },
     {
       "t": "Sunkissed City",
@@ -4636,6 +4625,16 @@
       "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob1vs.jpg",
       "hype": 1,
       "link": "https://www.igdb.com/games/orium"
+    },
+    {
+      "t": "Contraband Police - Crimson Fall",
+      "data": "2026-12-31",
+      "plats": [
+        "PC"
+      ],
+      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobl5i.jpg",
+      "hype": 1,
+      "link": "https://www.igdb.com/games/contraband-police-crimson-fall"
     }
   ],
   "musicas": []
