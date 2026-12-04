@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-04T21:15:13.716Z",
+  "atualizadoEm": "2026-12-04T21:45:23.179Z",
   "noticias": [
     {
       "t": "LANÇAMENTOS DA SEMANA | Path of Exile 2, Stage Tour e mais",
@@ -10,6 +10,16 @@
       "c": "Lançamentos",
       "img": "https://www.adrenaline.com.br/wp-content/uploads/2025/11/Druida-Data-Estreia-Path-of-Exile-2.jpg",
       "orig": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRVBfekgwWlY2YnM5dmRWSjJja1hYTXhfdmdEZHhFakkwSWY0dEEyMG5vTUdxbUJtZV9IYVdHcVJlQUJHbURfTUdKRnZrVFFlLUwtVXdyMVRPekdQUzg1MW9DYm1fdC1WdzdPYWVvckt4Yml1aHNtNjhfa1M0YVBJMGhHOVd2eVgzUGFneFpXUElEYlRQdm9z?oc=5"
+    },
+    {
+      "t": "Fortnite no Linux pelo Heroic Games Launcher: como funciona",
+      "d": "",
+      "link": "https://sempreupdate.com.br/fortnite-no-linux-heroic-games-launcher/",
+      "fonte": "SempreUpdate",
+      "data": "2026-12-04T20:45:00.000Z",
+      "c": "Geral",
+      "img": "https://uploads.sempreupdate.com.br/2026/12/EYNBX7kG-no-linux-heroic-games-launcher.webp",
+      "orig": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5xOXlFYTZnRnltTmxKSC1wR3daMzg4TC1ydEdsSkw0cm02NFJCUXlob3VIam52TXFfa2pCUnBCYXNSNXR4eU1nMzhrazZ5U3kxcXlaRlozWW5yME1KZ095MmxtekRrS3JiNXBVNWlaeW80SzI0cUlj?oc=5"
     },
     {
       "t": "Earth Defense Force 6 – Official website details new Switch 2 features",
@@ -49,16 +59,6 @@
       "data": "2026-12-04T20:15:00.000Z",
       "c": "Ofertas",
       "img": "https://www.estadao.com.br/resizer/v2/FFLUBXPQQ5AABBL42C2TMIENF4.jpg?quality=80&auth=cd4cc8fcc575a3d0d8a09a052b2c9ad85a4e3c2cf9b599180251a58e2ed65910&width=710"
-    },
-    {
-      "t": "Compilador ACO do Linux reduz tempo de GPU no Xbox",
-      "d": "",
-      "link": "https://sempreupdate.com.br/compilador-aco-linux-tempo-gpu-xbox-series/",
-      "fonte": "SempreUpdate",
-      "data": "2026-12-04T19:54:04.000Z",
-      "c": "Consoles",
-      "img": "https://uploads.sempreupdate.com.br/2026/12/Lx5JhQbS-compilador-aco-linux-tempo-gpu-xbox-series.webp",
-      "orig": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBKMGI0WG9DX0RlTjV2RGpNanpvQ09pemFTQ1B0dUduNW1SbExPeFd5NFRZd3E1c3N2SFVPcmtvcW9Jc09mczVnSmxvcldCUWJXWHNyaHI1ZmJReUNYNU1LUG94WkJYeC1wQlhXR3BycWFkT0Y3QU1zVjlnWQ?oc=5"
     },
     {
       "t": "GTA 6: Rockstar tomou cuidado para não deixar o jogo tedioso",
@@ -292,7 +292,7 @@
       "id": "xbr8w0tzNIQ",
       "t": "UBISOFT CONNECT SEM CONEXÃO COM A INTERNET | VEJA COMO RESOLVER!",
       "data": "2025-10-28T21:13:29Z",
-      "views": 8484,
+      "views": 8483,
       "img": "https://i.ytimg.com/vi/xbr8w0tzNIQ/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=xbr8w0tzNIQ"
     },
@@ -484,7 +484,7 @@
       "id": "ItfN9mTJiJY",
       "t": "ELDEN RING - COMO PEGAR A ALGEMA DE MOHG | ATUALIZADO 2025!",
       "data": "2024-07-16T15:30:04Z",
-      "views": 3776,
+      "views": 3772,
       "img": "https://i.ytimg.com/vi/ItfN9mTJiJY/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=ItfN9mTJiJY"
     }
