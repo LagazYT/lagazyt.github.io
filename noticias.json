@@ -1,6 +1,44 @@
 {
-  "atualizadoEm": "2026-12-04T22:15:31.008Z",
+  "atualizadoEm": "2026-12-04T22:45:41.582Z",
   "noticias": [
+    {
+      "t": "The Wolf Among Us Remastered e mais jogos para Switch na eShop com até 91% OFF",
+      "d": "",
+      "link": "https://www.estadao.com.br/tecmundo/voxel/the-wolf-among-us-remastered-e-mais-jogos-para-switch-na-eshop-com-ate-91-off/",
+      "fonte": "TecMundo",
+      "data": "2026-12-04T22:30:00.000Z",
+      "c": "Consoles",
+      "img": "https://www.estadao.com.br/resizer/v2/L7UWRSUXJJPONBHWRF4BEO34GU.jpg?quality=80&auth=9217a5b3dc48098a68987b258b65d73ac4f7b447c2ae076b7a7c961251381a88&width=710"
+    },
+    {
+      "t": "GTA 6 reacende debate sobre classificação etária e segurança nos games; Afterverse explica cuidados na criação de jogos para crianças",
+      "d": "",
+      "link": "https://valor.globo.com/patrocinado/pressworks/noticia/2026/12/04/gta-6-reacende-debate-sobre-classificacao-etaria-e-seguranca-nos-games-afterverse-explica-cuidados-na-criacao-de-jogos-para-criancas-1.ghtml",
+      "fonte": "Valor Econômico",
+      "data": "2026-12-04T22:21:23.000Z",
+      "c": "Geral",
+      "img": "https://s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/public/fb_marca.png",
+      "orig": "https://news.google.com/rss/articles/CBMirwJBVV95cUxNV2oycXhPNm1sZFFPSDdLQnZ0M3BhczZXRmY2UUZXa3JPV05NdG5SWEFLaGtBdS1OMHN5ZENUa1l5NGVBdHdDNGloQ0FxZl9oMmRFbVRwM0pldlQ1dnp6Tjl3anBSMXJRYVR6V2JVR1ZIa1R0c184NTZGdmluOEFCeDZmenZ4c3JCQ1ZCdTdnb3ZZZWRpUng0SDEwdzJFT1BGWWRCcU1TOWhDYmtuWXlKM0U3aVY2emNYd3VqMzBYcDhfZGdwazFPTWZqSm9oVF9nSk5SSnpINEF6QWZCb2RKaGV3LVM0aXhKT29EdGV0M3FWMk9SeHlCaWRHS1Y4Z2gxcDQyYzJNVUR2TkZlZlRFYm5FQmU0RnRjWmlIVHR4NTJrWHdhLUVobndhT2VJN0HSAb4CQVVfeXFMTzJuN3l5VDdDRUh3ejNIQzA4YkNpcVZFandsQWwyY0ZXb05zMERubVlUN0ZlamE0N2pISGM0Q0FSczBIQ2pVTURfc2F5a09ibExFeE5QeXNMM1JHbGl0QUMwWUVWU3FPWm5QMldWczN0bVhnT0J2Q0tZajhwMzZnQ04zX2dITFBwSnp4N1lYY3ExR0JLZVVzS050TDRxOVlONUg1OWRHMzd2dTB1RE53LTJYUUFIYVN2bmFaQU91S0FHcFNLVUxMN0VnemRaYVV5S3haQjByY3MtVmRnbjNOak5IbHhabW9OVml4NjIxN0ZGQlNCQnQ4V1J4M1lfTmVuZjZVV3F2NFNWU0Y1ZHAtUGtST09CeVVkcDVyd0Q2YkU5cFpqVUlCdndhWHlQOXdyZUk0eVRwdXkyWlVkWUZR?oc=5"
+    },
+    {
+      "t": "Novo Divinity fará Baldur’s Gate 3 ‘parecer um jogo linear’, afirma Larian Studios",
+      "d": "",
+      "link": "https://www.estadao.com.br/tecmundo/voxel/novo-divinity-fara-baldurs-gate-3-parecer-um-jogo-linear-afirma-larian-studios/",
+      "fonte": "TecMundo",
+      "data": "2026-12-04T22:15:00.000Z",
+      "c": "Geral",
+      "img": "https://www.estadao.com.br/resizer/v2/WJEFBDT565FH7H6BVQVNKKKHCE.jpg?quality=80&auth=6a69aebd026aefebb7e63b4165962a132e616dec0af42cbfe21e61340555028f&width=710"
+    },
+    {
+      "t": "Para quem quer entrar no mundo da realidade virtual, PlayStation VR2 está com 25% de desconto e sai por R$ 2.599",
+      "d": "",
+      "link": "https://mmorpgbr.com.br/para-quem-quer-entrar-no-mundo-da-realidade-virtual-playstation-vr2-esta-com-25-de-desconto-e-sai-por-r-2-599/",
+      "fonte": "mmorpgbr",
+      "data": "2026-12-04T22:13:56.000Z",
+      "c": "Ofertas",
+      "img": "https://mmorpgbr.com.br/wp-content/uploads/2026/12/maxresdefault-1-1.webp",
+      "orig": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQOXRDS0dNTC1RR3RSbXJYQWVOcDd2LUlGQWpNY2xzTWtEc3BTdXdZakpEdDFPR2VKX0dqOGZMZ1BTZXVOS1JHRk1QUkFLaDVsUHU1ZnJrZ1RqamMzSnJaejdYLThhZ3hONWpnc2tnbk91bzFiUVB3OWUweDdxZTVESUtRQUxmakdKTk9OeFVKc2tRcUZGaUpQX0l5ZHdSUi15X1hBbnVGRGRBdHp2RDN0SG9HVUlSYnprb0l2dkZLSjZoTy15andvQjlDZS03YjQ?oc=5"
+    },
     {
       "t": "Da formação à circulação, Spcine amplia política para o setor com a primeira plataforma pública de games do Brasil",
       "d": "",
@@ -22,16 +60,6 @@
       "orig": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQc21JbWx3c1JkUkoyNWlzd21tbURyR3FEY1ZFYW5hYXRoQ3d3QlROMDZWSVpqZkZDVmRNUUhldTE1MTJHa2ZTc0dEMm5SMUpmSWctdjJFSFBHLUhsRW40ZFF2Yl9TMTBsSWNzUGdsdTFHaEYwR1ZiWVQzOEpaVk1DVEFZQzI2Rkh2Q3VxZkx6blNnaU1TS1lMSnF0WUtieHBzRnc?oc=5"
     },
     {
-      "t": "Documentário do jogo brasileiro Unsighted quer inspirar quem faz games no Brasil",
-      "d": "",
-      "link": "https://newsletter.jornaldosjogos.com.br/p/documentario-do-jogo-brasileiro-unsighted",
-      "fonte": "Jornal dos Jogos | Substack",
-      "data": "2026-12-04T21:44:21.000Z",
-      "c": "Geral",
-      "img": "https://substackcdn.com/image/fetch/$s_!KQd7!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F80e4b3f2-0772-49d8-97e9-3ed57b08eb97_1920x1080.png",
-      "orig": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVXliU3ZqYnpROUstblNaZ0pHcG1GRWpSUXpWbktBc3JGeG4zREpFNGRLVEhBTWg3MGl6cWtkSUdDUnNFS1hUa3Y0WXhicnl1Sy1wSW91WEpGWEt6VnNKMjd1VkRCTVI0RFlDR0ZFTUpVbDN4cklfcjZ0SzdzZlVfN19EUEtVZUh1anh2eQ?oc=5"
-    },
-    {
       "t": "LANÇAMENTOS DA SEMANA | Path of Exile 2, Stage Tour e mais",
       "d": "",
       "link": "https://www.adrenaline.com.br/games/lancamentos-da-semana-path-of-exile-2-stage-tour-e-mais/",
@@ -40,16 +68,6 @@
       "c": "Lançamentos",
       "img": "https://www.adrenaline.com.br/wp-content/uploads/2025/11/Druida-Data-Estreia-Path-of-Exile-2.jpg",
       "orig": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRVBfekgwWlY2YnM5dmRWSjJja1hYTXhfdmdEZHhFakkwSWY0dEEyMG5vTUdxbUJtZV9IYVdHcVJlQUJHbURfTUdKRnZrVFFlLUwtVXdyMVRPekdQUzg1MW9DYm1fdC1WdzdPYWVvckt4Yml1aHNtNjhfa1M0YVBJMGhHOVd2eVgzUGFneFpXUElEYlRQdm9z?oc=5"
-    },
-    {
-      "t": "Earth Defense Force 6 – Official website details new Switch 2 features",
-      "d": "",
-      "link": "https://universonintendo.com/earth-defense-force-6-site-oficial-detalha-novos-recursos-da-versao-para-o-switch-2/",
-      "fonte": "Universo Nintendo",
-      "data": "2026-12-04T20:35:43.000Z",
-      "c": "Consoles",
-      "img": "https://universonintendo.com/wp-content/uploads/2026/09/EARTH-DEFENSE-FORCE-6-KEYART.jpg",
-      "orig": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZjRSc1hWQ3lUM0tsTENBVGVIQXd3blBtS1hiSnp3RVhQenA2RzEwTEpVcWVzNG5hc0ZuMENpM012a2xib2dmbWFMR0JrM29NX3I3MmRmdDc4Y0l4aDB0OHFjMVVoN0dVbXVKY1hEYU5XQUtjLUN6RDc3RXZJWlJ2aWl3YlZIMl9WS0pqOEVHdzFGaHY3MzhTbmotQ0FOU0V1LWp1YklnN3B4Mm4zeFNVOEZOUQ?oc=5"
     },
     {
       "t": "Steam recebe 5 jogos grátis nesta semana! Veja lista e resgate (04)",
@@ -152,6 +170,16 @@
       "img": "https://sm.ign.com/ign_br/screenshot/default/unnamed-3_32mh.png"
     },
     {
+      "t": "NVIDIA GeForce RTX 5070 volta a ser a GPU mais popular do Steam",
+      "d": "",
+      "link": "https://www.adrenaline.com.br/games/nvidia-geforce-rtx-5070-volta-a-ser-a-gpu-mais-popular-do-steam/",
+      "fonte": "Adrenaline",
+      "data": "2026-12-04T16:34:00.000Z",
+      "c": "PC",
+      "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/10/03-rtx-5070-coroada-steam.jpg",
+      "orig": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMVdUUEN4c2NyWTkzak1XUkF3UGd4ZGZNMm9maHU2dm04Y3VLVWp5bHUyelhtYkhnNDd0MEVoWnpDMmpTUkJoYVBkWWllQTVwMnpuX2tFZ0pNNWt6TW9oUEpqS3gzM09xYi1FYmRUVEpoU3M2QkVjZUJqcHJLMk52cjMyb3NqU0xOSlQyRGl6TWdjeVNFdDVMVW5uR0l6LTdBMEE?oc=5"
+    },
+    {
       "t": "Capcom, Pokémon Go, Nintendo e mais: confira os estandes de games para visitar na CCXP26",
       "d": "",
       "link": "https://www.estadao.com.br/tecmundo/voxel/capcom-pokemon-go-nintendo-e-mais-confira-os-estandes-de-games-para-visitar-na-ccxp26/",
@@ -250,33 +278,6 @@
       "data": "2026-12-04T13:00:28.000Z",
       "c": "Geral",
       "img": "https://sm.ign.com/ign_br/screenshot/default/imagem_nxwh.jpg"
-    },
-    {
-      "t": "Team17 anuncia parceria com a Double Dash Studios para publicar Shadows of Chroma Tower",
-      "d": "Novo trailer apresentado na PC Gaming Show marca a abertura de um playtest gratuito no Steam; o jogo chegará ao Early Access para PC em 2027",
-      "link": "https://br.ign.com/shadows-of-chroma-tower/158142/team17-anuncia-parceria-com-a-double-dash-studios-para-publicar-shadows-of-chroma-tower",
-      "fonte": "IGN Brasil",
-      "data": "2026-12-04T13:00:25.000Z",
-      "c": "Ofertas",
-      "img": "https://sm.ign.com/ign_br/screenshot/default/blob_w8qw.png"
-    },
-    {
-      "t": "Disney já está a procura do novo elenco para Star Wars: Episódio 10; confira nomes cogitados",
-      "d": "Longa será dirigido por Jon Watts O próximo filme da Saga Skywalker de Star Wars , provisoriamente conhecido como Episódio 10, estaria em processo de seleção de elenco para seus novos...",
-      "link": "https://br.ign.com/star-wars-trilogy-simon-kinberg-episode-1/158226/disney-ja-esta-a-procura-do-novo-elenco-para-star-wars-episodio-10-confira-nomes-cogitados",
-      "fonte": "IGN Brasil",
-      "data": "2026-12-04T12:49:27.000Z",
-      "c": "Geral",
-      "img": "https://sm.ign.com/ign_br/news/s/star-wars-/star-wars-episode-10-casting-reportedly-underway-several-you_s74j.jpg"
-    },
-    {
-      "t": "Entenda por que cassinos de GTA 6 estão trancados e impedem apostas",
-      "d": "“Não parecia ser o contexto adequado”",
-      "link": "https://br.ign.com/grand-theft-auto-vi/158224/entenda-por-que-cassinos-de-gta-6-estao-trancados-e-impedem-apostas",
-      "fonte": "IGN Brasil",
-      "data": "2026-12-04T12:43:16.000Z",
-      "c": "Geral",
-      "img": "https://sm.ign.com/ign_br/news/h/heres-why-/heres-why-gta-6s-casinos-are-locked-and-prohibit-you-from-ga_qw7r.jpg"
     }
   ],
   "videos": [
