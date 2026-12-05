@@ -1,6 +1,34 @@
 {
-  "atualizadoEm": "2026-12-05T10:53:40.164Z",
+  "atualizadoEm": "2026-12-05T11:23:48.831Z",
   "noticias": [
+    {
+      "t": "Depois de Zelda e Mario no Switch 2, o próximo grande jogo de mundo aberto da Nintendo pode decepcionar",
+      "d": "Primeiras imagens e jogabilidade de Kirby preocupam Previsto para o início de março no Switch 2, o próximo capítulo desta famosa saga da Nintendo prometia romper todas as barreiras da franquia.",
+      "link": "https://br.ign.com/kirby-and-the-world-beyond/158206/depois-de-zelda-e-mario-no-switch-2-o-proximo-grande-jogo-de-mundo-aberto-da-nintendo-pode-decepcion",
+      "fonte": "IGN Brasil",
+      "data": "2026-12-05T11:00:27.000Z",
+      "c": "Consoles",
+      "img": "https://sm.ign.com/ign_br/screenshot/default/imagem_ech6.jpg"
+    },
+    {
+      "t": "5 jogos grátis para curtir o fim de semana no PC, consoles e mobile (05)",
+      "d": "",
+      "link": "https://www.estadao.com.br/tecmundo/voxel/5-jogos-gratis-para-curtir-o-fim-de-semana-no-pc-consoles-e-mobile-05/",
+      "fonte": "TecMundo",
+      "data": "2026-12-05T11:00:00.000Z",
+      "c": "Ofertas",
+      "img": "https://www.estadao.com.br/resizer/v2/E4IDYFA6HFGI3GIMW4R7BLBUJA.jpg?quality=80&auth=84badd82af46667aeaa6416cbff5b4d71b3e909799acf4792617310eafc95f96&width=710"
+    },
+    {
+      "t": "Sony inicia pré-venda de PlayStation 5 recondicionado nos EUA",
+      "d": "",
+      "link": "https://agoralitoral.com.br/2026/12/05/sony-vai-vender-playstation-5-recondicionado-nos-eua/",
+      "fonte": "Agora Litoral",
+      "data": "2026-12-05T10:57:21.000Z",
+      "c": "Consoles",
+      "img": "https://agoralitoral.com.br/wp-content/uploads/2026/12/sony-vai-vender-playstation-5-recondicionado-nos-eua-1796468113.jpg",
+      "orig": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNS2hBUFhzcjdiaEpBa2didk15REpLclp2S2h5R0diQ1NlWFdLT1ItOHBpd3FBOHVmNUp1ZFVDT1hlSFNwdW5tcUQxejhUNFlqZ2RLOVMyVmZkdGtlTDZpX2RWTjgxcHJQbk1oa256Q08wTi1TMUthZzA1ZjlSRHdxNEpJcEpSWXc5UHNESFNiWUpWUzZ0UFpB?oc=5"
+    },
     {
       "t": "Sala de Jogos: conheça os games grátis integrados ao YouTube e veja como jogá-los",
       "d": "",
@@ -39,16 +67,6 @@
       "data": "2026-12-05T10:00:29.000Z",
       "c": "PC",
       "img": "https://sm.ign.com/ign_br/screenshot/default/imagem_wh8k.jpg"
-    },
-    {
-      "t": "MC GH Original conecta funk e universo dos videogames em novo álbum “Vamo Querer!”",
-      "d": "",
-      "link": "https://gazetadasemana.com.br/noticia/312130/mc-gh-original-conecta-funk-e-universo-dos-videogames-em-novo-album-vamo-querer",
-      "fonte": "Gazeta da Semana",
-      "data": "2026-12-05T09:40:28.000Z",
-      "c": "Geral",
-      "img": "",
-      "orig": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTWFnQzdKcWI5ZVBVNEFCOHJESXlLR01DZGdQV0lQMU1hNzRfZDF4b2hUQ3hnaVFJdU5Kczdxb0N2TVUteXdXYlQ3RHEtTzBCMHVzNU1sYjdGZGUyaldoNlZ0eFZKOUV1cUFFQUhHWnY0VFFQZE40QkY1Smd2NEJHaWdOaDBUZE9RZVpPNE5hMEVTZGhNMlNmcENsVlBjUE91ZmR1ZlppR19RV014WlByUlhTdl9CS1cxaE1PSDlkS1QzQQ?oc=5"
     },
     {
       "t": "Por que tantos jogadores odeiam Lucia, protagonista de GTA 6?",
@@ -260,24 +278,6 @@
       "data": "2026-12-04T15:14:04.000Z",
       "c": "Geral",
       "img": "https://sm.ign.com/ign_br/screenshot/default/shutterstock-2789497205_4qfm.jpg"
-    },
-    {
-      "t": "Dispatch anuncia 2ª temporada e retorno de Aaron Paul ao elenco",
-      "d": "Segundo o estúdio, a história da 2ª temporada será continuação dos eventos da primeira",
-      "link": "https://flowgames.gg/dispatch-anuncia-2a-temporada-e-retorno-aaron-paul/",
-      "fonte": "Flow Games",
-      "data": "2026-12-04T15:07:35.000Z",
-      "c": "Eventos",
-      "img": "https://flowgames.gg/wp-content/uploads/2025/12/dispatch-capa-analise-eps-1-e-2-1.jpg"
-    },
-    {
-      "t": "Alien Trilogy Definitive Edition ganha trailer nostálgico!",
-      "d": "O clássico jogo de ação está voltando com Alien Trilogy Definitive Edition",
-      "link": "https://flowgames.gg/alien-trilogy-definitive-edition-novo-trailer/",
-      "fonte": "Flow Games",
-      "data": "2026-12-04T15:03:46.000Z",
-      "c": "Lançamentos",
-      "img": "https://www.youtube.com/embed/84Qg48yydPA"
     }
   ],
   "videos": [
