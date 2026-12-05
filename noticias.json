@@ -1,6 +1,16 @@
 {
-  "atualizadoEm": "2026-12-05T11:23:48.831Z",
+  "atualizadoEm": "2026-12-05T11:53:54.548Z",
   "noticias": [
+    {
+      "t": "5 jogos grátis para curtir no fim de semana",
+      "d": "",
+      "link": "https://www.estadao.com.br/em-alta/tecmundo/voxel/5-jogos-gratis-para-curtir-o-fim-de-semana-no-pc-consoles-e-mobile-05/",
+      "fonte": "Estadão",
+      "data": "2026-12-05T11:21:27.000Z",
+      "c": "Ofertas",
+      "img": "https://www.estadao.com.br/resizer/v2/XC2UQK4NQZABPEKBVYDBBUYH3M.jpg?auth=a7f5a13983178fb18dfd4d5a920924c736fffa6163cef93a8e26d907644bab45&quality=80&width=1200&height=630&smart=true",
+      "orig": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNeHZSc0tCMFQtVnVLbFZkb2VUNTQyYmpqdXVfOFpKLVJuSFpWampsMThFTlJ6Z0JCOGgtck10cnp2cjA3LUwzOFlnc18zYk9oZlNaLUZ3bDl6UlJkQlJkck40REJhTUFQZjR0bFNzYTVOeEVScWFuR1JzWEk1Z1JScFRjMXJDMUZTamRtazlXMmZkMVBvT25OdHZCS1h1VTBwOG1EZVR2ZUhxVk0zbWZCaG9pVGY3WjBJcUZORA?oc=5"
+    },
     {
       "t": "Depois de Zelda e Mario no Switch 2, o próximo grande jogo de mundo aberto da Nintendo pode decepcionar",
       "d": "Primeiras imagens e jogabilidade de Kirby preocupam Previsto para o início de março no Switch 2, o próximo capítulo desta famosa saga da Nintendo prometia romper todas as barreiras da franquia.",
@@ -269,15 +279,6 @@
       "data": "2026-12-04T16:00:00.000Z",
       "c": "Geral",
       "img": "https://www.estadao.com.br/resizer/v2/JWSJ2MLLYVOEDLV6ZDEKZSRMI4.png?quality=80&auth=6e7975fa35566a486202625224fd8b6f1a870b8ac3ec37723fde772ed19f5fb3&width=710"
-    },
-    {
-      "t": "McAfee Total Protection Premium para 10 dispositivos reúne ferramentas de segurança e está R$ 120 mais barato",
-      "d": "Quem utiliza vários dispositivos no dia a dia precisa ter atenção redobrada com a segurança das informações armazenadas em cada um deles. Computadores, notebooks, celulares e tablets podem ficar...",
-      "link": "https://br.ign.com/descontos/158228/mcafee-total-protection-premium-reune-ferramentas-de-seguranca-e-esta-r-120-mais-barato",
-      "fonte": "IGN Brasil",
-      "data": "2026-12-04T15:14:04.000Z",
-      "c": "Geral",
-      "img": "https://sm.ign.com/ign_br/screenshot/default/shutterstock-2789497205_4qfm.jpg"
     }
   ],
   "videos": [
@@ -325,7 +326,7 @@
       "id": "eC8zHzW_tcc",
       "t": "KANABO LENDÁRIO PILAR VENENOSO COM O DANO INSANO | ASSASSINS CREED SHADOWS",
       "data": "2025-06-18T14:01:06Z",
-      "views": 177,
+      "views": 178,
       "img": "https://i.ytimg.com/vi/eC8zHzW_tcc/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=eC8zHzW_tcc"
     },
@@ -528,7 +529,7 @@
         "PC"
       ],
       "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod730.jpg",
-      "hype": 5,
+      "hype": 6,
       "link": "https://www.igdb.com/games/the-regreening"
     },
     {
