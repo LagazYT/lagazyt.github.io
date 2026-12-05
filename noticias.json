@@ -1,15 +1,25 @@
 {
-  "atualizadoEm": "2026-12-05T13:24:14.966Z",
+  "atualizadoEm": "2026-12-05T13:54:24.012Z",
   "noticias": [
     {
       "t": "Xbox Game Pass recebe 7 novos jogos esta semana! Veja os lançamentos (05)",
       "d": "",
       "link": "https://www.estadao.com.br/em-alta/tecmundo/voxel/xbox-game-pass-recebe-7-novos-jogos-esta-semana-veja-os-lancamentos-05/",
       "fonte": "Estadão",
-      "data": "2026-12-05T13:20:22.000Z",
+      "data": "2026-12-05T13:19:17.000Z",
       "c": "Consoles",
       "img": "https://www.estadao.com.br/resizer/v2/W5ADT4ZQQBB35BPGPRYDMXY3WQ.jpg?quality=80&auth=e7fe977bf6266cf25e75ae4c61161cfb3d1694c3b5603b231f23a92f5044c4f3&width=1200&height=630&smart=true",
       "orig": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQzZpVG12MEttYm1zM0ZBdkJhRmxwV2JSVXJhMFFzZmZFak9JbHV4cFFZOTRZMWRNTm8wWkxjWVo1ZXJiNFhzejcza2gyWHBheF9vZkthYWJMNmdoeDd6NGRQQS00UkMyczMzZFJOTHhWN1VwWGpuT1pQM2tjcUN2emtTMUMwdkNNYVZUQmtBRVhwT1prWndQZzNZZGRJcGJUZWRlT1d6bUpHZVZLT0ZCWlppUUNzdlZta0Jwd3Zn?oc=5"
+    },
+    {
+      "t": "Fallout 76 está gratuito para jogar no PC e Xbox até 9 de dezembro",
+      "d": "",
+      "link": "https://www.eurogamer.pt/fallout-76-esta-gratuito-para-jogar-no-pc-e-xbox-ate-9-de-dezembro",
+      "fonte": "Eurogamer.pt",
+      "data": "2026-12-05T13:04:50.000Z",
+      "c": "Ofertas",
+      "img": "https://assetsio.gnwcdn.com/Fallout-76_rVfKvsV.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "orig": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcERnNzFNZGl5dXkyZ2JjWUpFamFVdlktMHRQYWgwRFdMLWdhblpRblNiTTBsNG90NmJOWTNNYm51dktuRTloMG5lVXNQZDQ2bzJOdEdZNFFkdkp6U0hTbG42TTkzSmxsbDdiZEJsa2JDYVFfTXAzcjREQWZoMUtYb2w4SHJoUjlWeTFOM21ybTk1ZUpXNnc?oc=5"
     },
     {
       "t": "Apple TV tem série com suspense de roer os dedos",
@@ -76,16 +86,6 @@
       "data": "2026-12-05T11:00:00.000Z",
       "c": "Ofertas",
       "img": "https://www.estadao.com.br/resizer/v2/E4IDYFA6HFGI3GIMW4R7BLBUJA.jpg?quality=80&auth=84badd82af46667aeaa6416cbff5b4d71b3e909799acf4792617310eafc95f96&width=710"
-    },
-    {
-      "t": "Sony inicia pré-venda de PlayStation 5 recondicionado nos EUA",
-      "d": "",
-      "link": "https://agoralitoral.com.br/2026/12/05/sony-vai-vender-playstation-5-recondicionado-nos-eua/",
-      "fonte": "Agora Litoral",
-      "data": "2026-12-05T10:57:21.000Z",
-      "c": "Consoles",
-      "img": "https://agoralitoral.com.br/wp-content/uploads/2026/12/sony-vai-vender-playstation-5-recondicionado-nos-eua-1796468113.jpg",
-      "orig": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNS2hBUFhzcjdiaEpBa2didk15REpLclp2S2h5R0diQ1NlWFdLT1ItOHBpd3FBOHVmNUp1ZFVDT1hlSFNwdW5tcUQxejhUNFlqZ2RLOVMyVmZkdGtlTDZpX2RWTjgxcHJQbk1oa256Q08wTi1TMUthZzA1ZjlSRHdxNEpJcEpSWXc5UHNESFNiWUpWUzZ0UFpB?oc=5"
     },
     {
       "t": "Já sabemos o verdadeiro impacto financeiro de GTA 6 na economia dos jogos para PC, e ele é impressionante",
@@ -293,7 +293,7 @@
       "id": "xbr8w0tzNIQ",
       "t": "UBISOFT CONNECT SEM CONEXÃO COM A INTERNET | VEJA COMO RESOLVER!",
       "data": "2025-10-28T21:13:29Z",
-      "views": 8498,
+      "views": 8499,
       "img": "https://i.ytimg.com/vi/xbr8w0tzNIQ/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=xbr8w0tzNIQ"
     },
@@ -469,7 +469,7 @@
       "id": "uOAqwQcFWjs",
       "t": "PICTO INSANO CAUSE 100% DE QUEBRA NO INIMIGO | EXPEDITION 33!",
       "data": "2025-05-12T21:01:03Z",
-      "views": 2455,
+      "views": 2457,
       "img": "https://i.ytimg.com/vi/uOAqwQcFWjs/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=uOAqwQcFWjs"
     },
