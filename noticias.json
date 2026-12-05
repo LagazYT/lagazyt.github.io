@@ -1,6 +1,15 @@
 {
-  "atualizadoEm": "2026-12-05T11:53:54.548Z",
+  "atualizadoEm": "2026-12-05T12:24:00.276Z",
   "noticias": [
+    {
+      "t": "Ele começou Baldur’s Gate 3 na dificuldade mais alta, passou sufoco logo na primeira masmorra, mas acabou recebendo ajuda da comunidade",
+      "d": "Ele se arrependeu de jogar no Modo Honra logo de cara Embora não seja particularmente conhecido por sua dificuldade, Baldur&#x27;s Gate 3 pode se tornar desafiador rapidamente se você não tomar...",
+      "link": "https://br.ign.com/baldurs-gate-3/158205/ele-comecou-baldurs-gate-3-na-dificuldade-mais-alta-passou-sufoco-logo-na-primeira-masmorra-mas-acab",
+      "fonte": "IGN Brasil",
+      "data": "2026-12-05T12:00:30.000Z",
+      "c": "Geral",
+      "img": "https://sm.ign.com/ign_br/screenshot/default/imagem_8gsv.jpg"
+    },
     {
       "t": "5 jogos grátis para curtir no fim de semana",
       "d": "",
@@ -13,12 +22,13 @@
     },
     {
       "t": "Depois de Zelda e Mario no Switch 2, o próximo grande jogo de mundo aberto da Nintendo pode decepcionar",
-      "d": "Primeiras imagens e jogabilidade de Kirby preocupam Previsto para o início de março no Switch 2, o próximo capítulo desta famosa saga da Nintendo prometia romper todas as barreiras da franquia.",
+      "d": "",
       "link": "https://br.ign.com/kirby-and-the-world-beyond/158206/depois-de-zelda-e-mario-no-switch-2-o-proximo-grande-jogo-de-mundo-aberto-da-nintendo-pode-decepcion",
       "fonte": "IGN Brasil",
-      "data": "2026-12-05T11:00:27.000Z",
+      "data": "2026-12-05T11:02:25.000Z",
       "c": "Consoles",
-      "img": "https://sm.ign.com/ign_br/screenshot/default/imagem_ech6.jpg"
+      "img": "https://sm.ign.com/t/ign_br/screenshot/default/imagem_ech6.1200.jpg",
+      "orig": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQVTk5WVIta1hNd0d6N3Y2SDNvaWhJRk8wczZhNlkxOTNMbXpQY1oxUWlJS1RDQU42aGlZMXNNOGJPNklUV2lzQnJ2c01mNnA5VDNXUlZEcDM5cXE5amxlQkNZQ25fZ2NNQ1JGWG5ab1hmWVliOElERnZxR0xDYXdhQ1lUSm1oMkNJMXB4QWlaYVA3Vjk1ekMxWFdwYmJaeHR4VUg4TU51LVh3VVJiQzRBNWN3MEttRWthSWx4ejdkWERwalhTeGJrWmRoUnJ2MkJVNXFTQ3BmRGJUQ21xVkptMFpvMENaRzlE?oc=5"
     },
     {
       "t": "5 jogos grátis para curtir o fim de semana no PC, consoles e mobile (05)",
@@ -28,16 +38,6 @@
       "data": "2026-12-05T11:00:00.000Z",
       "c": "Ofertas",
       "img": "https://www.estadao.com.br/resizer/v2/E4IDYFA6HFGI3GIMW4R7BLBUJA.jpg?quality=80&auth=84badd82af46667aeaa6416cbff5b4d71b3e909799acf4792617310eafc95f96&width=710"
-    },
-    {
-      "t": "Sony inicia pré-venda de PlayStation 5 recondicionado nos EUA",
-      "d": "",
-      "link": "https://agoralitoral.com.br/2026/12/05/sony-vai-vender-playstation-5-recondicionado-nos-eua/",
-      "fonte": "Agora Litoral",
-      "data": "2026-12-05T10:57:21.000Z",
-      "c": "Consoles",
-      "img": "https://agoralitoral.com.br/wp-content/uploads/2026/12/sony-vai-vender-playstation-5-recondicionado-nos-eua-1796468113.jpg",
-      "orig": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNS2hBUFhzcjdiaEpBa2didk15REpLclp2S2h5R0diQ1NlWFdLT1ItOHBpd3FBOHVmNUp1ZFVDT1hlSFNwdW5tcUQxejhUNFlqZ2RLOVMyVmZkdGtlTDZpX2RWTjgxcHJQbk1oa256Q08wTi1TMUthZzA1ZjlSRHdxNEpJcEpSWXc5UHNESFNiWUpWUzZ0UFpB?oc=5"
     },
     {
       "t": "Sala de Jogos: conheça os games grátis integrados ao YouTube e veja como jogá-los",
@@ -653,7 +653,7 @@
         "PS5"
       ],
       "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocrqy.jpg",
-      "hype": 22,
+      "hype": 23,
       "link": "https://www.igdb.com/games/guns-of-eschaton"
     },
     {
@@ -3966,7 +3966,7 @@
         "PC"
       ],
       "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coan94.jpg",
-      "hype": 1,
+      "hype": 2,
       "link": "https://www.igdb.com/games/hyper-bun-buster-rocket-hammer-action"
     },
     {
