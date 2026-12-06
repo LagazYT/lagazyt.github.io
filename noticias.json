@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-06T03:34:32.863Z",
+  "atualizadoEm": "2026-12-06T04:04:39.311Z",
   "noticias": [
     {
       "t": "Deck OLED vs Ally X20: 789$ vs 1.299$, Sem Teste Térmico",
@@ -32,10 +32,10 @@
       "orig": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeUFYMlQ4UVJEX2pfZHVlX3A3X0R2XzdtRFppVUY5RWZTRjB3R25pbzVZUXZ0VTNqREVHWFFKV2J4aVVKWHlHNXd5RnFEWGtTSmlIT3RjbjdGdUFqU08yNDZFRUFGSnF1UzF0dkhmQWZiNUVwbm9tNUxtTXdxT0k4RTBoc2dFZTZnOGtxZjJrUEptMTdTLXJWRVVSc9IBoAFBVV95cUxPTnFpWHVUUkFTdjRMU3lyMm9HMkhRSnRMV2Z1V3czbXhjaUdOWE85dVpZZWtBYnVTcGw0M3o2X0sybmozLXVTVWhsd1VLM0JrTWxFUXlvTU9GNlVnUjlXd3N6TGd6eW5jUVVaaDZuRmR5SUFJNG1zS0tON0FyRnQ1MHc2TmdzT1RrdlB0Yml5a1BONlRYVjNQSmVIbDRheGJ3?oc=5"
     },
     {
-      "t": "Tiny Bookshop chega ao Switch 2 com a DLC Arts & Crafts",
+      "t": "Tiny Bookshop ganha versão de Switch 2 junto com a DLC Arts & Crafts",
       "d": "",
       "link": "https://projectn.com.br/tiny-bookshop-nintendo-switch-2-edition-dlc-arts-crafts/",
-      "fonte": "projectn.com.br",
+      "fonte": "Project N",
       "data": "2026-12-05T21:59:35.000Z",
       "c": "Consoles",
       "img": "https://projectn.com.br/wp-content/uploads/2026/11/Tiny-Bookshop-DLC-Arts-Crafts.jpg",
@@ -50,16 +50,6 @@
       "c": "Ofertas",
       "img": "https://projectn.com.br/wp-content/uploads/2026/12/Minami-Lane-Nintendo-Switch-2-Edition.jpg",
       "orig": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcVFMWTEwNzhOOGVwb0EwWlZGcEswUDZ1NGJHb1F0bnpUMW1SQjZmME5zRnNsZkM5enJScjU4VUN5SDNubnJmZm1lLTROeGVfa2l2ZGswUnl2T3ZtZWo1c3IycHdmdkh0WGtia1RhMVpxRHpVaktHTUJLSmtNa2JHcV9Zbw?oc=5"
-    },
-    {
-      "t": "Perfect Hosts é um promissor jogo anunciado para 2027 nos consoles e PC",
-      "d": "",
-      "link": "https://meups.com.br/noticias/perfect-hosts-promissor-jogo-2027-consoles-pc/",
-      "fonte": "MeuPlayStation",
-      "data": "2026-12-05T21:45:55.000Z",
-      "c": "PC",
-      "img": "https://meups.com.br/wp-content/uploads/2026/12/Perfect-Hosts.jpg",
-      "orig": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZk40eThyODQ3M2J5Y3VBaDBNMnNfcjlLbm9ieGQ3V1ZPTHdnREE0TUZPdTRTb0kySFpMdkRTZzVPcWp6dTdHUmJyMjU5bDY3QVNTdllTNTVBdDNjYUFIbHdOLU12Vl9veExHYmxVdUpEX0dob0V2S2xxY3JTaEd3S19n?oc=5"
     },
     {
       "t": "GTA 6: jogador acha forma de roubar VÁRIOS carros ao mesmo tempo",
@@ -279,6 +269,15 @@
       "data": "2026-12-04T19:26:06.000Z",
       "c": "Geral",
       "img": "https://flowgames.gg/wp-content/uploads/2026/11/image-44.jpg"
+    },
+    {
+      "t": "GTA 6: confira 29 artistas que participam do game",
+      "d": "",
+      "link": "https://www.estadao.com.br/tecmundo/voxel/gta-6-confira-29-artistas-que-participam-do-game/",
+      "fonte": "TecMundo",
+      "data": "2026-12-04T19:15:00.000Z",
+      "c": "Geral",
+      "img": "https://www.estadao.com.br/resizer/v2/4YLGML772VHSHGTAGZ3WAD35BQ.webp?quality=80&auth=d4c04ecde4e37cd6dcc80d11439bd58a078df9f3b993d4ec3e2a1ecc02393bee&width=710"
     }
   ],
   "videos": [
