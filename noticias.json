@@ -1,12 +1,30 @@
 {
-  "atualizadoEm": "2026-12-06T12:59:23.513Z",
+  "atualizadoEm": "2026-12-06T13:29:31.805Z",
   "noticias": [
+    {
+      "t": "Steam não está sabendo lidar com a avalanche de jogos e precisa admitir uma terrível derrota perante",
+      "d": "Diante de uma avalanche sem precedentes de lançamentos, o Steam se vê forçado a tomar uma decisão radical para o início de 2027",
+      "link": "https://br.ign.com/steam/158218/steam-nao-esta-sabendo-lidar-com-a-avalanche-de-jogos-e-precisa-admitir-uma-terrivel-derrota-perante",
+      "fonte": "IGN Brasil",
+      "data": "2026-12-06T13:01:11.000Z",
+      "c": "PC",
+      "img": "https://sm.ign.com/ign_br/screenshot/default/blob_nrk8.png"
+    },
+    {
+      "t": "GTA 6: até o Max Verstappen está viciado no jogo!",
+      "d": "Até os melhores pilotos da F1 estão arranjando um tempo para jogar GTA 6",
+      "link": "https://flowgames.gg/gta-6-max-verstappen-jogou-40-horas-antes-corrida/",
+      "fonte": "Flow Games",
+      "data": "2026-12-06T13:00:17.000Z",
+      "c": "Geral",
+      "img": "https://flowgames.gg/wp-content/uploads/2026/12/max-verstappen-gta-6-las-vegas.jpg"
+    },
     {
       "t": "Retro Arcade Dock 2 launches in Japan with vertical screen support for Switch 2 and Switch",
       "d": "",
       "link": "https://universonintendo.com/retro-arcade-dock-2-e-lancado-no-japao-com-suporte-a-jogos-na-vertical-para-o-switch-2-e-switch/",
       "fonte": "Universo Nintendo",
-      "data": "2026-12-06T12:55:18.000Z",
+      "data": "2026-12-06T12:54:33.000Z",
       "c": "Consoles",
       "img": "https://universonintendo.com/wp-content/uploads/2026/12/Retro-Arcade-Dock-2.jpg",
       "orig": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPR1dfZ1Z4ZEVQQUVvR1BQa3Z1NjVya0RsbE5DR1FrcXRMcFFLeVBCWFBvNHpFb1pzaFlXbE9rYjFiZVVlNG82eUExbVVfeURSWnFXbXBmYW9tcHJoRDdPWktyTUdxbk5aMEpuNHE2a1d3NC04TnM5ZUp4OVJaZlpCVjBLa0RxbVluSlI0VUgyN2EyeTlZNmZOWVBvOGdGcWhvRU5NQjgxeE1ES0l2WXVPR1JOaEF4VDQ1cmF5cXFWcjlSR1k?oc=5"
@@ -22,14 +40,14 @@
       "orig": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQUhPb2RUZTBNNUlBT1F4Umc3UDNfOWxGcUdQa1AteFRSeVpldFhCV2RyWkxhSDhRWmIycGlZeW43ckhObmNKMWtydHcyeXJ4cFZaT194c3dJbmVtRGxwMzFDN1ZjLUlOMFU4YjlaQkdnZUhsN1JuS21BZmJZMzNaN3QwZXIycFE?oc=5"
     },
     {
-      "t": "Splatoon 3 | Recomp do jogo de Nintendo Switch pra PC suporta mouse e traz melhorias!",
+      "t": "RUMOR | Spyro: A Realm Beyond pre-orders and editions to be revealed at The Game Awards 2026",
       "d": "",
-      "link": "https://www.nerdmaldito.com/2026/12/splatoon-3-jogo-nativo-no-computador.html",
-      "fonte": "Nerd Maldito",
-      "data": "2026-12-06T12:25:00.000Z",
-      "c": "PC",
-      "img": "",
-      "orig": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOcm9sNjJrU01pM2EzdTNoSE8xbWxPUzcyYmRzamdBZFZBQzRic3lEcjVTVkk2RjNNVC1YT1FwdFdjUWtJQ2VpNTh0alJ6RWZ5ZDJhblk5aW1zbVhhZGxMYm4tMEtPQW9Ia0NJX0Z3X2ZhZEduWEsyWnkwY0xjSHhhQkVaZw?oc=5"
+      "link": "https://universonintendo.com/rumor-spyro-a-realm-beyond-tera-pre-venda-iniciada-e-edicoes-reveladas-durante-o-the-game-awards-2026/",
+      "fonte": "Universo Nintendo",
+      "data": "2026-12-06T12:29:30.000Z",
+      "c": "Eventos",
+      "img": "https://universonintendo.com/wp-content/uploads/2026/09/Spyro-A-Realm-Beyond-ALT.jpg",
+      "orig": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOUlNUNTRrbkVuT0xVblE0RGx1MHhKRFFtdDNzbVVlM3Btc1VzR19weFBJVEhmenFqN192TGhNOExXT2MxUF9pcGZmSThxRkNXM25HOTg4amdwWVQtNnlWZmV4a3VneURxbHlhZmNiQ3hGN2dRZzlUSF9STEdDcWx1VXFRcWxBNWdadU1ybC1HUkdmd3JURklraFY0OXd2bTBhcllQVDlPTlZGb2pDUXFtX1FhWGctaVNxVm9HNTZBeDFtWk5YSEJBaTBvMA?oc=5"
     },
     {
       "t": "Upcoming Nintendo maintenance schedule – eShop",
@@ -61,16 +79,6 @@
       "orig": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQbDhPTVpDNU1LbW9NZVNEeHNWQ0RYVEtobjdqaHZ2c294QkMwb2VMOWk4bW5Gd1dBcUVSdGNRUjZGYmdUN3FNY3RNVGxqdW1MUlBvbkVCNi1EcEI4Y1h5VVJDaEI3a1BOZjlFWUIyRjYxcHpGcHprR1k1SFdTMFRCYW05OGVQSGl0STgwTmZSdV9Wbk1uVDhUNlVoVWQ1Q1Z3SzFhQUdFUTU0b0dvVzFobWwzRFNibGsyX2ZwOEJ4N2tsLWptTjYxWVlqTkh2Y2dZanNiUlJIN05VRTh6Yktycg?oc=5"
     },
     {
-      "t": "Monster Hunter Wilds chega ao Nintendo Switch 2 com todas as atualizações e multiplayer local",
-      "d": "",
-      "link": "https://www.jwave.com.br/2026/12/monster-hunter-wilds-chega-ao-nintendo-switch-2-com-todas-as-atualizacoes-e-multiplayer-local/",
-      "fonte": "www.jwave.com.br",
-      "data": "2026-12-06T11:46:50.000Z",
-      "c": "Consoles",
-      "img": "https://www.jwave.com.br/wp-content/uploads/2026/09/NintendoSwitch2_Monster_Hunter_Wilds_KeyArt-Horizontal.png",
-      "orig": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOOG1BRVVXLWZkUlp0bUdRTER1Skd1dUotdm42Ym1sTXY1cGRBZ1Rnc0dqZWFucFVPOEhKSEJ0NTdqZ1pQOTkwOVBMRXBndUJ0TDRtdWZqaWFlLXFuZTIxXzl3ODNDVHdsVEh2SFd4Z2gwUmtiY1NMQ0RiWmpuR3RaZ0RIUlBNRHZPYkJwVFlGSGJmejl4Rm82Z1U1SFY2MXZ3NlFQZW1rSERZTXA2aXVVV0N5OGRoUi1tU3I1Vzd4R3hnZm1YRXc?oc=5"
-    },
-    {
       "t": "15 anos depois, Rockstar pode ressuscitar um de seus jogos cult de PS3",
       "d": "Quinze anos após seu lançamento para PS3, um pequeno detalhe nos créditos de GTA 6 reacendeu a empolgação dos fãs do thriller policial da Rockstar",
       "link": "https://br.ign.com/grand-theft-auto-vi/158215/15-anos-depois-rockstar-pode-ressuscitar-um-de-seus-jogos-cult-de-ps3",
@@ -96,16 +104,6 @@
       "data": "2026-12-06T09:01:11.000Z",
       "c": "Consoles",
       "img": "https://sm.ign.com/ign_br/screenshot/default/blob_ydbt.png"
-    },
-    {
-      "t": "Perfect Hosts é um promissor jogo anunciado para 2027 nos consoles e PC",
-      "d": "",
-      "link": "https://meups.com.br/noticias/perfect-hosts-promissor-jogo-2027-consoles-pc/",
-      "fonte": "MeuPlayStation",
-      "data": "2026-12-05T21:45:55.000Z",
-      "c": "PC",
-      "img": "https://meups.com.br/wp-content/uploads/2026/12/Perfect-Hosts.jpg",
-      "orig": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZk40eThyODQ3M2J5Y3VBaDBNMnNfcjlLbm9ieGQ3V1ZPTHdnREE0TUZPdTRTb0kySFpMdkRTZzVPcWp6dTdHUmJyMjU5bDY3QVNTdllTNTVBdDNjYUFIbHdOLU12Vl9veExHYmxVdUpEX0dob0V2S2xxY3JTaEd3S19n?oc=5"
     },
     {
       "t": "GTA 6: jogador acha forma de roubar VÁRIOS carros ao mesmo tempo",
@@ -216,15 +214,6 @@
       "img": "https://sm.ign.com/ign_br/screenshot/default/imagem_8gsv.jpg"
     },
     {
-      "t": "Depois de Zelda e Mario no Switch 2, o próximo grande jogo de mundo aberto da Nintendo pode decepcionar",
-      "d": "Primeiras imagens e jogabilidade de Kirby preocupam Previsto para o início de março no Switch 2, o próximo capítulo desta famosa saga da Nintendo prometia romper todas as barreiras da franquia.",
-      "link": "https://br.ign.com/kirby-and-the-world-beyond/158206/depois-de-zelda-e-mario-no-switch-2-o-proximo-grande-jogo-de-mundo-aberto-da-nintendo-pode-decepcion",
-      "fonte": "IGN Brasil",
-      "data": "2026-12-05T11:00:27.000Z",
-      "c": "Consoles",
-      "img": "https://sm.ign.com/ign_br/screenshot/default/imagem_ech6.jpg"
-    },
-    {
       "t": "5 jogos grátis para curtir o fim de semana no PC, consoles e mobile (05)",
       "d": "",
       "link": "https://www.estadao.com.br/tecmundo/voxel/5-jogos-gratis-para-curtir-o-fim-de-semana-no-pc-consoles-e-mobile-05/",
@@ -271,13 +260,24 @@
       "img": "https://www.estadao.com.br/resizer/v2/WJEFBDT565FH7H6BVQVNKKKHCE.jpg?quality=80&auth=6a69aebd026aefebb7e63b4165962a132e616dec0af42cbfe21e61340555028f&width=710"
     },
     {
-      "t": "Steam recebe 5 jogos grátis nesta semana! Veja lista e resgate (04)",
+      "t": "Por que até mesmo a Nintendo vai usar um Game-Key Card em Kirby?",
       "d": "",
-      "link": "https://www.estadao.com.br/tecmundo/voxel/steam-recebe-5-jogos-gratis-nesta-semana-veja-lista-e-resgate-04/",
-      "fonte": "TecMundo",
-      "data": "2026-12-04T20:15:00.000Z",
-      "c": "Ofertas",
-      "img": "https://www.estadao.com.br/resizer/v2/FFLUBXPQQ5AABBL42C2TMIENF4.jpg?quality=80&auth=cd4cc8fcc575a3d0d8a09a052b2c9ad85a4e3c2cf9b599180251a58e2ed65910&width=710"
+      "link": "https://www.adrenaline.com.br/games/por-que-ate-mesmo-a-nintendo-vai-usar-um-game-key-card-em-kirby/",
+      "fonte": "Adrenaline",
+      "data": "2026-12-04T21:52:00.000Z",
+      "c": "Consoles",
+      "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/kirby-and-the-world-beyond.webp",
+      "orig": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQc21JbWx3c1JkUkoyNWlzd21tbURyR3FEY1ZFYW5hYXRoQ3d3QlROMDZWSVpqZkZDVmRNUUhldTE1MTJHa2ZTc0dEMm5SMUpmSWctdjJFSFBHLUhsRW40ZFF2Yl9TMTBsSWNzUGdsdTFHaEYwR1ZiWVQzOEpaVk1DVEFZQzI2Rkh2Q3VxZkx6blNnaU1TS1lMSnF0WUtieHBzRnc?oc=5"
+    },
+    {
+      "t": "LANÇAMENTOS DA SEMANA | Path of Exile 2, Stage Tour e mais",
+      "d": "",
+      "link": "https://www.adrenaline.com.br/games/lancamentos-da-semana-path-of-exile-2-stage-tour-e-mais/",
+      "fonte": "Adrenaline",
+      "data": "2026-12-04T21:05:00.000Z",
+      "c": "Lançamentos",
+      "img": "https://www.adrenaline.com.br/wp-content/uploads/2025/11/Druida-Data-Estreia-Path-of-Exile-2.jpg",
+      "orig": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRVBfekgwWlY2YnM5dmRWSjJja1hYTXhfdmdEZHhFakkwSWY0dEEyMG5vTUdxbUJtZV9IYVdHcVJlQUJHbURfTUdKRnZrVFFlLUwtVXdyMVRPekdQUzg1MW9DYm1fdC1WdzdPYWVvckt4Yml1aHNtNjhfa1M0YVBJMGhHOVd2eVgzUGFneFpXUElEYlRQdm9z?oc=5"
     }
   ],
   "videos": [
