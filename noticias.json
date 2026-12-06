@@ -1,6 +1,15 @@
 {
-  "atualizadoEm": "2026-12-06T20:30:11.934Z",
+  "atualizadoEm": "2026-12-06T21:00:21.301Z",
   "noticias": [
+    {
+      "t": "Star Wars em oferta! LEGO do Grogu com berço Hover despenca de preço no Mercado Livre",
+      "d": "Conjunto de Star Wars é uma opção de presente para fãs da saga e colecionadores que gostam de reunir peças inspiradas no universo criado por George Lucas",
+      "link": "https://br.ign.com/descontos/158244/star-wars-em-oferta-lego-do-grogu-com-berco-hover-despenca-de-preco-no-mercado-livre",
+      "fonte": "IGN Brasil",
+      "data": "2026-12-06T20:31:32.000Z",
+      "c": "Ofertas",
+      "img": "https://sm.ign.com/ign_br/screenshot/default/apresentacao-proposta-comercial-basica-e-simples-em-tons-de_w6w5.png"
+    },
     {
       "t": "PlayStation Indies da PS Store: 10 jogos por menos de R$50",
       "d": "Disponível até 21 de dezembro, a PS Store tem vários indies com descontos de até 75%",
@@ -12,11 +21,11 @@
     },
     {
       "t": "23% OFF! Headset PULSE Elite Midnight Black para PS5 despenca de preço na Amazon",
-      "d": "O Headset sem fio PlayStation PULSE Elite Midnight Black está com 23% OFF na Amazon . A oferta reduz o preço de um dos principais acessórios oficiais do PS5, que combina conexão sem fio, recursos...",
+      "d": "Headset sem fio oficial da PlayStation combina áudio imersivo, Bluetooth e suporte de carregamento na versão Midnight Black",
       "link": "https://br.ign.com/descontos/158243/23-off-headset-pulse-elite-midnight-black-para-ps5-despenca-de-preco-na-amazon",
       "fonte": "IGN Brasil",
       "data": "2026-12-06T19:54:35.000Z",
-      "c": "Ofertas",
+      "c": "Consoles",
       "img": "https://sm.ign.com/ign_br/screenshot/default/headset-sem-fio-pulse-elite-midnight-black-h98u_339421_6fcg.jpg"
     },
     {
@@ -259,15 +268,6 @@
       "img": "https://www.youtube.com/embed/idi1qdKw2X0"
     },
     {
-      "t": "GTA 6 teve queda de desempenho após atualizações? Especialistas descobriram o \"culpado\"",
-      "d": "Um bug retirado alterou a percepção dos jogadores A Digital Foundry analisou o comportamento do mundo aberto antes e depois das atualizações.",
-      "link": "https://br.ign.com/grand-theft-auto-vi/158208/gta-6-teve-queda-de-desempenho-apos-atualizacoes-especialistas-descobriram-o-culpado",
-      "fonte": "IGN Brasil",
-      "data": "2026-12-05T13:00:29.000Z",
-      "c": "Geral",
-      "img": "https://sm.ign.com/ign_br/screenshot/default/blob_1x1b.jpg"
-    },
-    {
       "t": "5 jogos grátis para curtir o fim de semana no PC, consoles e mobile (05)",
       "d": "",
       "link": "https://www.estadao.com.br/tecmundo/voxel/5-jogos-gratis-para-curtir-o-fim-de-semana-no-pc-consoles-e-mobile-05/",
@@ -442,7 +442,7 @@
       "id": "9L9748hEUTM",
       "t": "PICTO INSANO MUITO ROUBADO FIQUE IMORTAL | EXPEDITION 33",
       "data": "2025-05-15T18:00:09Z",
-      "views": 20670,
+      "views": 20672,
       "img": "https://i.ytimg.com/vi/9L9748hEUTM/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=9L9748hEUTM"
     },
