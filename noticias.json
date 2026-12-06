@@ -1,15 +1,100 @@
 {
-  "atualizadoEm": "2026-12-06T13:59:41.981Z",
+  "atualizadoEm": "2026-12-06T17:59:27.465Z",
   "noticias": [
     {
-      "t": "Inscrições abertas para os cursos gratuitos online sobre Games do SENAC que oferecem certificado",
+      "t": "GTA 6: 15 lugares reais de Miami que aparecem no jogo",
       "d": "",
-      "link": "https://infoeducacao.com.br/inscricoes-abertas-para-os-cursos-gratuitos-online-sobre-games-do-senac-que-oferecem-certificado/",
-      "fonte": "InfoEducação",
-      "data": "2026-12-06T13:30:19.000Z",
+      "link": "https://www.estadao.com.br/tecmundo/voxel/gta-6-15-lugares-reais-de-miami-que-inspiraram-vice-city/",
+      "fonte": "TecMundo",
+      "data": "2026-12-06T17:15:00.000Z",
+      "c": "Geral",
+      "img": "https://www.estadao.com.br/resizer/v2/MF2K4OND5VG2HMKC3KMQEYH3CY.jpg?quality=80&auth=edccba6db264438da551d97a920294759a977bd8031a7cd9de80d1c0c5663942&width=710"
+    },
+    {
+      "t": "Project FLX: novo jogo da Riot é um multiplayer de futebol, revelam vazamentos",
+      "d": "",
+      "link": "https://www.adrenaline.com.br/games/project-flx-novo-jogo-da-riot-e-um-multiplayer-de-futebol-revelam-vazamentos/",
+      "fonte": "Adrenaline",
+      "data": "2026-12-06T17:15:00.000Z",
+      "c": "Lançamentos",
+      "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/riot-futebol-project-flx.jpg",
+      "orig": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQT3BGcF9IVndXM2JQdzI1MkdyWEp6RjF6LU9UNnNpVHVxSTFqWWRkdU9ZeWU1WUU3MTJXQktna3IwSjcybFZ0aUYzRkJBU3ZKeDRTMWhBTlRTMkJfZ0lyT0hUVDJ4ZHVyV2EtaTd6VWpMRkF4SHY5QThPVkNEbkxDaXVsZlFORE5UNVZ1SGtKdnJBWFEyV2E2LTMxME16X2x0bmI1VE1LeTF3dFp5aHZGdUxGdw?oc=5"
+    },
+    {
+      "t": "Lançamentos físicos até 12/Dez | Attack on Titan 3 é o destaque da semana, mais",
+      "d": "",
+      "link": "https://universonintendo.com/lancamentos-fisicos-ate-12-dez-attack-on-titan-3-e-o-destaque-da-semana-mais/",
+      "fonte": "Universo Nintendo",
+      "data": "2026-12-06T17:05:53.000Z",
+      "c": "Lançamentos",
+      "img": "https://universonintendo.com/wp-content/uploads/2026/06/Attack-on-Titan-3-KEYART-1.jpg",
+      "orig": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZ19GSk9LMmEtOUpnMVh5eXJFb3RTX2l2MW5WNGxTb2tpNzF0dm9tQVlZaVJjRU5lb05Cdzk4YkIyNUNDSy1CSHhUWWFlZ0xfQ0VjcmNLWGF6c1IwT1NBQ1d4SzVhQlNNVmNvZVlIWDlCMXBmc3YxdGVndThPVFRLUU55TmRiUHdPbTRzVmRsRkk4VU03Q3BaMHoxQXl5eG1CbFpLVlR4bDV0UQ?oc=5"
+    },
+    {
+      "t": "TGA 2026 ganha trailer oficial de puro hype!",
+      "d": "Geoff Keighley novamente edita o trailer para nos empolgar com o The Game Awards 2026",
+      "link": "https://flowgames.gg/the-game-awards-2026-trailer-hype-geoff-keighley/",
+      "fonte": "Flow Games",
+      "data": "2026-12-06T17:04:57.000Z",
+      "c": "Eventos",
+      "img": "https://www.youtube.com/embed/qiQQC3mxq_E"
+    },
+    {
+      "t": "Americas | Nintendo Store Top 50 Trending Games – Zelda: Ocarina of Time maintains its commanding lead",
+      "d": "",
+      "link": "https://universonintendo.com/americas-top-50-em-tendencia-na-nintendo-store-zelda-ocarina-of-time-mantem-sua-lideranca-absoluta/",
+      "fonte": "Universo Nintendo",
+      "data": "2026-12-06T16:55:53.000Z",
+      "c": "Consoles",
+      "img": "https://universonintendo.com/wp-content/uploads/2026/11/Zelda-Ocarina-of-Time-ALT-3.png",
+      "orig": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZ3BUWm5paUtoaF8wYi1qX2tRTEZob3VNLW1IcnlDNXI3a3FHR3FydWtIMkdERFNvM2ZjNXhKZTE2Um9jWDdPNG8tMl9BVTJoMVpwM3I3V016UVpzd0QtMm13d2syM05Wd0NVWG5oMWlLLTN1SkVMc3JvUGhKYWpzM0xLOGVnakF1WFFpZUFObTFYZGdDbkJVUGwybGcyb0tPNTFRR01qTnZJdTF1MlI0ZDlncEVNQms2a1ZHSDFhMTV3bGxTdjJv?oc=5"
+    },
+    {
+      "t": "Epic Games libera novo jogo grátis no celular! Resgate agora no Android (06)",
+      "d": "",
+      "link": "https://www.estadao.com.br/tecmundo/voxel/epic-games-libera-novo-jogo-gratis-no-celular-resgate-agora-no-android-06/",
+      "fonte": "TecMundo",
+      "data": "2026-12-06T16:15:00.000Z",
       "c": "Ofertas",
-      "img": "https://infoeducacao.com.br/wp-content/uploads/2026/12/images-3.png",
-      "orig": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSlRHZjBONmhKX1JoUjNvWFFEM0NUWU5WNC1teTI2UU0tMmprWlV2YUJfQ3JGZDVVUkJwQkdQQjFObTg2M0JUdmRmY1dDOVpNR3Ftak9kOGF1SzNUdHA5ZkpTM2tKeVJPbVNCRkVuajRBMDliTjJXNUg3NjRWLV95V0lHZTVNV0xwVjhwR3dOQkI3UkVHM2kzU2hsQ2lmSkVYV1EybU02V0J4VFJuWE51dm5EU2dNcmVpel96RTk0d0pGdTQ?oc=5"
+      "img": "https://www.estadao.com.br/resizer/v2/DE4AKHO3GJIRXI273CJ2AXMWO4.jpg?quality=80&auth=dfa6d16aff60dec758b4026ecc24b74571e62fa209c501c1765a8bdf071d4a1b&width=710"
+    },
+    {
+      "t": "Hela: of Mice & Magic Chega ao Xbox e Game Pass: O Mundo Aberto Onde Tudo É um Playground",
+      "d": "",
+      "link": "https://www.gamerscore.com.br/hela-of-mice-magic-chega-ao-xbox-e-game-pass-o-mundo-aberto-onde-tudo-e-um-playground/",
+      "fonte": "Gamerscore Brasil",
+      "data": "2026-12-06T16:06:42.000Z",
+      "c": "Consoles",
+      "img": "https://www.gamerscore.com.br/wp-content/uploads/2025/08/IMG_20250802_014412_1920_x_1080_pixel.jpg",
+      "orig": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTFRiQV9WaVkxQXlMN21tYzVldWQ5VTNXcU95MFc4SXRUSEpaclJVNmc5X3dXQ1RjREpVendtNFpNR21wdUIyWVBjdmE2V0NrMGF3NV9FNUdTeC1yeExQNjIwZFpfakxzWlA5TkVhMmZKNTZkdlRsODVqX0EzY1REb0Z2LVc1N09NWHBDYTlKSGJqdWRMOVpoMC1Rc2l2aGhic3lLNVVBZDhBZnQ5S2gzR2hUOFRxY3c?oc=5"
+    },
+    {
+      "t": "Embaixadora do Metrópoles Games disputa final do desfile de cosplay da CCXP",
+      "d": "",
+      "link": "https://www.metropoles.com/colunas/metropoles-games/embaixadora-do-metropoles-games-disputa-final-do-desfile-de-cosplay-da-ccxp",
+      "fonte": "Metrópoles",
+      "data": "2026-12-06T15:24:00.000Z",
+      "c": "Geral",
+      "img": "https://i.metroimg.com/cJujYVi2IaeUJa1BSp_KT3VrfjQ7b4PLm5Ys8AUijqs/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/carol-frazao-concurso-cosplay-ccxp.jpg",
+      "orig": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWlRSb0hGcm9lLTNDdlduSDIxTEROQWdpQ092dlFtR3NHLXc3T0duYkd2SFVsYVdKS21tbW9rRUM2V2NGNlh5QkNJb01ERU00cmtzQ0dDX0FybDh4WHhWTGx0NUx6QThrSjhXdXNJTVE3Z1VFY3hCZkNkdy1yS2ZtMHpNZXY3ZWE4WlBPZUNmY1BQY1JVdUlRN0prOXRJWk1KZ0oyb0hyMS1MbXBzYVZwTWMwOVNoai0xdlM3N0l2bEpsblo4LXc?oc=5"
+    },
+    {
+      "t": "Dragon’s Dogma 2 ganha pacote de texturas 4K de 12 GB",
+      "d": "Que tal deixar Dragon’s Dogma 2 ainda mais bonito no PC? Veja novo pack de texturas",
+      "link": "https://flowgames.gg/dragons-dogma-2-ganha-pacote-de-texturas-4k-de-12-gb/",
+      "fonte": "Flow Games",
+      "data": "2026-12-06T15:00:56.000Z",
+      "c": "PC",
+      "img": "https://flowgames.gg/wp-content/uploads/2023/05/51_PlayStation_Showcase_2023_ENGLISH_01-32-00-1.png"
+    },
+    {
+      "t": "Futebol Freestyle 2 no Game Pass, LEGO Star Wars baratinho e mais! Veja as indicações de games",
+      "d": "",
+      "link": "https://www.estadao.com.br/tecmundo/voxel/futebol-freestyle-2-no-game-pass-lego-star-wars-baratinho-e-mais-veja-as-indicacoes-de-games/",
+      "fonte": "TecMundo",
+      "data": "2026-12-06T14:00:00.000Z",
+      "c": "Geral",
+      "img": "https://www.estadao.com.br/resizer/v2/RCJXU2QK6VDNFKWNAQPXX3ELUI.jpg?quality=80&auth=4601aeb20c51b08d6f0545c30c1115d3d7e75cfd7716b01f03235dcddb617247&width=710"
     },
     {
       "t": "Steam não está sabendo lidar com a avalanche de jogos e precisa admitir uma terrível derrota perante",
@@ -30,36 +115,6 @@
       "img": "https://flowgames.gg/wp-content/uploads/2026/12/max-verstappen-gta-6-las-vegas.jpg"
     },
     {
-      "t": "Retro Arcade Dock 2 launches in Japan with vertical screen support for Switch 2 and Switch",
-      "d": "",
-      "link": "https://universonintendo.com/retro-arcade-dock-2-e-lancado-no-japao-com-suporte-a-jogos-na-vertical-para-o-switch-2-e-switch/",
-      "fonte": "Universo Nintendo",
-      "data": "2026-12-06T12:54:33.000Z",
-      "c": "Consoles",
-      "img": "https://universonintendo.com/wp-content/uploads/2026/12/Retro-Arcade-Dock-2.jpg",
-      "orig": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPR1dfZ1Z4ZEVQQUVvR1BQa3Z1NjVya0RsbE5DR1FrcXRMcFFLeVBCWFBvNHpFb1pzaFlXbE9rYjFiZVVlNG82eUExbVVfeURSWnFXbXBmYW9tcHJoRDdPWktyTUdxbk5aMEpuNHE2a1d3NC04TnM5ZUp4OVJaZlpCVjBLa0RxbVluSlI0VUgyN2EyeTlZNmZOWVBvOGdGcWhvRU5NQjgxeE1ES0l2WXVPR1JOaEF4VDQ1cmF5cXFWcjlSR1k?oc=5"
-    },
-    {
-      "t": "Remothered: Red Nun's Legacy já está à venda no Switch 2",
-      "d": "",
-      "link": "https://projectn.com.br/remothered-red-nuns-legacy-lancamento-nintendo-switch-2/",
-      "fonte": "Project N",
-      "data": "2026-12-06T12:36:44.000Z",
-      "c": "Consoles",
-      "img": "https://projectn.com.br/wp-content/uploads/2026/12/Remothered-Red-Nuns-Legacy-Switch-2.jpg",
-      "orig": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQUhPb2RUZTBNNUlBT1F4Umc3UDNfOWxGcUdQa1AteFRSeVpldFhCV2RyWkxhSDhRWmIycGlZeW43ckhObmNKMWtydHcyeXJ4cFZaT194c3dJbmVtRGxwMzFDN1ZjLUlOMFU4YjlaQkdnZUhsN1JuS21BZmJZMzNaN3QwZXIycFE?oc=5"
-    },
-    {
-      "t": "Upcoming Nintendo maintenance schedule – eShop",
-      "d": "",
-      "link": "https://universonintendo.com/cronograma-para-as-proximas-manutencoes-da-nintendo-eshop-3/",
-      "fonte": "Universo Nintendo",
-      "data": "2026-12-06T12:19:30.000Z",
-      "c": "Consoles",
-      "img": "https://universonintendo.com/wp-content/uploads/2025/04/Manutencao-Ntdo.png",
-      "orig": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOclNRNGk3MjNudXhiMnVWOVdyN0hGdm1DZG5iVWhDbUNIOHg0cy04R3ZIc3diejlzNXJsQmt0UC1fS0NkZHVIS1pwd0ZGRklSSTJLTDBQQmNVZDFpTTlTMVRFeDR3SElocnFGVmxlZWhhOHRMcW5YVXJ4b3JYcTQ0R3E0VThVY19TcThrU2lwT0R5dGc?oc=5"
-    },
-    {
       "t": "“Parece divertido”: ator de Stranger Things e Os Anéis de Poder, Jamie Campbell não descarta fazer parte do universo de ACOTAR",
       "d": "Os fãs já estão pensando nos atores ideais para dar vida aos seus personagens mais icônicos",
       "link": "https://br.ign.com/jamie-campbell-bower/158217/parece-divertido-ator-de-stranger-things-e-os-aneis-de-poder-jamie-campbell-nao-descarta-fazer-parte",
@@ -67,16 +122,6 @@
       "data": "2026-12-06T12:01:10.000Z",
       "c": "Geral",
       "img": "https://sm.ign.com/ign_br/screenshot/default/blob_h39z.png"
-    },
-    {
-      "t": "Lançamentos físicos da semana — 7/12 a 11/12 | Attack on Titan 3, Professor Layton and the New World of Steam e mais – NintendoBoy",
-      "d": "",
-      "link": "https://nintendoboy.com.br/2026/12/lancamentos-fisicos-da-semana-7-12-a-11-12-attack-on-titan-3-professor-layton-and-the-new-world-of-steam-e-amis/",
-      "fonte": "NintendoBoy",
-      "data": "2026-12-06T11:47:15.000Z",
-      "c": "PC",
-      "img": "",
-      "orig": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQbDhPTVpDNU1LbW9NZVNEeHNWQ0RYVEtobjdqaHZ2c294QkMwb2VMOWk4bW5Gd1dBcUVSdGNRUjZGYmdUN3FNY3RNVGxqdW1MUlBvbkVCNi1EcEI4Y1h5VVJDaEI3a1BOZjlFWUIyRjYxcHpGcHprR1k1SFdTMFRCYW05OGVQSGl0STgwTmZSdV9Wbk1uVDhUNlVoVWQ1Q1Z3SzFhQUdFUTU0b0dvVzFobWwzRFNibGsyX2ZwOEJ4N2tsLWptTjYxWVlqTkh2Y2dZanNiUlJIN05VRTh6Yktycg?oc=5"
     },
     {
       "t": "15 anos depois, Rockstar pode ressuscitar um de seus jogos cult de PS3",
@@ -230,54 +275,6 @@
       "data": "2026-12-04T23:15:00.000Z",
       "c": "Ofertas",
       "img": "https://www.estadao.com.br/resizer/v2/BE7VHWSYV5LBBIO7MG4GT4U7S4.jpg?quality=80&auth=958cadcc620d62f3502d90f40df9b533420f88773844bb7e64632a7a84067aaa&width=710"
-    },
-    {
-      "t": "30 Jogos baratos na Steam em oferta por menos de R$ 10; até 95% de desconto",
-      "d": "",
-      "link": "https://www.adrenaline.com.br/games/pc-games/30-jogos-baratos-na-steam-em-oferta-por-menos-de-r-10-ate-95-de-desconto/",
-      "fonte": "Adrenaline",
-      "data": "2026-12-04T23:00:00.000Z",
-      "c": "Ofertas",
-      "img": "https://www.adrenaline.com.br/wp-content/uploads/2024/02/steelrising.jpg",
-      "orig": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZV83WGZBeGpOcERqclJVaXIxYTVOWnNZM1JiR2l0N1ZWVExrM093U3FDMTRwR0kxa2czM21jdlBZdVhnWmVjbnJVSU9LeDVpQTh6ZFR5OElyWGV5dnE5c2dxVDFzZVYxc2RrWlBRcU1MWWJzWktlVG11TUZmaHFkcS1RTU44Q2x4b1RXNVF5c0U5Rm9laXNnVGJZWGFKaWpoZXVnZUJqRlcwMU9LTnNmdEhBeTk0RW9XOVE?oc=5"
-    },
-    {
-      "t": "The Wolf Among Us Remastered e mais jogos para Switch na eShop com até 91% OFF",
-      "d": "",
-      "link": "https://www.estadao.com.br/tecmundo/voxel/the-wolf-among-us-remastered-e-mais-jogos-para-switch-na-eshop-com-ate-91-off/",
-      "fonte": "TecMundo",
-      "data": "2026-12-04T22:30:00.000Z",
-      "c": "Consoles",
-      "img": "https://www.estadao.com.br/resizer/v2/L7UWRSUXJJPONBHWRF4BEO34GU.jpg?quality=80&auth=9217a5b3dc48098a68987b258b65d73ac4f7b447c2ae076b7a7c961251381a88&width=710"
-    },
-    {
-      "t": "Novo Divinity fará Baldur’s Gate 3 ‘parecer um jogo linear’, afirma Larian Studios",
-      "d": "",
-      "link": "https://www.estadao.com.br/tecmundo/voxel/novo-divinity-fara-baldurs-gate-3-parecer-um-jogo-linear-afirma-larian-studios/",
-      "fonte": "TecMundo",
-      "data": "2026-12-04T22:15:00.000Z",
-      "c": "Geral",
-      "img": "https://www.estadao.com.br/resizer/v2/WJEFBDT565FH7H6BVQVNKKKHCE.jpg?quality=80&auth=6a69aebd026aefebb7e63b4165962a132e616dec0af42cbfe21e61340555028f&width=710"
-    },
-    {
-      "t": "Por que até mesmo a Nintendo vai usar um Game-Key Card em Kirby?",
-      "d": "",
-      "link": "https://www.adrenaline.com.br/games/por-que-ate-mesmo-a-nintendo-vai-usar-um-game-key-card-em-kirby/",
-      "fonte": "Adrenaline",
-      "data": "2026-12-04T21:52:00.000Z",
-      "c": "Consoles",
-      "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/kirby-and-the-world-beyond.webp",
-      "orig": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQc21JbWx3c1JkUkoyNWlzd21tbURyR3FEY1ZFYW5hYXRoQ3d3QlROMDZWSVpqZkZDVmRNUUhldTE1MTJHa2ZTc0dEMm5SMUpmSWctdjJFSFBHLUhsRW40ZFF2Yl9TMTBsSWNzUGdsdTFHaEYwR1ZiWVQzOEpaVk1DVEFZQzI2Rkh2Q3VxZkx6blNnaU1TS1lMSnF0WUtieHBzRnc?oc=5"
-    },
-    {
-      "t": "LANÇAMENTOS DA SEMANA | Path of Exile 2, Stage Tour e mais",
-      "d": "",
-      "link": "https://www.adrenaline.com.br/games/lancamentos-da-semana-path-of-exile-2-stage-tour-e-mais/",
-      "fonte": "Adrenaline",
-      "data": "2026-12-04T21:05:00.000Z",
-      "c": "Lançamentos",
-      "img": "https://www.adrenaline.com.br/wp-content/uploads/2025/11/Druida-Data-Estreia-Path-of-Exile-2.jpg",
-      "orig": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRVBfekgwWlY2YnM5dmRWSjJja1hYTXhfdmdEZHhFakkwSWY0dEEyMG5vTUdxbUJtZV9IYVdHcVJlQUJHbURfTUdKRnZrVFFlLUwtVXdyMVRPekdQUzg1MW9DYm1fdC1WdzdPYWVvckt4Yml1aHNtNjhfa1M0YVBJMGhHOVd2eVgzUGFneFpXUElEYlRQdm9z?oc=5"
     }
   ],
   "videos": [
@@ -293,7 +290,7 @@
       "id": "xbr8w0tzNIQ",
       "t": "UBISOFT CONNECT SEM CONEXÃO COM A INTERNET | VEJA COMO RESOLVER!",
       "data": "2025-10-28T21:13:29Z",
-      "views": 8515,
+      "views": 8519,
       "img": "https://i.ytimg.com/vi/xbr8w0tzNIQ/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=xbr8w0tzNIQ"
     },
@@ -317,7 +314,7 @@
       "id": "-4zg_Y74HoA",
       "t": "KUSARIGAMA LENDARIA FLOR DA MORTE é MUITO DANO | ASSASSINS CREED SHADOWS!",
       "data": "2025-06-19T20:00:00Z",
-      "views": 270,
+      "views": 271,
       "img": "https://i.ytimg.com/vi/-4zg_Y74HoA/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=-4zg_Y74HoA"
     },
@@ -405,7 +402,7 @@
       "id": "TXFvKvFD53M",
       "t": "PICTO INSANO CAUSE ATÉ 200% DE DANO NO INIMIGO | EXPEDITION 33",
       "data": "2025-05-19T14:00:46Z",
-      "views": 2976,
+      "views": 2977,
       "img": "https://i.ytimg.com/vi/TXFvKvFD53M/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=TXFvKvFD53M"
     },
@@ -445,7 +442,7 @@
       "id": "9L9748hEUTM",
       "t": "PICTO INSANO MUITO ROUBADO FIQUE IMORTAL | EXPEDITION 33",
       "data": "2025-05-15T18:00:09Z",
-      "views": 20668,
+      "views": 20670,
       "img": "https://i.ytimg.com/vi/9L9748hEUTM/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=9L9748hEUTM"
     },
@@ -485,7 +482,7 @@
       "id": "ItfN9mTJiJY",
       "t": "ELDEN RING - COMO PEGAR A ALGEMA DE MOHG | ATUALIZADO 2025!",
       "data": "2024-07-16T15:30:04Z",
-      "views": 3782,
+      "views": 3783,
       "img": "https://i.ytimg.com/vi/ItfN9mTJiJY/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=ItfN9mTJiJY"
     }
@@ -1541,16 +1538,6 @@
       "link": "https://www.igdb.com/games/snowtracked"
     },
     {
-      "t": "Daomei Village",
-      "data": "2026-12-31",
-      "plats": [
-        "PC"
-      ],
-      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8ls5.jpg",
-      "hype": 1,
-      "link": "https://www.igdb.com/games/daomei-village"
-    },
-    {
       "t": "Feudums",
       "data": "2026-12-31",
       "plats": [
@@ -2233,16 +2220,6 @@
       "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobtli.jpg",
       "hype": 18,
       "link": "https://www.igdb.com/games/enginefall"
-    },
-    {
-      "t": "Sunkissed City",
-      "data": "2026-12-31",
-      "plats": [
-        "PC"
-      ],
-      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7odv.jpg",
-      "hype": 4,
-      "link": "https://www.igdb.com/games/sunkissed-city"
     },
     {
       "t": "Lost Hellden",
@@ -4630,6 +4607,26 @@
       "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobbo9.jpg",
       "hype": 1,
       "link": "https://www.igdb.com/games/wild-terrain"
+    },
+    {
+      "t": "I Can Offer You Flowers",
+      "data": "2026-12-31",
+      "plats": [
+        "PC"
+      ],
+      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod4tw.jpg",
+      "hype": 1,
+      "link": "https://www.igdb.com/games/i-can-offer-you-flowers"
+    },
+    {
+      "t": "Another Hero's Adventure",
+      "data": "2026-12-31",
+      "plats": [
+        "PC"
+      ],
+      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobir0.jpg",
+      "hype": 2,
+      "link": "https://www.igdb.com/games/another-heros-adventure"
     }
   ],
   "musicas": []
