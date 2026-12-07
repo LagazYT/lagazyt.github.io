@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-07T02:23:22.039Z",
+  "atualizadoEm": "2026-12-07T02:53:28.856Z",
   "noticias": [
     {
       "t": "Fim do app PlayStation Plus para PC: datas e impacto",
@@ -22,16 +22,6 @@
       "orig": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQN1JWSUcxaHUzeHhnaWlWUjExWjVsT0xFbENXU3VlbmVEUWlZMWFVbFc1NHdRM3kwemlwVEhRRWgyQWdzX1pRVWFSTzc4UW9uSWJNNE9uam5IRzdhY3Y4RXZvZ3B0UXY2ZG5zQm5henV1ZV9HYVEtSE5ieHB0NWUtNTJLRjl4ODd0U2Z6VXkyVk03OUIzVlZRZ1JyS3JEaEY5SGRHWDFQWGNGOS10cW1odVQ4SUJjcmk1RmV4V0JNUlY?oc=5"
     },
     {
-      "t": "Guilty Gear Strive ganha modo Nexus para novos jogadores",
-      "d": "",
-      "link": "https://alternativanerd.com.br/games/guilty-gear-strive-ganha-modo-nexus-para-novos-jogadores/",
-      "fonte": "Alternativa Nerd",
-      "data": "2026-12-07T01:11:26.000Z",
-      "c": "Geral",
-      "img": "https://uploads.alternativanerd.com.br/wp-content/uploads/2026/12/AN_Guilty-Gear-Strive.webp",
-      "orig": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcUlGMGc5alJzQjg3Mi14dzZTQ1oxSXZpWTRSVnE2bTB3c2d1YkxMaTkyaDVqZnpSOU5aNlNLMmk2ejFfSXJfUFNrekd3YnVRSzhFSFpYQmo3N0lfSXEtVHhxSEplMHFzVVpEc1FMbUdRMTJJSkpvYzRmcjV4WHpzYzlxWkRhTVhMZnFENlUxaEY2ZHZMaXp5d3hB?oc=5"
-    },
-    {
       "t": "Kitaria Fables 2 será lançado em 22 de abril de 2027 para PC, PlayStation 5, Xbox Series X|S e Switch 2; confira o trailer",
       "d": "",
       "link": "https://www.gameblast.com.br/2026/12/kitaria-fables-2-sera-lancado-em-22-de-abril-de-2027-para-pc-playstation-5-xbox-series-xs-e-switch-2-confira-o-trailer.html",
@@ -50,6 +40,16 @@
       "c": "PC",
       "img": "https://i0.wp.com/xboxers.com.br/wp-content/uploads/2026/12/thumbnail-ULbzJmMLDfA.jpg?fit=480%2C360&ssl=1",
       "orig": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbzdwVWM0UEZ1RXBseXNFTEFZdVNDZVAzZUhMcWp3RzAzSEZ0NTN3RkpMQ2NUVDMzUTh4dTVNbnYxck9Lc19JTVVqb2IxZzE4eFVBa2FialF1VDctWXExSTFrVm5ua0duVTJ4MjgzQ0cyQUE0TzA5ME1kQl9OekJBazY0aFNoQWlkS1E?oc=5"
+    },
+    {
+      "t": "Embaixadora do Metrópoles Games sobe ao pódio no torneio de cosplay da CCXP",
+      "d": "",
+      "link": "https://www.metropoles.com/colunas/metropoles-games/embaixadora-do-metropoles-games-sobe-ao-podio-no-torneio-de-cosplay-da-ccxp",
+      "fonte": "Metrópoles",
+      "data": "2026-12-06T22:41:00.000Z",
+      "c": "Geral",
+      "img": "",
+      "orig": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOazFkUGtCTHo3VXdMeTFQdEhWVE5KbXpwdzhQTmtTTXhvZ0I0NWhBaENjZE9RTFlhZTlienRaY0pDQTNBSVZKamNrUUYzdlhwWS1sUDFRTFNTZXhzUUh2VE0zQy01ZXR2bkJlNWJSTDRONmtWczFQcnVQazR2TzFQcWFta3UwdERfalZMdXA0MnVoeGg3WHRrTGtIZktDSS1HYlFXU1R6blZxd0hFUXpRNngxVk4xMWhpUzQ3Q2xBaVBmX1dOcFE?oc=5"
     },
     {
       "t": "Path of Exile 2, Stage Tour e mais! Veja os lançamentos de games da semana",
@@ -444,7 +444,7 @@
       "id": "9L9748hEUTM",
       "t": "PICTO INSANO MUITO ROUBADO FIQUE IMORTAL | EXPEDITION 33",
       "data": "2025-05-15T18:00:09Z",
-      "views": 20675,
+      "views": 20678,
       "img": "https://i.ytimg.com/vi/9L9748hEUTM/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=9L9748hEUTM"
     },
@@ -3738,16 +3738,6 @@
       "link": "https://www.igdb.com/games/cyber-siege"
     },
     {
-      "t": "Sova",
-      "data": "2026-12-31",
-      "plats": [
-        "PC"
-      ],
-      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaxa1.jpg",
-      "hype": 1,
-      "link": "https://www.igdb.com/games/sova"
-    },
-    {
       "t": "Red Moon Kingdom",
       "data": "2026-12-31",
       "plats": [
@@ -4331,16 +4321,6 @@
       "link": "https://www.igdb.com/games/dungeon-gambler-all-in-no-out"
     },
     {
-      "t": "RadCity: a post-apocalyptic adventure",
-      "data": "2026-12-31",
-      "plats": [
-        "PC"
-      ],
-      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob1ju.jpg",
-      "hype": 1,
-      "link": "https://www.igdb.com/games/radcity-a-post-apocalyptic-adventure"
-    },
-    {
       "t": "Pollinate or Die",
       "data": "2026-12-31",
       "plats": [
@@ -4632,6 +4612,26 @@
       "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobkfc.jpg",
       "hype": 1,
       "link": "https://www.igdb.com/games/stunt-paradise-2"
+    },
+    {
+      "t": "Static Shift",
+      "data": "2026-12-31",
+      "plats": [
+        "PC"
+      ],
+      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobo4y.jpg",
+      "hype": 1,
+      "link": "https://www.igdb.com/games/static-shift"
+    },
+    {
+      "t": "Diskette Dungeon",
+      "data": "2026-12-31",
+      "plats": [
+        "PC"
+      ],
+      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobo5f.jpg",
+      "hype": 1,
+      "link": "https://www.igdb.com/games/diskette-dungeon"
     }
   ],
   "musicas": []
