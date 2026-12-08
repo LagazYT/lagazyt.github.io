@@ -1,6 +1,35 @@
 {
-  "atualizadoEm": "2026-12-08T21:05:18.099Z",
+  "atualizadoEm": "2026-12-08T21:35:26.004Z",
   "noticias": [
+    {
+      "t": "Jogo do Homem de Ferro pode ter usado IA generativa, revela descrição apagada da Steam",
+      "d": "",
+      "link": "https://www.estadao.com.br/tecmundo/voxel/jogo-do-homem-de-ferro-pode-ter-usado-ia-generativa-revela-descricao-apagada-da-steam/",
+      "fonte": "TecMundo",
+      "data": "2026-12-08T21:15:00.000Z",
+      "c": "PC",
+      "img": "https://www.estadao.com.br/resizer/v2/NPNKFVK4VJE2DIMXSIRYKOENB4.jpg?quality=80&auth=57f24adbd62a7d06109b78fca69e746322bb478c96f8f0da25206f06c80b5069&width=710"
+    },
+    {
+      "t": "Como jogar GTA 6 sem console: XBOX libera streaming em Smart TVs Samsung",
+      "d": "",
+      "link": "https://canaltech.com.br/games/como-jogar-gta-6-sem-console-xbox-libera-streaming-em-smart-tvs-samsung/",
+      "fonte": "Canaltech",
+      "data": "2026-12-08T21:13:04.000Z",
+      "c": "Consoles",
+      "img": "https://tl.ctcdn.com.br/1WaX7jSMHdkY9SfZ4T1YnXeLsVU=/1200x675/smart/filters:format(webp):quality(85)/fc29f9aa-e977-4c87-abd3-d4eb0b78efa2.png",
+      "orig": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQN0ZSeW5rbUt5aDhLVWFPakhhVk45Y2c0Y1VqWUtZTEpVZ3AxR0xKZXd3ckNEZnY4VjFGeWF4djdWUVBpN2NlSDJ6ODZMNl9icGo2Q1JkYlZHQjhKb011NFMzTFJtMGJhd1RLenJqTkJScUt6c1N6RzRtYkdnOGZQQVNUcldjay1uSmhJRFpfQTNUdENYXzctRmY3d05CakY0amdxT2pR?oc=5"
+    },
+    {
+      "t": "Jogos baratos de PlayStation em oferta por menos de R$ 40; até 90% de desconto",
+      "d": "",
+      "link": "https://www.adrenaline.com.br/games/playstation/jogos-baratos-de-playstation-em-oferta-por-menos-de-r-40-ate-90-de-desconto/",
+      "fonte": "Adrenaline",
+      "data": "2026-12-08T21:03:00.000Z",
+      "c": "Ofertas",
+      "img": "https://www.adrenaline.com.br/wp-content/uploads/2025/07/Criador-Dead-Space-Dirigir-Games-The-Callisto-Protocol.jpg",
+      "orig": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUTMxREw2a2k4OTZkaDJCdENoOWtWVlhwdHViOG9FcWpqQ2cxczJaaVRaQ2FIUnFIT3ZhVk1sbmVGWFdPU2F0anFaNXUtS3JoTDlNdHJmZ0lUZnh1Si12YVljVUt3TDRXTVJ6QWdFUVotUXU0M3BHc2I0WE1TWVhDcWZCUEdPcUpnd2MyWTB6Tzl6aFpkWjJfeG1aQmlGdUZNM0d2M05WR3dmcFoxRVlkWDFSUVVWM0VxOUg0clZ5WFB1Zw?oc=5"
+    },
     {
       "t": "Flow Games Awards 2026: conheça todos os vencedores!",
       "d": "Veja a lista completa de vencedores do Flow Games Awards 2026",
@@ -9,6 +38,15 @@
       "data": "2026-12-08T21:00:01.000Z",
       "c": "Geral",
       "img": "https://www.youtube.com/embed/XNv7M8Q_xMs"
+    },
+    {
+      "t": "EUA acusam empresa de ajudar a contrabandear chips da Nvidia para a China",
+      "d": "",
+      "link": "https://www.estadao.com.br/tecmundo/big-techs/eua-acusam-empresa-de-ajudar-a-contrabandear-chips-da-nvidia-para-a-china/",
+      "fonte": "TecMundo",
+      "data": "2026-12-08T21:00:00.000Z",
+      "c": "PC",
+      "img": "https://www.estadao.com.br/resizer/v2/BRG3HFNQBZAZDBREUV4ZTDPMOY.jpg?quality=80&auth=6f3136d7da4c1593300956c4e09dc06c81123255c4204b8d275a41b367bcfd63&width=710"
     },
     {
       "t": "Until Dawn 2 terá detalhes de gameplay revelados nesta sexta (11)",
@@ -40,34 +78,13 @@
       "orig": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTllnUTd0M1FJM2ptSUdOVXpkeDNPUmFNaW5qQWpQVlA1bmpBeW5mUl96eUJhZk9LcGN2eWVOMzFOTW5NLTJlZzlEYUtxa2ZzSF9LQ2pXaE52R2pZNGNPeFNrRmNRSUNzR2YtdTcwd2NrRzJQcUtueHRoVHpfX2hKaUdPRmkyX25oY0NJZ0pRcjJxYXlsVkZMVjM2bVNzNWdBLVd1WWhOSURxVVZhT0NJYy05WnFoMW9rM0dF?oc=5"
     },
     {
-      "t": "Sebrae fortalece a indústria de games em evento gratuito em Fortaleza",
-      "d": "",
-      "link": "https://sb24horas.com.br/sebrae-fortalece-industria-games-demo-day-fortaleza/",
-      "fonte": "SB24Horas",
-      "data": "2026-12-08T20:32:00.000Z",
-      "c": "Ofertas",
-      "img": "https://sb24horas.com.br/wp-content/uploads/2026/12/browser-download-20261208T195650.436120156Z-19-Sebrealab_Fortaleza_promove_o_Demo_Day_Sebrae_Developers_2026_-_Divulga__o_Sebraelab.jpg",
-      "orig": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVmc2a09uZGpHNzlFYVJ4SnUtcnpoVV9oZmdsZ19LV1Q0WkowTDRtVjVCVE5vX1hNenNFUEh1OTgwenNaN2wxd3pESVp6YmUxVkVUcUMxSGQ1OGlGa1FHbEx3bGNVUGQ0WWNxN04xUG9BNktxX2VHRE0ySXo2SmdXNjJHRQ?oc=5"
-    },
-    {
       "t": "São Paulo ganha a primeira plataforma pública de games do Brasil",
-      "d": "",
+      "d": "​Anunciada durante a CCXP 26, a Spcine Gamer permitirá jogar demos de estúdios paulistanos gratuitamente direto pelo navegador; edital para selecionar e remunerar até 50 projetos sai no início de...",
       "link": "https://br.ign.com/games/158311/sao-paulo-ganha-a-primeira-plataforma-publica-de-games-do-brasil",
       "fonte": "IGN Brasil",
-      "data": "2026-12-08T20:30:47.000Z",
-      "c": "Geral",
-      "img": "",
-      "orig": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOS05FYWdQYlV0N1lTbUJYRmFXNVdiZHF0cWpYblF3Y3pkZ2JuMjRSVnFRY0NicENxeTcyRmdLb2hBMENiWkVoUFpJbnhGbndGUFFjMXJkNDdnS3lJdVJabkdMeGYyYTlwbjUwTGlXM0JRVk1tRlhuZ1h4OWFRRDdhQ0dwYzBaaGpSNmRkVmlpMWxvQmY4bmt0aDNSODk?oc=5"
-    },
-    {
-      "t": "Cairn está chegando ao XBOX – Saiba mais sobre esta aventura única e bela de ‘Survival-Climber’",
-      "d": "",
-      "link": "https://xboxers.com.br/cairn-esta-chegando-ao-xbox-saiba-mais-sobre-esta-aventura-unica-e-bela-de-survival-climber/",
-      "fonte": "Xboxers",
-      "data": "2026-12-08T20:22:13.000Z",
-      "c": "Consoles",
-      "img": "https://i0.wp.com/xboxers.com.br/wp-content/uploads/2026/12/Cairn_XBOX_HeroImage-bcefd3eabc00d65353d9.jpg?fit=1920%2C1080&ssl=1",
-      "orig": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNN0t1eXVnczhMZU45OWcxUU11SklPdk1HSk81U0N2VWRIeGdadGJMZVFUMWd6czNUYl84cTBnc1VIZzhmV1BMZ2VRdW04a2xmV2lZdGFYOUlHMUhueGNxZjEtbFNram90cFF3ZFBBMlo4cWVfa2xMNVJWRW8xa3Y5Nmo3SExSVFpOODhwc21jRXB2MzBXWVRRZW8xX1M0Zk1UMUFCVHh1cTc1QWlwVDJoT0tjNzVTUQ?oc=5"
+      "data": "2026-12-08T20:29:49.000Z",
+      "c": "Lançamentos",
+      "img": ""
     },
     {
       "t": "GTA 6 permite jogar direto pela TV e sem console; veja detalhes",
@@ -262,24 +279,6 @@
       "data": "2026-12-08T15:24:26.000Z",
       "c": "Ofertas",
       "img": "https://www.youtube.com/embed/fAdrWTWRW2w"
-    },
-    {
-      "t": "PlayStation coloca data limite para fabricar jogos em disco",
-      "d": "Segundo documento interno, o PlayStation já definiu a data que devs podem criar jogo em disco para o PS5",
-      "link": "https://flowgames.gg/playstation-coloca-data-limite-fabricar-jogos-disco/",
-      "fonte": "Flow Games",
-      "data": "2026-12-08T15:12:51.000Z",
-      "c": "Consoles",
-      "img": "https://flowgames.gg/wp-content/uploads/2024/11/PS5.jpg"
-    },
-    {
-      "t": "Como funciona financiamento de iPhone que bloqueia apps se atrasar pagamento",
-      "d": "",
-      "link": "https://www.estadao.com.br/tecmundo/produto-e-review/como-funciona-financiamento-de-iphone-que-bloqueia-apps-se-atrasar-pagamento/",
-      "fonte": "TecMundo",
-      "data": "2026-12-08T15:00:00.000Z",
-      "c": "Geral",
-      "img": "https://www.estadao.com.br/resizer/v2/OUCL7VA4ENM23OY42TMI2F52MY.jpg?quality=80&auth=1a6c2fa4ec3c86d72e5401b902b09505f09d2d53f73f7e438603177d8bbfcfc0&width=710"
     }
   ],
   "videos": [
