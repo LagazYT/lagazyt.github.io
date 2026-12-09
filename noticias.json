@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-08T23:36:03.042Z",
+  "atualizadoEm": "2026-12-09T00:06:09.624Z",
   "noticias": [
     {
       "t": "Jovens do SC Games criam jogo sobre poluição dos oceanos",
@@ -294,7 +294,7 @@
       "id": "xbr8w0tzNIQ",
       "t": "UBISOFT CONNECT SEM CONEXÃO COM A INTERNET | VEJA COMO RESOLVER!",
       "data": "2025-10-28T21:13:29Z",
-      "views": 8543,
+      "views": 8542,
       "img": "https://i.ytimg.com/vi/xbr8w0tzNIQ/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=xbr8w0tzNIQ"
     },
@@ -486,105 +486,12 @@
       "id": "ItfN9mTJiJY",
       "t": "ELDEN RING - COMO PEGAR A ALGEMA DE MOHG | ATUALIZADO 2025!",
       "data": "2024-07-16T15:30:04Z",
-      "views": 3802,
+      "views": 3801,
       "img": "https://i.ytimg.com/vi/ItfN9mTJiJY/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=ItfN9mTJiJY"
     }
   ],
   "lancamentos": [
-    {
-      "t": "Wish Upon a Llama",
-      "data": "2026-12-09",
-      "plats": [
-        "Xbox",
-        "PC",
-        "PS5",
-        "Switch"
-      ],
-      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co957c.jpg",
-      "hype": 1,
-      "link": "https://www.igdb.com/games/wish-upon-a-llama"
-    },
-    {
-      "t": "OneMore",
-      "data": "2026-12-09",
-      "plats": [
-        "PC"
-      ],
-      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coct1a.jpg",
-      "hype": 1,
-      "link": "https://www.igdb.com/games/onemore"
-    },
-    {
-      "t": "Merry Crisis",
-      "data": "2026-12-09",
-      "plats": [
-        "PC"
-      ],
-      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coazbz.jpg",
-      "hype": 2,
-      "link": "https://www.igdb.com/games/merry-crisis"
-    },
-    {
-      "t": "Deeper Still",
-      "data": "2026-12-09",
-      "plats": [
-        "PC"
-      ],
-      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobww5.jpg",
-      "hype": 1,
-      "link": "https://www.igdb.com/games/deeper-still"
-    },
-    {
-      "t": "Theatre of War: Rearmed",
-      "data": "2026-12-09",
-      "plats": [
-        "PC"
-      ],
-      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobzxv.jpg",
-      "hype": 1,
-      "link": "https://www.igdb.com/games/theatre-of-war-rearmed"
-    },
-    {
-      "t": "Winter Whiskers",
-      "data": "2026-12-09",
-      "plats": [
-        "PC"
-      ],
-      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc4uq.jpg",
-      "hype": 1,
-      "link": "https://www.igdb.com/games/winter-whiskers"
-    },
-    {
-      "t": "Pokémon Pokopia: Dazzling Decorations",
-      "data": "2026-12-09",
-      "plats": [
-        "Switch 2"
-      ],
-      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/codazn.jpg",
-      "hype": 1,
-      "link": "https://www.igdb.com/games/pokemon-pokopia-dazzling-decorations"
-    },
-    {
-      "t": "Perfectly Folded",
-      "data": "2026-12-09",
-      "plats": [
-        "PC"
-      ],
-      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/codahf.jpg",
-      "hype": 1,
-      "link": "https://www.igdb.com/games/perfectly-folded"
-    },
-    {
-      "t": "Tiny RTS",
-      "data": "2026-12-09",
-      "plats": [
-        "PC"
-      ],
-      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod3kg.jpg",
-      "hype": 1,
-      "link": "https://www.igdb.com/games/tiny-rts"
-    },
     {
       "t": "Professor Layton and the New World of Steam",
       "data": "2026-12-10",
@@ -4621,6 +4528,99 @@
       "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coblny.jpg",
       "hype": 1,
       "link": "https://www.igdb.com/games/a-baby-ceo"
+    },
+    {
+      "t": "CatLands",
+      "data": "2026-12-31",
+      "plats": [
+        "PC"
+      ],
+      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coblrd.jpg",
+      "hype": 1,
+      "link": "https://www.igdb.com/games/catlands"
+    },
+    {
+      "t": "Akegarasu: Journey to the Underworld",
+      "data": "2026-12-31",
+      "plats": [
+        "PC"
+      ],
+      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coboam.jpg",
+      "hype": 1,
+      "link": "https://www.igdb.com/games/akegarasu-journey-to-the-underworld"
+    },
+    {
+      "t": "Protagonist Complex One",
+      "data": "2026-12-31",
+      "plats": [
+        "PC"
+      ],
+      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coblze.jpg",
+      "hype": 1,
+      "link": "https://www.igdb.com/games/protagonist-complex-one"
+    },
+    {
+      "t": "Oddinary Farm",
+      "data": "2026-12-31",
+      "plats": [
+        "PC"
+      ],
+      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobm4g.jpg",
+      "hype": 1,
+      "link": "https://www.igdb.com/games/oddinary-farm"
+    },
+    {
+      "t": "Rural Cat Trails",
+      "data": "2026-12-31",
+      "plats": [
+        "PC"
+      ],
+      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobogq.jpg",
+      "hype": 4,
+      "link": "https://www.igdb.com/games/rural-cat-trails"
+    },
+    {
+      "t": "Dreem Ascension",
+      "data": "2026-12-31",
+      "plats": [
+        "PC"
+      ],
+      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobucp.jpg",
+      "hype": 1,
+      "link": "https://www.igdb.com/games/dreem-ascension"
+    },
+    {
+      "t": "Beat Weaver",
+      "data": "2026-12-31",
+      "plats": [
+        "PC"
+      ],
+      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobpck.jpg",
+      "hype": 2,
+      "link": "https://www.igdb.com/games/beat-weaver"
+    },
+    {
+      "t": "Hoa 2",
+      "data": "2026-12-31",
+      "plats": [
+        "Xbox",
+        "Switch 2",
+        "PC",
+        "PS5"
+      ],
+      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobqpz.jpg",
+      "hype": 2,
+      "link": "https://www.igdb.com/games/hoa-2"
+    },
+    {
+      "t": "Invisum Piscium",
+      "data": "2026-12-31",
+      "plats": [
+        "PC"
+      ],
+      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobr35.jpg",
+      "hype": 1,
+      "link": "https://www.igdb.com/games/invisum-piscium"
     }
   ],
   "musicas": []
