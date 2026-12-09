@@ -1,12 +1,12 @@
 {
-  "atualizadoEm": "2026-12-09T00:36:19.178Z",
+  "atualizadoEm": "2026-12-09T01:06:29.079Z",
   "noticias": [
     {
       "t": "Flow Games Awards 2026: conheça todos os vencedores!",
       "d": "Veja a lista completa de vencedores do Flow Games Awards 2026",
       "link": "https://flowgames.gg/flow-games-awards-2026-lista-todos-os-vencedores/",
       "fonte": "Flow Games",
-      "data": "2026-12-09T00:22:01.000Z",
+      "data": "2026-12-09T00:45:01.000Z",
       "c": "Geral",
       "img": "https://www.youtube.com/embed/XNv7M8Q_xMs"
     },
@@ -60,14 +60,14 @@
       "img": "https://www.youtube.com/embed/P2GtTxzbOek"
     },
     {
-      "t": "Jovens do SC Games criam jogo sobre poluição dos oceanos",
+      "t": "Nintendo Switch 2 conta com tecnologia proprietária de reconstrução de imagem chamada NDSR",
       "d": "",
-      "link": "https://realnews.com.br/webstories/jovens-do-sc-games-criam-jogo-sobre-poluicao-dos-oceanos/",
-      "fonte": "Real News",
-      "data": "2026-12-08T23:21:16.000Z",
-      "c": "Geral",
-      "img": "https://realnews.com.br/wp-content/uploads/2026/12/rn-webstory-cover-237383.jpg",
-      "orig": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZ3lpNUk2aTg1T2czbVlLalk4bUlWMl96N3RKOGJ0M2hTbnlHTG1kd0RENjc0dm45N3BxdkJqcjRnbl9odmRYQmY5eDJZOTdqSXpVZ21UTkVDYzQ4RGZDR08tYzN6UUllTjBQQ3BBckkwQUthVXREcTBfNzUzdHl4eURiNDlvVFcyXzhXOW5laDl3S3RGMWxN0gGXAUFVX3lxTE5neWk1STZpODVPZzNtWUtqWThtSVYyX3o3dEo4YnQzaFNueUdMbWR3REQ2NzR2bjk3cHF2QmpyNGduX2h2ZFhCZjl4Mlk5N2pJelVnbVRORUNjNDhEZkNHTy1jM3pRSWVOMFBDcEFySTBBS2FVdERxMF83NTN0eXh5RGI0OW9UVzJfOFc5bmVoOXdLdEYxbE0?oc=5"
+      "link": "https://universonintendo.com/nintendo-switch-2-conta-com-tecnologia-proprietaria-de-reconstrucao-de-imagem-chamada-ndsr/",
+      "fonte": "Universo Nintendo",
+      "data": "2026-12-08T23:26:19.000Z",
+      "c": "Consoles",
+      "img": "https://universonintendo.com/wp-content/uploads/2026/12/Upscaler-NDSR-Nintendo-KEYART.png",
+      "orig": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSFkxUWl6aGpiSFJXRnF6aTJmMXBzN3NmaDBqeDBTaVl4NGZxNEpaQzVwc0FGWTlHTUN1djBwN1JiSkZubTN3T3FRNi13dUR1WmxMOGxxaVI0RExQbjJQTC1ucEhOOUlJYUxMU0dKbmg1TEpSNlRCaGpoNHlFUzRNaU5DcDBRb2haWmItYXBNRTBrdVJJLVNaaUhna2hibGQweHIwdk5YRFA2c3ozQU5qYlI5dHJCd3h2TlFBdw?oc=5"
     },
     {
       "t": "Palworld e mais jogos da Steam com até 95% OFF na Nuuvem",
@@ -462,7 +462,7 @@
       "id": "ugGDjTdbvpU",
       "t": "MELHOR ARMA PARA MAELLE APÓS O NERF | EXPEDITION 33!",
       "data": "2025-05-13T17:30:14Z",
-      "views": 5566,
+      "views": 5567,
       "img": "https://i.ytimg.com/vi/ugGDjTdbvpU/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=ugGDjTdbvpU"
     },
@@ -1935,16 +1935,6 @@
       "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobzvf.jpg",
       "hype": 5,
       "link": "https://www.igdb.com/games/v-dot-e-d-dot-a-the-awakening-of-souls"
-    },
-    {
-      "t": "The War in Chiapas",
-      "data": "2026-12-31",
-      "plats": [
-        "PC"
-      ],
-      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8bss.jpg",
-      "hype": 1,
-      "link": "https://www.igdb.com/games/the-war-in-chiapas"
     },
     {
       "t": "Polda 8",
@@ -4621,6 +4611,16 @@
       "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobsku.jpg",
       "hype": 1,
       "link": "https://www.igdb.com/games/car-for-sale-together"
+    },
+    {
+      "t": "Lull: Rest After Crying",
+      "data": "2026-12-31",
+      "plats": [
+        "PC"
+      ],
+      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobrwr.jpg",
+      "hype": 1,
+      "link": "https://www.igdb.com/games/lull-rest-after-crying"
     }
   ],
   "musicas": []
