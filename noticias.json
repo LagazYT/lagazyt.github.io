@@ -1,6 +1,24 @@
 {
-  "atualizadoEm": "2026-12-09T21:51:21.603Z",
+  "atualizadoEm": "2026-12-09T22:21:29.057Z",
   "noticias": [
+    {
+      "t": "GTA 6, Resident Evil Veronica, Witcher 4 e mais: os jogos que podem aparecer no The Game Awards 2026",
+      "d": "",
+      "link": "https://www.estadao.com.br/tecmundo/voxel/gta-6-resident-evil-veronica-witcher-4-e-mais-os-jogos-que-podem-aparecer-no-the-game-awards-2026/",
+      "fonte": "TecMundo",
+      "data": "2026-12-09T22:00:00.000Z",
+      "c": "Eventos",
+      "img": "https://www.estadao.com.br/resizer/v2/SLACFQARZBFV7G4WINELZOGS34.jpg?quality=80&auth=676d0c1886c512dc5195dff59ff20aa9fd76efe07cb0affaf72c9352585e4a80&width=710"
+    },
+    {
+      "t": "2ª parte do remake de Garotas Mágicas de Rayearth retorna em janeiro",
+      "d": "Os 10 primeiros episódios do anime estão disponíveis no catálogo da Crunchyroll O remake do clássico da CLAMP, Garotas Mágicas de Rayearth dará uma pequena pausa no lançamento de novos episódio,...",
+      "link": "https://br.ign.com/anime/158336/2a-parte-do-remake-de-garotas-magicas-de-rayearth-retorna-em-janeiro",
+      "fonte": "IGN Brasil",
+      "data": "2026-12-09T21:44:31.000Z",
+      "c": "Lançamentos",
+      "img": "https://sm.ign.com/ign_br/screenshot/default/1-20261209-183741-0000_rjkj.jpg"
+    },
     {
       "t": "Jogos de Corrida para PlayStation em oferta com até 90% de desconto",
       "d": "",
@@ -57,6 +75,15 @@
       "c": "Consoles",
       "img": "https://sm.ign.com/t/ign_br/news/p/playstatio/playstation-gives-publishers-until-december-1-2027-to-submit_3ccr.1200.jpg",
       "orig": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPT3loOGVmaUVPN1dDRTgwVmg4Q2xac2FCV3VBb0JSVHhVQURlWFdKLVF5VUEtSFJCVnJpOC1lclhtSGgxc0NYb3dvalJrUjFsOEZYZy1RUVJmTkhfR2gxWjRZZnE5YjVQb0NfOHJmN2pGMGRjZ01hell5cHlZOHVwS1ZxbnIzcS1GMmYyMWVHWC1KM001cVd6RGNhUUlva2ZtWGVwdlM1dkxrazFLay15ZURkbGxHYkF2cUdCR0wzdll1RGpxdWJZQmN1ZlZ6WmYwTHJtNXA1NmJHdw?oc=5"
+    },
+    {
+      "t": "Ananta, o GTA de Anime, será exclusivo temporário do PS5",
+      "d": "Quem joga nos consoles só poderá curtir o mundo de Ananta através do PS5",
+      "link": "https://flowgames.gg/ananta-o-gta-de-anime-exclusivo-temporario-do-ps5/",
+      "fonte": "Flow Games",
+      "data": "2026-12-09T20:59:55.000Z",
+      "c": "Consoles",
+      "img": "https://flowgames.gg/wp-content/uploads/2026/08/page_bg_raw.jpg"
     },
     {
       "t": "Nintendo criou tecnologia de upscaling similar ao PSSR para o Switch 2, diz dataminer",
@@ -253,33 +280,6 @@
       "data": "2026-12-09T13:25:44.000Z",
       "c": "Geral",
       "img": "https://www.youtube.com/embed/Y8x_j-h_i3g"
-    },
-    {
-      "t": "Após fim da mídia física de PlayStation, Sony dá prazo para publishers encomendarem discos",
-      "d": "",
-      "link": "https://www.estadao.com.br/tecmundo/voxel/apos-fim-da-midia-fisica-de-playstation-sony-da-prazo-para-publishers-encomendarem-discos/",
-      "fonte": "TecMundo",
-      "data": "2026-12-09T13:15:00.000Z",
-      "c": "Consoles",
-      "img": "https://www.estadao.com.br/resizer/v2/XTQX7T7WZROERMIVTBJBEUJCTM.jpg?quality=80&auth=d07e2bcb3a2e1eed07d00265d8c0a5077d9cf3e006306c16d6792a206d3e01b6&width=710"
-    },
-    {
-      "t": "League of Legends: chat de voz em equipe chega hoje (9) ao Brasil",
-      "d": "O League of Legends começa a liberar hoje (9) o chat de voz em equipe para seus jogadores no Brasil. Confira como ele funciona!",
-      "link": "https://flowgames.gg/league-of-legends-chat-de-voz-em-equipe-chega-hoje/",
-      "fonte": "Flow Games",
-      "data": "2026-12-09T13:12:39.000Z",
-      "c": "Lançamentos",
-      "img": "https://flowgames.gg/wp-content/uploads/2023/01/SG_Website_Redirect_Thumbnail_1280x720_ver_2-1.jpg"
-    },
-    {
-      "t": "Jogadores esperaram 13 anos para jogar GTA 6, mas há um problema que nem dinheiro resolve: não tem PS5 para vender",
-      "d": "Europa e Estados Unidos estão sofrendo com escassez do console Comprar um PS5 durante o período pré-natalino tornou-se praticamente impossível.",
-      "link": "https://br.ign.com/grand-theft-auto-vi/158271/jogadores-esperaram-13-anos-para-jogar-gta-6-mas-ha-um-problema-que-nem-dinheiro-resolve-nao-tem-ps5",
-      "fonte": "IGN Brasil",
-      "data": "2026-12-09T13:00:31.000Z",
-      "c": "Consoles",
-      "img": "https://sm.ign.com/ign_br/screenshot/default/imagem_2pda.jpg"
     }
   ],
   "videos": [
