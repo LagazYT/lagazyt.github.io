@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-10T00:22:03.202Z",
+  "atualizadoEm": "2026-12-10T00:52:10.492Z",
   "noticias": [
     {
       "t": "Microsoft libera criação de fundos animados para Xbox no Windows 11",
@@ -161,6 +161,16 @@
       "img": "https://www.estadao.com.br/resizer/v2/FB4JXSDTSVEPFMDK4LQQ7NTYDA.jpg?quality=80&auth=36f48a32bc1710d942161a1e87f47df5c9caf7053978aadd181074b87c75c91d&width=710"
     },
     {
+      "t": "Twin Peaks: The Game está em desenvolvimento para consoles e PC",
+      "d": "",
+      "link": "https://meups.com.br/noticias/twin-peaks-the-game-esta-em-desenvolvimento/",
+      "fonte": "MeuPlayStation",
+      "data": "2026-12-09T19:16:59.000Z",
+      "c": "PC",
+      "img": "https://meups.com.br/wp-content/uploads/2026/12/Twin-Peaks-The-Game.jpg",
+      "orig": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1zX3RwMGk1RGVROVZtXzg0b2ZSWlhlY1pLXzFQamI4eTFqMGFPMVZKZGlVQ19RYjRXYjEyUHNRSUt5aEwwblJuSUphQnlLVDlQYVkybUxjeUNOcTQyUWk4X014eW02aVRmaE9iVTJXQTZJX09FZFd1WjNCWDBXQkU?oc=5"
+    },
+    {
       "t": "Steam libera de graça jogo inspirado em Red Dead Redemption por tempo limitado",
       "d": "",
       "link": "https://www.tudocelular.com/jogos/noticias/n269167/steam-jogo-gratis-09122026.html",
@@ -197,16 +207,6 @@
       "data": "2026-12-09T17:41:07.000Z",
       "c": "Geral",
       "img": "https://flowgames.gg/wp-content/uploads/2024/05/image-2023-05-17T100426.530.webp"
-    },
-    {
-      "t": "Jogos da Capcom em oferta na Nuuvem com até 88% de desconto",
-      "d": "",
-      "link": "https://www.adrenaline.com.br/games/pc-games/jogos-da-capcom-em-oferta-na-nuuvem-com-ate-88-de-desconto-3/",
-      "fonte": "Adrenaline",
-      "data": "2026-12-09T16:24:00.000Z",
-      "c": "Ofertas",
-      "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/08/resident-evil-requiem-5.webp",
-      "orig": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaU1qVTZIMzJ5UXFqWXNBc2JXXzlBWUU2VkE5NWtIZUJnOF9xWjVrS0E2XzBrOUphWmdteXlRME1FeFNvejViUk9FZkZObmROWlhGM2dtUXdNblBDU29nMGlyNll4WDlJbGJLcDlFOFd6bEhXWmRPakphWThLSHVkaUIwX3lwdldnX1pMRjFYd1dKLTA0b1pnalZCOC1KaUVjNTlDRHduMlRhQQ?oc=5"
     },
     {
       "t": "O aconchegante simulador de vida Totopia anuncia beta em PT-BR",
@@ -294,7 +294,7 @@
       "id": "xbr8w0tzNIQ",
       "t": "UBISOFT CONNECT SEM CONEXÃO COM A INTERNET | VEJA COMO RESOLVER!",
       "data": "2025-10-28T21:13:29Z",
-      "views": 8552,
+      "views": 8554,
       "img": "https://i.ytimg.com/vi/xbr8w0tzNIQ/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=xbr8w0tzNIQ"
     },
@@ -446,7 +446,7 @@
       "id": "9L9748hEUTM",
       "t": "PICTO INSANO MUITO ROUBADO FIQUE IMORTAL | EXPEDITION 33",
       "data": "2025-05-15T18:00:09Z",
-      "views": 20704,
+      "views": 20705,
       "img": "https://i.ytimg.com/vi/9L9748hEUTM/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=9L9748hEUTM"
     },
@@ -486,7 +486,7 @@
       "id": "ItfN9mTJiJY",
       "t": "ELDEN RING - COMO PEGAR A ALGEMA DE MOHG | ATUALIZADO 2025!",
       "data": "2024-07-16T15:30:04Z",
-      "views": 3805,
+      "views": 3806,
       "img": "https://i.ytimg.com/vi/ItfN9mTJiJY/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=ItfN9mTJiJY"
     }
@@ -2010,19 +2010,6 @@
       "link": "https://www.igdb.com/games/aetherian-chronicles"
     },
     {
-      "t": "Dragon's Brew",
-      "data": "2026-12-31",
-      "plats": [
-        "Xbox",
-        "PC",
-        "PS5",
-        "Switch"
-      ],
-      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob7xl.jpg",
-      "hype": 2,
-      "link": "https://www.igdb.com/games/dragons-brew"
-    },
-    {
       "t": "Inazuma Eleven Re",
       "data": "2026-12-31",
       "plats": [
@@ -2616,16 +2603,6 @@
       "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9wt1.jpg",
       "hype": 2,
       "link": "https://www.igdb.com/games/the-shadow-beneath"
-    },
-    {
-      "t": "Deep Pixel Melancholy",
-      "data": "2026-12-31",
-      "plats": [
-        "PC"
-      ],
-      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9wyg.jpg",
-      "hype": 6,
-      "link": "https://www.igdb.com/games/deep-pixel-melancholy"
     },
     {
       "t": "100 Barcelona Cats",
@@ -4609,6 +4586,26 @@
       "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc0nb.jpg",
       "hype": 3,
       "link": "https://www.igdb.com/games/the-house-always-wins--1"
+    },
+    {
+      "t": "The Little Crumb",
+      "data": "2026-12-31",
+      "plats": [
+        "PC"
+      ],
+      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc213.jpg",
+      "hype": 1,
+      "link": "https://www.igdb.com/games/the-little-crumb"
+    },
+    {
+      "t": "ForMind",
+      "data": "2026-12-31",
+      "plats": [
+        "PC"
+      ],
+      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc1w2.jpg",
+      "hype": 2,
+      "link": "https://www.igdb.com/games/formind--1"
     }
   ],
   "musicas": []
