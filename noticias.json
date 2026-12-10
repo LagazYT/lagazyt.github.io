@@ -1,15 +1,24 @@
 {
-  "atualizadoEm": "2026-12-10T10:49:02.889Z",
+  "atualizadoEm": "2026-12-10T11:19:10.213Z",
   "noticias": [
     {
-      "t": "Remake de Star Wars: KOTOR vaza na loja do Xbox com chegada ao Game Pass",
+      "t": "GTA 6: Se você sai dos assaltos com pouco dinheiro é porque não está olhando o banheiro das lojas",
+      "d": "Vitrines, cofres e... vasos?! É normal ignorar este cômodo na hora dos assaltos.",
+      "link": "https://br.ign.com/grand-theft-auto-vi/158328/gta-6-se-voce-sai-dos-assaltos-com-pouco-dinheiro-e-porque-nao-esta-olhando-o-banheiro-das-lojas",
+      "fonte": "IGN Brasil",
+      "data": "2026-12-10T11:00:30.000Z",
+      "c": "Geral",
+      "img": "https://sm.ign.com/ign_br/photo/default/gta-6-jason-and-lucia-1795799950723_71y4.jpg"
+    },
+    {
+      "t": "Acordo | Este jogo de festa cheio de ação está disponível gratuitamente no Switch e no Switch 2",
       "d": "",
-      "link": "https://gamecentral.com.br/post/remake-de-star-wars-kotor-vaza-na-loja-do-xbox-com-chegada-ao-game-pass",
-      "fonte": "gamecentral.com.br",
-      "data": "2026-12-10T10:44:41.000Z",
+      "link": "https://www.notebookcheck.info/Este-jogo-de-festa-cheio-de-acao-esta-disponivel-gratuitamente-no-Switch-e-no-Switch-2.1474035.0.html",
+      "fonte": "Notebookcheck.info",
+      "data": "2026-12-10T10:28:00.000Z",
       "c": "Consoles",
-      "img": "https://midia.gamecentral.com.br/uploads/20261210-104353-e6a05a37e7b2b4c1.webp",
-      "orig": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNTlwNEhQYmlkSk1SWE1QaWszckFnTnRuMS1IdkIyaHRsQVhVODViRXJQU2hhaWFVR1pFb0FjQk9RWTk5dUFBanlleFdqNGg5MHhPX0JZSEJRSzlTaHFEUGcxUTItbDJlcHZlQlJKTkx0Q2o0NUt0d3lKM1A1amNEaWZ1N2t1RDdoVm15NllKQ2doaWlYZU1fZUp0aGNKa1N3aXZnZV9R?oc=5"
+      "img": "https://www.notebookcheck.info/fileadmin/Notebooks/News/_nc5/Rawr-Off-free-on-Switch.jpg",
+      "orig": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOVExNVjM4VmVYSHVueGRIMjBFT2xDMzhxRFlVRkRqbkVMQWhCb1hrTHlMYk5hMTIzUWlWZWdLcVFQNDhLYVRIS3ktQS1tN1JjQnRGOExwdWlhalNCRjVlY2lzTUg1N2I0VGNuQ2tLcERVaHFQUG1lVXR4cllSNXIwWU11WkRVVnczSDM1X19ualVxcGpCUWcyVFAwcW9md2RtWm9KRnpCQlZOVmllcXRCV0lxSHJ5bVdISm9EbTJ0TkprVEFaMGsxUnZyWjE?oc=5"
     },
     {
       "t": "Until Dawn 2 | PlayStation fará transmissão interativa de gameplay com decisões tomadas pelo público",
@@ -271,15 +280,6 @@
       "data": "2026-12-09T15:37:21.000Z",
       "c": "Geral",
       "img": "https://sm.ign.com/ign_br/screenshot/default/apresentacao-proposta-comercial-basica-e-simples-em-tons-de_u21d.png"
-    },
-    {
-      "t": "Spyro A Realm Beyond deve chegar em abril, diz vazamento",
-      "d": "Ao que tudo indica, Spyro A Realm Beyond deve estar na TGA e ganha data para 2027",
-      "link": "https://flowgames.gg/spyro-a-realm-beyond-deve-chegar-em-abril-vazamento/",
-      "fonte": "Flow Games",
-      "data": "2026-12-09T15:12:05.000Z",
-      "c": "Lançamentos",
-      "img": "https://flowgames.gg/wp-content/uploads/2024/03/OwXdZDVCaUNC2Es9THoy88CYRtQeq0O8.jpg"
     }
   ],
   "videos": [
@@ -383,7 +383,7 @@
       "id": "gZSUZuB5jJ0",
       "t": "PICTO INSANO MUITO ROUBADO TENHA MAIS TURNOS | EXPEDITION 33",
       "data": "2025-05-22T17:01:01Z",
-      "views": 2402,
+      "views": 2401,
       "img": "https://i.ytimg.com/vi/gZSUZuB5jJ0/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=gZSUZuB5jJ0"
     },
