@@ -1,6 +1,16 @@
 {
-  "atualizadoEm": "2026-12-09T23:51:55.109Z",
+  "atualizadoEm": "2026-12-10T00:22:03.202Z",
   "noticias": [
+    {
+      "t": "Microsoft libera criação de fundos animados para Xbox no Windows 11",
+      "d": "",
+      "link": "https://www.adrenaline.com.br/games/xbox/microsoft-libera-criacao-de-fundos-animados-para-xbox-no-windows-11/",
+      "fonte": "Adrenaline",
+      "data": "2026-12-10T00:09:00.000Z",
+      "c": "Consoles",
+      "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/microsoft-libera-criacao-de-fundos-animados-para-xbox-no-windows-11-cover-1.jpg",
+      "orig": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNFVURnRkd0t5S3BDSzVGOTJHSmNfWjNOUTZ0RDJwY3htRk13Qk1MeHhLaHA2TWtsZTE0cDRYTlRjRl9MOUVCZ25TUXlmUHVpb2VucDBRdV8xMzR4WkIyOGY3dHZseXo5TmE3OFpGdnM0ajdOUHlGNEJLWlU2SW5ZMzhOQ3FMamJoNjJpQWFzWm9wZEp2RXVnNTVDdVBpaXRfZWp1QzJoN1pLX1ZxaVE?oc=5"
+    },
     {
       "t": "Salt and Sacrilege chega ao Xbox em 2027",
       "d": "",
@@ -269,15 +279,6 @@
       "data": "2026-12-09T14:15:00.000Z",
       "c": "Eventos",
       "img": "https://www.estadao.com.br/resizer/v2/KIWHT2SZEZGG7CL2EMCR36PHVQ.jpg?quality=80&auth=4535fc58245dd0fbdbbe3b58bb593f4ef5d66bc7bd24a82091d8f981caa8bc76&width=710"
-    },
-    {
-      "t": "Rumores de GTA 6 no PC esquentam após atualização da Rockstar na Steam",
-      "d": "Movimentação da Rockstar na Steam chamou a atenção dos jogadores",
-      "link": "https://flowgames.gg/gta-6-no-pc-rockstar-faz-alteracoes-na-steam/",
-      "fonte": "Flow Games",
-      "data": "2026-12-09T14:03:46.000Z",
-      "c": "PC",
-      "img": "https://flowgames.gg/wp-content/uploads/2026/11/GTA-6-36.jpg"
     }
   ],
   "videos": [
@@ -477,7 +478,7 @@
       "id": "0B4-LV8vwI8",
       "t": "ARMA MUITO ROUBADA PARA O MONOCO + PICTO INSANO | EXPEDITION 33!",
       "data": "2025-05-11T16:00:01Z",
-      "views": 3155,
+      "views": 3154,
       "img": "https://i.ytimg.com/vi/0B4-LV8vwI8/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=0B4-LV8vwI8"
     },
@@ -491,160 +492,6 @@
     }
   ],
   "lancamentos": [
-    {
-      "t": "Professor Layton and the New World of Steam",
-      "data": "2026-12-10",
-      "plats": [
-        "Switch 2",
-        "PC",
-        "PS5",
-        "Switch"
-      ],
-      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/codgg1.jpg",
-      "hype": 37,
-      "link": "https://www.igdb.com/games/professor-layton-and-the-new-world-of-steam"
-    },
-    {
-      "t": "Dark Age Dinos",
-      "data": "2026-12-10",
-      "plats": [
-        "PC"
-      ],
-      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6d3v.jpg",
-      "hype": 1,
-      "link": "https://www.igdb.com/games/dark-age-dinos"
-    },
-    {
-      "t": "4:AM",
-      "data": "2026-12-10",
-      "plats": [
-        "PC"
-      ],
-      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocth9.jpg",
-      "hype": 3,
-      "link": "https://www.igdb.com/games/4-am"
-    },
-    {
-      "t": "Hakuoki Ibun: Berezinskii no Majo",
-      "data": "2026-12-10",
-      "plats": [
-        "Switch"
-      ],
-      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobq4x.jpg",
-      "hype": 2,
-      "link": "https://www.igdb.com/games/hakuoki-ibun-berezinskii-no-majo"
-    },
-    {
-      "t": "Outcity",
-      "data": "2026-12-10",
-      "plats": [
-        "Switch 2",
-        "PC"
-      ],
-      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coavq5.jpg",
-      "hype": 1,
-      "link": "https://www.igdb.com/games/outcity"
-    },
-    {
-      "t": "Stage Tour",
-      "data": "2026-12-10",
-      "plats": [
-        "Xbox",
-        "Switch 2",
-        "PC",
-        "PS5"
-      ],
-      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocriy.jpg",
-      "hype": 15,
-      "link": "https://www.igdb.com/games/stage-tour"
-    },
-    {
-      "t": "Attack on Titan 3",
-      "data": "2026-12-10",
-      "plats": [
-        "Xbox",
-        "Switch 2",
-        "PC",
-        "PS5"
-      ],
-      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocn7y.jpg",
-      "hype": 17,
-      "link": "https://www.igdb.com/games/attack-on-titan-3"
-    },
-    {
-      "t": "Abyssal Lapidary",
-      "data": "2026-12-10",
-      "plats": [
-        "PC"
-      ],
-      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod8s6.jpg",
-      "hype": 1,
-      "link": "https://www.igdb.com/games/abyssal-lapidary"
-    },
-    {
-      "t": "Hoop Dynasty: Rise of a Legend",
-      "data": "2026-12-10",
-      "plats": [
-        "PC"
-      ],
-      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod2a7.jpg",
-      "hype": 1,
-      "link": "https://www.igdb.com/games/hoop-dynasty-rise-of-a-legend"
-    },
-    {
-      "t": "10 Million Pixels",
-      "data": "2026-12-10",
-      "plats": [
-        "PC"
-      ],
-      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod7ys.jpg",
-      "hype": 2,
-      "link": "https://www.igdb.com/games/10-million-pixels"
-    },
-    {
-      "t": "Ninja Baseball League-Man: Bases Loaded",
-      "data": "2026-12-10",
-      "plats": [
-        "Xbox",
-        "Switch 2",
-        "PC",
-        "PS5"
-      ],
-      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocqe8.jpg",
-      "hype": 2,
-      "link": "https://www.igdb.com/games/ninja-baseball-league-man-bases-loaded"
-    },
-    {
-      "t": "Picross S Climax",
-      "data": "2026-12-10",
-      "plats": [
-        "Switch 2",
-        "Switch"
-      ],
-      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocyx4.jpg",
-      "hype": 1,
-      "link": "https://www.igdb.com/games/picross-s-climax"
-    },
-    {
-      "t": "Ruff Day",
-      "data": "2026-12-10",
-      "plats": [
-        "PC"
-      ],
-      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod8s8.jpg",
-      "hype": 2,
-      "link": "https://www.igdb.com/games/ruff-day"
-    },
-    {
-      "t": "That Damn Grass",
-      "data": "2026-12-10",
-      "plats": [
-        "PC"
-      ],
-      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/codgtf.jpg",
-      "hype": 3,
-      "link": "https://www.igdb.com/games/that-damn-grass"
-    },
     {
       "t": "OctaRace",
       "data": "2026-12-11",
@@ -1499,16 +1346,6 @@
       "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6lgy.jpg",
       "hype": 11,
       "link": "https://www.igdb.com/games/toxic-crusaders--4"
-    },
-    {
-      "t": "Surviving Deponia",
-      "data": "2026-12-31",
-      "plats": [
-        "PC"
-      ],
-      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6lw1.jpg",
-      "hype": 9,
-      "link": "https://www.igdb.com/games/surviving-deponia"
     },
     {
       "t": "Dread Pilots",
@@ -4619,6 +4456,159 @@
       "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobuz8.jpg",
       "hype": 1,
       "link": "https://www.igdb.com/games/please-fix-the-mess"
+    },
+    {
+      "t": "Sadko",
+      "data": "2026-12-31",
+      "plats": [
+        "PC"
+      ],
+      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobwa6.jpg",
+      "hype": 1,
+      "link": "https://www.igdb.com/games/sadko"
+    },
+    {
+      "t": "Backpack Alchemist",
+      "data": "2026-12-31",
+      "plats": [
+        "PC"
+      ],
+      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobwri.jpg",
+      "hype": 1,
+      "link": "https://www.igdb.com/games/backpack-alchemist"
+    },
+    {
+      "t": "The Mystery of Doomsday Valley",
+      "data": "2026-12-31",
+      "plats": [
+        "PC"
+      ],
+      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobxr9.jpg",
+      "hype": 1,
+      "link": "https://www.igdb.com/games/the-mystery-of-doomsday-valley"
+    },
+    {
+      "t": "Overserved: Food Fighters!",
+      "data": "2026-12-31",
+      "plats": [
+        "Xbox",
+        "PC",
+        "PS5",
+        "Switch"
+      ],
+      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocr9m.jpg",
+      "hype": 1,
+      "link": "https://www.igdb.com/games/overserved-food-fighters"
+    },
+    {
+      "t": "Secret Files: Tunguska - Remastered",
+      "data": "2026-12-31",
+      "plats": [
+        "PC"
+      ],
+      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobype.jpg",
+      "hype": 3,
+      "link": "https://www.igdb.com/games/secret-files-tunguska-remastered"
+    },
+    {
+      "t": "Astro Amigo",
+      "data": "2026-12-31",
+      "plats": [
+        "PC"
+      ],
+      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobz3f.jpg",
+      "hype": 1,
+      "link": "https://www.igdb.com/games/astro-amigo"
+    },
+    {
+      "t": "Bait Ball Party",
+      "data": "2026-12-31",
+      "plats": [
+        "PC"
+      ],
+      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobzss.jpg",
+      "hype": 1,
+      "link": "https://www.igdb.com/games/bait-ball-party"
+    },
+    {
+      "t": "Rich Flavors",
+      "data": "2026-12-31",
+      "plats": [
+        "PC"
+      ],
+      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobzux.jpg",
+      "hype": 2,
+      "link": "https://www.igdb.com/games/rich-flavors"
+    },
+    {
+      "t": "Trigonometric Equations",
+      "data": "2026-12-31",
+      "plats": [
+        "PC"
+      ],
+      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobzsq.jpg",
+      "hype": 1,
+      "link": "https://www.igdb.com/games/trigonometric-equations"
+    },
+    {
+      "t": "CitySpotter",
+      "data": "2026-12-31",
+      "plats": [
+        "PC"
+      ],
+      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobzzm.jpg",
+      "hype": 1,
+      "link": "https://www.igdb.com/games/cityspotter"
+    },
+    {
+      "t": "Scattered",
+      "data": "2026-12-31",
+      "plats": [
+        "PC"
+      ],
+      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobzzr.jpg",
+      "hype": 1,
+      "link": "https://www.igdb.com/games/scattered"
+    },
+    {
+      "t": "E.C.H.O.S",
+      "data": "2026-12-31",
+      "plats": [
+        "PC"
+      ],
+      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc0e4.jpg",
+      "hype": 1,
+      "link": "https://www.igdb.com/games/echos"
+    },
+    {
+      "t": "Step Into the Dark",
+      "data": "2026-12-31",
+      "plats": [
+        "PC"
+      ],
+      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc0hh.jpg",
+      "hype": 1,
+      "link": "https://www.igdb.com/games/step-into-the-dark"
+    },
+    {
+      "t": "The Kingsward",
+      "data": "2026-12-31",
+      "plats": [
+        "PC"
+      ],
+      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc0iv.jpg",
+      "hype": 1,
+      "link": "https://www.igdb.com/games/the-kingsward"
+    },
+    {
+      "t": "The House Always Wins",
+      "data": "2026-12-31",
+      "plats": [
+        "PC"
+      ],
+      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc0nb.jpg",
+      "hype": 3,
+      "link": "https://www.igdb.com/games/the-house-always-wins--1"
     }
   ],
   "musicas": []
