@@ -1,6 +1,16 @@
 {
-  "atualizadoEm": "2026-12-11T07:08:20.798Z",
+  "atualizadoEm": "2026-12-11T07:38:27.695Z",
   "noticias": [
+    {
+      "t": "Star Wars: KOTOR Remake terá versão Nintendo Switch 2",
+      "d": "",
+      "link": "https://www.eurogamer.pt/star-wars-kotor-remake-tera-versao-nintendo-switch-2",
+      "fonte": "Eurogamer.pt",
+      "data": "2026-12-11T07:17:00.000Z",
+      "c": "Consoles",
+      "img": "https://assetsio.gnwcdn.com/KOTOR-Remake-Ann_12-10-26-1440x810.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "orig": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVWhzcGNVcGM1ZGdPejBqd29CWDVFOERxQTkzMGhPZ1hOZGx5TmdDMC03cjlVOU5JLWJjUnJUOEkwRndZbzl5blBLZHNIbUt0UmhpZ3AtUW9PNEdqVU5RZTB0MU1haXhFQ2p6NXJHNGdfVE1WdFlrOHdDRkZYaW5xcGsxaw?oc=5"
+    },
     {
       "t": "GTA 6 ganha prêmio de Jogo do Ano no Game Awards 2026; veja lista completa",
       "d": "",
@@ -40,16 +50,6 @@
       "c": "Consoles",
       "img": "https://projectn.com.br/wp-content/uploads/2026/12/switch2_duskbloods.jpg",
       "orig": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPenIxQTB3R2dKbFh4YU9FU1hWeTA0aGdpOExVeU5BOTQwczl4ejk3Rmhvb1lHaTZRdnNsalREb016T1Zxc0s3Z2ktaXNjTkNhQkRCWXRCRmRiN3pUUllnMVNLNm52dzE0Z1NCQ1BQUVZsQW9zWGlVMFJDdGJOMTI3RDd2WEc3TDl4Sl9Ndk95dG5Ld1YxS3p1aDhBODgzRVI5WmxiNkloX3I4WjBsZnhB?oc=5"
-    },
-    {
-      "t": "Resumo The Game Awards 2026: veja todos os trailers e anúncios do Oscar dos Games",
-      "d": "",
-      "link": "https://www.estadao.com.br/tecmundo/voxel/resumo-the-game-awards-2026-veja-todos-os-trailers-e-anuncios-do-oscar-dos-games/",
-      "fonte": "Estadão",
-      "data": "2026-12-11T04:58:54.000Z",
-      "c": "Eventos",
-      "img": "https://www.estadao.com.br/resizer/v2/K6MNUOLXLRBNTJJOQSVPD4SIUU.jpg?quality=80&auth=b8d534bccfc98fb400d7d03baac150d6fcbe801993ae226abc0c3b0d4c340e5e&width=1200&height=630&focal=957,636",
-      "orig": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeUdTeWdTNVNsRGd5MWFfWlJnZGJQR3E0OHlpN3RZeS1LWTBlYWZaZ2VTUkNfbFF1eGVpRnhYT3A5cnQtOTNYR3RuSTV5Y2x1YndHbkFvV0MzalBZQXJJU2lLRGFJT0xsWHdQS1I2YTB6Z2piVUtSemhsQnZQaEY3RVlvZmFOUlR5U0U3V21MY1VOVGJVMFg5QnYyeEV1dG1QT2t0c1duNjZmZk9BOXdJUGZIM2JiYjRfS2JQNV93OEzSAcYBQVVfeXFMTkxQMjlVbXRWcWlsQ3hJQmZ1RHA4NHJoZDBic3EyZHVKOVRHM0pLVjR0SHh5U1pfd3U3eUY1NDdDSlh0R1BXV1VDWXVtbmd5NXdtNVpmQ0lqcG9CbUY2anZCdzJXZHp3SFNTczdHbllNMlNqdnhxNFNrTE9PVTUybkVKbjUyX0xqbE5WdG5CTzBYLWxJOFZ4TFZCcEh2cTN1TWxmT1VBSzREcVJyZUptNHA5R0dHcDFweGd0RENrYWtnR3htdW5n?oc=5"
     },
     {
       "t": "Prévia: Exodus diverte com mecânicas e combate robusto",
@@ -444,7 +444,7 @@
       "id": "9L9748hEUTM",
       "t": "PICTO INSANO MUITO ROUBADO FIQUE IMORTAL | EXPEDITION 33",
       "data": "2025-05-15T18:00:09Z",
-      "views": 20713,
+      "views": 20717,
       "img": "https://i.ytimg.com/vi/9L9748hEUTM/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=9L9748hEUTM"
     },
@@ -460,7 +460,7 @@
       "id": "ugGDjTdbvpU",
       "t": "MELHOR ARMA PARA MAELLE APÓS O NERF | EXPEDITION 33!",
       "data": "2025-05-13T17:30:14Z",
-      "views": 5573,
+      "views": 5574,
       "img": "https://i.ytimg.com/vi/ugGDjTdbvpU/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=ugGDjTdbvpU"
     },
