@@ -1,282 +1,282 @@
 {
-  "atualizadoEm": "2026-12-11T08:38:44.873Z",
+  "atualizadoEm": "2026-12-11T21:02:27.871Z",
   "noticias": [
     {
-      "t": "Injustice 3 é anunciado para Nintendo Switch 2 e chega em 27 de abril de 2027",
-      "d": "",
-      "link": "https://www.nintendoblast.com.br/2026/12/injustice-3-e-anunciado-para-nintendo-switch-2-e-chega-em-27-de-abril-de-2027.html",
-      "fonte": "Nintendo Blast",
-      "data": "2026-12-11T08:38:00.000Z",
-      "c": "Consoles",
-      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg4iYvzaoyOtGoOeny0ldSH8GmVKGcrbQnN4VBVbKSVJIafhkF3YfIeT-P7uu-h3iBxui6tcwdASDMtKEMboewHw5tPC03IWBJJdQCWByF-L__Lv61Uq_U4SwGS3Ye2H5idFqgNJnuDuEgMWSmsxyOftSxGq98pgQ-tI4WtPTypGkYctuEybrHbhAGuEjub/w1200-h630-p-k-no-nu/image.png",
-      "orig": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMUVHUGczRHdNMUZ3ZHlrX2Q5bm1LUVJuUzFKd0M0SFBLcFdWaURmQ1FyS2NMLWpGTlBPWUVEZUxXNWoybVpKTE1OVm1PSUQzZmpwTVl1RHhjYTBuUVdKZDBOUG5Vbi1JTkFzaXJLRTVzcERMRlRuWmdSUFJHTU5OdW9FdW43UURDb1B6MndlSVlETk0zckI1WHFId0lZVlBScjhQT2FXX0c0M3BZaHZWMmgxRmx2WnhSb2twTTZsV2g?oc=5"
+      "t": "Mega Man Dual Override retorna com união perfeita entre nostalgia e modernidade",
+      "d": "O retorno de um dos robôs mais amados dos videogames",
+      "link": "https://br.ign.com/mega-man-dual-override/158466/mega-man-dual-override-retorna-com-uniao-perfeita-entre-nostalgia-e-modernidade",
+      "fonte": "IGN Brasil",
+      "data": "2026-12-11T20:47:54.000Z",
+      "c": "Geral",
+      "img": "https://sm.ign.com/ign_br/screenshot/default/mm_z9g2.jpg"
     },
     {
-      "t": "OKU é confirmado para Android e Google Play Games no PC",
+      "t": "Discurso no Game Awards 2026 termina com pedido de boicote ao Xbox; entenda",
       "d": "",
-      "link": "https://pizzafria.ig.com.br/news/oku-android-google-play-pc/",
-      "fonte": "Pizza Fria",
-      "data": "2026-12-11T08:00:00.000Z",
+      "link": "https://tmc.com.br/entretenimento/discurso-game-awards-2026-boicote-xbox-entenda/",
+      "fonte": "tmc.com.br",
+      "data": "2026-12-11T20:41:59.000Z",
+      "c": "Consoles",
+      "img": "https://tmc.com.br/wp-content/uploads/2026/12/images-38.jpg.webp",
+      "orig": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNmRWNE5UNENCR3ZmMV9MVXR2RUZwQ3I0blhhOWotbTI1SXI4TElZYUZuUTBuYmh3T1hncGdEbWU3Rm9Ua2NKSnNMTGZNcUp5LUZLaXVCX19idWZTa3IxeWt1ZjhjbzJvSExJZGhvdWZ6ZjZQa1pOcnhCRElpOXR0eVN0eVpNRVZI?oc=5"
+    },
+    {
+      "t": "GTA 6: música com Justice e The Weeknd é revelada",
+      "d": "O álbum Grand Theft Auto VI: The Original Score de GTA 6 foi lançado e traz música inédita de Justice com The Weeknd",
+      "link": "https://flowgames.gg/gta-6-musica-com-justice-e-the-weeknd-e-revelada/",
+      "fonte": "Flow Games",
+      "data": "2026-12-11T20:30:05.000Z",
+      "c": "Lançamentos",
+      "img": "https://www.youtube.com/embed/8HbTVEnDTAU"
+    },
+    {
+      "t": "The Game Awards 2026 foi histórico, mas tem problema que foi ignorado por todos",
+      "d": "",
+      "link": "https://www.estadao.com.br/tecmundo/voxel/the-game-awards-2026-foi-historico-mas-tem-problema-que-foi-ignorado-por-todos/",
+      "fonte": "TecMundo",
+      "data": "2026-12-11T20:30:00.000Z",
+      "c": "Eventos",
+      "img": "https://www.estadao.com.br/resizer/v2/WYH4FA3MKJDJ3O3Z5QHPCLT7FM.png?quality=80&auth=903407ae8a3f2c6780445dba33dbc11fa22cd2ab500f3fb58df9558c21856541&width=710"
+    },
+    {
+      "t": "It Takes Another Two foi ótima surpresa no TGA 2026",
+      "d": "Veja o trailer de revelação de It Takes Another Two",
+      "link": "https://flowgames.gg/it-takes-another-two-foi-otima-surpresa-no-tga-2026/",
+      "fonte": "Flow Games",
+      "data": "2026-12-11T20:22:16.000Z",
+      "c": "Lançamentos",
+      "img": "https://www.youtube.com/embed/c5oHb1s-aiQ"
+    },
+    {
+      "t": "“GTA VI” confirma favoritismo e leva prêmio de jogo do ano no The Game Awards",
+      "d": "",
+      "link": "https://super.abril.com.br/cultura/gta-vi-confirma-favoritismo-e-leva-premio-de-jogo-do-ano-no-the-game-awards/",
+      "fonte": "Superinteressante",
+      "data": "2026-12-11T19:58:00.000Z",
+      "c": "Eventos",
+      "img": "https://super.abril.com.br/wp-content/uploads/2026/11/SI_atestado-GTA-qual-queda-atividade-economica-por-lancamento_site.jpg?quality=70&strip=info&resize=1200,630&crop=1",
+      "orig": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPXzhPbUN6YS1qT1RkUVR2UU9rdjRlVmxjcWF0YjFjeHV2emhSVWFRdzVLbGhFMjhuckhrRHVsZDZqbFpab1BTMlFwRDJRU0FkSXlUb0xkRDFFTzVFVVNqR2ROLUNtNm1MZ0o4RXRON1M3dlFOUHN2WmRXRjlrYlpoNG5wTlJXZTdjM21FTFY5OVpPM1VrZk9kVmliMjkxenJjZVVEU1FvSHFXSTV6UzRWbw?oc=5"
+    },
+    {
+      "t": "Meu PC roda Final Fantasy 7 Revelation? Veja requisitos",
+      "d": "A Square Enix divulgou os requisitos mínimos para rodar Final Fantasy 7 Revelation no PC, venha ver",
+      "link": "https://flowgames.gg/meu-pc-roda-final-fantasy-7-revelation-veja-requisito/",
+      "fonte": "Flow Games",
+      "data": "2026-12-11T19:32:54.000Z",
       "c": "PC",
-      "img": "https://pizzafria.ig.com.br/wp-content/uploads/2026/12/OKU-key-art-1920x1080-1.jpg",
-      "orig": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1kMmc2OGZNa25HZWkzd0RnempiUWk0UlRaRjJjdkRrTGx4T2hwM3ZTdElzdnItTXlHdWM1S1NFUXhuSkZSVWNxaDZTOXp3QjJyNURWNnZBRngwdHJVRUxvWEUtUzNZbHpYcndNbg?oc=5"
+      "img": "https://flowgames.gg/wp-content/uploads/2026/07/EGS_FINALFANTASYVIIREVELATION_SquareEnix_S1_2560x1440-dfbab10deabb472b8a621cf7f8efb3f9.jpg"
     },
     {
-      "t": "Star Wars: KOTOR Remake terá versão Nintendo Switch 2",
+      "t": "The Game Awards: XBOX responde ao discurso de boicote à empresa feito por vencedor da categoria Jogos com Impacto",
       "d": "",
-      "link": "https://www.eurogamer.pt/star-wars-kotor-remake-tera-versao-nintendo-switch-2",
-      "fonte": "Eurogamer.pt",
-      "data": "2026-12-11T07:17:00.000Z",
+      "link": "https://www.gameblast.com.br/2026/12/the-game-awards-xbox-responde-discurso-boicote-a-empresa-feito-por-vencedor-da-categoria-jogos-com-impacto.html",
+      "fonte": "GameBlast",
+      "data": "2026-12-11T19:32:25.000Z",
       "c": "Consoles",
-      "img": "https://assetsio.gnwcdn.com/KOTOR-Remake-Ann_12-10-26-1440x810.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "orig": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVWhzcGNVcGM1ZGdPejBqd29CWDVFOERxQTkzMGhPZ1hOZGx5TmdDMC03cjlVOU5JLWJjUnJUOEkwRndZbzl5blBLZHNIbUt0UmhpZ3AtUW9PNEdqVU5RZTB0MU1haXhFQ2p6NXJHNGdfVE1WdFlrOHdDRkZYaW5xcGsxaw?oc=5"
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhhC93JxcqyO-Xm-jb_a9a0IjacCt2DybqLrcXNIX-sqb907gyiyy8Gfz7yp-a64Q1w2cLuFJbTz0AOz3OqxpBd62DeVIfeUfWADRZJeU_6PBUEbWBXEZPG4fE0EK8MLAZWo_G8i_Arsiebsh2V-9YM_z3kCLL8DSHVcNOiuBV3nsKa3AN3EoPx2bE4Skw/w1200-h630-p-k-no-nu/the-game-awards-xbox-responde-discurso-boicote-a-empresa-feito-por-vencedor-da-categoria-jogos-com-impacto.png",
+      "orig": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNdFVpTFpWcWcyVERvZ1hMQlhOTUZaMmVvc2tsVmpCNElhMFB6bWdySW1SQk5tVjVoV0V0ektGQ2FfUENsX2VuMVdIblpOdEdmSFoyOE40d2Q1cmVTVklBWkp5N3I3S2dZaXZpaXlIdFpmTXhCbzVKeWZlS3Y1ZllrWHE2VDEtbC04YnpJcE5JYXNGNm5MX3luM0JwQl96ZFdVdzV6aE1zTzlvX1ZXYXJoX19nbFdGTjFkblhMMVhyanRSNDBVNVZQQUktWVJ2M19USmVoNlJHZ0lDZVoyampWMVdn?oc=5"
     },
     {
-      "t": "Ajoelhe-se perante o DOOMBOX do XBOX, um console exclusivo do Doutor Destino",
+      "t": "Média de GTA 6 cai e jogo deixa temporariamente de ser o melhor avaliado de todos os tempos",
       "d": "",
-      "link": "https://hypebeast.com/pt/2026/12/microsoft-xbox-series-x-dr-doom-doombox-collaboration-infotrashed",
-      "fonte": "Hypebeast",
-      "data": "2026-12-11T05:37:23.000Z",
-      "c": "Consoles",
-      "img": "",
-      "orig": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNXJUWGJJN1dlc2NPalJkSkNSU19ROVNrSThEUXVmSUhiVExWOEJyYXNiYjE1VHVIWGE4WjRHWVd6SXJqajFNQWRBQTZ6WGNaX09ZSnJBc2pwNGVUTTN5U1MwRXB0NlVRSmJqRF9FZTYwUTZhbnJfbHM5am1xZzY3NDZ6b1YzMTdid0hIWExZRW9uMzZ0Um43LW05dXAyU1k?oc=5"
-    },
-    {
-      "t": "The Duskbloods – Nintendo detalha edições, amiibo e Switch 2 temático; mídia física será um Game-Key Card",
-      "d": "",
-      "link": "https://universonintendo.com/the-duskbloods-nintendo-detalha-edicoes-amiibo-e-switch-2-tematico-midia-fisica-sera-um-game-key-card/",
-      "fonte": "Universo Nintendo",
-      "data": "2026-12-11T05:34:25.000Z",
-      "c": "Consoles",
-      "img": "https://universonintendo.com/wp-content/uploads/2026/12/The-Duskbloods-NS2.jpeg",
-      "orig": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSmpyMXdCQWloVFNfaW51Z29PZFg2WFBEV09pV3J5ZmluNWFROGctX1BJRHU1dUVyWHdNVjNuZDZFbi1wUHVmeGQ0TVA5a2pGQ3JUdmltMEVMcTdxeE43Q1c4SzFBa3VpLVFGcHYxaTE2OGpoVkk1ektNTV9RZmJtTXZVbW45MVk4T3V5MEFTSUVJdG12dXdFbElJaDFkVV9WRHNJVm03Z29fOEVDdXNWUTdUSUZGX3diQXZ0RGsxb1RsQ2lFRXl5OFpWOA?oc=5"
-    },
-    {
-      "t": "Prévia: Exodus diverte com mecânicas e combate robusto",
-      "d": "Apesar de alguns deslizes, a versão de demonstração de Exodus mostra qualidade e impressiona com combate divertido",
-      "link": "https://flowgames.gg/previa-exodus-diverte-com-mecanicas-e-combate-robusto/",
-      "fonte": "Flow Games",
-      "data": "2026-12-11T04:35:57.000Z",
+      "link": "https://www.estadao.com.br/tecmundo/voxel/media-de-gta-6-cai-e-jogo-deixa-temporariamente-de-ser-o-melhor-avaliado-de-todos-os-tempos/",
+      "fonte": "TecMundo",
+      "data": "2026-12-11T19:15:00.000Z",
       "c": "Geral",
-      "img": "https://flowgames.gg/wp-content/uploads/2026/06/batch_Exodus_Screenshot_05.jpg"
+      "img": "https://www.estadao.com.br/resizer/v2/7JDO6YKSVBH2XOEBTIZNMK5FRY.jpg?quality=80&auth=f0159047cc5a24b2313c7fb470a5af7ad063046ee4e5cdb6ea5eb4f4e556e427&width=710"
     },
     {
-      "t": "Star Wars KOTR Remake brilha no TGA 2026!",
-      "d": "Star Wars Knights of the Old Republic está de volta!",
-      "link": "https://flowgames.gg/star-wars-knights-of-the-old-republic-tga-2026-video/",
-      "fonte": "Flow Games",
-      "data": "2026-12-11T04:32:15.000Z",
-      "c": "Geral",
-      "img": "https://www.youtube.com/embed/hSjKQdxYSFI"
-    },
-    {
-      "t": "Star Wars: Knights of the Old Republic Remake Capturas",
+      "t": "Próxima semana em XBOX: novos jogos de 14 a 18 de dezembro",
       "d": "",
-      "link": "https://br.ign.com/star-wars-knights-of-the-old-republic-remake/158448/star-wars-knights-of-the-old-republic-remake-capturas",
-      "fonte": "IGN Brasil",
-      "data": "2026-12-11T04:23:44.000Z",
-      "c": "Geral",
-      "img": "https://sm.ign.com/ign_br/gallery/s/star-wars-/star-wars-knights-of-the-old-republic-remake-screenshots_89gn.jpg"
-    },
-    {
-      "t": "GTA 6 ganha o prêmio de GOTY no The Game Awards 2026",
-      "d": "Para finalizar a noite, o GTA 6 se consagrou como o Jogo do Ano no The Game Awards 2026",
-      "link": "https://flowgames.gg/gta-6-ganha-o-premio-de-goty-no-the-game-awards-2026/",
-      "fonte": "Flow Games",
-      "data": "2026-12-11T04:22:57.000Z",
-      "c": "Eventos",
-      "img": "https://flowgames.gg/wp-content/uploads/2026/11/GTA-6-15.jpg"
-    },
-    {
-      "t": "Capcom anuncia Ace Attorney: Next Chapter no The Game Awards 2026",
-      "d": "Não há objeção A Capcom anunciou que está desenvolvendo ativamente o próximo jogo da série Ace Attorney. Intitulado Ace Attorney: Next Chapter, o jogo ainda não tem data de lançamento, mas a...",
-      "link": "https://br.ign.com/the-great-ace-attorney/158444/capcom-anuncia-ace-attorney-next-chapter-no-the-game-awards-2026",
-      "fonte": "IGN Brasil",
-      "data": "2026-12-11T04:22:27.000Z",
-      "c": "Eventos",
-      "img": "https://sm.ign.com/ign_br/news/c/capcom-ann/capcom-announces-ace-attorney-next-chapter-in-development_ts8d.jpg"
-    },
-    {
-      "t": "Retorno de BioShock, Resident Evil: Veronica, Injustice 3, Lady Gaga em The Witcher 4, Judas e mais: os principais anúncios do The Game Awards 2026",
-      "d": "Os próximos anos prometem muito O ano de 2027 promete muito",
-      "link": "https://br.ign.com/resident-evil-veronica/158344/retorno-de-bioshock-resident-evil-veronica-injustice-3-lady-gaga-em-the-witcher-4-judas-e-mais-os-pr",
-      "fonte": "IGN Brasil",
-      "data": "2026-12-11T04:16:49.000Z",
-      "c": "Eventos",
-      "img": "https://sm.ign.com/ign_br/screenshot/default/imagem-2026-12-11-011632638_bedw.jpg"
-    },
-    {
-      "t": "Dead Rising: Wreckoning - Trailer Oficial | The Game Awards 2026",
-      "d": "",
-      "link": "https://br.ign.com/dead-rising-wreckoning/158449/dead-rising-wreckoning-trailer-oficial-the-game-awards-2026",
-      "fonte": "IGN Brasil",
-      "data": "2026-12-11T04:16:28.000Z",
-      "c": "Eventos",
-      "img": "https://sm.ign.com/ign_br/video/d/dead-risin/dead-rising-wreckoning-official-reveal-trailer-the-game-awar_mva2.jpg"
-    },
-    {
-      "t": "GTA 6 é eleito Jogo do Ano no The Game Awards 2026 e vence em quase todas as categorias que disputou",
-      "d": "Alguém esperava algo diferente? Para surpresa de provavelmente ninguém, Grand Theft Auto VI foi eleito Jogo do Ano no The Game Awards 2026. O prêmio foi entregue por Guillaume Broche, diretor da...",
-      "link": "https://br.ign.com/grand-theft-auto-vi/158443/gta-6-e-eleito-jogo-do-ano-no-the-game-awards-2026-e-vence-em-quase-todas-as-categorias-que-disputou",
-      "fonte": "IGN Brasil",
-      "data": "2026-12-11T04:16:21.000Z",
-      "c": "Eventos",
-      "img": "https://sm.ign.com/ign_br/news/g/gta-6-fans/gta-6-fans-discover-eerie-cryptic-message-hidden-inside-of-a_jz6c.jpg"
-    },
-    {
-      "t": "Remake de Star Wars: Knights of the Old Republic é oficialmente revelado no The Game Awards 2026",
-      "d": "Personagem do jogador falará pela primeira vez! O remake de Star Wars: Knights of the Old Republic foi revelado oficialmente no The Game Awards , depois que a Microsoft vazou seu trailer e imagens...",
-      "link": "https://br.ign.com/star-wars-knights-of-the-old-republic-remake/158442/remake-de-star-wars-knights-of-the-old-republic-e-oficialmente-revelado-no-the-game-awards-2026",
-      "fonte": "IGN Brasil",
-      "data": "2026-12-11T04:15:45.000Z",
-      "c": "Eventos",
-      "img": "https://sm.ign.com/ign_br/news/s/star-wars-/star-wars-knights-of-the-old-republic-remake-officially-reve_ytej.jpg"
-    },
-    {
-      "t": "Forza Horizon 6: Racer's Paradise - Expansão | The Game Awards 2026",
-      "d": "",
-      "link": "https://br.ign.com/forza-horizon-6/158447/forza-horizon-6-racers-paradise-expansao-the-game-awards-2026",
-      "fonte": "IGN Brasil",
-      "data": "2026-12-11T04:15:17.000Z",
-      "c": "Eventos",
-      "img": "https://sm.ign.com/ign_br/video/f/forza-hori/forza-horizon-6-racers-paradise-expansion-release-date-trail_j5kj.png"
-    },
-    {
-      "t": "Forza Horizon 6: Racers Paradise Trailer oficial",
-      "d": "",
-      "link": "https://br.ign.com/forza-motorsport-6/158446/forza-horizon-6-racers-paradise-trailer-oficial",
-      "fonte": "IGN Brasil",
-      "data": "2026-12-11T04:15:00.000Z",
-      "c": "Lançamentos",
-      "img": "https://sm.ign.com/ign_br/video/f/forza-hori/forza-horizon-6-racers-paradise-expansion-reveal-trailer_y7da.jpg"
-    },
-    {
-      "t": "GTA 6 vence o prêmio de Jogo do Ano no The Game Awards 2026",
-      "d": "",
-      "link": "https://www.estadao.com.br/tecmundo/voxel/goty-gta-6-vence-o-premio-de-jogo-do-ano-no-the-game-awards-2026/",
-      "fonte": "TecMundo",
-      "data": "2026-12-11T04:11:00.000Z",
-      "c": "Eventos",
-      "img": "https://www.estadao.com.br/resizer/v2/T2QHF23XEVE4DKDL3RBR7BDMCM.jpg?quality=80&auth=410cf98c982229a9ed85958521d413719d0f429af362c195eaf6c261df84175e&width=710"
-    },
-    {
-      "t": "Injustice 3 é revelado oficialmente no TGA 2026",
-      "d": "Injustice 3 é uma grande surpresa do the Game Awards 2026",
-      "link": "https://flowgames.gg/injustice-3-revelado-trailer-no-the-game-awards-2026/",
-      "fonte": "Flow Games",
-      "data": "2026-12-11T04:10:30.000Z",
-      "c": "Eventos",
-      "img": "https://www.youtube.com/embed/upEs-kMkWqA"
-    },
-    {
-      "t": "Star Wars: Knights of the Old Republic Remake - Trailer Oficial | The Game Awards 2026",
-      "d": "Confira o trailer de anúncio de Star Wars: Knights of the Old Republic Remake, uma nova versão do RPG de ficção científica de 2003, originalmente desenvolvido pela BioWare. Quatro mil anos antes...",
-      "link": "https://br.ign.com/star-wars-knights-of-the-old-republic-remake/158445/star-wars-knights-of-the-old-republic-remake-trailer-oficial-the-game-awards-2026",
-      "fonte": "IGN Brasil",
-      "data": "2026-12-11T04:10:22.000Z",
-      "c": "Eventos",
-      "img": "https://sm.ign.com/ign_br/video/s/star-wars-/star-wars-knights-of-the-old-republic-remake-official-announ_xygk.jpg"
-    },
-    {
-      "t": "Injustice 3 é finalmente revelado oficialmente com o trailer de estreia, uma primeira visão dos personagens jogáveis e muito mais",
-      "d": "Ninguém sabia Injustice 3 foi revelado no The Game Awards com um trailer de estreia, confirmando finalmente um dos segredos mais mal guardados do mundo dos videogames. O trailer mostra um Superman...",
-      "link": "https://br.ign.com/injustice-3/158441/injustice-3-e-finalmente-revelado-oficialmente-com-o-trailer-de-estreia-uma-primeira-visao-dos-perso",
-      "fonte": "IGN Brasil",
-      "data": "2026-12-11T04:03:01.000Z",
-      "c": "Eventos",
-      "img": "https://sm.ign.com/ign_br/news/i/injustice-/injustice-3-finally-officially-revealed-with-debut-trailer-f_aux3.jpg"
-    },
-    {
-      "t": "Resident Evil Veronica ganha grande trailer no TGA",
-      "d": "Confira o novo trailer explosivo de Resident Evil Veronica do TGA 2026!",
-      "link": "https://flowgames.gg/resident-evil-veronica-novo-trailer-tga-2026/",
-      "fonte": "Flow Games",
-      "data": "2026-12-11T03:55:23.000Z",
-      "c": "Lançamentos",
-      "img": "https://www.youtube.com/embed/qL5lpQkEDD4"
-    },
-    {
-      "t": "Judas ganha novo trailer e janela de lançamento",
-      "d": "O The Game Awards 2026 acaba de revelar a janela de lançamento para Judas, jogo do mesmo diretor de Bioshock",
-      "link": "https://flowgames.gg/judas-ganha-novo-trailer-e-janela-de-lancamento/",
-      "fonte": "Flow Games",
-      "data": "2026-12-11T03:39:06.000Z",
-      "c": "Eventos",
-      "img": "https://www.youtube.com/embed/mjnP7ZsvyFI"
-    },
-    {
-      "t": "Persona 6 reaparece com trailer musical no TGA 2026!",
-      "d": "Persona 6 volta a aparecer com novo teaser trailer no The Game Awards 2026",
-      "link": "https://flowgames.gg/persona-6-trailer-the-game-awards-2026/",
-      "fonte": "Flow Games",
-      "data": "2026-12-11T03:29:21.000Z",
-      "c": "Eventos",
-      "img": "https://www.youtube.com/embed/haQL9u5-Y4I"
-    },
-    {
-      "t": "Desenvolvedor pede boicote contra o Xbox e ‘Palestina Livre’ durante o TGA 2026",
-      "d": "",
-      "link": "https://www.estadao.com.br/tecmundo/voxel/desenvolvedor-pede-boicote-contra-o-xbox-e-palestina-livre-durante-o-tga-2026/",
-      "fonte": "TecMundo",
-      "data": "2026-12-11T03:19:00.000Z",
+      "link": "https://news.xbox.com/pt-br/2026/12/11/proxima-semana-em-xbox-novos-jogos-de-14-a-18-de-dezembro/",
+      "fonte": "XBOX Wire",
+      "data": "2026-12-11T18:44:49.000Z",
       "c": "Consoles",
-      "img": "https://www.estadao.com.br/resizer/v2/XCME2GP5TBEINEEVFQYJJJ3GFM.jpg?quality=80&auth=7cedbfb1dc8a666d78e5af6e50bd5b381f165405386fc6a2a1d846a0f6621ca3&width=710"
+      "img": "https://xboxwire.thesourcemediaassets.com/sites/8/2026/12/nwox-hero_1-1e0bd90c7c269e9fb4a5.jpg",
+      "orig": "https://news.google.com/rss/articles/CBMingFBVV95cUxObmxlTlk5TlFBR24yMGFFeFAydWFiZ0h5X09PYlZfOUJac1JtRURKVkVYSmpVazIyVzdOTE1rZ3ZSZzB6MV9yZkZpS1pvWjJmd1IwTkNUQWlVNFdDX1FoXzFDN2JJTWVVbUZGQkpoRW9oMTBHYWY5UFVHX1RXT0NveGl1Y21pdG1WRjdQTThqSHdadXE3by1aSXJ2RndjUQ?oc=5"
     },
     {
-      "t": "O Senhor dos Anéis ganhará game focado em Legolas; confira o trailer",
+      "t": "Injustice 3 é anunciado pela Warner Bros. Games e ganha primeiro trailer; confira detalhes",
       "d": "",
-      "link": "https://www.estadao.com.br/tecmundo/voxel/o-senhor-dos-aneis-ganhara-game-focado-em-legolas-confira-o-trailer/",
-      "fonte": "TecMundo",
-      "data": "2026-12-11T03:08:00.000Z",
+      "link": "https://naoseinada.com.br/2026/12/11/injustice-3-anunciado-trailer-personagens-dc/",
+      "fonte": "NãoSeiNada",
+      "data": "2026-12-11T18:39:00.000Z",
       "c": "Lançamentos",
-      "img": "https://www.estadao.com.br/resizer/v2/SCBNO5GH5VDD3BE2OY26BXNY6M.jpg?quality=80&auth=fc13eec596d93b613585ce95b75047f1e63c38d59e9bb49c6a96f6a83130bc3d&width=1150"
+      "img": "https://i0.wp.com/naoseinada.com.br/wp-content/uploads/2026/12/injustice-3.webp",
+      "orig": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPQzM2VWptMGt0WUU1WVJ6RjAxMnEyWWNTQUtWZTlqNVp3X2N4ZmNKY1lmeVVDcFRsSUxpd3Y3N0tRMTZWbXEyUmd2bnd0RVZfOGVNVWFjck1jcmdMbG9sT2pEOEtjVU5ZTnZrNUY5YnZ6MzJvR0lmRk11alYzSVZvQXRHSFpicC1zYlE?oc=5"
     },
     {
-      "t": "Spyro A Realm Beyond ganha data de lançamento",
-      "d": "Após muitos rumores, Spyro A Realm Beyond teve sua data de lançamento confirmada no The Game Awards 2026",
-      "link": "https://flowgames.gg/spyro-a-realm-beyond-ganha-data-de-lancamento/",
-      "fonte": "Flow Games",
-      "data": "2026-12-11T03:04:39.000Z",
-      "c": "Eventos",
-      "img": "https://www.youtube.com/embed/3gd_HdcQMy4"
-    },
-    {
-      "t": "Depois de vazar na Steam, Back 4 Blood 2 é anunciado com trailer visceral no TGA 2026",
+      "t": "Promoção de fim de ano liberada com até 95% de desconto; jogos de PC em oferta",
       "d": "",
-      "link": "https://www.estadao.com.br/tecmundo/voxel/depois-de-vazar-na-steam-back-4-blood-2-e-anunciado-com-trailer-visceral-no-tga-2026/",
-      "fonte": "TecMundo",
-      "data": "2026-12-11T02:52:00.000Z",
-      "c": "PC",
-      "img": "https://www.estadao.com.br/resizer/v2/HUUXOELST5C2ZLXKZZI5DI7T7M.jpg?quality=80&auth=0c7777f2785379e8cbf4dab2a4cec4b78590b572b7dba645d9520688983ac9b1&width=1150"
-    },
-    {
-      "t": "Back 4 Blood 2 é anunciado com teste beta fechado em breve",
-      "d": "Para os fãs de matar zumbis, Back 4 Blood 2 acaba de ser anunciado com teste beta fechado marcado para 2027",
-      "link": "https://flowgames.gg/back-4-blood-2-e-anunciado-teste-beta-fechado-breve/",
-      "fonte": "Flow Games",
-      "data": "2026-12-11T02:51:51.000Z",
-      "c": "Lançamentos",
-      "img": "https://www.youtube.com/embed/y1LmAyZke7s"
-    },
-    {
-      "t": "Exodus ganha novo trailer e libera demonstração grátis no Game Awards 2026",
-      "d": "",
-      "link": "https://www.adrenaline.com.br/games/exodus-ganha-novo-trailer-e-libera-demonstracao-gratis-no-game-awards-2026/",
+      "link": "https://www.adrenaline.com.br/games/pc-games/promocao-de-fim-de-ano-liberada-com-ate-95-de-desconto-jogos-de-pc-em-oferta/",
       "fonte": "Adrenaline",
-      "data": "2026-12-11T02:47:00.000Z",
+      "data": "2026-12-11T17:33:00.000Z",
       "c": "Ofertas",
-      "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/Exodus-Trailer-Demo-Game-Awards.jpg",
-      "orig": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaERWMGhjVGRpcVlYX3MwU2k0RkJoYVhqVkxaOXBFMGhMREtOVDR1Wm5UY21DZmNkYTd5V1FNSXNiSzdyMlljSFJZM1gtc1hYT2hYVjNoWGFLNU1NTGUzaUNBaDFUby1FSDBFU1RLYjMtUjZyaWJtZ1ZZUFZ4MTNsQ1Z3azZJZ2lLZUw3N0F1QlVMcy10bFU5dDZhQ3dTbDhqS05jNTJlT25RTV9XVk83MQ?oc=5"
+      "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/cyberpunk-2077-1.webp",
+      "orig": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUWxxcDhXRWs4VjRWVjJSQk9QVE9wellsdTJUZjQ0QzU3ZGFCbDk5VXpSeVRpMmwtelUwa2hFLVNXV0FrUzdoRFh6RnAxbGlDV2dBWV93V0RYdFVvTFlKYlRGLUJEZ2xLQVRMMTZHWGI3T3hUZXlVNXplVkk4LTFrQnRNRXFFdV9GVlItSFMzcXNZX29EdkE1R0xONzZUeHROVGQ1X3NLUkFxODNMT2VDakZEOGV1OTZiX1NrQktucw?oc=5"
     },
     {
-      "t": "God of War Laufey: trailer no The Game Awards mostra gameplay e chefes incríveis",
+      "t": "\"Ela tem a capacidade de, às vezes, ser um pouco cruel\": como a CD Projekt Red fez a Ciri diferente do Geralt em The Witcher 4",
+      "d": "A grande entrevista sobre The Witcher 4 aborda a fundo Ciri, a narrativa, o design de missões e Lady Gaga A CD Projekt Red é, sem dúvida, uma gigante no segmento de RPGs. Isso se deve, em grande...",
+      "link": "https://br.ign.com/the-witcher-4-1/158463/ela-tem-a-capacidade-de-as-vezes-ser-um-pouco-cruel-como-a-cd-projekt-red-fez-a-ciri-diferente-do-ge",
+      "fonte": "IGN Brasil",
+      "data": "2026-12-11T16:59:28.000Z",
+      "c": "Geral",
+      "img": "https://sm.ign.com/ign_br/interview/c/cd-projekt/cd-projekt-red-on-making-the-witcher-4s-ciri-distinct-from-g_czzm.jpg"
+    },
+    {
+      "t": "God of War Laufey ganha trailer com foco em história",
+      "d": "A PlayStation resolveu mostrar mais detalhes da história e até da jogabilidade de God of War Laufey no The Game Awards 2026",
+      "link": "https://flowgames.gg/god-of-war-laufey-ganha-trailer-com-foco-em-historia/",
+      "fonte": "Flow Games",
+      "data": "2026-12-11T16:29:04.000Z",
+      "c": "Consoles",
+      "img": "https://www.youtube.com/embed/ZxPxBInfSx4"
+    },
+    {
+      "t": "Microsoft reage a pedido de boicote do Xbox no TGA 2026 e diz levar direitos humanos ‘a sério’",
       "d": "",
-      "link": "https://www.adrenaline.com.br/games/god-of-war-laufey-trailer-no-the-game-awards-mostra-gameplay-e-chefes-incriveis/",
-      "fonte": "Adrenaline",
-      "data": "2026-12-11T02:47:00.000Z",
+      "link": "https://www.estadao.com.br/tecmundo/voxel/levamos-direitos-humanos-a-serio-microsoft-reage-a-pedido-de-boicote-do-xbox-no-tga-2026/",
+      "fonte": "TecMundo",
+      "data": "2026-12-11T16:15:00.000Z",
+      "c": "Consoles",
+      "img": "https://www.estadao.com.br/resizer/v2/B5T3OH7MQFAVZH45JPKWJ3QWJ4.jpg?quality=80&auth=fa3ce6f5cc63a322a8b7debc03d02cb475e19dec6b9adf964b0f4d1b36eddfcc&width=710"
+    },
+    {
+      "t": "McAfee Total Protection Plus oferece antivírus e VPN com desconto no plano para 5 dispositivos",
+      "d": "Conheça os recursos do McAfee Total Protection Plus, que combina antivírus, VPN, gerenciador de senhas e monitoramento de identidade para reforçar sua segurança online",
+      "link": "https://br.ign.com/descontos/158465/mcafee-total-protection-plus-oferece-antivirus-e-vpn-com-desconto-no-plano-para-5-dispositivos",
+      "fonte": "IGN Brasil",
+      "data": "2026-12-11T16:03:29.000Z",
+      "c": "Ofertas",
+      "img": "https://sm.ign.com/ign_br/screenshot/default/shutterstock-2756094755_zdph.jpg"
+    },
+    {
+      "t": "Novo jogo de Bioshock vai ‘definir sua própria era’, diz diretor Rod Ferguson em entrevista ao Voxl",
+      "d": "",
+      "link": "https://www.estadao.com.br/tecmundo/voxel/novo-jogo-de-bioshock-vai-definir-sua-propria-era-diz-diretor-rod-ferguson-em-entrevista-ao-voxl/",
+      "fonte": "TecMundo",
+      "data": "2026-12-11T16:00:00.000Z",
+      "c": "Geral",
+      "img": "https://www.estadao.com.br/resizer/v2/C26JRQJSBBEM3DFFXD3GFY3P6E.jpg?quality=80&auth=b2de3cfb5ba882d9d2632f55d98e54b0e8662f9e5d05ef59ad0ea2da693d7476&width=710"
+    },
+    {
+      "t": "Forza Horizon 6 tem primeira expansão anunciada",
+      "d": "A primeira expansão de Forza Horizon 6 fará com que seus jogadores disputem corridas em Okinawa",
+      "link": "https://flowgames.gg/forza-horizon-6-tem-primeira-expansao-anunciada/",
+      "fonte": "Flow Games",
+      "data": "2026-12-11T15:59:59.000Z",
+      "c": "Lançamentos",
+      "img": "https://www.youtube.com/embed/1faXShmiQ8w"
+    },
+    {
+      "t": "Esquenta 12.12: mouse sem fio da HyperX fica abaixo de R$ 400 em oferta-relâmpago na Amazon",
+      "d": "O HyperX Pulsefire Haste 2 é um mouse gamer sem fio e ultraleve, desenvolvido para oferecer agilidade e precisão nas partidas",
+      "link": "https://br.ign.com/descontos/158462/esquenta-1212-mouse-sem-fio-da-hyperx-fica-abaixo-de-r-400-em-oferta-relampago-na-amazon",
+      "fonte": "IGN Brasil",
+      "data": "2026-12-11T15:28:51.000Z",
+      "c": "Ofertas",
+      "img": "https://sm.ign.com/ign_br/screenshot/default/apresentacao-proposta-comercial-basica-e-simples-em-tons-de_7kzu.jpg"
+    },
+    {
+      "t": "Tales of the Abyss Reprise é anunciado no The Game Awards 2026",
+      "d": "A Bandai Namco anunciou o Tales of the Abyss Reprise no The Game Awards 2026. Confira o trailer e detalhes!",
+      "link": "https://flowgames.gg/tales-of-the-abyss-reprise-anunciado-no-tga-2026/",
+      "fonte": "Flow Games",
+      "data": "2026-12-11T15:15:02.000Z",
       "c": "Eventos",
-      "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/god-of-war-laufey-trailer-no-the-game-awards-mostra-gameplay-e-chefes-incriveis-cover.jpg",
-      "orig": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTkx5ZUd3VFRHcmg0VDJHZEhaTUdMSnhRQkx4OHdBQnp5REFGS1MzaEcyZVFUOXItcElRSl9MZnVBQ2NSUUNCZEFQa19QVjloWTZjd3UyQnpBUGhWRnpOdFJMRmJtZkhqMmlKZWc1NW9rczctZE45N0oydHJiSmo0YXdXQk13OUZ2ODFZUTNZMndmVm50WVY1Tzl4QVlWa0J6Mkk4MDVQakp4eTdLLUxkWEd5cnR1NnM?oc=5"
+      "img": "https://www.youtube.com/embed/LUKkOG4hmMk"
+    },
+    {
+      "t": "Warrants A Ready or Not Story é revelado no TGA 2026",
+      "d": "Warrants A Ready or Not Story ganha trailer empolgante no The Game Awards 2026",
+      "link": "https://flowgames.gg/warrants-a-ready-or-not-story-tga-2026-trailer/",
+      "fonte": "Flow Games",
+      "data": "2026-12-11T14:55:22.000Z",
+      "c": "Eventos",
+      "img": "https://www.youtube.com/embed/MFI8Fm6PE58"
+    },
+    {
+      "t": "Natal gamer! Resident Evil Generation Pack para Switch 2 despenca de preço no 12.12 da Amazon",
+      "d": "O conjunto traz três jogos da franquia, incluindo Resident Evil Requiem e as edições Gold de Resident Evil 7 e Village, com conteúdos extras e expansões",
+      "link": "https://br.ign.com/descontos/158459/natal-gamer-resident-evil-generation-pack-para-switch-2-despenca-de-preco-no-1212-da-amazon",
+      "fonte": "IGN Brasil",
+      "data": "2026-12-11T14:53:05.000Z",
+      "c": "Consoles",
+      "img": "https://sm.ign.com/ign_br/screenshot/default/apresentacao-proposta-comercial-basica-e-simples-em-tons-de_5dm7.jpg"
+    },
+    {
+      "t": "Steam: os 10 jogos mais vendidos da semana",
+      "d": "Nesta semana, a lista de jogos mais vendidos pela Steam mudou bastante tanto no Brasil quanto no resto do mundo. Confira!",
+      "link": "https://flowgames.gg/steam-os-10-jogos-mais-vendidos-da-semana/",
+      "fonte": "Flow Games",
+      "data": "2026-12-11T14:30:35.000Z",
+      "c": "PC",
+      "img": "https://flowgames.gg/wp-content/uploads/2024/05/download-2-1-1.webp"
+    },
+    {
+      "t": "Final Fantasy VII Revelation: veja requisitos mínimos e recomendados para rodar o jogo no PC",
+      "d": "",
+      "link": "https://www.adrenaline.com.br/games/final-fantasy-vii-revelation-veja-requisitos-minimos-e-recomendados-para-rodar-o-jogo-no-pc/",
+      "fonte": "Adrenaline",
+      "data": "2026-12-11T14:25:00.000Z",
+      "c": "PC",
+      "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/35-requisitos-final-fantasy-vii-revelation.jpg",
+      "orig": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPMC16bWdrLU1qMHJCcUdKTXcxZUNjSVZ0ci1pYXg5eEpHWjVNQ0c3SXNOdDFxSDg3X3hvRmNkZ0xNWmFRd1ZqS2wxbEd3T2pEYkU1OVpCVVN4NVZFUXlYVmVJd2YzRGFXRkdMQ3dPX2J4cnFuNk0tY3BZTWlUNXlMbnhoN0ZjTUF6aXpkLUhsYzROWnAzLW56M0cyZG1wLVU2bmJ4d3cwYlBYVXM0MDVjbWVlZ3hXMmUxN0V6NXVYaTdEZ1Q0Nnpv?oc=5"
+    },
+    {
+      "t": "Clássico absoluto dos shonens, o volume 1 do mangá de Bleach está disponível para leitura no app do Skeelo",
+      "d": "Primeiro volume do mangá de Tite Kubo apresenta a colisão do mundo quase normal de Ichigo Kurosaki com o universo dos Shinigamis. Primeiro volume do mangá de Tite Kubo apresenta a colisão do mundo...",
+      "link": "https://br.ign.com/descontos/158458/classico-absoluto-dos-shonens-o-volume-1-do-manga-de-bleach-esta-disponivel-para-leitura-no-app-do-s",
+      "fonte": "IGN Brasil",
+      "data": "2026-12-11T14:23:57.000Z",
+      "c": "Geral",
+      "img": "https://sm.ign.com/ign_br/screenshot/default/bleach-anime-episodios-fillers-e-arcos_4as9.jpg"
+    },
+    {
+      "t": "Final Fantasy 7 Revelation: meu PC roda?",
+      "d": "A Square Enix divulgou quais são os requisitos necessários para rodar o Final Fantasy 7 Revelation no PC. Confira!",
+      "link": "https://flowgames.gg/final-fantasy-7-revelation-meu-pc-roda/",
+      "fonte": "Flow Games",
+      "data": "2026-12-11T13:36:49.000Z",
+      "c": "PC",
+      "img": "https://www.youtube.com/embed/qWS8wAAXM1w"
+    },
+    {
+      "t": "Palworld está recebendo sua maior atualização após o lançamento, incluindo um recurso ausente desde o primeiro dia",
+      "d": "Patch 1.1 chega no dia 15 de dezembro A principal novidade já foi anunciada: os chefes das torres passarão a lutar ao seu lado como aliados.",
+      "link": "https://br.ign.com/palworld/158379/palworld-esta-recebendo-sua-maior-atualizacao-apos-o-lancamento-incluindo-um-recurso-ausente-desde-o",
+      "fonte": "IGN Brasil",
+      "data": "2026-12-11T13:00:30.000Z",
+      "c": "Lançamentos",
+      "img": "https://sm.ign.com/ign_br/screenshot/default/imagem_uynh.jpg"
+    },
+    {
+      "t": "Apesar do remake, história de Knights of the Old Republic ainda faz parte de Star Wars Legends",
+      "d": "“Assim como o original, o remake é uma história do universo Legends, mas isso não significa que a história não seja autêntica”",
+      "link": "https://br.ign.com/star-wars-knights-of-the-old-republic-1/158456/apesar-do-remake-historia-de-knights-of-the-old-republic-ainda-faz-parte-de-star-wars-legends",
+      "fonte": "IGN Brasil",
+      "data": "2026-12-11T12:48:10.000Z",
+      "c": "Geral",
+      "img": "https://sm.ign.com/ign_br/news/k/knights-of/knights-of-the-old-republics-story-remains-part-of-star-wars_japr.jpg"
+    },
+    {
+      "t": "Seguimos um NPC por 24 horas no GTA 6: até onde a IA realmente vai?",
+      "d": "Entre rotinas tediosas e situações absurdas, a experiência reservou diversas surpresas As ruas de Leonida fervilham de NPCs, mas será que eles levam vidas reais quando estão fora do nosso campo de...",
+      "link": "https://br.ign.com/grand-theft-auto-vi/158376/seguimos-um-npc-por-24-horas-no-gta-6-ate-onde-a-ia-realmente-vai",
+      "fonte": "IGN Brasil",
+      "data": "2026-12-11T12:00:28.000Z",
+      "c": "Geral",
+      "img": "https://sm.ign.com/ign_br/screenshot/default/imagem_ybf8.jpg"
+    },
+    {
+      "t": "Microsoft divulga comunicado em resposta ao discurso do desenvolvedor de Big Walk sobre boicote ao Xbox no The Game Awards",
+      "d": "“Levamos os direitos humanos a sério, inclusive no que diz respeito à forma como nossa tecnologia é utilizada em todo o mundo”",
+      "link": "https://br.ign.com/big-walk/158454/microsoft-divulga-comunicado-em-resposta-ao-discurso-do-desenvolvedor-de-big-walk-sobre-boicote-ao-x",
+      "fonte": "IGN Brasil",
+      "data": "2026-12-11T11:54:21.000Z",
+      "c": "Consoles",
+      "img": "https://sm.ign.com/ign_br/news/m/microsoft-/microsoft-issues-statement-in-response-to-big-walk-devs-xbox_7ffn.jpg"
     }
   ],
   "videos": [
@@ -292,7 +292,7 @@
       "id": "xbr8w0tzNIQ",
       "t": "UBISOFT CONNECT SEM CONEXÃO COM A INTERNET | VEJA COMO RESOLVER!",
       "data": "2025-10-28T21:13:29Z",
-      "views": 8570,
+      "views": 8572,
       "img": "https://i.ytimg.com/vi/xbr8w0tzNIQ/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=xbr8w0tzNIQ"
     },
@@ -372,7 +372,7 @@
       "id": "zUskua35owE",
       "t": "FARM BRUTAL DE TOM DE LUMINA 1 MILHÃO POR HORA | EXPEDITION 33!",
       "data": "2025-05-23T22:23:39Z",
-      "views": 3541,
+      "views": 3542,
       "img": "https://i.ytimg.com/vi/zUskua35owE/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=zUskua35owE"
     },
@@ -380,7 +380,7 @@
       "id": "gZSUZuB5jJ0",
       "t": "PICTO INSANO MUITO ROUBADO TENHA MAIS TURNOS | EXPEDITION 33",
       "data": "2025-05-22T17:01:01Z",
-      "views": 2402,
+      "views": 2403,
       "img": "https://i.ytimg.com/vi/gZSUZuB5jJ0/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=gZSUZuB5jJ0"
     },
@@ -444,7 +444,7 @@
       "id": "9L9748hEUTM",
       "t": "PICTO INSANO MUITO ROUBADO FIQUE IMORTAL | EXPEDITION 33",
       "data": "2025-05-15T18:00:09Z",
-      "views": 20717,
+      "views": 20718,
       "img": "https://i.ytimg.com/vi/9L9748hEUTM/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=9L9748hEUTM"
     },
@@ -484,7 +484,7 @@
       "id": "ItfN9mTJiJY",
       "t": "ELDEN RING - COMO PEGAR A ALGEMA DE MOHG | ATUALIZADO 2025!",
       "data": "2024-07-16T15:30:04Z",
-      "views": 3810,
+      "views": 3812,
       "img": "https://i.ytimg.com/vi/ItfN9mTJiJY/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=ItfN9mTJiJY"
     }
@@ -507,8 +507,8 @@
         "PC",
         "PS5"
       ],
-      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocikv.jpg",
-      "hype": 145,
+      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/codxey.jpg",
+      "hype": 149,
       "link": "https://www.igdb.com/games/silver-palace"
     },
     {
@@ -547,7 +547,7 @@
       "plats": [
         "PC"
       ],
-      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/codvyd.jpg",
+      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/codxjc.jpg",
       "hype": 1,
       "link": "https://www.igdb.com/games/how-to-christmas"
     },
@@ -578,7 +578,7 @@
         "PC"
       ],
       "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobz9h.jpg",
-      "hype": 7,
+      "hype": 8,
       "link": "https://www.igdb.com/games/sandcastle--1"
     },
     {
@@ -786,16 +786,6 @@
       "link": "https://www.igdb.com/games/heart-of-muriet"
     },
     {
-      "t": "Disc Creatures World",
-      "data": "2026-12-31",
-      "plats": [
-        "PC"
-      ],
-      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9vod.jpg",
-      "hype": 3,
-      "link": "https://www.igdb.com/games/disc-creatures-world"
-    },
-    {
       "t": "Pocket Wheels",
       "data": "2026-12-31",
       "plats": [
@@ -942,16 +932,6 @@
       "link": "https://www.igdb.com/games/almost-my-floor-duality"
     },
     {
-      "t": "Paws and Leaves: A Last Tale",
-      "data": "2026-12-31",
-      "plats": [
-        "PC"
-      ],
-      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8xb6.jpg",
-      "hype": 3,
-      "link": "https://www.igdb.com/games/paws-and-leaves-a-last-tale"
-    },
-    {
       "t": "Dungeons of the Amber Griffin",
       "data": "2026-12-31",
       "plats": [
@@ -1084,19 +1064,6 @@
       "link": "https://www.igdb.com/games/neebota-99-fails"
     },
     {
-      "t": "Cosmic Holidays",
-      "data": "2026-12-31",
-      "plats": [
-        "Xbox",
-        "PC",
-        "PS5",
-        "Switch"
-      ],
-      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co89o4.jpg",
-      "hype": 2,
-      "link": "https://www.igdb.com/games/cosmic-holidays"
-    },
-    {
       "t": "Starship Colony",
       "data": "2026-12-31",
       "plats": [
@@ -1200,16 +1167,6 @@
       "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6utl.jpg",
       "hype": 1,
       "link": "https://www.igdb.com/games/black-box-lss-the-merciful-savior"
-    },
-    {
-      "t": "Lunr.Rdio.Taxi",
-      "data": "2026-12-31",
-      "plats": [
-        "PC"
-      ],
-      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob1nc.jpg",
-      "hype": 3,
-      "link": "https://www.igdb.com/games/lunr-dot-rdio-dot-taxi"
     },
     {
       "t": "Soul Devourer",
@@ -1373,16 +1330,6 @@
       "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coafpr.jpg",
       "hype": 1,
       "link": "https://www.igdb.com/games/the-lumenites"
-    },
-    {
-      "t": "Dungeons Deep",
-      "data": "2026-12-31",
-      "plats": [
-        "PC"
-      ],
-      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7caq.jpg",
-      "hype": 5,
-      "link": "https://www.igdb.com/games/dungeons-deep"
     },
     {
       "t": "Digested",
@@ -1763,16 +1710,6 @@
       "link": "https://www.igdb.com/games/panzer-strike--1"
     },
     {
-      "t": "A Tiny Wander",
-      "data": "2026-12-31",
-      "plats": [
-        "PC"
-      ],
-      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co94pe.jpg",
-      "hype": 3,
-      "link": "https://www.igdb.com/games/a-tiny-wander"
-    },
-    {
       "t": "Life of a Lonely Indie Game Developer",
       "data": "2026-12-31",
       "plats": [
@@ -1823,16 +1760,6 @@
       "link": "https://www.igdb.com/games/star-life"
     },
     {
-      "t": "Froggo's Adventure: Drifting Sky",
-      "data": "2026-12-31",
-      "plats": [
-        "PC"
-      ],
-      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coakvj.jpg",
-      "hype": 2,
-      "link": "https://www.igdb.com/games/froggos-adventure-drifting-sky"
-    },
-    {
       "t": "Nightmare Circus",
       "data": "2026-12-31",
       "plats": [
@@ -1845,17 +1772,6 @@
       "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coat6g.jpg",
       "hype": 3,
       "link": "https://www.igdb.com/games/nightmare-circus--1"
-    },
-    {
-      "t": "The Dropouts",
-      "data": "2026-12-31",
-      "plats": [
-        "PC",
-        "Switch"
-      ],
-      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaqq6.jpg",
-      "hype": 2,
-      "link": "https://www.igdb.com/games/the-dropouts--1"
     },
     {
       "t": "Pico Drift",
@@ -1988,16 +1904,6 @@
       "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coavg7.jpg",
       "hype": 1,
       "link": "https://www.igdb.com/games/the-calling"
-    },
-    {
-      "t": "Do Not Play",
-      "data": "2026-12-31",
-      "plats": [
-        "PC"
-      ],
-      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9o5e.jpg",
-      "hype": 2,
-      "link": "https://www.igdb.com/games/do-not-play"
     },
     {
       "t": "Cozy Beach",
@@ -2149,16 +2055,6 @@
       "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coamxq.jpg",
       "hype": 1,
       "link": "https://www.igdb.com/games/100-astro-cats"
-    },
-    {
-      "t": "SkyRig",
-      "data": "2026-12-31",
-      "plats": [
-        "PC"
-      ],
-      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9xxv.jpg",
-      "hype": 3,
-      "link": "https://www.igdb.com/games/skyrig"
     },
     {
       "t": "Fay Keeper",
@@ -2389,16 +2285,6 @@
       "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa3oe.jpg",
       "hype": 1,
       "link": "https://www.igdb.com/games/superweird"
-    },
-    {
-      "t": "Illusive Domain",
-      "data": "2026-12-31",
-      "plats": [
-        "PC"
-      ],
-      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coayhx.jpg",
-      "hype": 1,
-      "link": "https://www.igdb.com/games/illusive-domain"
     },
     {
       "t": "Cat-a-strophic",
@@ -3323,16 +3209,6 @@
       "link": "https://www.igdb.com/games/contraband-police-crimson-fall"
     },
     {
-      "t": "Neidfyre",
-      "data": "2026-12-31",
-      "plats": [
-        "PC"
-      ],
-      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob2yt.jpg",
-      "hype": 2,
-      "link": "https://www.igdb.com/games/neidfyre"
-    },
-    {
       "t": "Backroom Cleaners",
       "data": "2026-12-31",
       "plats": [
@@ -4175,6 +4051,16 @@
       "link": "https://www.igdb.com/games/expendabots"
     },
     {
+      "t": "NowLoading Forever",
+      "data": "2026-12-31",
+      "plats": [
+        "PC"
+      ],
+      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/codlni.jpg",
+      "hype": 1,
+      "link": "https://www.igdb.com/games/nowloading-forever"
+    },
+    {
       "t": "Moony Mayhem: Cheeks Unleashed",
       "data": "2026-12-31",
       "plats": [
@@ -4580,6 +4466,123 @@
       "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/codcb4.jpg",
       "hype": 3,
       "link": "https://www.igdb.com/games/zaos"
+    },
+    {
+      "t": "Midgardr",
+      "data": "2027-01-08",
+      "plats": [
+        "PC"
+      ],
+      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod0wc.jpg",
+      "hype": 2,
+      "link": "https://www.igdb.com/games/midgardr"
+    },
+    {
+      "t": "To Kill a God",
+      "data": "2027-01-12",
+      "plats": [
+        "Xbox",
+        "PC"
+      ],
+      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8f56.jpg",
+      "hype": 9,
+      "link": "https://www.igdb.com/games/to-kill-a-god"
+    },
+    {
+      "t": "Terror Type: A.L.C.H.E.M.Y.",
+      "data": "2027-01-12",
+      "plats": [
+        "PC"
+      ],
+      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coanrx.jpg",
+      "hype": 1,
+      "link": "https://www.igdb.com/games/terror-type-alchemy"
+    },
+    {
+      "t": "Blighten",
+      "data": "2027-01-12",
+      "plats": [
+        "PC"
+      ],
+      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocye4.jpg",
+      "hype": 4,
+      "link": "https://www.igdb.com/games/blighten"
+    },
+    {
+      "t": "Maximum Thunderness",
+      "data": "2027-01-12",
+      "plats": [
+        "PC"
+      ],
+      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc786.jpg",
+      "hype": 4,
+      "link": "https://www.igdb.com/games/maximum-thunderness"
+    },
+    {
+      "t": "Paper Shredder",
+      "data": "2027-01-12",
+      "plats": [
+        "Xbox",
+        "PC"
+      ],
+      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocii4.jpg",
+      "hype": 4,
+      "link": "https://www.igdb.com/games/paper-shredder"
+    },
+    {
+      "t": "Goeland: Seagull Adventure",
+      "data": "2027-01-13",
+      "plats": [
+        "PC"
+      ],
+      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/codbkf.jpg",
+      "hype": 4,
+      "link": "https://www.igdb.com/games/goeland-seagull-adventure"
+    },
+    {
+      "t": "Guild Wars: Afterlife",
+      "data": "2027-01-13",
+      "plats": [
+        "PC"
+      ],
+      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/codlsy.jpg",
+      "hype": 1,
+      "link": "https://www.igdb.com/games/guild-wars-afterlife"
+    },
+    {
+      "t": "Remnants of R'lyeh",
+      "data": "2027-01-14",
+      "plats": [
+        "Xbox",
+        "PC",
+        "PS5"
+      ],
+      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5m86.jpg",
+      "hype": 2,
+      "link": "https://www.igdb.com/games/remnants-of-rlyeh"
+    },
+    {
+      "t": "13Z: The Zodiac Trials",
+      "data": "2027-01-14",
+      "plats": [
+        "Xbox",
+        "Switch 2",
+        "PC",
+        "PS5"
+      ],
+      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocszg.jpg",
+      "hype": 6,
+      "link": "https://www.igdb.com/games/13z-the-zodiac-trials"
+    },
+    {
+      "t": "Flask",
+      "data": "2027-01-14",
+      "plats": [
+        "PC"
+      ],
+      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coafnx.jpg",
+      "hype": 2,
+      "link": "https://www.igdb.com/games/flask"
     }
   ],
   "musicas": []
