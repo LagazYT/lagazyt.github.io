@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-12T14:15:02.738Z",
+  "atualizadoEm": "2026-12-12T14:45:10.296Z",
   "noticias": [
     {
       "t": "Lançamentos e ofertas de games da semana – 7 a 11 de dezembro",
@@ -29,6 +29,25 @@
       "data": "2026-12-12T14:00:28.000Z",
       "c": "Ofertas",
       "img": "https://sm.ign.com/ign_br/screenshot/default/1212-com-ate-67-por-cento-de-desconto-dupla-de-jogos-do-home_zhvh.jpg"
+    },
+    {
+      "t": "Control Resonant e mais jogos para PC com até 93% OFF na Steam",
+      "d": "",
+      "link": "https://www.estadao.com.br/tecmundo/voxel/control-resonant-e-mais-jogos-para-pc-com-ate-93-off-na-steam/",
+      "fonte": "TecMundo",
+      "data": "2026-12-12T14:00:00.000Z",
+      "c": "PC",
+      "img": "https://www.estadao.com.br/resizer/v2/ID4CNUIEQRNAXDA76BH4F2PJ2Y.jpg?quality=80&auth=9a82e3b2494e0947f55a8c0b820ad6ce5a2cc2256814bfeea3daf4c297ef0ba2&width=710"
+    },
+    {
+      "t": "Promoção 12.12 da Nuuvem: jogos de PC em oferta com até 88% de desconto + cupom extra",
+      "d": "",
+      "link": "https://www.adrenaline.com.br/games/pc-games/promocao-12-12-da-nuuvem-jogos-de-pc-em-oferta-com-ate-88-de-desconto-cupom-extra/",
+      "fonte": "Adrenaline",
+      "data": "2026-12-12T13:53:00.000Z",
+      "c": "Ofertas",
+      "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/injustice-3-4.webp",
+      "orig": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdGFhNTVnYXB0MlQ4VHg4eXdnODVFSFlaZmhyU25qVG5CVWwxdV9SV1ZnN1BBZ2J3M3MxZEJUQV9pWTBVVWdDZUFMQTlXX1NBdGhRVHJ1WE9JbktOVFcwdExHUUpLemlhRnQ0RGEydG1YUUlmNUNMc0FHWExzb0U1MVplU2IwdHJSTlhET2pST055STBRSHZpUHZQcVh3QW5XMlh4MHhDa01CcWo1RFE3M1VrZkZIWnNSdUVWbU1CZktTQzFnc0E?oc=5"
     },
     {
       "t": "Ancestors: The Humankind Odyssey recebe trailer de lançamento para Switch 2",
@@ -250,31 +269,14 @@
       "img": "https://www.youtube.com/embed/ZxPxBInfSx4"
     },
     {
-      "t": "Microsoft reage a pedido de boicote do Xbox no TGA 2026 e diz levar direitos humanos ‘a sério’",
+      "t": "6 Jogos Grátis na Steam Para Jogar Até 14 de Dezembro",
       "d": "",
-      "link": "https://www.estadao.com.br/tecmundo/voxel/levamos-direitos-humanos-a-serio-microsoft-reage-a-pedido-de-boicote-do-xbox-no-tga-2026/",
-      "fonte": "TecMundo",
-      "data": "2026-12-11T16:15:00.000Z",
-      "c": "Consoles",
-      "img": "https://www.estadao.com.br/resizer/v2/B5T3OH7MQFAVZH45JPKWJ3QWJ4.jpg?quality=80&auth=fa3ce6f5cc63a322a8b7debc03d02cb475e19dec6b9adf964b0f4d1b36eddfcc&width=710"
-    },
-    {
-      "t": "Novo jogo de Bioshock vai ‘definir sua própria era’, diz diretor Rod Ferguson em entrevista ao Voxl",
-      "d": "",
-      "link": "https://www.estadao.com.br/tecmundo/voxel/novo-jogo-de-bioshock-vai-definir-sua-propria-era-diz-diretor-rod-ferguson-em-entrevista-ao-voxl/",
-      "fonte": "TecMundo",
-      "data": "2026-12-11T16:00:00.000Z",
-      "c": "Geral",
-      "img": "https://www.estadao.com.br/resizer/v2/C26JRQJSBBEM3DFFXD3GFY3P6E.jpg?quality=80&auth=b2de3cfb5ba882d9d2632f55d98e54b0e8662f9e5d05ef59ad0ea2da693d7476&width=710"
-    },
-    {
-      "t": "Forza Horizon 6 tem primeira expansão anunciada",
-      "d": "A primeira expansão de Forza Horizon 6 fará com que seus jogadores disputem corridas em Okinawa",
-      "link": "https://flowgames.gg/forza-horizon-6-tem-primeira-expansao-anunciada/",
-      "fonte": "Flow Games",
-      "data": "2026-12-11T15:59:59.000Z",
-      "c": "Lançamentos",
-      "img": "https://www.youtube.com/embed/1faXShmiQ8w"
+      "link": "https://criticalhits.com.br/games/6-jogos-gratis-na-steam-para-jogar-ate-14-de-dezembro/",
+      "fonte": "Critical Hits",
+      "data": "2026-12-11T16:20:53.000Z",
+      "c": "Ofertas",
+      "img": "https://criticalhits.com.br/wp-content/uploads/2026/07/Palworld-5-1.jpg",
+      "orig": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQam4yTTlra0V0UC1uc2ltakZDMWtqYi1VSWh1NjBWTktlS0lMdF9sa0o3YXpHbnFLX3NkVTZVRlpqZHc4MmdZaWJKWkNDTkRpU29DRU5LZ1BQd3ZqcDVqWEYtQXh4YUVhQVFhWmdhVVU1anhCdERkSktoUUtZY2cwWHhrMVlpTW95VC1aaVRCNUJpUQ?oc=5"
     }
   ],
   "videos": [
@@ -506,7 +508,7 @@
         "PS5"
       ],
       "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/codxey.jpg",
-      "hype": 149,
+      "hype": 150,
       "link": "https://www.igdb.com/games/silver-palace"
     },
     {
