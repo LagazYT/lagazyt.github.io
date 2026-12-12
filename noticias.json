@@ -1,6 +1,15 @@
 {
-  "atualizadoEm": "2026-12-12T12:14:34.287Z",
+  "atualizadoEm": "2026-12-12T12:44:41.629Z",
   "noticias": [
+    {
+      "t": "Super-heróis da Disney em Disney Lorcana: quem já tem carta",
+      "d": "Super-heróis da Disney em Disney Lorcana: Darkwing Duck, Os Incríveis e Operação Big Hero têm a classificação Super. Veja as cartas e como elas se ajudam.",
+      "link": "https://flowgames.gg/super-herois-disney-lorcana-classificacao-super/",
+      "fonte": "Flow Games",
+      "data": "2026-12-12T12:35:09.000Z",
+      "c": "Geral",
+      "img": "https://flowgames.gg/wp-content/uploads/2026/12/Super-herois-da-Disney.jpg"
+    },
     {
       "t": "Salvador recebe festival gratuito com experiências de realidade virtual, games e empreendedorismo para jovens",
       "d": "",
@@ -62,7 +71,7 @@
       "t": "Astro Bot chega ao catálogo de jogos do PlayStation Plus em dezembro",
       "d": "",
       "link": "https://naoseinada.com.br/2026/12/12/astro-bot-chega-ao-catalogo-de-jogos-do-playstation-plus-em-dezembro/",
-      "fonte": "naoseinada.com.br",
+      "fonte": "NãoSeiNada",
       "data": "2026-12-12T09:20:34.000Z",
       "c": "Consoles",
       "img": "https://i0.wp.com/naoseinada.com.br/wp-content/uploads/2022/03/playstationplus-1.jpg",
@@ -266,15 +275,6 @@
       "data": "2026-12-11T15:15:02.000Z",
       "c": "Eventos",
       "img": "https://www.youtube.com/embed/LUKkOG4hmMk"
-    },
-    {
-      "t": "Warrants A Ready or Not Story é revelado no TGA 2026",
-      "d": "Warrants A Ready or Not Story ganha trailer empolgante no The Game Awards 2026",
-      "link": "https://flowgames.gg/warrants-a-ready-or-not-story-tga-2026-trailer/",
-      "fonte": "Flow Games",
-      "data": "2026-12-11T14:55:22.000Z",
-      "c": "Eventos",
-      "img": "https://www.youtube.com/embed/MFI8Fm6PE58"
     }
   ],
   "videos": [
@@ -1532,16 +1532,6 @@
       "link": "https://www.igdb.com/games/stop-the-f"
     },
     {
-      "t": "Bleakwood",
-      "data": "2026-12-31",
-      "plats": [
-        "PC"
-      ],
-      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9r2g.jpg",
-      "hype": 1,
-      "link": "https://www.igdb.com/games/bleakwood"
-    },
-    {
       "t": "Tempus Triad",
       "data": "2026-12-31",
       "plats": [
@@ -1688,16 +1678,6 @@
       "link": "https://www.igdb.com/games/scorched-warfare"
     },
     {
-      "t": "Panzer Strike",
-      "data": "2026-12-31",
-      "plats": [
-        "PC"
-      ],
-      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc9vv.jpg",
-      "hype": 3,
-      "link": "https://www.igdb.com/games/panzer-strike--1"
-    },
-    {
       "t": "Life of a Lonely Indie Game Developer",
       "data": "2026-12-31",
       "plats": [
@@ -1832,16 +1812,6 @@
       "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9jl8.jpg",
       "hype": 1,
       "link": "https://www.igdb.com/games/wanted-3d-dead-or-alive"
-    },
-    {
-      "t": "Raev: Kingdom on the Distant Shores",
-      "data": "2026-12-31",
-      "plats": [
-        "PC"
-      ],
-      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9k1f.jpg",
-      "hype": 4,
-      "link": "https://www.igdb.com/games/raev-kingdom-on-the-distant-shores"
     },
     {
       "t": "Melted Time",
@@ -2123,16 +2093,6 @@
       "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa04m.jpg",
       "hype": 1,
       "link": "https://www.igdb.com/games/tuoni"
-    },
-    {
-      "t": "Age of Respair",
-      "data": "2026-12-31",
-      "plats": [
-        "PC"
-      ],
-      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coazph.jpg",
-      "hype": 2,
-      "link": "https://www.igdb.com/games/age-of-respair"
     },
     {
       "t": "Die to Play",
@@ -4589,6 +4549,50 @@
       "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocr8n.jpg",
       "hype": 3,
       "link": "https://www.igdb.com/games/terranigma--1"
+    },
+    {
+      "t": "Ananta",
+      "data": "2027-01-15",
+      "plats": [
+        "PC",
+        "PS5"
+      ],
+      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/codw7e.jpg",
+      "hype": 111,
+      "link": "https://www.igdb.com/games/ananta"
+    },
+    {
+      "t": "Stranger Than Heaven",
+      "data": "2027-01-15",
+      "plats": [
+        "Xbox",
+        "PC",
+        "PS5"
+      ],
+      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobu6l.jpg",
+      "hype": 128,
+      "link": "https://www.igdb.com/games/stranger-than-heaven"
+    },
+    {
+      "t": "TankRat",
+      "data": "2027-01-15",
+      "plats": [
+        "PC",
+        "PS5"
+      ],
+      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob0ej.jpg",
+      "hype": 34,
+      "link": "https://www.igdb.com/games/tankrat"
+    },
+    {
+      "t": "Required Synergy Workshop: Deja Damnation",
+      "data": "2027-01-15",
+      "plats": [
+        "PC"
+      ],
+      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod9k9.jpg",
+      "hype": 1,
+      "link": "https://www.igdb.com/games/required-synergy-workshop-deja-damnation"
     }
   ],
   "musicas": []
