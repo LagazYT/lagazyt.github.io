@@ -1,6 +1,24 @@
 {
-  "atualizadoEm": "2026-12-15T09:51:35.330Z",
+  "atualizadoEm": "2026-12-15T10:21:42.235Z",
   "noticias": [
+    {
+      "t": "GTA 6 deixou de ser o melhor jogo de todos os tempos? Jogo perdeu a nota 99 no Metacritic e caiu para segundo lugar",
+      "d": "The Jimquisition deu nota 70 para o game da Rockstar e abaixou a média para 98 Segundo o Metacritic, GTA 6 foi brevemente o melhor jogo de todos os tempos, ocupando o primeiro lugar com uma...",
+      "link": "https://br.ign.com/grand-theft-auto-vi/158522/gta-6-deixou-de-ser-o-melhor-jogo-de-todos-os-tempos-jogo-perdeu-a-nota-99-no-metacritic-e-caiu-para",
+      "fonte": "IGN Brasil",
+      "data": "2026-12-15T10:00:28.000Z",
+      "c": "Geral",
+      "img": "https://sm.ign.com/ign_br/screenshot/default/imagem_a9hd.jpg"
+    },
+    {
+      "t": "9 jogos ótimos que foram ofuscados por GTA 6 nas premiações de fim de ano",
+      "d": "",
+      "link": "https://www.estadao.com.br/tecmundo/voxel/9-jogos-otimos-que-foram-ofuscados-por-gta-6-nas-premiacoes-de-fim-de-ano/",
+      "fonte": "TecMundo",
+      "data": "2026-12-15T10:00:00.000Z",
+      "c": "Geral",
+      "img": "https://www.estadao.com.br/resizer/v2/5F7UXL2UIRGE5JGAR3P6N4753M.png?quality=80&auth=5774b4ab2f507ab84338fe1984a2fc71f5ad39b5de25a32138cf539c7959f1e2&width=1200&height=630&smart=true"
+    },
     {
       "t": "SNES: Nintendo Classics | Umihara Kawase, Dragon View e MR. Nutz são adicionados ao catálogo",
       "d": "",
@@ -31,16 +49,6 @@
       "orig": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1oaWhGQ2NLWTlteDhqOFlfQ0R0aV9NV09kaGpPZkM0RTV0Ykk0X3lvVHdFQUp1Vkp2ekxKcXRoekFUVmdqZWdfSW8tVjFmSG4yMk9HbXpYTzI2aUg4bXNFYzdSS0xZeHZDRVRwUkdsdjc?oc=5"
     },
     {
-      "t": "THE MOST IMPORTANT GAMES IN MAN UTD’S HISTORY",
-      "d": "",
-      "link": "https://onefootball.com/pt-br/video/the-most-important-games-in-man-utds-history-43963413",
-      "fonte": "OneFootball",
-      "data": "2026-12-15T06:01:02.000Z",
-      "c": "Geral",
-      "img": "https://photobooth-api.onefootball.com/api/screenshot/%2Fv2%2Fphotobooth%2Fcms%2Fpt-br%2F43963413%3Fdate=2026-12-15",
-      "orig": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVWVvT2hfMkpVSjh0N29lT3QxUlVGT3p5Y2VQRElRb2hPMFU4U2czWV9YenBZWjZINXBVc3IzNWkyWl91RXhGR0s1ZHZfVnBrQmJBSndWcUR6UVVPTXBPVFVBajYxUGQtallmRHVIVXg3RXdOX3pvYnE1VWVqRWZLZzN0TzVUQmJiemtHaHF0ME9yaEk?oc=5"
-    },
-    {
       "t": "Livro conta como id Software prometeu revolução com Doom antes de escrever o código",
       "d": "",
       "link": "https://espacodopovo.com.br/criadores-de-doom-id-software-1993/",
@@ -69,6 +77,16 @@
       "c": "Ofertas",
       "img": "https://pizzafria.ig.com.br/wp-content/uploads/2026/12/image-125.png",
       "orig": "https://news.google.com/rss/articles/CBMie0FVX3lxTE44SVZPODVRRWhtWEJBSEhRY3F1eXk1bzdQVHlKVG1YMnAwSWFCbW1DUXBxQl9vM2lpcDRsdlNKWW1WMm1uQ1dvcU8zb0tZWGVkbWtXTlJELUFzR1FfSUg0cktZLVBZbHpTUWJoQWRzMFY5Z2pUbWRaNldKSQ?oc=5"
+    },
+    {
+      "t": "Nintendo Switch Online recebe três jogos clássicos de Super Nintendo",
+      "d": "",
+      "link": "https://www.meugamer.com/nintendo/nintendo-switch-online-dez-jogos-3/",
+      "fonte": "MeUGamer",
+      "data": "2026-12-15T03:24:59.000Z",
+      "c": "Consoles",
+      "img": "",
+      "orig": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8tSHl6Q3k0S21peW5VRGx6dlJ5ODQwT21LX1VoR2xUR082Nk5sRVBwY0p4Zk1kM3RIbzZwVUQ4NG9iRktvdkt5SVFESWpRa0pMTWRXRWtabVZaSEZ5U21QQ1lYRUFxWW5jc1ZhNEN5NGxYaHNBLUlVVA?oc=5"
     },
     {
       "t": "10 jogos do The Game Awards para ficar no seu radar em 2027",
@@ -225,15 +243,6 @@
       "img": "https://sm.ign.com/ign_br/gallery/h/hot-toys-a/hot-toys-avengers-doomsday-victor-von-doom-figure_31gr.jpg"
     },
     {
-      "t": "Jogadores de GTA 6 já descobriram maneira de burlar física do jogo e voar pelos céus",
-      "d": "Talvez o bug seja corrigido em breve",
-      "link": "https://br.ign.com/grand-theft-auto-vi/158510/jogadores-de-gta-6-ja-descobriram-maneira-de-burlar-fisica-do-jogo-e-voar-pelos-ceus",
-      "fonte": "IGN Brasil",
-      "data": "2026-12-14T17:33:27.000Z",
-      "c": "Geral",
-      "img": "https://sm.ign.com/ign_br/news/g/gta-6-play/gta-6-players-have-already-found-a-way-to-break-the-games-ph_ju2v.jpg"
-    },
-    {
       "t": "GTA 6 alcança 60 milhões de cópias e está quase no top 10 jogos mais vendidos, segundo agência",
       "d": "",
       "link": "https://www.estadao.com.br/tecmundo/voxel/gta-6-alcanca-60-milhoes-de-copias-e-esta-quase-no-top-10-jogos-mais-vendidos-segundo-agencia/",
@@ -268,15 +277,6 @@
       "data": "2026-12-14T16:09:22.000Z",
       "c": "Geral",
       "img": "https://www.youtube.com/embed/Y-Dcn-qnnjs"
-    },
-    {
-      "t": "GTA 6 impulsiona números de jogadores simultâneos de Red Dead Redemption 2 e GTA 4 na Steam",
-      "d": "",
-      "link": "https://www.estadao.com.br/tecmundo/voxel/gta-6-impulsiona-numeros-de-jogadores-simultaneos-de-red-dead-redemption-2-e-gta-4-na-steam/",
-      "fonte": "TecMundo",
-      "data": "2026-12-14T15:30:00.000Z",
-      "c": "PC",
-      "img": "https://www.estadao.com.br/resizer/v2/GUQ6UAGPNFAQJKTCI6LGFLWSQQ.jpg?quality=80&auth=c4b6db557154d8f0d6911b35a73327e1783b41b9dd6a129d1130b8c911c91eb8&width=710"
     }
   ],
   "videos": [
@@ -292,7 +292,7 @@
       "id": "xbr8w0tzNIQ",
       "t": "UBISOFT CONNECT SEM CONEXÃO COM A INTERNET | VEJA COMO RESOLVER!",
       "data": "2025-10-28T21:13:29Z",
-      "views": 8638,
+      "views": 8639,
       "img": "https://i.ytimg.com/vi/xbr8w0tzNIQ/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=xbr8w0tzNIQ"
     },
@@ -380,7 +380,7 @@
       "id": "gZSUZuB5jJ0",
       "t": "PICTO INSANO MUITO ROUBADO TENHA MAIS TURNOS | EXPEDITION 33",
       "data": "2025-05-22T17:01:01Z",
-      "views": 2406,
+      "views": 2407,
       "img": "https://i.ytimg.com/vi/gZSUZuB5jJ0/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=gZSUZuB5jJ0"
     },
