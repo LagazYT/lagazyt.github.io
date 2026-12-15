@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-15T07:20:59.205Z",
+  "atualizadoEm": "2026-12-15T07:51:05.906Z",
   "noticias": [
     {
       "t": "Livro conta como id Software prometeu revolução com Doom antes de escrever o código",
@@ -22,16 +22,6 @@
       "orig": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5lRVhmOGZ0UkdzNGpVdV8weTI0Z3JUUVQ5dUhDUEFFdE9kcWx5Q2FHcTN4a2ZMc0o3YTEwM1FLbGY4aXBOZGJVVkdCQzVoRExzbHA5a1FONmJXbXUtUlF1Qk42WW9MZFpXd3ExSGp6U2xEcHc?oc=5"
     },
     {
-      "t": "Nintendo Switch Online recebe três jogos clássicos de Super Nintendo",
-      "d": "",
-      "link": "https://www.meugamer.com/nintendo/nintendo-switch-online-dez-jogos-3/",
-      "fonte": "MeUGamer",
-      "data": "2026-12-15T03:24:59.000Z",
-      "c": "Consoles",
-      "img": "",
-      "orig": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8tSHl6Q3k0S21peW5VRGx6dlJ5ODQwT21LX1VoR2xUR082Nk5sRVBwY0p4Zk1kM3RIbzZwVUQ4NG9iRktvdkt5SVFESWpRa0pMTWRXRWtabVZaSEZ5U21QQ1lYRUFxWW5jc1ZhNEN5NGxYaHNBLUlVVA?oc=5"
-    },
-    {
       "t": "COO da Epic Games diz que IA generativa poderia ter criado o mapa de GTA 6 em meses",
       "d": "",
       "link": "https://www.notebookcheck.info/COO-da-Epic-Games-diz-que-IA-generativa-poderia-ter-criado-o-mapa-de-GTA-6-em-meses.1478994.0.html",
@@ -50,6 +40,16 @@
       "c": "Consoles",
       "img": "https://assets.nintendo.com/image/upload/v1643742733/ncom/global/social-share.jpg",
       "orig": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUks1MWZQNGJPc0VGSzhEM3RBelBsNWZ1MG1qdklhSTJuMFZTSGF0dHUyc29JX0hTZmFPcjhCVkplb1dKV0tLeW1xSWZ4Vko1NUR1UHZvQXRmQXNyS2RJOVZTYXlLQXNvdTRJNUZZQUMwalBTc3dYRHRTaUdqMzl4ZkRocG1EYU9lYzlTOWY0U0o1b3VQZndfRngwZUhndFpTVWxrVDdKNmZiUms?oc=5"
+    },
+    {
+      "t": "FIM Intercontinental Games Goiânia 26 ft 01",
+      "d": "",
+      "link": "https://esportegoiano.com.br/america-latina-conquista-titulo-do-fim-intercontinental-games-no-autodromo-de-goiania/vp1_3780-jpg/",
+      "fonte": "Esporte Goiano",
+      "data": "2026-12-15T02:37:13.000Z",
+      "c": "Geral",
+      "img": "https://esportegoiano.com.br/america-latina-conquista-titulo-do-fim-intercontinental-games-no-autodromo-de-goiania/vp1_3780-jpg",
+      "orig": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcE1IbzdUR0JGTlRBZWtDZ0tkUFIweFVDYWt3M3lWR19UT1Z4Sm5rdVVCR3RtRDVBTWtSQW5iQ2l0dHF6cmpMQVBBdVNiWVdUSzc1ZE5vVVFXMlBlUXpnUm11X21qclJTN2syd3U2QWtsM19uRzNzbV9rZTQxaVBzTXYzWnl3YlFWa3VSOGFSSFpEckRFMlJ6cjc3dDRLWkZ6S1kwY2Q5cEw3VjJVWFBiUmZXSlR0LThmMFB6LV9vakpBcUJGMndz?oc=5"
     },
     {
       "t": "10 jogos do The Game Awards para ficar no seu radar em 2027",
@@ -291,7 +291,7 @@
       "id": "xbr8w0tzNIQ",
       "t": "UBISOFT CONNECT SEM CONEXÃO COM A INTERNET | VEJA COMO RESOLVER!",
       "data": "2025-10-28T21:13:29Z",
-      "views": 8637,
+      "views": 8638,
       "img": "https://i.ytimg.com/vi/xbr8w0tzNIQ/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=xbr8w0tzNIQ"
     },
@@ -459,7 +459,7 @@
       "id": "ugGDjTdbvpU",
       "t": "MELHOR ARMA PARA MAELLE APÓS O NERF | EXPEDITION 33!",
       "data": "2025-05-13T17:30:14Z",
-      "views": 5580,
+      "views": 5581,
       "img": "https://i.ytimg.com/vi/ugGDjTdbvpU/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=ugGDjTdbvpU"
     },
@@ -483,7 +483,7 @@
       "id": "ItfN9mTJiJY",
       "t": "ELDEN RING - COMO PEGAR A ALGEMA DE MOHG | ATUALIZADO 2025!",
       "data": "2024-07-16T15:30:04Z",
-      "views": 3829,
+      "views": 3830,
       "img": "https://i.ytimg.com/vi/ItfN9mTJiJY/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=ItfN9mTJiJY"
     }
