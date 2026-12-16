@@ -1,6 +1,15 @@
 {
-  "atualizadoEm": "2026-12-16T01:53:09.505Z",
+  "atualizadoEm": "2026-12-16T02:23:16.103Z",
   "noticias": [
+    {
+      "t": "Trocar de iPhone todo ano vale a pena? Veja como uma assinatura pode facilitar o upgrade",
+      "d": "Novos processadores, câmeras mais avançadas e baterias maiores estão entre os motivos para fazer um upgrade",
+      "link": "https://br.ign.com/tech/158553/trocar-de-iphone-todo-ano-vale-a-pena-veja-como-uma-assinatura-pode-facilitar-o-upgrade",
+      "fonte": "IGN Brasil",
+      "data": "2026-12-16T01:55:21.000Z",
+      "c": "Geral",
+      "img": "https://sm.ign.com/ign_br/screenshot/default/07-capa-iphones-em-perspectiva_z7w6.jpg"
+    },
     {
       "t": "PlayStation Plus Extra/Deluxe: confira os jogos que deixam o serviço em janeiro de 2027",
       "d": "",
@@ -30,16 +39,6 @@
       "c": "Geral",
       "img": "",
       "orig": "https://news.google.com/rss/articles/CBMipwJBVV95cUxNbjRoaHVuaUh2SjJfWUhkNGVkcVk2NndXT19uN2hwNTBnVkhlVWRkVS0wT04yYzJXV1h0ZmpkTTAwZF9qQXdNdmt6TllUVjZaOTRfZXJKOC0yMVF0eS13OXVISm1nU2FYVmVuS0FRWVlfWGhwUWw3cTEtY08wanB3eWgzLU1CVEg5RjVUSUt1TEotWkdGOXF1MmpfSV95WFpDRTBSWkoyRzVoMnBWc0RQdENSOV8tbkE4U0k4Z2sxR1dPcEt5WjVJOHhMeFAxMzlwT0tSX050YldjT2JHOWczcDJVME43U1VWV3EtLWc3TF93ZFpFRkliSnR4Z0xqaEdXWHZFUWVGZ2tpWWxMdXJRNGdBbWM0V2ZLWkxCd3JKUzJTcXQydzZn?oc=5"
-    },
-    {
-      "t": "Petrobras anuncia 140 projetos contemplados na Seleção Petrobras Cultural 2026, incluindo games",
-      "d": "",
-      "link": "https://dropsdejogos.uai.com.br/noticias/indie/petrobras-anuncia-140-projetos-contemplados-na-selecao-petrobras-cultural-2026-incluindo-games/",
-      "fonte": "Drops de Jogos",
-      "data": "2026-12-15T23:04:39.000Z",
-      "c": "Lançamentos",
-      "img": "https://dropsdejogos.uai.com.br/wp-content/uploads/sites/10/2026/12/screenshot-20261215-200030-chrome.jpg",
-      "orig": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQTlYzSHFlRUhiV1ctXzA3ZXFGazVsMmM2LVFUVVI3Yms1WGtiRkZLVG5iOXZSM2lVUnhweFJzVEJaX1ZPRWNkbXVTVDJCZFVTTEZQUndHdXY0bnhFbGt4aXNMMjBJS29HNEo1bWZiTWNDSkhxWldTU2NNdzZpWGRCeUdOdDdZcGZGa01SaVotQ20wWk5zZ25aZWNoYzFBWFhuUndCc18wemNueVhWVmhreHI4OXBtUFpMYnJtSm5Uc28teWtLRkxQcFFSeWN5LVFHU3MxckxwUDZQQQ?oc=5"
     },
     {
       "t": "Vingadores: Doutor Destino é um épico grandioso e covarde na mesma medida",
@@ -189,13 +188,14 @@
       "img": "https://sm.ign.com/ign_br/news/m/marvels-wo/marvels-wolverine-developer-nerfs-scent-trails-and-audio-sen_ytan.jpg"
     },
     {
-      "t": "Diretor de operações da Epic Games afirma que criar um jogo como GTA 6 “não está fora do alcance” da IA",
-      "d": "“GTA é uma obra-prima de recursos decomponíveis, mas nenhum deles está fora do alcance da IA\"",
-      "link": "https://br.ign.com/grand-theft-auto-vi/158541/diretor-de-operacoes-da-epic-games-afirma-que-criar-um-jogo-como-gta-6-nao-esta-fora-do-alcance-da-i",
-      "fonte": "IGN Brasil",
-      "data": "2026-12-15T16:55:02.000Z",
-      "c": "Geral",
-      "img": "https://sm.ign.com/ign_br/news/e/epic-games/epic-games-coo-says-making-a-game-like-gta-6-is-not-out-of-r_rbcm.jpg"
+      "t": "Seis jogos chegam ao Xbox Game Pass em janeiro de 2027",
+      "d": "",
+      "link": "https://criticalhits.com.br/games/seis-jogos-chegam-ao-xbox-game-pass-em-janeiro-de-2027/",
+      "fonte": "Critical Hits",
+      "data": "2026-12-15T16:23:11.000Z",
+      "c": "Consoles",
+      "img": "https://criticalhits.com.br/wp-content/uploads/2026/12/seis-jogos-chegam-ao-xbox-game-pass-em-janeiro-de-2027-featured.jpg",
+      "orig": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNXF4eTRSaVJqSjhBVkRQRWhPTklYcV9LSkhubmh0aXFtQ0xXbEZPNjNmNmJuTjdFd291dUduM0djSzhZWEVvUTkxZjJHUldKd3hSVE5wVnRINlRXZUtTZkhLRUlFWkpyWHdaR0xUYlFXbV9PU1pxWDN6MnoxUEJUcHl3RUdDM2F3QWJrWHdjS0NTVG8?oc=5"
     },
     {
       "t": "Aí sim! Metroid Ravenous tem Direct anunciado",
@@ -293,7 +293,7 @@
       "id": "xbr8w0tzNIQ",
       "t": "UBISOFT CONNECT SEM CONEXÃO COM A INTERNET | VEJA COMO RESOLVER!",
       "data": "2025-10-28T21:13:29Z",
-      "views": 8640,
+      "views": 8639,
       "img": "https://i.ytimg.com/vi/xbr8w0tzNIQ/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=xbr8w0tzNIQ"
     },
@@ -381,7 +381,7 @@
       "id": "gZSUZuB5jJ0",
       "t": "PICTO INSANO MUITO ROUBADO TENHA MAIS TURNOS | EXPEDITION 33",
       "data": "2025-05-22T17:01:01Z",
-      "views": 2408,
+      "views": 2407,
       "img": "https://i.ytimg.com/vi/gZSUZuB5jJ0/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=gZSUZuB5jJ0"
     },
@@ -570,6 +570,16 @@
       "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocu19.jpg",
       "hype": 1,
       "link": "https://www.igdb.com/games/rainbow-tower-defense"
+    },
+    {
+      "t": "Dendron 64",
+      "data": "2026-12-24",
+      "plats": [
+        "PC"
+      ],
+      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocmpc.jpg",
+      "hype": 1,
+      "link": "https://www.igdb.com/games/dendron-64"
     },
     {
       "t": "No More BzZz",
@@ -4197,7 +4207,7 @@
         "PS5"
       ],
       "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/codw7e.jpg",
-      "hype": 111,
+      "hype": 112,
       "link": "https://www.igdb.com/games/ananta"
     },
     {
@@ -4613,17 +4623,6 @@
       "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/codxdr.jpg",
       "hype": 4,
       "link": "https://www.igdb.com/games/street-fighter-6-year-4-tifa"
-    },
-    {
-      "t": "Hollow Home",
-      "data": "2027-01-27",
-      "plats": [
-        "Xbox",
-        "PC"
-      ],
-      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8pa6.jpg",
-      "hype": 7,
-      "link": "https://www.igdb.com/games/hollow-home"
     }
   ],
   "musicas": []
