@@ -1,14 +1,68 @@
 {
-  "atualizadoEm": "2026-12-16T15:05:37.998Z",
+  "atualizadoEm": "2026-12-16T15:35:44.957Z",
   "noticias": [
     {
-      "t": "Iron Saga VS terá versão para PlayStation 5 lançada em 18 de dezembro",
+      "t": "Mercado de games no Brasil cresce com estreia de GTA VI e desempenho da Black Friday",
       "d": "",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYkpZZ1Zrc01RWm1ZclAtQmQ1M2FzV3ZBT3hNY1pEcGpOWl9LUU9vRlBUMm1Sb2NSUVBpYWJKTy1rZ0c5dHFTMk5RYjJZcURsVXRTVkFHVU1TRE0xVDBFakxobGlDT0NDZmlaNWFOTHV6UmkyQ1NDZUowc2x3UEd4YmJhTS11cWtvVEhHU3NRMzJPU1FPUkNoLUFYYlZlYXY3RTZORXE1am5wRU5XOG9KZg?oc=5",
-      "fonte": "GameBlast",
-      "data": "2026-12-16T15:03:57.000Z",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTUJ0LVdrZVFNOTNjdFFPaDlXN1ZIV2VJRENJZVM1TkNqXzQyamZnUTNJWTFpdUpnMUY3OElZRklTdVJlQUthaFgzNThwXzdnVTQ2dFNhSHIyQlN4ckVJb29fclJMUDBkaGs3QWk3VUJBNmxsUWdoQU9KLUpfMlVPNGgxTmpVcEV3MkgwRXpsQzVGcWpKYWJ1YkdJLXdWMHVQWHhUYUVrMlppRGg3Nzl4V004ejRjNGxYSVlsbw?oc=5",
+      "fonte": "VEJA",
+      "data": "2026-12-16T15:30:04.000Z",
+      "c": "Ofertas",
+      "img": ""
+    },
+    {
+      "t": "Retrospectiva PlayStation 2026: como ver o seu resumo do ano no PS4 e no PS5",
+      "d": "",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5Hb3FDaWlNMWt5QjhuaV9UM2hkdlJwQURYclBGSXh0RDIybzdrTndoOHYwbjdjV053R1B2cHhEWDk5aTZtRnJsdWV1MHNZLU01WjZQNElHSjRoZG94MGgzbEhIRHBWZjlIMlpQeldiY3lmQQ?oc=5",
+      "fonte": "EpicGeek",
+      "data": "2026-12-16T15:26:00.000Z",
       "c": "Consoles",
       "img": ""
+    },
+    {
+      "t": "BOKURA é lançado para PlayStation 5 e PlayStation 4",
+      "d": "",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVFAwa3VPaC1sbU9jbHVWaHVfckt6TUtCaGJrQzdKdVcwVkVsOTRwWVpaWDJfaW1BdlNJenpURFd6R3N1WWxDZXlGa2l4eFpHWmlNd2p6YmVJVU83N1FUcmxreUxaazdxUV83a05WREl0N193aEM5anBUWXFjN2owZHYyZmRyT1prTGI2SUNsV25feXJjUlE4NQ?oc=5",
+      "fonte": "GameBlast",
+      "data": "2026-12-16T15:24:25.000Z",
+      "c": "Consoles",
+      "img": ""
+    },
+    {
+      "t": "Xbox pode se separar da Microsoft em 2027? Entenda",
+      "d": "",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAzMFZlN0NXbkd6WGdoNFVuV1RyWjQzWVJzemFSeVk2RVR3QzVQLXpwTFJ4WTQxcHVwTDljZEpJZEdBTWtkNXBveGZDeHJEWndSY2Voc0hHSnU1X2dZckVQMWt1dzc4cWVHRHBpN0xqNUFSclNpbTd0NmdVb1JIUQ?oc=5",
+      "fonte": "Pichau Arena",
+      "data": "2026-12-16T15:18:24.000Z",
+      "c": "Consoles",
+      "img": ""
+    },
+    {
+      "t": "O Conto de Natal do Mickey em Disney Lorcana: Tio Patinhas",
+      "d": "As quatro cartas do Tio Patinhas em Winterspell seguem O Conto de Natal do Mickey, do avarento Villain ao Scrooge reformado que entra por Shift.",
+      "link": "https://flowgames.gg/conto-de-natal-do-mickey-disney-lorcana-tio-patinhas/",
+      "fonte": "Flow Games",
+      "data": "2026-12-16T15:11:09.000Z",
+      "c": "Geral",
+      "img": "https://flowgames.gg/wp-content/uploads/2026/12/Captura-de-tela-2026-12-16-120705.png"
+    },
+    {
+      "t": "Projeto apresenta oportunidades profissionais no universo dos games em Sorocaba",
+      "d": "",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPTTlPc3IzQVpZNGRkLTRrRldnckpLQUZZVnFVRDFQRTRkaFNCWEtvZlZ0WWJ0NW1JeXNrZVY0M3BKbFRhYUdmTHBsVGpQQl9ITDV2RXR3THg3S1pSV091QjVFbHd3VlRaWEZWN1dURDJsa0VxRVc4T0dodEVqd3ZkZkpGb3UtR2lDS25TQUxLWEZ0TUJFWHAybzRGUWJ4ZE1Dd0FOOVhhN3UtN2g1YWwtRWgwNDRJM2dVeVExSjZvM0tzZmxRSllWZXRScXdQT1VPaGY4UWY2OHFfVkRXQm9PYkx2YXJ1UdIB6wFBVV95cUxOVWc4bHVJdkQ0NVlpQUU2UG5vcDV2UjY5VWhMR2s4aV9pQWd5SThZbmVLVlZxdVBRNFh2ZmtsNVRGeC1LdEVVT0tOVkJ4UW1rUk9GR001WlNkRlVIY2lLOThrc1NtUW1UaVRYQ0FuOEhnYlVybXlkUm01dUM3ZWpFZERNSkZhVXJwZ0hhMXh0cHFkM0NwZ19EajE3bmc2MWN3WWlsOHQxRHd3eUNGcEo5ZGpnbmQyZ2VIVFhFU09TWk1KaUwtenZ6VE9uVUJVV1RfRDdPS1JFdUJmcV96cWFURkhtMUk0NV9OTmdj?oc=5",
+      "fonte": "Jornal Cruzeiro do Sul",
+      "data": "2026-12-16T15:10:00.000Z",
+      "c": "Geral",
+      "img": ""
+    },
+    {
+      "t": "Corre! Sony libera Phantom Blade Zero grátis para testar",
+      "d": "Phantom Blade Zero fica disponível para teste aos assinantes do PS Plus Deluxe",
+      "link": "https://flowgames.gg/sony-libera-phantom-blade-zero-gratis-para-testar/",
+      "fonte": "Flow Games",
+      "data": "2026-12-16T15:09:08.000Z",
+      "c": "Ofertas",
+      "img": "https://flowgames.gg/wp-content/uploads/2025/03/Phantom-Blade-Zero.jpg"
     },
     {
       "t": "Replay Steam 2026: retrospectiva do ano já está disponível",
@@ -20,24 +74,6 @@
       "img": "https://flowgames.gg/wp-content/uploads/2025/03/download-2-1-1.jpg"
     },
     {
-      "t": "PlayStation resgata visual clássico dos anos 2000 com nova linha de acessórios para PS5",
-      "d": "",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQR0tyM2F2Z0d6eFhjdjRvdmZMZWM4aW9vaFlDbFVxLURrTlIxa0N0Tl9feUdrSURjeThqbng0MkZGYVdUQjVBclJaLVR2eHBLZDd3blRtcEtxdUdZaHV0MkhBcXNHSUMtdkFUYzJiZzZKVGhndEdVX2FrTW1wcGtjRUtNR3c?oc=5",
-      "fonte": "Sobral Online",
-      "data": "2026-12-16T14:33:21.000Z",
-      "c": "Consoles",
-      "img": ""
-    },
-    {
-      "t": "Jogos novos do Steam ocuparam somente 10% do tempo dos usuários em 2026",
-      "d": "",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQWlTNTNpWlVZQTZxSnRyQnh5NXRHVWJtQlEwVmhDQXdIbm5kS1ZlVFlUTkpYdjhuOU96QmV1UWZjZEMwTk1fS3NCTkJTR0U5VWNVUXRqUmhhN2lLbmRoVG52cHp6SjZtT2JibzlTeENUTXBDMnhfQ05tU0E0ZlYwa2VaMk94VXhVbHJ5WFlVS3dycTRYcm5maFZOSmFMZzNuLWlhZHdlVWsxME0?oc=5",
-      "fonte": "Adrenaline",
-      "data": "2026-12-16T14:29:00.000Z",
-      "c": "PC",
-      "img": ""
-    },
-    {
       "t": "Trama de Dead Rising Wreckoning pode ter vazado",
       "d": "Confira possíveis detalhes da narrativa de Dead Rising Wreckoning",
       "link": "https://flowgames.gg/dead-rising-wreckoning-narrativa-vazada-rumor/",
@@ -45,15 +81,6 @@
       "data": "2026-12-16T14:22:33.000Z",
       "c": "Geral",
       "img": "https://www.youtube.com/embed/_UU6jW0ZY7E"
-    },
-    {
-      "t": "KKK SÉRIO ISSO?! MAIS UM ESTÚDIO É DESMENTIDO APÓS ATACAR O XBOX!",
-      "d": "",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOakVsaW1WY1NMQkZoMlV4SlhJTGN0cjdNNDVrVnJPSWdoVkZCN0pQZXBRaG1ETDVrM0Q2bGU2bjVFVmtNcUNfQWh3TGxNTG9SdjZfZWYyNUdqNXB0U2lRblJzNmNHM3Nib29jSlV1bS1yanZQSVNndk15V2NJQmhQT3BZa0MwM2dvR3c0blF0VQ?oc=5",
-      "fonte": "Xboxers",
-      "data": "2026-12-16T14:14:44.000Z",
-      "c": "Consoles",
-      "img": ""
     },
     {
       "t": "Vampire Survivors terá última atualização em 2027",
@@ -65,15 +92,6 @@
       "img": "https://www.youtube.com/embed/1w0hekdsJDo"
     },
     {
-      "t": "PlayStation resgata visual clássico dos anos 2000 com nova coleção para PS5",
-      "d": "",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUWt2dy1jckQwakYtc1o0Qk1TRUk3WnpBa3MzdldRUjZ5WWZrSkk2QzBVVndPQXlFMS1ZOHVDVUlBSmFBTVZDVEFJcGctMzVPOVM1MktBQzhJRDlCVVZQdWF1X3VPTDY1U05OSm5ibTExWlZUbWdVZ3NQRTlpODRLUURKUC1HQXVpR0c0VXJvakVJbnBIMWpReEg3YmZjSFJmUF9xXzFXa2drQ2FOb1pVSWVhdmtuYTJsekY4WmxOMnNfQjRt?oc=5",
-      "fonte": "Estadão",
-      "data": "2026-12-16T14:07:52.000Z",
-      "c": "Consoles",
-      "img": ""
-    },
-    {
       "t": "PS5 ganha novo update (e serve para quebrar pirataria)",
       "d": "A Sony está em uma corrida de correção de segurança no PS5 e o novo update de sistema é mais um antipirataria",
       "link": "https://flowgames.gg/ps5-ganha-novo-update-e-serve-para-quebrar-pirataria/",
@@ -81,6 +99,15 @@
       "data": "2026-12-16T14:04:51.000Z",
       "c": "Consoles",
       "img": "https://flowgames.gg/wp-content/uploads/2024/09/16554ba2a0ada3fc7c2f05187300c4a3fb1966f1.webp"
+    },
+    {
+      "t": "PlayStation resgata visual clássico dos anos 2000 com nova coleção para PS5",
+      "d": "",
+      "link": "https://www.estadao.com.br/tecmundo/voxel/playstation-resgata-visual-classico-dos-anos-2000-com-nova-colecao-para-ps5/",
+      "fonte": "TecMundo",
+      "data": "2026-12-16T14:00:00.000Z",
+      "c": "Consoles",
+      "img": "https://www.estadao.com.br/resizer/v2/RETA5DAXFVCLNEYHO4DWPWD2GY.jpg?quality=80&auth=0b03e96491480c8bb0dd57a0e43f0a9fa7b038eb53188c7d3a2befa5fe9b639f&width=710"
     },
     {
       "t": "Um dos mais procurados: DualSense na cor Midnight Black ganha superdesconto no Mercado Livre",
@@ -245,33 +272,6 @@
       "data": "2026-12-15T19:15:00.000Z",
       "c": "Consoles",
       "img": "https://www.estadao.com.br/resizer/v2/RXAAEJWBIFBBXMYUHBRBX5RPIY.jpg?quality=80&auth=248ec77df5a8b307ce870903ba2b4abbb6c70a254ace0ea40a1b5fceb17c42c0&width=710"
-    },
-    {
-      "t": "Idosas jogam GTA 6 em casa de repouso: jogo ajuda a ‘esquecer momentos de tristeza’",
-      "d": "",
-      "link": "https://www.estadao.com.br/tecmundo/voxel/idosas-jogam-gta-6-em-casa-de-repouso-jogo-ajuda-a-esquecer-momentos-de-tristeza/",
-      "fonte": "TecMundo",
-      "data": "2026-12-15T17:45:00.000Z",
-      "c": "Geral",
-      "img": "https://www.estadao.com.br/resizer/v2/7MAHCK3LTBFLBGD3NTU3M4US54.png?quality=80&auth=4cab6c915cbc5e1c3efcffe21bf1c1443e285aa547a8069148c059266b2f3278&width=710"
-    },
-    {
-      "t": "Aí sim! Metroid Ravenous tem Direct anunciado",
-      "d": "Metroid Ravenous ganhará um Nintendo Direct próprio no começo de 2027",
-      "link": "https://flowgames.gg/metroid-ravenous-nintendo-direct-janeiro-2027/",
-      "fonte": "Flow Games",
-      "data": "2026-12-15T16:21:47.000Z",
-      "c": "Consoles",
-      "img": "https://flowgames.gg/wp-content/uploads/2026/12/metroid-ravenous-direct-anunciado.jpg"
-    },
-    {
-      "t": "Tem que jogar The Witcher 3 antes do 4? CD Projekt Red responde",
-      "d": "A CD Projekt Red deu uma resposta clara sobre a conexão entre The Witcher 3 e 4. Confira!",
-      "link": "https://flowgames.gg/jogar-the-witcher-3-antes-4-cd-projekt-red-responde/",
-      "fonte": "Flow Games",
-      "data": "2026-12-15T16:13:52.000Z",
-      "c": "Geral",
-      "img": "https://flowgames.gg/wp-content/uploads/2024/03/the-witcher-new-saga-1-1024x576-1.webp"
     }
   ],
   "videos": [
@@ -287,7 +287,7 @@
       "id": "xbr8w0tzNIQ",
       "t": "UBISOFT CONNECT SEM CONEXÃO COM A INTERNET | VEJA COMO RESOLVER!",
       "data": "2025-10-28T21:13:29Z",
-      "views": 8644,
+      "views": 8646,
       "img": "https://i.ytimg.com/vi/xbr8w0tzNIQ/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=xbr8w0tzNIQ"
     },
@@ -439,7 +439,7 @@
       "id": "9L9748hEUTM",
       "t": "PICTO INSANO MUITO ROUBADO FIQUE IMORTAL | EXPEDITION 33",
       "data": "2025-05-15T18:00:09Z",
-      "views": 20750,
+      "views": 20752,
       "img": "https://i.ytimg.com/vi/9L9748hEUTM/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=9L9748hEUTM"
     },
@@ -479,7 +479,7 @@
       "id": "ItfN9mTJiJY",
       "t": "ELDEN RING - COMO PEGAR A ALGEMA DE MOHG | ATUALIZADO 2025!",
       "data": "2024-07-16T15:30:04Z",
-      "views": 3837,
+      "views": 3838,
       "img": "https://i.ytimg.com/vi/ItfN9mTJiJY/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=ItfN9mTJiJY"
     }
