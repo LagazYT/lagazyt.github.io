@@ -1,6 +1,33 @@
 {
-  "atualizadoEm": "2026-12-16T17:06:09.182Z",
+  "atualizadoEm": "2026-12-16T17:36:17.358Z",
   "noticias": [
+    {
+      "t": "O que aconteceu com a EA Games? Entenda fusão com a Savvy feita por fundo saudita",
+      "d": "",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdkNKRWJTa1NSd01zbHZEM0thUDlMZjFmZV9zNk94MkFMYW1JVWF5OXFlbFM1NU0wS3BLNkxHaHFrQ1N5UEZKa3lYV0RPNENLMXNKdmE2LWNJNngwNWdBMDFLc2hIdEV5Z2Q4cmxwNUR5dkl3eGJoMXJNbUY5Y1c0X3RhOG9tMmMt?oc=5",
+      "fonte": "Jornal dos Jogos | Substack",
+      "data": "2026-12-16T17:28:47.000Z",
+      "c": "Geral",
+      "img": ""
+    },
+    {
+      "t": "Into the Dead: Our Darkest Days tem lançamento confirmado para 10 de março de 2027 para Switch 2",
+      "d": "",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWXBkYkVock1EZmV1QWNBSTVYc3NXQWFlZm4wckU0aHlPV1F3Vnp3TW1SVmpSZGFiSHhvX2N1b2x6VzEyNFNYdVp1cTJJUXdDeURSd1c1NUxwbi1HMkhZejZMOW9RellwX01qX1FxNW5kR3hzOWl4dVNTT0x6UDhpakdfSDlrVzliVEdhcVpSWVJhdnpMQkJEV3BYaTFocC0waDRCY3p5RHdvcXdlVjFlREx3UkF6X0VuNGJrTQ?oc=5",
+      "fonte": "Nintendo Blast",
+      "data": "2026-12-16T17:09:58.000Z",
+      "c": "Consoles",
+      "img": ""
+    },
+    {
+      "t": "Idosa descobre hobby com videogames aos 82 anos",
+      "d": "",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZEM4U243c3ZmZmUwQVRoSnpPZjJDVV9iY1BYSVg4NUZQRE8yTUR2OEFTNExnbUhHR2E0czFUZDJaMDBNdUlWak5WQV9VRTg1SFZUaDE0aXBWWlRzaVJjTE9HMjlxOUVlaWZ5Smk5QXBSNGo3UHlIOVlCRkY0cERaa0JGUlNaZ0Z4SG9UakJudlJYUk9PYjFDUTZGNjNRTzFPeFIxYjV2b0VfcDFfZ1VwWQ?oc=5",
+      "fonte": "R7",
+      "data": "2026-12-16T16:45:56.000Z",
+      "c": "Geral",
+      "img": ""
+    },
     {
       "t": "Savvy Entertainment: Electronic Arts vai ser fundida com a Savvy Games",
       "d": "",
@@ -38,26 +65,6 @@
       "img": "https://sm.ign.com/ign_br/photo/default/fortnite-infinite-battle-pass-outfit-detail-1796501231768_sujf.jpg"
     },
     {
-      "t": "ReVamp é anunciado para o Switch 2 e Switch com lançamento previsto para o segundo trimestre de 2027",
-      "d": "",
-      "link": "https://universonintendo.com/revamp-e-anunciado-para-o-switch-2-e-switch-com-lancamento-previsto-para-o-segundo-trimestre-de-2027/",
-      "fonte": "Universo Nintendo",
-      "data": "2026-12-16T15:41:23.000Z",
-      "c": "Consoles",
-      "img": "https://universonintendo.com/wp-content/uploads/2026/12/ReVamp-KEYART.jpg",
-      "orig": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSjRMZGRva0k3ZFkwWi13cUFOeFZVb3JibDFmbGZIWWdjUG5YVnlDTlVCWDl6X2hfWU1fbFIyZ2prUTRpSGRqNjJjNDRzWkJyLUFJakc0YlZHYWJxR0Jud0dTRDRtT1pGWi1DRHZKdzBzUHdVMFlVQi1NNzY4TWpjb01VcmlsU0xTeVVPbWlzODNXTkFaUnZiSWh2X1VXckx2OWVLdk5CRFBvY2h4Tml1NFZsM3pjcWllR0JKc2tHVXdUdnZhODJ6QmdB?oc=5"
-    },
-    {
-      "t": "Mercado de games no Brasil cresce com estreia de GTA VI e desempenho da Black Friday",
-      "d": "",
-      "link": "https://veja.abril.com.br/economia/mercado-de-games-no-brasil-cresce-com-estreia-de-gta-vi-e-desempenho-da-black-friday/",
-      "fonte": "VEJA",
-      "data": "2026-12-16T15:30:04.000Z",
-      "c": "Ofertas",
-      "img": "https://veja.abril.com.br/wp-content/uploads/2026/10/gta6-launch-trailer.jpg?quality=70&strip=info&resize=1200,630&crop=1",
-      "orig": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTUJ0LVdrZVFNOTNjdFFPaDlXN1ZIV2VJRENJZVM1TkNqXzQyamZnUTNJWTFpdUpnMUY3OElZRklTdVJlQUthaFgzNThwXzdnVTQ2dFNhSHIyQlN4ckVJb29fclJMUDBkaGs3QWk3VUJBNmxsUWdoQU9KLUpfMlVPNGgxTmpVcEV3MkgwRXpsQzVGcWpKYWJ1YkdJLXdWMHVQWHhUYUVrMlppRGg3Nzl4V004ejRjNGxYSVlsbw?oc=5"
-    },
-    {
       "t": "Guerra secreta dos assassinos: livro que expande a mitologia de Assassin’s Creed já pode ser acessado no app do Skeelo",
       "d": "Ambientado durante a Guerra Civil Americana, volume 1 de livro da Assassin&#x27;s Creed expande a trama da franquia",
       "link": "https://br.ign.com/descontos/158585/guerra-secreta-dos-assassinos-livro-que-expande-a-mitologia-de-assassins-creed-ja-pode-ser-acessado",
@@ -65,16 +72,6 @@
       "data": "2026-12-16T15:25:49.000Z",
       "c": "Geral",
       "img": "https://sm.ign.com/ign_br/screenshot/default/fotojet-2026-12-16t122359332_fr67.jpg"
-    },
-    {
-      "t": "RollerCoaster Tycoon 3 Complete Edition ganha versão para Nintendo Switch 2",
-      "d": "",
-      "link": "https://projectn.com.br/rollercoaster-tycoon-3-complete-edition-ganha-versao-para-nintendo-switch-2/",
-      "fonte": "Project N",
-      "data": "2026-12-16T15:25:38.000Z",
-      "c": "Consoles",
-      "img": "https://projectn.com.br/wp-content/uploads/2026/12/RollerCoaster-Tycoon-3-Complete.jpg",
-      "orig": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSC1hT2VXU1MteVY0TDFLb1B6dGRsajRaN2hod1VyYjFKWWxrLXV6X2R4MGlpQTU2QnNzT0otS2dGblVQdmFCVHFxUVlscXU4ZEI1b2poMy1IYlFWbGVKd1RyaUp0cjZGSkJ1TmtOVnBDV29tVmlIbEphbzJZaEZac3YwOVZlNGoyZXRwTHE1SDBwNEhNeldHcV9fVXpJR0hKRmc?oc=5"
     },
     {
       "t": "O Conto de Natal do Mickey em Disney Lorcana: Tio Patinhas",
@@ -260,22 +257,21 @@
       "orig": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUUFDYWx1UW1oSnNxRE5SSUMwVVFBN2poVDFzWUZBTDJCTV9NaTd0akc1MnJVNmZqX2EzQWhXX0xzYmRqNUpHUFAydGFQWk40TUlFekpueHZ4dUJHSlVVM2NlcjBMUDRrVS1zMWRpNUdpRkNNRE1WMUVJRElFdUR1d2ZIVGV3UWFnN1RrSENoVm5pdHhIRjNjc1hnSQ?oc=5"
     },
     {
-      "t": "NVIDIA reúne ofertas de fim de ano: o que conferir antes de atualizar o PC",
-      "d": "",
-      "link": "https://gamehall.com.br/nvidia-ofertas-fim-de-ano-2026-o-que-conferir/",
-      "fonte": "GameHall",
-      "data": "2026-12-15T14:12:47.000Z",
-      "c": "Ofertas",
-      "img": "https://gamehall.com.br/wp-content/uploads/2026/12/nvidia-holiday26-gfn-og-1200x630-1.webp",
-      "orig": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBBUnhPaFJnYjJpY0FaUWk4RlA3OFMzamtxbEdQMFl1ZTAyYWY4M1RvRzNBNFhVbEFQNkJxb2doS0YtUkJTcmMzMkt4NXc1TjN4dExmRlhaNlJGSE44Z3ljVGRmWlI4aXVIQTkxbXVPV1lkVnYwNEw5NHJB0gGCAUFVX3lxTE1ja0hwY3JYbm1jRWdnaXFlOVRRa2R3ZldNRzYtVEFlY0h2TVRfYXhpQ3B6MXZiS0pma1dVVmtReXlobThpV05PLTN2QlBOaTkwOEY2b285aGRSWWJ1YWdweHYzTVU1azdLeUgtZ1lvMUVQSmdkYVNheVpiMTVyTTdjZUE?oc=5"
-    },
-    {
       "t": "Novas RTX 3070 Ti da Gigabyte e MSI podem chegar ainda em dezembro",
       "d": "",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbzFFbTRHRWp3bnY2TUg0a0REX3BBX3NrQzhhOWE5SHI0allLTElpUFEzTTJPWFVsQm9OczdpWkhVX3V3cnh4NnhvSWJ3b3A3SFhNNjZGMk04Q3VtUVNuejAxM3k5QXpIMmUwSk5XZy1oN3BYWTdIUmtVQzZfRjd2a0k3amtnSVZ5aGh5eFdXdFhLbkhiOU95VWkzdkdOekFLN2p6U3hHaw?oc=5",
       "fonte": "Adrenaline",
       "data": "2026-12-15T12:02:00.000Z",
       "c": "PC",
+      "img": ""
+    },
+    {
+      "t": "Os 25 melhores jogos de PC gratuitos em 2026",
+      "d": "",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE44SVZPODVRRWhtWEJBSEhRY3F1eXk1bzdQVHlKVG1YMnAwSWFCbW1DUXBxQl9vM2lpcDRsdlNKWW1WMm1uQ1dvcU8zb0tZWGVkbWtXTlJELUFzR1FfSUg0cktZLVBZbHpTUWJoQWRzMFY5Z2pUbWRaNldKSQ?oc=5",
+      "fonte": "Pizza Fria",
+      "data": "2026-12-15T03:32:00.000Z",
+      "c": "Ofertas",
       "img": ""
     }
   ],
