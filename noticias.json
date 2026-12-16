@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-16T23:20:15.800Z",
+  "atualizadoEm": "2026-12-16T23:50:23.512Z",
   "noticias": [
     {
       "t": "Mouse Logitech MX Master 3S funciona até sobre vidro e está com R$ 180 de desconto na Amazon",
@@ -9,15 +9,6 @@
       "data": "2026-12-16T23:00:24.000Z",
       "c": "Ofertas",
       "img": "https://sm.ign.com/ign_br/screenshot/default/rolagem-de-mil-linhas-por-segundo-mouse-logitech-mx-master-3_a3b3.jpg"
-    },
-    {
-      "t": "Jogos retrô podem distrair agentes de IA envolvidos em ataques cibernéticos",
-      "d": "",
-      "link": "https://www.estadao.com.br/tecmundo/ciberseguranca/jogos-retro-podem-distrair-agentes-de-ia-envolvidos-em-ataques-ciberneticos/",
-      "fonte": "TecMundo",
-      "data": "2026-12-16T23:00:00.000Z",
-      "c": "Geral",
-      "img": "https://www.estadao.com.br/resizer/v2/NVBM22HSQJC4ZLRDGFLW7YVXIY.jpg?quality=80&auth=014e08e885432fc3adbff24be821fdf23eead529312c1086b0bdb88656b3062d&width=710"
     },
     {
       "t": "Creative Squad volta ao EP Games para participar da segunda edição do evento em Campinas",
@@ -279,6 +270,16 @@
       "c": "Consoles",
       "img": "https://criticalhits.com.br/wp-content/uploads/2026/12/seis-jogos-chegam-ao-xbox-game-pass-em-janeiro-de-2027-featured.jpg",
       "orig": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNXF4eTRSaVJqSjhBVkRQRWhPTklYcV9LSkhubmh0aXFtQ0xXbEZPNjNmNmJuTjdFd291dUduM0djSzhZWEVvUTkxZjJHUldKd3hSVE5wVnRINlRXZUtTZkhLRUlFWkpyWHdaR0xUYlFXbV9PU1pxWDN6MnoxUEJUcHl3RUdDM2F3QWJrWHdjS0NTVG8?oc=5"
+    },
+    {
+      "t": "GTA 6 no PC: port não oficial ganha até 20% de desempenho com Ray Tracing e supera 30 FPS",
+      "d": "",
+      "link": "https://www.tudocelular.com/jogos/noticias/n269598/gta-6-pc-port-nao-oficial-supera-30-fps.html",
+      "fonte": "TudoCelular.com",
+      "data": "2026-12-15T14:40:28.000Z",
+      "c": "PC",
+      "img": "",
+      "orig": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUUFDYWx1UW1oSnNxRE5SSUMwVVFBN2poVDFzWUZBTDJCTV9NaTd0akc1MnJVNmZqX2EzQWhXX0xzYmRqNUpHUFAydGFQWk40TUlFekpueHZ4dUJHSlVVM2NlcjBMUDRrVS1zMWRpNUdpRkNNRE1WMUVJRElFdUR1d2ZIVGV3UWFnN1RrSENoVm5pdHhIRjNjc1hnSQ?oc=5"
     }
   ],
   "videos": [
@@ -318,7 +319,7 @@
       "id": "-4zg_Y74HoA",
       "t": "KUSARIGAMA LENDARIA FLOR DA MORTE é MUITO DANO | ASSASSINS CREED SHADOWS!",
       "data": "2025-06-19T20:00:00Z",
-      "views": 277,
+      "views": 276,
       "img": "https://i.ytimg.com/vi/-4zg_Y74HoA/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=-4zg_Y74HoA"
     },
