@@ -1,12 +1,22 @@
 {
-  "atualizadoEm": "2026-12-17T01:20:47.488Z",
+  "atualizadoEm": "2026-12-17T01:50:57.429Z",
   "noticias": [
+    {
+      "t": "Driver AMD Radeon Adrenalin 26.12.1 otimizado para novos games e tecnologias",
+      "d": "",
+      "link": "https://www.adrenaline.com.br/amd/driver-amd-radeon-adrenalin-26-12-1-otimizado-para-novos-games-e-tecnologias/",
+      "fonte": "Adrenaline",
+      "data": "2026-12-17T01:43:00.000Z",
+      "c": "PC",
+      "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/driver-amd-radeon-adrenalin-26-12-1-otimizado-para-novos-games-e-tecnologias-cover.jpg",
+      "orig": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWS1OdE9vc01kRXdlVm1Idll0a0kxQ1VvYnU3ZGItUlBOZmgwUXlrS196UER0ZzU4MmlmcGRSRFlaNEVxZTVVOE5kNmpMZTFqd05YbW1yWWt2MjJGRUdTVGkxLXQtaU0zbEs1bkVpTEU5blprb0ZaTjJDOTNxam52UmZGSUkxYnhfM2lBc1NuSTJFSnFiQzUxT1dUVkhQeVBsOEhFZ0QxUkRCZVkwdmRTMQ?oc=5"
+    },
     {
       "t": "Pikmin 4 – Atualização Versão 2.0.1 é disponibilizada para o Switch 2 e Switch",
       "d": "",
       "link": "https://universonintendo.com/pikmin-4-atualizacao-versao-2-0-1-e-disponibilizada-para-o-switch-2-e-switch/",
       "fonte": "Universo Nintendo",
-      "data": "2026-12-17T01:14:01.000Z",
+      "data": "2026-12-17T01:13:33.000Z",
       "c": "Consoles",
       "img": "https://universonintendo.com/wp-content/uploads/2025/11/Pikmin-4-KEYART.jpg",
       "orig": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbDBGQmIyYVoyS21LakFQNm8wLW1ZbUJ5WkFZVjFxcjVUSWhtUS1aTFQybE5Yc3ZPUjVVZ0w3elhWQTNXM3NlUTBTR3VmTHFTcTJ3MlJHRVJKQndCdjVkOGFIV0JvcmRueTAzaXV4QWRCc282UXI3Nm1xdjZ4ODE4OC05VndoN2FOLThLM2x6T2MwWnJDUUJLTDFhSURQb1NBdURKRTZSMTdTUQ?oc=5"
@@ -40,6 +50,16 @@
       "img": "https://sm.ign.com/ign_br/screenshot/default/rolagem-de-mil-linhas-por-segundo-mouse-logitech-mx-master-3_a3b3.jpg"
     },
     {
+      "t": "Jogos retrô podem distrair agentes de IA envolvidos em ataques cibernéticos",
+      "d": "",
+      "link": "https://www.estadao.com.br/tecmundo/ciberseguranca/jogos-retro-podem-distrair-agentes-de-ia-envolvidos-em-ataques-ciberneticos/",
+      "fonte": "Estadão",
+      "data": "2026-12-16T23:00:00.000Z",
+      "c": "Geral",
+      "img": "https://www.estadao.com.br/resizer/v2/NVBM22HSQJC4ZLRDGFLW7YVXIY.jpg?quality=80&auth=014e08e885432fc3adbff24be821fdf23eead529312c1086b0bdb88656b3062d&width=1200&height=630&focal=922,549",
+      "orig": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNmpBY3hoeV9lSkQzMkpSTTE0Z2F6UlRUNWxYU2dwRThQVkNlQWFDMnZqMWV2aWdHNGNyeDJIV1RpdEE5b0QzWWFPM3p0eXQ0akJRT2JiWmhKTk5SOUdXUHY5ZHNlNG43R0VkOGlXOHJ5WGNqdTFOaXo2c3hHT2JlVmVfVHZwZUZFSW9jYVA5dkFmSTBkMXFfazRiNFF1Z2JaX0M3UzlPNDZOTU4tY1RUbGw5MldwckQ4ZjBNRW5SclUyYndfWGfSAcsBQVVfeXFMT2EtN0VXNUIwTENOY19HQTBiY09QVzA1MGU3aEY3T3hVQ1VCdERrVVRDSWZ2cG1UWVZpek0tT2J2eW16dE5WelZ0Y2hZaFdqTjhBT3k4WkhxZnNKZU1wQUV3UkJGUU9WX1QwMHRwTWJNYm91cUVGZjN1VVA5ZThyVUdPYWZDcndZTjBwLW8zbUJTLTNPSzZuQjVrZUYxaVVDb21RcmFHeUtyOEJjdW1VWW1tRldZZ2d0YXBQVG1hUW5FaXZONmdlYi1xcGc?oc=5"
+    },
+    {
       "t": "Creative Squad volta ao EP Games para participar da segunda edição do evento em Campinas",
       "d": "",
       "link": "https://g1.globo.com/sp/campinas-regiao/videos-jornal-da-eptv-2-edicao-campinas-e-piracicaba/video/creative-squad-volta-ao-ep-games-para-participar-da-segunda-edicao-do-evento-em-campinas-15340895.ghtml",
@@ -48,26 +68,6 @@
       "c": "Eventos",
       "img": "https://s04.video.glbimg.com/x720/15340895.jpg",
       "orig": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNUW1GTF82SGRkY0pscGl5c2E3Q2RmR1lUUXBvYXl1X1ZpeUV5RjFkZTR2V1ZMMmxobEZhT2pHM1JMSlJwQW01ZU5LdnlDQktOVzEzT3NmTndWZjNvc1dnRE1aZ2QtZk9NREpEMU9Scl9YOHFxbFhJaUs4bVpiMnY2Ui13YjRwalF4QnFTSmpYRWwzdTNpUVhIMjBDb2ZMWkVWWXlFY0l3RW9tMEIySWttQWdGTVIzQ1VlbWxtWi1taldiYlM3NjlNTzF4dklRaGduMVBFVTUzZHFtcXRULWZITXRGTmZ0MWVmWWxzUmJjV3dtUXVWeV9MNGFRdy13VVNFbVZuY0NRWk0zbVc2RjE2Mkl1TThuWS16UTcwcjBveTZCOHJFMmlFTGVn0gG4AkFVX3lxTE1UMVItR182NkNubjJWTlh3b0gzeW10WS1EeG1KNDB6cE8xRUZ4NjRJTjN3YXFwWVZIdmNvRDZVbUNLN3R0eTlUdlVCNkxXSlV6M09XTTl2N3gyUFEyZ0l2SkZpcjg3U1R0NURsd05nV3JGOXBYaUt4YWdlRE5UZXJhZTg2UllPSENXWUM3SS13WXpNWm1wSTBHM0w2RzdGd3dneDNsRTh0WEh5VVhPdlZKVXVpV2k1N1RhZGh0QV9jVmNKWDVjNGhFZGk2TWFkMlRLYTRYdnlIVUlsdGFuV0lWRk1SazQyYXFwM2t0TDVXN1VVS3ZTR1lVZDlveHhsUm1WVUM2SUV1a0NKd2NaMEp2cE95WHNxWEN5SExkU2tLQjVTYXhlWEdaS3FSNy1RTW15SE5pX09NWQ?oc=5"
-    },
-    {
-      "t": "Após 30 anos, Ridge Racer 2 finalmente vai chegar aos consoles",
-      "d": "",
-      "link": "https://www.adrenaline.com.br/games/apos-30-anos-ridge-racer-2-finalmente-vai-chegar-aos-consoles/",
-      "fonte": "Adrenaline",
-      "data": "2026-12-16T22:53:00.000Z",
-      "c": "Lançamentos",
-      "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/Ridge-Racer-2-Lancamento-Consoles.jpeg",
-      "orig": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNXJBTkU1aVJnTmZuOGtRV1BiTVkxUHlBRHJnaE5za0VMcE5jNlhHdWVrdFNRTHREZUt6OWQxU3p2aE1OSHM5eWtmUW5UQTREeDZXbktHVDFBLTJCQU9RbEpuTkQ1Yld0d1Z3Y1pqaEhRVmJEZEJQaVp4NmJrWElKdnVrRGJ6aDE0MXZlNVhZRDBDRzl2dnBhLVJMQk10bkk?oc=5"
-    },
-    {
-      "t": "PlayStation censurou os peitos de Starlene na nova versão de Ratchet & Clank",
-      "d": "",
-      "link": "https://www.eurogamer.pt/playstation-censurou-os-peitos-de-starlene-na-nova-versao-de-ratchet-clank",
-      "fonte": "Eurogamer.pt",
-      "data": "2026-12-16T22:44:10.000Z",
-      "c": "Consoles",
-      "img": "https://assetsio.gnwcdn.com/Ratchet-%26-Clank-Starlene.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "orig": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcXc0bjBhcTV3a2NCbnFGLTNNNF92TWhTY1NNWXo3MU5KU1hockwyUS1la1RPZGdWMjUzcW9UeUhjVnhabUlRNW52ajlkTHlMbWI4QVJTeV9rWC1TYzBxSnYxY2ltNVdrdzJDeS1zdWpfUk9vWkFjRVV0X01rZGZBT2RIcnhoanNYYmVXTnI1aS1pM1JVQkJEN1A2bmd5a21o?oc=5"
     },
     {
       "t": "Para lives e reuniões, webcam Logitech C920s em Full HD está com 50% de desconto na Amazon",
@@ -272,14 +272,14 @@
       "orig": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUUFDYWx1UW1oSnNxRE5SSUMwVVFBN2poVDFzWUZBTDJCTV9NaTd0akc1MnJVNmZqX2EzQWhXX0xzYmRqNUpHUFAydGFQWk40TUlFekpueHZ4dUJHSlVVM2NlcjBMUDRrVS1zMWRpNUdpRkNNRE1WMUVJRElFdUR1d2ZIVGV3UWFnN1RrSENoVm5pdHhIRjNjc1hnSQ?oc=5"
     },
     {
-      "t": "Os 25 melhores jogos de PC gratuitos em 2026",
-      "d": "",
-      "link": "https://pizzafria.ig.com.br/listas/25-melhores-jogos-gratuitos-pc-2026/",
-      "fonte": "Pizza Fria",
-      "data": "2026-12-15T03:32:00.000Z",
-      "c": "Ofertas",
-      "img": "https://pizzafria.ig.com.br/wp-content/uploads/2026/12/image-125.png",
-      "orig": "https://news.google.com/rss/articles/CBMie0FVX3lxTE44SVZPODVRRWhtWEJBSEhRY3F1eXk1bzdQVHlKVG1YMnAwSWFCbW1DUXBxQl9vM2lpcDRsdlNKWW1WMm1uQ1dvcU8zb0tZWGVkbWtXTlJELUFzR1FfSUg0cktZLVBZbHpTUWJoQWRzMFY5Z2pUbWRaNldKSQ?oc=5"
+      "t": "GTA para PS4: porque o jogo roda no Xbox One, mas não no console da Sony",
+      "d": "Vai ter GTA 6 para PS4? Entenda situação do console, Switch 2 e outros Quais as plataformas confirmadas de GTA 6? Por que GTA 6 sai no Xbox One e não no PlayStation 4? Limitações técnicas do PS4...",
+      "link": "https://www.techtudo.com.br/noticias/2026/12/gta-para-ps4-edjogos.ghtml",
+      "fonte": "Bing Notícias – Games",
+      "data": "2026-12-14T02:38:00.000Z",
+      "c": "Consoles",
+      "img": "https://s2-techtudo.glbimg.com/7qq3RwmXztXFgJ9QXGJvvorK4JQ=/3840x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_08fbf48bc0524877943fe86e43087e7a/internal_photos/bs/2026/r/u/uQQxemQ2uLQMEFN1t7jA/gta6-sem-ps4.png",
+      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b233ffb6ac44a61a6592630efbcb51d&url=https%3a%2f%2fwww.techtudo.com.br%2fnoticias%2f2026%2f12%2fgta-para-ps4-edjogos.ghtml&c=7370000529798263449&mkt=pt-br"
     }
   ],
   "videos": [
@@ -295,7 +295,7 @@
       "id": "xbr8w0tzNIQ",
       "t": "UBISOFT CONNECT SEM CONEXÃO COM A INTERNET | VEJA COMO RESOLVER!",
       "data": "2025-10-28T21:13:29Z",
-      "views": 8649,
+      "views": 8652,
       "img": "https://i.ytimg.com/vi/xbr8w0tzNIQ/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=xbr8w0tzNIQ"
     },
@@ -447,7 +447,7 @@
       "id": "9L9748hEUTM",
       "t": "PICTO INSANO MUITO ROUBADO FIQUE IMORTAL | EXPEDITION 33",
       "data": "2025-05-15T18:00:09Z",
-      "views": 20757,
+      "views": 20756,
       "img": "https://i.ytimg.com/vi/9L9748hEUTM/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=9L9748hEUTM"
     },
@@ -487,7 +487,7 @@
       "id": "ItfN9mTJiJY",
       "t": "ELDEN RING - COMO PEGAR A ALGEMA DE MOHG | ATUALIZADO 2025!",
       "data": "2024-07-16T15:30:04Z",
-      "views": 3838,
+      "views": 3842,
       "img": "https://i.ytimg.com/vi/ItfN9mTJiJY/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=ItfN9mTJiJY"
     }
