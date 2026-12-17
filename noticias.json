@@ -1,6 +1,16 @@
 {
-  "atualizadoEm": "2026-12-17T00:50:39.439Z",
+  "atualizadoEm": "2026-12-17T01:20:47.488Z",
   "noticias": [
+    {
+      "t": "Pikmin 4 – Atualização Versão 2.0.1 é disponibilizada para o Switch 2 e Switch",
+      "d": "",
+      "link": "https://universonintendo.com/pikmin-4-atualizacao-versao-2-0-1-e-disponibilizada-para-o-switch-2-e-switch/",
+      "fonte": "Universo Nintendo",
+      "data": "2026-12-17T01:14:01.000Z",
+      "c": "Consoles",
+      "img": "https://universonintendo.com/wp-content/uploads/2025/11/Pikmin-4-KEYART.jpg",
+      "orig": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbDBGQmIyYVoyS21LakFQNm8wLW1ZbUJ5WkFZVjFxcjVUSWhtUS1aTFQybE5Yc3ZPUjVVZ0w3elhWQTNXM3NlUTBTR3VmTHFTcTJ3MlJHRVJKQndCdjVkOGFIV0JvcmRueTAzaXV4QWRCc282UXI3Nm1xdjZ4ODE4OC05VndoN2FOLThLM2x6T2MwWnJDUUJLTDFhSURQb1NBdURKRTZSMTdTUQ?oc=5"
+    },
     {
       "t": "LEGO Minecraft A Mina da Picareta tem carrinho de dinamite e está com 36% de desconto na Amazon",
       "d": "Conjunto de 530 peças traz minifiguras de Alex, de um minerador e de um jóquei aranha",
@@ -28,16 +38,6 @@
       "data": "2026-12-16T23:00:24.000Z",
       "c": "Ofertas",
       "img": "https://sm.ign.com/ign_br/screenshot/default/rolagem-de-mil-linhas-por-segundo-mouse-logitech-mx-master-3_a3b3.jpg"
-    },
-    {
-      "t": "Jogos retrô podem distrair agentes de IA envolvidos em ataques cibernéticos",
-      "d": "",
-      "link": "https://www.estadao.com.br/tecmundo/ciberseguranca/jogos-retro-podem-distrair-agentes-de-ia-envolvidos-em-ataques-ciberneticos/",
-      "fonte": "Estadão",
-      "data": "2026-12-16T23:00:00.000Z",
-      "c": "Geral",
-      "img": "https://www.estadao.com.br/resizer/v2/NVBM22HSQJC4ZLRDGFLW7YVXIY.jpg?quality=80&auth=014e08e885432fc3adbff24be821fdf23eead529312c1086b0bdb88656b3062d&width=1200&height=630&focal=922,549",
-      "orig": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNmpBY3hoeV9lSkQzMkpSTTE0Z2F6UlRUNWxYU2dwRThQVkNlQWFDMnZqMWV2aWdHNGNyeDJIV1RpdEE5b0QzWWFPM3p0eXQ0akJRT2JiWmhKTk5SOUdXUHY5ZHNlNG43R0VkOGlXOHJ5WGNqdTFOaXo2c3hHT2JlVmVfVHZwZUZFSW9jYVA5dkFmSTBkMXFfazRiNFF1Z2JaX0M3UzlPNDZOTU4tY1RUbGw5MldwckQ4ZjBNRW5SclUyYndfWGfSAcsBQVVfeXFMT2EtN0VXNUIwTENOY19HQTBiY09QVzA1MGU3aEY3T3hVQ1VCdERrVVRDSWZ2cG1UWVZpek0tT2J2eW16dE5WelZ0Y2hZaFdqTjhBT3k4WkhxZnNKZU1wQUV3UkJGUU9WX1QwMHRwTWJNYm91cUVGZjN1VVA5ZThyVUdPYWZDcndZTjBwLW8zbUJTLTNPSzZuQjVrZUYxaVVDb21RcmFHeUtyOEJjdW1VWW1tRldZZ2d0YXBQVG1hUW5FaXZONmdlYi1xcGc?oc=5"
     },
     {
       "t": "Creative Squad volta ao EP Games para participar da segunda edição do evento em Campinas",
@@ -447,7 +447,7 @@
       "id": "9L9748hEUTM",
       "t": "PICTO INSANO MUITO ROUBADO FIQUE IMORTAL | EXPEDITION 33",
       "data": "2025-05-15T18:00:09Z",
-      "views": 20756,
+      "views": 20757,
       "img": "https://i.ytimg.com/vi/9L9748hEUTM/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=9L9748hEUTM"
     },
@@ -502,6 +502,16 @@
       "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/codwp1.jpg",
       "hype": 1,
       "link": "https://www.igdb.com/games/bloom-and-dine"
+    },
+    {
+      "t": "The Preservation District",
+      "data": "2026-12-18",
+      "plats": [
+        "PS5"
+      ],
+      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/codxmd.jpg",
+      "hype": 1,
+      "link": "https://www.igdb.com/games/the-preservation-district"
     },
     {
       "t": "Scratch It! Lucky Cards",
@@ -4627,16 +4637,6 @@
       "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobrca.jpg",
       "hype": 6,
       "link": "https://www.igdb.com/games/the-9th-dragon"
-    },
-    {
-      "t": "Until Dawn 2",
-      "data": "2027-01-28",
-      "plats": [
-        "PS5"
-      ],
-      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocvjf.jpg",
-      "hype": 75,
-      "link": "https://www.igdb.com/games/until-dawn-2"
     }
   ],
   "musicas": []
