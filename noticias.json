@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-17T02:51:41.957Z",
+  "atualizadoEm": "2026-12-17T03:21:48.836Z",
   "noticias": [
     {
       "t": "Pikmin 4 recebe atualização 2.0.1 com correções no Switch e Switch 2",
@@ -8,7 +8,7 @@
       "fonte": "Nintendo Blast",
       "data": "2026-12-17T02:50:14.000Z",
       "c": "Consoles",
-      "img": "",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhsfv-ELhkxPVZ1DX_7m_EUjC6qfnM0n1W8xdGvbSDLGLlYAI7ixOkYmRboywZsrIh1CxFUoiGLzyIWB5ls8UskzN2OpCEvwAjiXlxfZ5M7z6ZN6r8auluFO_abzQv0um8C9y3EeEkx3fMIpqkb7dqGsaL5eGFJLDXZ3x_k9bporRVH-n-vu1mzIi0rJCr6/w1200-h630-p-k-no-nu/dandori-academy.jpg",
       "orig": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRHpZZjVka21jQ3U1cnc5S1FtdjNEcDcxS2V4VGRCQ3FRY19DbUpkaGNCbkVOQkgyQ0hpQXR5MGVBYjhadGh2ZmxSQjlwR0NNUWRXdHhhZUlDNzJ3M2JXN3I2RzEyT01QQTAxVjkzX3JZcEhsUXRYai1KanFsSUpDMnRTOHQtOUxmcjZSbnVmZ3I1dU1kcEt3Q2NDQkpJbm0zVlNJb0ZpQ1cwQWZNUHd3SWhZb00?oc=5"
     },
     {
@@ -42,6 +42,16 @@
       "orig": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbDBGQmIyYVoyS21LakFQNm8wLW1ZbUJ5WkFZVjFxcjVUSWhtUS1aTFQybE5Yc3ZPUjVVZ0w3elhWQTNXM3NlUTBTR3VmTHFTcTJ3MlJHRVJKQndCdjVkOGFIV0JvcmRueTAzaXV4QWRCc282UXI3Nm1xdjZ4ODE4OC05VndoN2FOLThLM2x6T2MwWnJDUUJLTDFhSURQb1NBdURKRTZSMTdTUQ?oc=5"
     },
     {
+      "t": "Hogwarts Legacy por R$ 24,99: jogo tem 90% de desconto na Epic Games Store",
+      "d": "",
+      "link": "https://www.portalviu.com.br/geek/hogwarts-legacy-24-99-epic-games-store",
+      "fonte": "Portal Viu",
+      "data": "2026-12-17T00:31:00.000Z",
+      "c": "Ofertas",
+      "img": "https://www.portalviu.com.br/wp-content/uploads/2026/12/foto-destacada-700x350-30.jpg",
+      "orig": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9XWFFoMUZ6UHhGX3JrQURtYmd3Q2hCT0dkM2dsX2I0RGtBVTgyU084cjlyNU55cTlZUXN6ejZ1Nk5Mck9nV3VyZ2g2ZFBPOXp1c1B2cWNvNTg3cDE0UmxKbEdlNkdNckJNVnloMnRsVWRXaWhOdWE0ZHhKczE?oc=5"
+    },
+    {
       "t": "LEGO Minecraft A Mina da Picareta tem carrinho de dinamite e está com 36% de desconto na Amazon",
       "d": "Conjunto de 530 peças traz minifiguras de Alex, de um minerador e de um jóquei aranha",
       "link": "https://br.ign.com/descontos/158606/lego-minecraft-a-mina-da-picareta-tem-carrinho-de-dinamite-e-esta-com-36-de-desconto-na-amazon",
@@ -49,16 +59,6 @@
       "data": "2026-12-17T00:00:26.000Z",
       "c": "Ofertas",
       "img": "https://sm.ign.com/ign_br/screenshot/default/lego-minecraft-a-mina-da-picareta-tem-carrinho-de-dinamite-e_az58.jpg"
-    },
-    {
-      "t": "Pesquisa interna do Xbox sugere que comando da CEO Asha Sharma ainda não convenceu os funcionários",
-      "d": "",
-      "link": "https://www.estadao.com.br/tecmundo/voxel/pesquisa-interna-do-xbox-sugere-que-comando-da-ceo-asha-sharma-ainda-nao-convenceu-os-funcionarios/",
-      "fonte": "Estadão",
-      "data": "2026-12-17T00:00:00.000Z",
-      "c": "Consoles",
-      "img": "https://www.estadao.com.br/resizer/v2/PPTAN4LQ5JMIXL24ICJ5XDLZ74.jpg?quality=80&auth=8f6fcd32b5166fb5dedb1aef3fb5881ff16d94c6f59108e60b893cea51f7fdd9&width=1200&height=630&focal=993,570",
-      "orig": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPQWJUX2VrTjMwT2tOam1DeVV6WllqZEtaQ19xQkg0T1M2VHkyYU42OTZ3Vk1idkVJSmhoSVZoS285ZWhYMmZpWG1sOG90RkJTUzVEcVFScHRzSDZaY2dtRXdzUkluV1Z1QXZiM0ZKM2F6MnR5cUdzWFlzNGxxUmh2TERhbUpHb01OaDJoTTlMZlhKb25pa0M1ZkdxVlA5d1VmZjRHTU1zY19QQW5SNHcwMVlyRGxSSG8tMnBYR2g0YkJGQVRaQ3lucXdJMk5iNklvRGY0cEt5OVXSAd4BQVVfeXFMTnkwbUlDcnNWNlhzNktuQ0hmQkpXOHExVG5FQUZCMDQwUnkzbUlkQjRUZ0M2SVVJR190YndIZU9jZi1rUGVqSExBdW5SOGVoVVhBX3MtR3FLOVN1M3JMRUhCZGVfWENNNFI3eElMM1loSVBzY2lYUE9Ga0o0OGMwaHY4N0FKc2V1Z3B3alNLQ1VjaXVuZlVuTjB3czZ2VE00T2FqOXREMmRrTXU2RnBlMnFFWlVkWFZRYThhTjJHdDNiNTh6eXpkWGJBLUp1cGRhclVuOUFoWnBqeDRjcjNB?oc=5"
     },
     {
       "t": "Mouse Logitech MX Master 3S funciona até sobre vidro e está com R$ 180 de desconto na Amazon",
@@ -279,7 +279,7 @@
       "data": "2026-12-14T02:38:00.000Z",
       "c": "Consoles",
       "img": "https://s2-techtudo.glbimg.com/7qq3RwmXztXFgJ9QXGJvvorK4JQ=/3840x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_08fbf48bc0524877943fe86e43087e7a/internal_photos/bs/2026/r/u/uQQxemQ2uLQMEFN1t7jA/gta6-sem-ps4.png",
-      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b234e3a5cc8420e8f72b5f6def3976f&url=https%3a%2f%2fwww.techtudo.com.br%2fnoticias%2f2026%2f12%2fgta-para-ps4-edjogos.ghtml&c=7370000529798263449&mkt=pt-br"
+      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2355498ecb46069fefc3186dc1cdbd&url=https%3a%2f%2fwww.techtudo.com.br%2fnoticias%2f2026%2f12%2fgta-para-ps4-edjogos.ghtml&c=7370000529798263449&mkt=pt-br"
     }
   ],
   "videos": [
