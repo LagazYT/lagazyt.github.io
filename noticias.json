@@ -1,6 +1,16 @@
 {
-  "atualizadoEm": "2026-12-17T02:51:17.737Z",
+  "atualizadoEm": "2026-12-17T02:51:41.957Z",
   "noticias": [
+    {
+      "t": "Pikmin 4 recebe atualização 2.0.1 com correções no Switch e Switch 2",
+      "d": "",
+      "link": "https://www.nintendoblast.com.br/2026/12/pikmin-4-recebe-atualizacao-2-0-1-com-correcoes-no-switch-e-switch-2.html",
+      "fonte": "Nintendo Blast",
+      "data": "2026-12-17T02:50:14.000Z",
+      "c": "Consoles",
+      "img": "",
+      "orig": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRHpZZjVka21jQ3U1cnc5S1FtdjNEcDcxS2V4VGRCQ3FRY19DbUpkaGNCbkVOQkgyQ0hpQXR5MGVBYjhadGh2ZmxSQjlwR0NNUWRXdHhhZUlDNzJ3M2JXN3I2RzEyT01QQTAxVjkzX3JZcEhsUXRYai1KanFsSUpDMnRTOHQtOUxmcjZSbnVmZ3I1dU1kcEt3Q2NDQkpJbm0zVlNJb0ZpQ1cwQWZNUHd3SWhZb00?oc=5"
+    },
     {
       "t": "A Retrospectiva PlayStation 2026 já está disponível para jogadores do Brasil. Veja como acessar, quem pode participar e o prazo para conferir.",
       "d": "",
@@ -58,16 +68,6 @@
       "data": "2026-12-16T23:00:24.000Z",
       "c": "Ofertas",
       "img": "https://sm.ign.com/ign_br/screenshot/default/rolagem-de-mil-linhas-por-segundo-mouse-logitech-mx-master-3_a3b3.jpg"
-    },
-    {
-      "t": "Jogos retrô podem distrair agentes de IA envolvidos em ataques cibernéticos",
-      "d": "",
-      "link": "https://www.estadao.com.br/tecmundo/ciberseguranca/jogos-retro-podem-distrair-agentes-de-ia-envolvidos-em-ataques-ciberneticos/",
-      "fonte": "Estadão",
-      "data": "2026-12-16T23:00:00.000Z",
-      "c": "Geral",
-      "img": "https://www.estadao.com.br/resizer/v2/NVBM22HSQJC4ZLRDGFLW7YVXIY.jpg?quality=80&auth=014e08e885432fc3adbff24be821fdf23eead529312c1086b0bdb88656b3062d&width=1200&height=630&focal=922,549",
-      "orig": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNmpBY3hoeV9lSkQzMkpSTTE0Z2F6UlRUNWxYU2dwRThQVkNlQWFDMnZqMWV2aWdHNGNyeDJIV1RpdEE5b0QzWWFPM3p0eXQ0akJRT2JiWmhKTk5SOUdXUHY5ZHNlNG43R0VkOGlXOHJ5WGNqdTFOaXo2c3hHT2JlVmVfVHZwZUZFSW9jYVA5dkFmSTBkMXFfazRiNFF1Z2JaX0M3UzlPNDZOTU4tY1RUbGw5MldwckQ4ZjBNRW5SclUyYndfWGfSAcsBQVVfeXFMT2EtN0VXNUIwTENOY19HQTBiY09QVzA1MGU3aEY3T3hVQ1VCdERrVVRDSWZ2cG1UWVZpek0tT2J2eW16dE5WelZ0Y2hZaFdqTjhBT3k4WkhxZnNKZU1wQUV3UkJGUU9WX1QwMHRwTWJNYm91cUVGZjN1VVA5ZThyVUdPYWZDcndZTjBwLW8zbUJTLTNPSzZuQjVrZUYxaVVDb21RcmFHeUtyOEJjdW1VWW1tRldZZ2d0YXBQVG1hUW5FaXZONmdlYi1xcGc?oc=5"
     },
     {
       "t": "Para lives e reuniões, webcam Logitech C920s em Full HD está com 50% de desconto na Amazon",
@@ -279,7 +279,7 @@
       "data": "2026-12-14T02:38:00.000Z",
       "c": "Consoles",
       "img": "https://s2-techtudo.glbimg.com/7qq3RwmXztXFgJ9QXGJvvorK4JQ=/3840x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_08fbf48bc0524877943fe86e43087e7a/internal_photos/bs/2026/r/u/uQQxemQ2uLQMEFN1t7jA/gta6-sem-ps4.png",
-      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b234e1e2d974e43bafafb5028464408&url=https%3a%2f%2fwww.techtudo.com.br%2fnoticias%2f2026%2f12%2fgta-para-ps4-edjogos.ghtml&c=7370000529798263449&mkt=pt-br"
+      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b234e3a5cc8420e8f72b5f6def3976f&url=https%3a%2f%2fwww.techtudo.com.br%2fnoticias%2f2026%2f12%2fgta-para-ps4-edjogos.ghtml&c=7370000529798263449&mkt=pt-br"
     }
   ],
   "videos": [
@@ -295,7 +295,7 @@
       "id": "xbr8w0tzNIQ",
       "t": "UBISOFT CONNECT SEM CONEXÃO COM A INTERNET | VEJA COMO RESOLVER!",
       "data": "2025-10-28T21:13:29Z",
-      "views": 8652,
+      "views": 8653,
       "img": "https://i.ytimg.com/vi/xbr8w0tzNIQ/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=xbr8w0tzNIQ"
     },
