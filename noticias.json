@@ -1,6 +1,15 @@
 {
-  "atualizadoEm": "2026-12-17T21:44:03.772Z",
+  "atualizadoEm": "2026-12-17T22:14:09.816Z",
   "noticias": [
+    {
+      "t": "Kit tech de sobrevivência urbana: os melhores apps para encarar chuvas e alagamentos",
+      "d": "",
+      "link": "https://www.estadao.com.br/tecmundo/stem/kit-tech-de-sobrevivencia-urbana-os-melhores-apps-para-encarar-chuvas-e-alagamentos/",
+      "fonte": "TecMundo",
+      "data": "2026-12-17T22:00:00.000Z",
+      "c": "Geral",
+      "img": "https://www.estadao.com.br/resizer/v2/S5LIAB4PFJHHNCAJHNO6VCFCLA.jpeg?quality=80&auth=e13a829a1814580191e116d3585ff1b1523becf39f24ad425f12c674d8f86eec&width=710"
+    },
     {
       "t": "GTA 6 faz história na Billboard e mostra o poder dos videogames na indústria musical",
       "d": "",
@@ -271,15 +280,6 @@
       "data": "2026-12-17T13:00:28.000Z",
       "c": "Lançamentos",
       "img": "https://sm.ign.com/ign_br/screenshot/default/imagem_xhja.jpg"
-    },
-    {
-      "t": "Narnia: The Magician's Nephew Trailer 2 Photos",
-      "d": "",
-      "link": "https://br.ign.com/the-chronicles-of-narnia-the-magicians-nephew/158617/narnia-the-magicians-nephew-trailer-2-photos",
-      "fonte": "IGN Brasil",
-      "data": "2026-12-17T13:00:21.000Z",
-      "c": "Lançamentos",
-      "img": "https://sm.ign.com/ign_br/gallery/n/narnia-the/narnia-the-magicians-nephew-trailer-2-photos_1k4n.jpg"
     }
   ],
   "videos": [
@@ -380,6 +380,14 @@
       "link": "https://www.youtube.com/watch?v=zUskua35owE"
     },
     {
+      "id": "gZSUZuB5jJ0",
+      "t": "PICTO INSANO MUITO ROUBADO TENHA MAIS TURNOS | EXPEDITION 33",
+      "data": "2025-05-22T17:01:01Z",
+      "views": 2411,
+      "img": "https://i.ytimg.com/vi/gZSUZuB5jJ0/hqdefault.jpg",
+      "link": "https://www.youtube.com/watch?v=gZSUZuB5jJ0"
+    },
+    {
       "id": "-LBS0DccBKw",
       "t": "ESSA BUILD É MUITO ROUBADA VIRE UMA ARTÍFICE | EXPEDITION 33",
       "data": "2025-05-22T14:00:01Z",
@@ -463,7 +471,7 @@
       "id": "uOAqwQcFWjs",
       "t": "PICTO INSANO CAUSE 100% DE QUEBRA NO INIMIGO | EXPEDITION 33!",
       "data": "2025-05-12T21:01:03Z",
-      "views": 2471,
+      "views": 2469,
       "img": "https://i.ytimg.com/vi/uOAqwQcFWjs/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=uOAqwQcFWjs"
     },
@@ -471,7 +479,7 @@
       "id": "0B4-LV8vwI8",
       "t": "ARMA MUITO ROUBADA PARA O MONOCO + PICTO INSANO | EXPEDITION 33!",
       "data": "2025-05-11T16:00:01Z",
-      "views": 3168,
+      "views": 3166,
       "img": "https://i.ytimg.com/vi/0B4-LV8vwI8/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=0B4-LV8vwI8"
     },
@@ -479,7 +487,7 @@
       "id": "ItfN9mTJiJY",
       "t": "ELDEN RING - COMO PEGAR A ALGEMA DE MOHG | ATUALIZADO 2025!",
       "data": "2024-07-16T15:30:04Z",
-      "views": 3845,
+      "views": 3844,
       "img": "https://i.ytimg.com/vi/ItfN9mTJiJY/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=ItfN9mTJiJY"
     }
