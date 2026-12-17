@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-17T00:20:31.174Z",
+  "atualizadoEm": "2026-12-17T00:50:39.439Z",
   "noticias": [
     {
       "t": "LEGO Minecraft A Mina da Picareta tem carrinho de dinamite e está com 36% de desconto na Amazon",
@@ -14,10 +14,11 @@
       "t": "Pesquisa interna do Xbox sugere que comando da CEO Asha Sharma ainda não convenceu os funcionários",
       "d": "",
       "link": "https://www.estadao.com.br/tecmundo/voxel/pesquisa-interna-do-xbox-sugere-que-comando-da-ceo-asha-sharma-ainda-nao-convenceu-os-funcionarios/",
-      "fonte": "TecMundo",
+      "fonte": "Estadão",
       "data": "2026-12-17T00:00:00.000Z",
       "c": "Consoles",
-      "img": "https://www.estadao.com.br/resizer/v2/PPTAN4LQ5JMIXL24ICJ5XDLZ74.jpg?quality=80&auth=8f6fcd32b5166fb5dedb1aef3fb5881ff16d94c6f59108e60b893cea51f7fdd9&width=710"
+      "img": "https://www.estadao.com.br/resizer/v2/PPTAN4LQ5JMIXL24ICJ5XDLZ74.jpg?quality=80&auth=8f6fcd32b5166fb5dedb1aef3fb5881ff16d94c6f59108e60b893cea51f7fdd9&width=1200&height=630&focal=993,570",
+      "orig": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPQWJUX2VrTjMwT2tOam1DeVV6WllqZEtaQ19xQkg0T1M2VHkyYU42OTZ3Vk1idkVJSmhoSVZoS285ZWhYMmZpWG1sOG90RkJTUzVEcVFScHRzSDZaY2dtRXdzUkluV1Z1QXZiM0ZKM2F6MnR5cUdzWFlzNGxxUmh2TERhbUpHb01OaDJoTTlMZlhKb25pa0M1ZkdxVlA5d1VmZjRHTU1zY19QQW5SNHcwMVlyRGxSSG8tMnBYR2g0YkJGQVRaQ3lucXdJMk5iNklvRGY0cEt5OVXSAd4BQVVfeXFMTnkwbUlDcnNWNlhzNktuQ0hmQkpXOHExVG5FQUZCMDQwUnkzbUlkQjRUZ0M2SVVJR190YndIZU9jZi1rUGVqSExBdW5SOGVoVVhBX3MtR3FLOVN1M3JMRUhCZGVfWENNNFI3eElMM1loSVBzY2lYUE9Ga0o0OGMwaHY4N0FKc2V1Z3B3alNLQ1VjaXVuZlVuTjB3czZ2VE00T2FqOXREMmRrTXU2RnBlMnFFWlVkWFZRYThhTjJHdDNiNTh6eXpkWGJBLUp1cGRhclVuOUFoWnBqeDRjcjNB?oc=5"
     },
     {
       "t": "Mouse Logitech MX Master 3S funciona até sobre vidro e está com R$ 180 de desconto na Amazon",
@@ -261,16 +262,6 @@
       "orig": "https://news.google.com/rss/articles/CBMiswFBVV95cUxON1lncW02VG50VGhLczJLcmU1cHZyTE1ZRThOMXZRbEd4OF9FaGRmejR1NmRCU21yYU4zTWt6YzBfSnA4MVF3NDlrZDV6NUVQZExuSzFmeHE5eGU1WlAxekdyUG1TLUowZ0NqVTZaN0JyYmhpeGRMSDlwUFFKaUVMU1VYQ2RXNkhSVFFOX2RWNGRRT3BBRktqZXBmOUE2SjZpUmZtTGZ0aEtQdkpRWElJOHFHaw?oc=5"
     },
     {
-      "t": "Seis jogos chegam ao Xbox Game Pass em janeiro de 2027",
-      "d": "",
-      "link": "https://criticalhits.com.br/games/seis-jogos-chegam-ao-xbox-game-pass-em-janeiro-de-2027/",
-      "fonte": "Critical Hits",
-      "data": "2026-12-15T16:23:11.000Z",
-      "c": "Consoles",
-      "img": "https://criticalhits.com.br/wp-content/uploads/2026/12/seis-jogos-chegam-ao-xbox-game-pass-em-janeiro-de-2027-featured.jpg",
-      "orig": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNXF4eTRSaVJqSjhBVkRQRWhPTklYcV9LSkhubmh0aXFtQ0xXbEZPNjNmNmJuTjdFd291dUduM0djSzhZWEVvUTkxZjJHUldKd3hSVE5wVnRINlRXZUtTZkhLRUlFWkpyWHdaR0xUYlFXbV9PU1pxWDN6MnoxUEJUcHl3RUdDM2F3QWJrWHdjS0NTVG8?oc=5"
-    },
-    {
       "t": "GTA 6 no PC: port não oficial ganha até 20% de desempenho com Ray Tracing e supera 30 FPS",
       "d": "",
       "link": "https://www.tudocelular.com/jogos/noticias/n269598/gta-6-pc-port-nao-oficial-supera-30-fps.html",
@@ -279,6 +270,16 @@
       "c": "PC",
       "img": "",
       "orig": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUUFDYWx1UW1oSnNxRE5SSUMwVVFBN2poVDFzWUZBTDJCTV9NaTd0akc1MnJVNmZqX2EzQWhXX0xzYmRqNUpHUFAydGFQWk40TUlFekpueHZ4dUJHSlVVM2NlcjBMUDRrVS1zMWRpNUdpRkNNRE1WMUVJRElFdUR1d2ZIVGV3UWFnN1RrSENoVm5pdHhIRjNjc1hnSQ?oc=5"
+    },
+    {
+      "t": "Os 25 melhores jogos de PC gratuitos em 2026",
+      "d": "",
+      "link": "https://pizzafria.ig.com.br/listas/25-melhores-jogos-gratuitos-pc-2026/",
+      "fonte": "Pizza Fria",
+      "data": "2026-12-15T03:32:00.000Z",
+      "c": "Ofertas",
+      "img": "https://pizzafria.ig.com.br/wp-content/uploads/2026/12/image-125.png",
+      "orig": "https://news.google.com/rss/articles/CBMie0FVX3lxTE44SVZPODVRRWhtWEJBSEhRY3F1eXk1bzdQVHlKVG1YMnAwSWFCbW1DUXBxQl9vM2lpcDRsdlNKWW1WMm1uQ1dvcU8zb0tZWGVkbWtXTlJELUFzR1FfSUg0cktZLVBZbHpTUWJoQWRzMFY5Z2pUbWRaNldKSQ?oc=5"
     }
   ],
   "videos": [
@@ -294,7 +295,7 @@
       "id": "xbr8w0tzNIQ",
       "t": "UBISOFT CONNECT SEM CONEXÃO COM A INTERNET | VEJA COMO RESOLVER!",
       "data": "2025-10-28T21:13:29Z",
-      "views": 8647,
+      "views": 8649,
       "img": "https://i.ytimg.com/vi/xbr8w0tzNIQ/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=xbr8w0tzNIQ"
     },
@@ -446,7 +447,7 @@
       "id": "9L9748hEUTM",
       "t": "PICTO INSANO MUITO ROUBADO FIQUE IMORTAL | EXPEDITION 33",
       "data": "2025-05-15T18:00:09Z",
-      "views": 20755,
+      "views": 20756,
       "img": "https://i.ytimg.com/vi/9L9748hEUTM/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=9L9748hEUTM"
     },
