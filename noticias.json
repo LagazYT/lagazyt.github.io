@@ -1,6 +1,54 @@
 {
-  "atualizadoEm": "2026-12-18T14:01:10.264Z",
+  "atualizadoEm": "2026-12-18T14:31:21.638Z",
   "noticias": [
+    {
+      "t": "James Bond voltará: IO Interactive e Amazon MGM Studios confirmam sequência de 007: First Light",
+      "d": "Mais missões para nosso agente do MI6 A IO Interactive e a Amazon MGM Studios revelaram hoje que 007: First Light ganhará uma sequência. O jogo, acompanhando uma das primeira missões de James...",
+      "link": "https://br.ign.com/007-first-light/158667/james-bond-voltara-io-interactive-e-amazon-mgm-studios-confirmam-sequencia-de-007-first-light",
+      "fonte": "IGN Brasil",
+      "data": "2026-12-18T14:23:35.000Z",
+      "c": "Lançamentos",
+      "img": "https://sm.ign.com/ign_br/news/0/007-first-/007-first-light-is-getting-free-dlc-later-this-week_rkkg.jpg"
+    },
+    {
+      "t": "Samsung e NVIDIA anunciam HDR10+ no GeForce NOW para games com melhor visual na nuvem",
+      "d": "",
+      "link": "https://www.tudocelular.com/software/noticias/n269928/samsung-e-nvidia-anunciam-hdr10-plus-geforce-now.html",
+      "fonte": "TudoCelular.com",
+      "data": "2026-12-18T14:21:18.000Z",
+      "c": "PC",
+      "img": "",
+      "orig": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQ0FPMnhvMkxHNGhxbFB4QzdvZ0xvQ2xMeVlqM0RQbG42d2xpcEoyenFoNFNkU2lMX0xOY2l3TzV4UXltWEhTMDRjRWVnYzhGVVE4enFXaVNISHVPT0FtVllSM2sxb3ZaM184Yy1PZ2p5NnZ3V0I4Y2ExUkNWeHhnQjR5YjMxbUJlN2MyT0RlSEprUjdFbWFELUx3bDBwMDVaQkNCVXdxYjNPSE0?oc=5"
+    },
+    {
+      "t": "Fenômeno que dominou as trilhas de animes e games: biografia do Stray Kids está no app do Skeelo; saiba como ler",
+      "d": "",
+      "link": "https://br.ign.com/descontos/158646/fenomeno-que-dominou-as-trilhas-de-animes-e-games-biografia-do-stray-kids-esta-no-app-do-skeelo-saib",
+      "fonte": "IGN Brasil",
+      "data": "2026-12-18T14:03:58.000Z",
+      "c": "Geral",
+      "img": "https://sm.ign.com/t/ign_br/screenshot/default/fotojet-2026-12-17t201220298_upuq.1200.jpg",
+      "orig": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTlBKLTg5SGs0bTBMZHNCQVZ1WlNZMTNnTEpESlV5ZlVWQUtjVnYxUThHVGNPRXQzYWhYdnNRQ0M1ZFVPQ2FueTVGU1hRNmlYRUZDMHdvZU0zRkhIN2dteldjVHZfUjdPX1kxMDZNQ1pyY0dTNmJkNkNKNnpqMEVRRklFMnpsOEQ5MmxGUkkyYl9EUThLbWowNjNoV1FIQnpUT004aW0tMFFlT3ZsVzFBZ0hkdGliaXVIOXlzY3ltZGdyT2k2T2lPc0FaNHFzY1VPTEE?oc=5"
+    },
+    {
+      "t": "Frieren e a Jornada para o Além domina preferência dos fãs brasileiros e lidera rankings de 2026 e 2027",
+      "d": "Levantamento brasileiro da plataforma ANIQuim mostra domínio das continuações, mas destaca expectativa por estreias como The One Piece e Kagurabachi A popularidade de Frieren e a Jornada para o...",
+      "link": "https://br.ign.com/frieren-e-a-jornada-para-o-alem/158665/frieren-e-a-jornada-para-o-alem-domina-preferencia-dos-fas-brasileiros-e-lidera-rankings-de-2026-e-2",
+      "fonte": "IGN Brasil",
+      "data": "2026-12-18T14:01:20.000Z",
+      "c": "Geral",
+      "img": "https://sm.ign.com/ign_br/screenshot/default/cozy-game-that-will-give-me-frierens-vibe-v0-232vj5dzezdf1_4wpe.png"
+    },
+    {
+      "t": "Parece locadora dos anos 90, mas é a coleção de games do PS1 de um único fã",
+      "d": "",
+      "link": "https://www.hardware.com.br/noticias/parece-locadora-dos-anos-90-mas-e-a-colecao-de-games-do-ps1-de-um-unico-fa/",
+      "fonte": "Hardware.com.br",
+      "data": "2026-12-18T13:59:59.000Z",
+      "c": "Geral",
+      "img": "https://www.hardware.com.br/wp-content/uploads/2026/12/ps1-games-colecao.jpg",
+      "orig": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQb1g1OWRhVmRCdGpjOEw1S1ZnbHVYYUZPNXlBeVJKZnN1QThQbzE4MzNoOXVXY1hId2RyZl8zODNacWdSNk1kMDJQN0Q4M3RfcU1semZCSVljMkhERmtRVVZNbE5icjdJSUx1eEk2SC14UFR5aXgwRklXMUhyanN5bjJvUDdwQkhnNTRrY2dzMG9KVEEzeVhIaVBTMWRyUzdOYUlGQUxlVXRZRERENm1oZGt3?oc=5"
+    },
     {
       "t": "Soulburst Survivors: Slayer of the Demons chega ao Nintendo Switch em janeiro",
       "d": "",
@@ -10,6 +58,16 @@
       "c": "Consoles",
       "img": "https://pizzafria.ig.com.br/wp-content/uploads/2026/12/Soulburst_Survivors_Banner_1920x1080.png",
       "orig": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9iVmxIYl96LUZwVHJZV1pPSDkyMXZ1UnZBZW9LNVR4VUotUndkVEo4aEdoSGtwWnF1OTdwY2JPVGNBcjBSSUhRUGI4WHFuZ0NyMmxsNVFkTHM4R2M5SGxZOElLS3hOZUVYYTdWeUx3MHVOQlo5RGdIOA?oc=5"
+    },
+    {
+      "t": "Nintendo Switch 2: Entenda a tecnologia de upscaling NDSR",
+      "d": "",
+      "link": "https://ultimaficha.com.br/2026/12/18/nintendo-switch-2-ndsr-upscaler/",
+      "fonte": "Última Ficha",
+      "data": "2026-12-18T13:50:59.000Z",
+      "c": "Consoles",
+      "img": "",
+      "orig": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1kVm1xYWVydGs2MDA4aklQMzdId21sWkctd3hxWHI2ZDgycURkM1ZYOENIU0J4bktrUkRRdkRqM0Y1dkhfWjN4OFR3NWhkc3VQY0p4Z2FrSTBEbGctVlRLdjlqSUotTm5HS085T19CeU54LU00eGZjZWFn?oc=5"
     },
     {
       "t": "Stanger Than Heaven libera demo nos consoles que mantém progresso no jogo completo",
@@ -22,34 +80,14 @@
       "orig": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTVhXLWl3QW43SWtBMlV0b2VtMzdpelZiVWROTXNHSUhXYlNsUU1pR3pTU2xFX2wyeER6SHQ4Ui1IeUxQMWxkYjVIejhZSHlUdVpMLTRVRnB4M2NLTEI0cFdzRjIxQnhRN0RuaFlTMlZHQzgydTJoMl9OY2cyVjNoOHNUMFR0MmVBZFk2anpTSWZsYkxiM0ZFeHA5X3J3ZUY1QjJEZDZ6NUpRdHVlc1pVcG16ZTFyeHAxMlFj?oc=5"
     },
     {
-      "t": "Sony reconhece potencial da IA, mas não vai confiar totalmente nela",
+      "t": "Steam libera 4 jogos grátis para PC; veja a lista e como baixar para jogar",
       "d": "",
-      "link": "https://www.adrenaline.com.br/games/playstation/sony-reconhece-potencial-da-ia-mas-nao-vai-confiar-totalmente-nela/",
-      "fonte": "Adrenaline",
-      "data": "2026-12-18T13:45:00.000Z",
-      "c": "Geral",
-      "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/Sony-IA-Potencial-Hiroki-Totoki.jpeg",
-      "orig": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeVlZSTMwbkpON2w0azFWYWp2Zk52ZDRBUnQzTHp1ZXdmd18wdUljeVVPeFdVUFppLUJ3bU80X05wYV9TMmtCM1dKNDJLWUdRRVI5UHBCY3lJby1yVFNTeGsxQ2ljdHVybE5KTEV1alJOS2h3WkZHZTR0T3VEbHExODd1LXNQXzFodGVvb1FfY1NlRW5ybWZ5b2tEN1U4U2tPSHNJZEd6VUVUYjIwZm1JY2o2azBJQQ?oc=5"
-    },
-    {
-      "t": "Jogo do Ano de 2026 do PS Blog: os vencedores",
-      "d": "",
-      "link": "https://blog.br.playstation.com/2026/12/18/jogo-do-ano-de-2026-do-ps-blog-os-vencedores/",
-      "fonte": "PlayStation.Blog BR",
-      "data": "2026-12-18T13:41:50.000Z",
-      "c": "Geral",
-      "img": "https://blog.br.playstation.com/tachyon/sites/4/2026/12/65ac2e630c0d8b4a03374eade8db04e70e71393e.jpg",
-      "orig": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOS09jaEtxcy1UMVpYMFdnbXd6ckp6Q1l2RGROTHFTbXBJM0RiZW9HZnhzQ3Ntd09ISHNiY05XRDhXb3BHdkY1M2hIRFN5TzJ1dkZnaDliMEtBWjBOY0RpdDJWRXJaNlpVUXh1WTVBYU1KRVlIczFpOTRyd3FJQkd6QjVKbmpNR1dobXVpNnRsdlRLZw?oc=5"
-    },
-    {
-      "t": "Rayman Legends Retold – Nova atualização implementa mais de 250 correções",
-      "d": "",
-      "link": "https://universonintendo.com/rayman-legends-retold-nova-atualizacao-implementa-mais-de-250-correcoes/",
-      "fonte": "Universo Nintendo",
-      "data": "2026-12-18T13:36:36.000Z",
-      "c": "Geral",
-      "img": "https://universonintendo.com/wp-content/uploads/2026/06/rayman-legends-retold-keyart-eed5be566a8501694db844007f8589af4498f55b.jpg",
-      "orig": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVVFGdEQzclUwcHg1UHhMUS1iOG1xYVFzQV9hR3JfMEFVekZBVUEybVpCckp2eGJZS1pxUE0xbFN5clZtdEpKTWtZWVBOZHJ0QWk4cUVqX1VFMmlrTkhoM09ZaFVlQWJVNzB4akk5N2Vzd2xrdTRxQUNQbmd0R0E0Vks5bWJ4aUpTMGEtNm1pNFFFbUlxbzZSN2p1OWtmZnNsNWlj?oc=5"
+      "link": "https://www.oficinadanet.com.br/steam/75007-steam-jogos-gratis-pc-snoozin-santa-voxenvale",
+      "fonte": "Oficina da Net",
+      "data": "2026-12-18T13:14:05.000Z",
+      "c": "Ofertas",
+      "img": "https://www.oficinadanet.com.br/imagens/post/75007/steam-libera-4-jogos-gratis-para-pc-veja-a-lista-e-como-baixar-para-jogar.jpg",
+      "orig": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNU3Y3UUpILW9kNVktRS1HZ3B3WUYzaGJuYUwxZ2FQMmVTcmQtZzBjT05PTnBzYXNHbl90a3hGMVhXUmNPdVM3cTd2VFZqWThpNTZKQm5iYlZHLWo5b0tlQTlnQkl1bDNvOVN5X2FCVW95Z0txeXVENDcta1hiTllWSWdwcmJrdFhsRkR2c3BPdXNsbjDSAZgBQVVfeXFMT0lLSHJrRDVBbGJNek1JSGdIVk9lazF2ZHpDQk5sXzA2Y2tXTEdEMFNwREdvSmlnWVVTQk41d0J0cmE0V2RvM2lPMUJ2aTE1MEEzTGI5TTFwZVg3X05OOWIwYjhUR0lScmhtaXE3Y09zZzJrODdPSkhuMk5sdkFCOWh5d1hYbDBWa0hZVkpTY2NGZHd4T0JYdUY?oc=5"
     },
     {
       "t": "Path of Exile 2 está atualmente enfrentando um problema grave que Diablo resolveu há 12 anos",
@@ -124,31 +162,24 @@
       "img": "https://sm.ign.com/ign_br/gallery/c/crusader-k/crusader-kings-3-royal-court-screenshots_nkq1.jpg"
     },
     {
-      "t": "Paradox teria dito aos funcionários que “IA é obrigatória” após polêmica em torno do DLC de Crusader Kings 3",
-      "d": "A empresa teria informado aos funcionários que o uso da IA generativa é “uma orientação da empresa, e não uma escolha pessoal”",
-      "link": "https://br.ign.com/crusader-kings-iii/158652/paradox-teria-dito-aos-funcionarios-que-ia-e-obrigatoria-apos-polemica-em-torno-do-dlc-de-crusader-k",
-      "fonte": "IGN Brasil",
-      "data": "2026-12-18T10:17:40.000Z",
-      "c": "Geral",
-      "img": "https://sm.ign.com/ign_br/news/p/paradox-re/paradox-reportedly-tells-employees-ai-is-mandatory-after-cru_cgwe.jpg"
+      "t": "Jogos de PC em oferta de Natal na Nuuvem; até 91% de desconto e cupom limitado",
+      "d": "",
+      "link": "https://www.adrenaline.com.br/games/pc-games/jogos-de-pc-em-oferta-de-natal-na-nuuvem-ate-91-de-desconto-e-cupom-limitado/",
+      "fonte": "Adrenaline",
+      "data": "2026-12-17T23:22:00.000Z",
+      "c": "Ofertas",
+      "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/05/007-First-Light-Gameplay-60-FPS.jpg",
+      "orig": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOXYyRnY3THk4WnpVY2UzNFNTOGdlSTNXSGhGR2E3eDJmZ1FaVjFDdldsMG50WjNCd3E1Mm5icUM1cm55N0xiWEdDTXg0NGZlQUppeVZsWGdfUlQ0cWtINzlnY3lVTHAxa0h4UjBOQTZMY2s4MGhOVlZkT0hma1kteWo5c3RmMFBaWnpoTDRxTFRublV3OW9ucWFiR19QTGxTSzluZFAzV0tfWE54aGlQYjNhM1RsSnVJQy0zZFctWQ?oc=5"
     },
     {
-      "t": "Salto gráfico absurdo no PS6? A Sony patenteou duas tecnologias relacionadas aos avanços mais recentes da Nvidia",
-      "d": "PlayStation está explorando como aplicar IA para levar os gráficos a um novo patamar As patentes da PlayStation estão relacionadas ao aprimoramento do ray tracing e à obtenção de uma iluminação...",
-      "link": "https://br.ign.com/playstation-6/158634/salto-grafico-absurdo-no-ps6-a-sony-patenteou-duas-tecnologias-relacionadas-aos-avancos-mais-recente",
-      "fonte": "IGN Brasil",
-      "data": "2026-12-18T09:03:23.000Z",
-      "c": "PC",
-      "img": "https://sm.ign.com/ign_br/screenshot/default/imagem_ngbt.jpg"
-    },
-    {
-      "t": "Dicas essenciais para sobreviver no game: manual oficial ilustrado de Minecraft está disponível para leitura no app do Skeelo",
-      "d": "Livro oficial reúne orientações sobre crafting e sobrevivência para ajudar jogadores iniciantes a explorarem o universo do jogo",
-      "link": "https://br.ign.com/descontos/158645/dicas-essenciais-para-sobreviver-no-game-manual-oficial-ilustrado-de-minecraft-esta-disponivel-para",
-      "fonte": "IGN Brasil",
-      "data": "2026-12-17T23:07:42.000Z",
-      "c": "Geral",
-      "img": "https://sm.ign.com/ign_br/news/m/minecraft-/minecraft-beat-itself-after-nearly-2-billion-simulated-years_u65n.jpg"
+      "t": "Jogos na Steam em oferta de Fim de Ano com até 90% de desconto",
+      "d": "",
+      "link": "https://www.adrenaline.com.br/games/pc-games/jogos-na-steam-em-oferta-de-fim-de-ano-com-ate-90-de-desconto/",
+      "fonte": "Adrenaline",
+      "data": "2026-12-17T22:00:00.000Z",
+      "c": "Ofertas",
+      "img": "https://www.adrenaline.com.br/wp-content/uploads/2025/10/Black-Myth-Wukong-FSR-4-Melhorias-Desempenho.jpg",
+      "orig": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOS01uakIwMUZoWVJMY1NIMWZYWjJMSWdocGFTd250TVgtUzhJbGFjNkhZbDBVcEc1bUR4dC1vUGxOQ1lyYml4b1RpczFmQ2ZralM2QXZqLXkxLUk3YlVlMERvS0lUVlZBSmRoMHdOSU52aWNwN1ZkU1VLeDVlRkJTVnRoMmVkaWNfN1lDVV8za1RmdV8xNzVRU0p3dXh6eXU1Zl9zNVdVRHF2emM?oc=5"
     },
     {
       "t": "Mega Man Dual Override ganha data para abril de 2027!",
@@ -167,6 +198,16 @@
       "data": "2026-12-17T19:25:37.000Z",
       "c": "Lançamentos",
       "img": "https://www.youtube.com/embed/7EHxyNogJ5U"
+    },
+    {
+      "t": "Riot Games trabalha em até quatro novos jogos e atualiza situação do MMO de League of Legends",
+      "d": "",
+      "link": "https://www.adrenaline.com.br/games/riot-games-trabalha-em-ate-quatro-novos-jogos-e-atualiza-situacao-do-mmo-de-league-of-legends/",
+      "fonte": "Adrenaline",
+      "data": "2026-12-17T19:01:00.000Z",
+      "c": "Geral",
+      "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/riot-games-trabalha-em-ate-quatro-novos-jogos-e-atualiza-situacao-do-mmo-de-league-of-legends-cover.jpg",
+      "orig": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUzl3VEhZSmxnWk1lTkRDTXo3Z0xUUW5qTnIyMDJsT0lOaDVrZHhiMVpSQ2VPT0NjN240a1ZWazRRM20tQkU3NG1jMi16VG5zMHlLd0pYS1ZyTG51STd1b0wzTXFVc1N6WENvanJLYnRVS1VTQUZqQWRZZGlRalNQSFBiVDF0NGQyYXVncU9ZVG1CVkpwdVl2VlVLdXRZQnMtRUtXODB5TFotVFA4MVlQT3VpU0YwOFFfX2tQeWR0WkR0VllsRmRWclJR?oc=5"
     },
     {
       "t": "Xbox oferece CoD Modern Warfare 4 mais jogos grátis no fim de semana",
@@ -239,47 +280,7 @@
       "data": "2026-12-14T02:38:00.000Z",
       "c": "Consoles",
       "img": "https://s2-techtudo.glbimg.com/7qq3RwmXztXFgJ9QXGJvvorK4JQ=/3840x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_08fbf48bc0524877943fe86e43087e7a/internal_photos/bs/2026/r/u/uQQxemQ2uLQMEFN1t7jA/gta6-sem-ps4.png",
-      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b253c9ff63a4c17857fe48ad338435a&url=https%3a%2f%2fwww.techtudo.com.br%2fnoticias%2f2026%2f12%2fgta-para-ps4-edjogos.ghtml&c=7370000529798263449&mkt=pt-br"
-    },
-    {
-      "t": "PlayStation 5 ou Nintendo Switch 2: qual comprar na Black Friday 2026?",
-      "d": "Com a aproximação da Black Friday 2026 , muitos pensam em comprar um videogame para instalar na sala. Com o XBOX fora das lojas brasileiras, o público tem apena ...",
-      "link": "https://canaltech.com.br/games/black-friday-2026-playstation-5-ou-nintendo-switch-2-qual-comprar/",
-      "fonte": "Bing Notícias – Games",
-      "data": "2026-11-26T20:00:00.000Z",
-      "c": "Ofertas",
-      "img": "https://tl.ctcdn.com.br/AjL_F5jJZ-Ju2DU_8NFdHF-gQRM=/1200x675/smart/filters:format(webp):quality(85)/12a2018a-07e5-402e-8bd2-30d5d00965b3.jpg",
-      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b253c9ff63a4c17857fe48ad338435a&url=https%3a%2f%2fcanaltech.com.br%2fgames%2fblack-friday-2026-playstation-5-ou-nintendo-switch-2-qual-comprar%2f&c=9958734680766549500&mkt=pt-br"
-    },
-    {
-      "t": "Tietê Plaza recebe exposição inédita do Museu do Videogame",
-      "d": "São Paulo receberá o Museu do Videogame, exposição itinerante do Brasil que resgata a história dos videogames, no Tietê Plaza entre os dias 7 de fevereiro a 1º de março de 2026. Com entrada...",
-      "link": "https://br.ign.com/games/150604/news/tiete-plaza-recebe-exposicao-inedita-do-museu-do-videogame",
-      "fonte": "Bing Notícias – Games",
-      "data": "2026-02-05T05:46:00.000Z",
-      "c": "Geral",
-      "img": "https://sm.ign.com/t/ign_br/screenshot/default/blob_exh2.1200.png",
-      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b253c9ff63a4c17857fe48ad338435a&url=https%3a%2f%2fbr.ign.com%2fgames%2f150604%2fnews%2ftiete-plaza-recebe-exposicao-inedita-do-museu-do-videogame&c=17418328602887826805&mkt=pt-br"
-    },
-    {
-      "t": "Adicione ou remova cidades para acompanhar alertas",
-      "d": "Na ordem natural das coisas, tudo tem seu início, meio e fim. Na indústria gamer não é diferente, já que a evolução das tecnologias fez com que os consoles chegasssem até o nível atual de excelência.",
-      "link": "https://www.otempo.com.br/tecnologia-e-games/2025/6/17/nintendo-playstation-e-xbox-os-videogames-ja-caminham-para-a-nova-geracao",
-      "fonte": "Bing Notícias – Games",
-      "data": "2025-06-19T12:48:00.000Z",
-      "c": "Lançamentos",
-      "img": "",
-      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b253c9ff63a4c17857fe48ad338435a&url=https%3a%2f%2fwww.otempo.com.br%2ftecnologia-e-games%2f2025%2f6%2f17%2fnintendo-playstation-e-xbox-os-videogames-ja-caminham-para-a-nova-geracao&c=15220045915208673651&mkt=pt-br"
-    },
-    {
-      "t": "Nintendo, Xbox e PlayStation: veja quais são os jogos exclusivos de cada videogame",
-      "d": "Ao longo de sua história, a indústria dos jogos eletrônicos sempre contou com uma grande variedade de empresas fornecendo produtos e serviços. Entretanto, com o passar dos anos, a quantidade se ...",
-      "link": "https://www.otempo.com.br/tecnologia-e-games/2025/1/29/nintendo-xbox-e-playstation-veja-quais-sao-os-jogos-exclusivos-de-cada-videogame",
-      "fonte": "Bing Notícias – Games",
-      "data": "2025-01-29T03:00:00.000Z",
-      "c": "Consoles",
-      "img": "",
-      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b253c9ff63a4c17857fe48ad338435a&url=https%3a%2f%2fwww.otempo.com.br%2ftecnologia-e-games%2f2025%2f1%2f29%2fnintendo-xbox-e-playstation-veja-quais-sao-os-jogos-exclusivos-de-cada-videogame&c=2348274847134431533&mkt=pt-br"
+      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2543b336af4c2f839ff7c3f8ed2690&url=https%3a%2f%2fwww.techtudo.com.br%2fnoticias%2f2026%2f12%2fgta-para-ps4-edjogos.ghtml&c=7370000529798263449&mkt=pt-br"
     }
   ],
   "videos": [
