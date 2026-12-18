@@ -1,56 +1,6 @@
 {
-  "atualizadoEm": "2026-12-18T03:15:57.137Z",
+  "atualizadoEm": "2026-12-18T03:46:04.842Z",
   "noticias": [
-    {
-      "t": "Segundo jogo grátis misterioso da Epic Games Store vaza antes do anúncio oficial",
-      "d": "",
-      "link": "https://www.notebookcheck.info/Segundo-jogo-gratis-misterioso-da-Epic-Games-Store-vaza-antes-do-anuncio-oficial.1482004.0.html",
-      "fonte": "Notebookcheck.info",
-      "data": "2026-12-18T03:06:36.000Z",
-      "c": "Ofertas",
-      "img": "https://www.notebookcheck.info/fileadmin/Notebooks/News/_nc5/Epic-Games-Store-second-mystery-game-leaked.jpg",
-      "orig": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNY25sOU5IZDF3MmhaRExRdlhvZkZsd2tuT0oxVkxUeGpWcEtEZU12VFZpd25ycnlmXzhLMGxTbzRvZFdicW1STHhnUWE2NEQwNHN1VjJDeW9yMzJCemdicHpRXzB1akd0UjBYbzFvNWZWUTVaY0RlYlRfa3ZOSVZMVWJQdGxfMW1GZzN6T0ZuU0ZpX0RMNEhHYUtLR2pnYkFneGZOSU5iemN6VjcwdFRvWmFEUzI1T3B3NUhkejI0WDBHTFNu?oc=5"
-    },
-    {
-      "t": "O Xbox Game Pass acaba de adicionar seis pacotes de DLC para jogos da Bethesda, incluindo Starfield, DOOM Eternal e outros",
-      "d": "",
-      "link": "https://www.notebookcheck.info/O-Xbox-Game-Pass-acaba-de-adicionar-seis-pacotes-de-DLC-para-jogos-da-Bethesda-incluindo-Starfield-DOOM-Eternal-e-outros.1481984.0.html",
-      "fonte": "Notebookcheck.info",
-      "data": "2026-12-18T03:06:30.000Z",
-      "c": "Consoles",
-      "img": "https://www.notebookcheck.info/fileadmin/Notebooks/News/_nc5/Xbox-Game-Pass-DLCs.jpg",
-      "orig": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOa2lFZ3cyVjdTZXBWZ240ZUg3M2lJRzJCNGRPREtfN2FCWUlManpzYW04c1FvRG1zMFpCSWtZR1JZRnNIOVdtZFBYOEpTOTdIWnNPeXEwM2FGckZHMDE0WFpuTTJybzdIN3pkeHUxNENGTGExaWJIcEFKWWQwRmZNM01POUpGcy1Sb2MyUzl4clVVMW1BRTNWWU9oMEl6cGNwNkNUOU52WjdyeXVQcEdWTDFKMWZxQTRHTzVBUlNLRkRRa0k4MHA3Sjh1UHA3UFZ5cWtJXy1zczNQOElrcTExZENUTGFLRkZ5dDBEWjFxRWR4QUpKV3hUSFJn?oc=5"
-    },
-    {
-      "t": "Dragon Spira é lançado para Nintendo Switch 2",
-      "d": "",
-      "link": "https://pizzafria.ig.com.br/news/dragon-spira-lancamento-switch-2/",
-      "fonte": "Pizza Fria",
-      "data": "2026-12-18T01:51:53.000Z",
-      "c": "Consoles",
-      "img": "https://pizzafria.ig.com.br/wp-content/uploads/2025/07/image-212.png",
-      "orig": "https://news.google.com/rss/articles/CBMidEFVX3lxTE10SW9tTFZHQ0hYOFQzSUllbFBSOXBHb2ZXZjZUa2R4ZVVPNUJLY0hxaGtmWjZabFI4VjJkaDBldjlKNUVTYkVJQ2NndDN5Z2QzcE5ENVJoUzltTXZWbE40anl3MWtUMEhGaGR3cnNOMUx5UkJX?oc=5"
-    },
-    {
-      "t": "E NOVAMENTE… É O FIM DO XBOX… KKKKK",
-      "d": "",
-      "link": "https://xboxers.com.br/e-novamente-e-o-fim-do-xbox-kkkkk/",
-      "fonte": "Xboxers",
-      "data": "2026-12-18T01:26:05.000Z",
-      "c": "Consoles",
-      "img": "",
-      "orig": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5kUHJ6VE9TelNDWnhReWhhVXdYTDlxbkp5ZWxzSURsWFZhX3BVMkc0WEJJanpxQW5BQzhUZjFXdTVhWUxGbVFrcXVjSDBUTHB4Y2lia1RKeFRDcXBpT00yRDI1VXhuU0pE?oc=5"
-    },
-    {
-      "t": "Jogo de terror Courier of the Dead fica grátis na Epic Games Store até 3 de janeiro",
-      "d": "",
-      "link": "https://www.portalviu.com.br/geek/courier-of-the-dead-gratis-epic-games-store",
-      "fonte": "www.portalviu.com.br",
-      "data": "2026-12-18T00:05:00.000Z",
-      "c": "Ofertas",
-      "img": "https://www.portalviu.com.br/wp-content/uploads/2026/12/foto-destacada-700x350-61.jpg",
-      "orig": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVXVQc040VjVHOVI0cmx4aVIwdEQyTU0tQUFNOUpUTlRHZjhVczB0NlBwY3dxOVdqSWlRVUdJb3N1RG1HdXRCUGs1dEpPdEQ4ZjhaOTlsRHJxNFpBRENub1JGcUJ6VklNNEFHd2wzWWkwNXFuSno1UHlRMHhrMEZRTjBxNA?oc=5"
-    },
     {
       "t": "Jogos de PC em oferta de Natal na Nuuvem; até 91% de desconto e cupom limitado",
       "d": "",
@@ -280,6 +230,56 @@
       "data": "2026-12-17T13:00:28.000Z",
       "c": "Lançamentos",
       "img": "https://sm.ign.com/ign_br/screenshot/default/imagem_xhja.jpg"
+    },
+    {
+      "t": "Todos os códigos de GTA San Andreas para PS2, PC, Android, Xbox e mais",
+      "d": "Veja todos os códigos do GTA San Andreas para usar nos videogames, computador e celular — Foto: Divulgação/Rockstar Games Os códigos para macetes em GTA: San Andreas podem ser ativados de forma ...",
+      "link": "https://www.techtudo.com.br/noticias/2026/12/codigos-gta-san-andreas-edjogos.ghtml",
+      "fonte": "Bing Notícias – Games",
+      "data": "2026-12-16T08:10:00.000Z",
+      "c": "PC",
+      "img": "https://s2-techtudo.glbimg.com/2PPrb6DfxpwgXHTsbwyTfE1CEIw=/1200x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_08fbf48bc0524877943fe86e43087e7a/internal_photos/bs/2024/4/p/6AAa6xSga1iovOmYnllw/grand-theft-auto-gta-san-andreas-the-definitive-edition-como-baixar-tutorial.jpg",
+      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b24ac7941cb46a1910928e1d9993bf3&url=https%3a%2f%2fwww.techtudo.com.br%2fnoticias%2f2026%2f12%2fcodigos-gta-san-andreas-edjogos.ghtml&c=3378766533320273241&mkt=pt-br"
+    },
+    {
+      "t": "GTA para PS4: porque o jogo roda no Xbox One, mas não no console da Sony",
+      "d": "Vai ter GTA 6 para PS4? Entenda situação do console, Switch 2 e outros Quais as plataformas confirmadas de GTA 6? Por que GTA 6 sai no Xbox One e não no PlayStation 4? Limitações técnicas do PS4...",
+      "link": "https://www.techtudo.com.br/noticias/2026/12/gta-para-ps4-edjogos.ghtml",
+      "fonte": "Bing Notícias – Games",
+      "data": "2026-12-14T02:38:00.000Z",
+      "c": "Consoles",
+      "img": "https://s2-techtudo.glbimg.com/7qq3RwmXztXFgJ9QXGJvvorK4JQ=/3840x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_08fbf48bc0524877943fe86e43087e7a/internal_photos/bs/2026/r/u/uQQxemQ2uLQMEFN1t7jA/gta6-sem-ps4.png",
+      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b24ac7941cb46a1910928e1d9993bf3&url=https%3a%2f%2fwww.techtudo.com.br%2fnoticias%2f2026%2f12%2fgta-para-ps4-edjogos.ghtml&c=7370000529798263449&mkt=pt-br"
+    },
+    {
+      "t": "PlayStation 5 ou Nintendo Switch 2: qual comprar na Black Friday 2026?",
+      "d": "Com a aproximação da Black Friday 2026 , muitos pensam em comprar um videogame para instalar na sala. Com o XBOX fora das lojas brasileiras, o público tem apena ...",
+      "link": "https://canaltech.com.br/games/black-friday-2026-playstation-5-ou-nintendo-switch-2-qual-comprar/",
+      "fonte": "Bing Notícias – Games",
+      "data": "2026-11-26T20:00:00.000Z",
+      "c": "Ofertas",
+      "img": "https://tl.ctcdn.com.br/AjL_F5jJZ-Ju2DU_8NFdHF-gQRM=/1200x675/smart/filters:format(webp):quality(85)/12a2018a-07e5-402e-8bd2-30d5d00965b3.jpg",
+      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b24ac7941cb46a1910928e1d9993bf3&url=https%3a%2f%2fcanaltech.com.br%2fgames%2fblack-friday-2026-playstation-5-ou-nintendo-switch-2-qual-comprar%2f&c=9958734680766549500&mkt=pt-br"
+    },
+    {
+      "t": "Tietê Plaza recebe exposição inédita do Museu do Videogame",
+      "d": "São Paulo receberá o Museu do Videogame, exposição itinerante do Brasil que resgata a história dos videogames, no Tietê Plaza entre os dias 7 de fevereiro a 1º de março de 2026. Com entrada...",
+      "link": "https://br.ign.com/games/150604/news/tiete-plaza-recebe-exposicao-inedita-do-museu-do-videogame",
+      "fonte": "Bing Notícias – Games",
+      "data": "2026-02-05T05:46:00.000Z",
+      "c": "Geral",
+      "img": "https://sm.ign.com/t/ign_br/screenshot/default/blob_exh2.1200.png",
+      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b24ac7941cb46a1910928e1d9993bf3&url=https%3a%2f%2fbr.ign.com%2fgames%2f150604%2fnews%2ftiete-plaza-recebe-exposicao-inedita-do-museu-do-videogame&c=17418328602887826805&mkt=pt-br"
+    },
+    {
+      "t": "Adicione ou remova cidades para acompanhar alertas",
+      "d": "Na ordem natural das coisas, tudo tem seu início, meio e fim. Na indústria gamer não é diferente, já que a evolução das tecnologias fez com que os consoles chegasssem até o nível atual de excelência.",
+      "link": "https://www.otempo.com.br/tecnologia-e-games/2025/6/17/nintendo-playstation-e-xbox-os-videogames-ja-caminham-para-a-nova-geracao",
+      "fonte": "Bing Notícias – Games",
+      "data": "2025-06-19T12:48:00.000Z",
+      "c": "Lançamentos",
+      "img": "",
+      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b24ac7941cb46a1910928e1d9993bf3&url=https%3a%2f%2fwww.otempo.com.br%2ftecnologia-e-games%2f2025%2f6%2f17%2fnintendo-playstation-e-xbox-os-videogames-ja-caminham-para-a-nova-geracao&c=15220045915208673651&mkt=pt-br"
     }
   ],
   "videos": [
