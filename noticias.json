@@ -1,6 +1,24 @@
 {
-  "atualizadoEm": "2026-12-17T23:44:31.739Z",
+  "atualizadoEm": "2026-12-18T00:14:38.661Z",
   "noticias": [
+    {
+      "t": "Meus jogos favoritos de 2026 — Alan Murilo",
+      "d": "",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTzI2RUFScDF6WGZSbHFUSG5hX0hrUEdyN0VhLTd4YUNmTzk0LVBYNkVUanBjVDdzMmhNeC1vOU1mWmpkN1FNak9EV2RkZlpuYXRWWXRKRFFCZzdjWWp0RDZyakNmZjNRRllEWnNwTDdqYTVmNUp4ZXlJLTl4cU1VMjE0dTZ2WWw4SmlUZkYtVQ?oc=5",
+      "fonte": "Nintendo Blast",
+      "data": "2026-12-18T00:04:26.000Z",
+      "c": "Geral",
+      "img": ""
+    },
+    {
+      "t": "Riot Games trabalha em até quatro jogos, revela executivo da empresa",
+      "d": "",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbHZkZmhsWVRuelIyWE9JV3pVNnJhWFR0NmVncmdvUnJwcHB3NGpwTUtvVmltSVY0WW1ab2RjTHJsT09DRzktVVA1RW5nWTFzb01ta2owOUhMR3Qzc1NZdXdZUlp0Y2RkZ0ZyR2NPRmRCNlpia0F2Y2pvcnlJaDJjVVNiTDI?oc=5",
+      "fonte": "Pichau Arena",
+      "data": "2026-12-17T23:54:25.000Z",
+      "c": "Lançamentos",
+      "img": ""
+    },
     {
       "t": "Jogos de PC em oferta de Natal na Nuuvem; até 91% de desconto e cupom limitado",
       "d": "",
@@ -39,26 +57,6 @@
       "data": "2026-12-17T23:07:42.000Z",
       "c": "Geral",
       "img": "https://sm.ign.com/ign_br/news/m/minecraft-/minecraft-beat-itself-after-nearly-2-billion-simulated-years_u65n.jpg"
-    },
-    {
-      "t": "SEEE LOKO! SURPRESAS AGORA NO XBOX E GAME PASS VEM BRUTO PRA 2027!",
-      "d": "",
-      "link": "https://xboxers.com.br/seee-loko-surpresas-agora-no-xbox-e-game-pass-vem-bruto-pra-2027/",
-      "fonte": "Xboxers",
-      "data": "2026-12-17T23:00:53.000Z",
-      "c": "Consoles",
-      "img": "https://i0.wp.com/xboxers.com.br/wp-content/uploads/2026/12/thumbnail-my_eSggACOo.jpg?fit=480%2C360&ssl=1",
-      "orig": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWHFWbFpXV21kd1dNcDZDWmxHUllyWXBHeE9sUHhHX0xwNFlfVkprRkZzczJsRi1nbXVNSGlTaHE0TlhVdTJXOXRFTTVKWU9RV3FyZFpKLTY3aUFMaWVXcVFtejFrdFJmNE9lZFBCWW52YzZrLXJyVTVUb2FxMUhCRVRkdmlMNUtPakN2R2RhZjFaUQ?oc=5"
-    },
-    {
-      "t": "Samsung traz Grand Theft Auto VI para Smart TVs via Xbox Cloud Gaming",
-      "d": "",
-      "link": "https://news.samsung.com/br/samsung-traz-grand-theft-auto-vi-para-smart-tvs-via-xbox-cloud-gaming",
-      "fonte": "samsung.com",
-      "data": "2026-12-17T23:00:39.000Z",
-      "c": "Consoles",
-      "img": "https://img.global.news.samsung.com/br/wp-content/uploads/2026/12/17155530/Samsung-leva-GTA-VI-para-as-Smart-TVs-com-Xbox-Cloud-Gaming-1.jpg",
-      "orig": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVkNhT0tMUG1aMmZwZmVkZndVZTlaWVVqd2FnSHN2X1dZd09FQlFYS2Ewb1pzTE9vOUl5Z2lOLVhXSlUtNDBTbGo1WjJpZWt1RW90ckYwZURTUXl6QVgxWG5wNTRoa2RJcHNuWHg5a0dYQnpyTzhRVjBFbWJpLUtFWmlsakxTNnROU2F5SmNLdEhNZ2hYdThqMTJWWDdvQQ?oc=5"
     },
     {
       "t": "XBOX libera 13 jogos para jogar de graça neste fim de semana – veja lista!",
@@ -493,26 +491,6 @@
     }
   ],
   "lancamentos": [
-    {
-      "t": "Bloom & Dine",
-      "data": "2026-12-18",
-      "plats": [
-        "PC"
-      ],
-      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/codwp1.jpg",
-      "hype": 1,
-      "link": "https://www.igdb.com/games/bloom-and-dine"
-    },
-    {
-      "t": "The Preservation District",
-      "data": "2026-12-18",
-      "plats": [
-        "PS5"
-      ],
-      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/codxmd.jpg",
-      "hype": 1,
-      "link": "https://www.igdb.com/games/the-preservation-district"
-    },
     {
       "t": "Scratch It! Lucky Cards",
       "data": "2026-12-19",
@@ -4637,6 +4615,28 @@
       "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocvge.jpg",
       "hype": 32,
       "link": "https://www.igdb.com/games/metroid-ravenous"
+    },
+    {
+      "t": "Ever After Again: A Stories Adventure",
+      "data": "2027-01-28",
+      "plats": [
+        "Xbox",
+        "PC",
+        "PS5"
+      ],
+      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocqim.jpg",
+      "hype": 1,
+      "link": "https://www.igdb.com/games/ever-after-again-a-stories-adventure"
+    },
+    {
+      "t": "Overcharge",
+      "data": "2027-01-28",
+      "plats": [
+        "PC"
+      ],
+      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/codem9.jpg",
+      "hype": 1,
+      "link": "https://www.igdb.com/games/overcharge"
     }
   ],
   "musicas": []
