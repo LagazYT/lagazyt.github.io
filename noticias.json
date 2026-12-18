@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-18T05:16:23.551Z",
+  "atualizadoEm": "2026-12-18T05:46:29.468Z",
   "noticias": [
     {
       "t": "Segundo jogo grátis misterioso da Epic Games Store vaza antes do anúncio oficial",
@@ -218,16 +218,6 @@
       "img": "https://www.youtube.com/embed/EDWeb7r26ao"
     },
     {
-      "t": "COD: Modern Warfare 4, Palworld e mais games grátis neste fim de semana",
-      "d": "Confira todos os jogos gratuitos que estarão disponíveis neste final de semana, incluindo a promoção Dias para Jogar de Graça do Xbox e jogos grátis da Epic Games Store ...",
-      "link": "https://www.techtudo.com.br/noticias/2026/12/cod-modern-warfare-4-palworld-e-mais-games-gratis-neste-fim-de-semana-edjogos.ghtml",
-      "fonte": "Bing Notícias – Games",
-      "data": "2026-12-17T16:00:00.000Z",
-      "c": "Ofertas",
-      "img": "https://www.bing.com/th?id=ONUT.CbJ41HxTRj_DCZoJXWTP9A&pid=News",
-      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b24c1a4c6df4501ad61d6a1063ad399&url=https%3a%2f%2fwww.techtudo.com.br%2fnoticias%2f2026%2f12%2fcod-modern-warfare-4-palworld-e-mais-games-gratis-neste-fim-de-semana-edjogos.ghtml&c=7485763232296438562&mkt=pt-br"
-    },
-    {
       "t": "Fim da espera! Squadron 42 ganha data para junho de 2027",
       "d": "Jogo promete experiência cheia de ação ambientado no universo de Star Citizen",
       "link": "https://flowgames.gg/squadron-42-ganha-data-para-junho-de-2027/",
@@ -280,6 +270,15 @@
       "data": "2026-12-17T13:31:51.000Z",
       "c": "Geral",
       "img": "https://sm.ign.com/ign_br/news/m/marvels-om/marvels-ominous-avengers-doomsday-poster-makes-doctor-dooms_bdux.jpg"
+    },
+    {
+      "t": "Entendemos tão bem a estratégia da Capcom que podemos dizer como serão os próximos trailers de Resident Evil Veronica",
+      "d": "Desde RE 7, a Capcom parece ter aperfeiçoado um método para orquestrar o marketing em torno da franquia O remake de Code Veronica, mais uma vez, emprega um modelo que lembra os jogos de luta.",
+      "link": "https://br.ign.com/resident-evil-veronica/158603/entendemos-tao-bem-a-estrategia-da-capcom-que-podemos-dizer-como-serao-os-proximos-trailers-de-resid",
+      "fonte": "IGN Brasil",
+      "data": "2026-12-17T13:00:28.000Z",
+      "c": "Lançamentos",
+      "img": "https://sm.ign.com/ign_br/screenshot/default/imagem_xhja.jpg"
     }
   ],
   "videos": [
@@ -447,7 +446,7 @@
       "id": "9L9748hEUTM",
       "t": "PICTO INSANO MUITO ROUBADO FIQUE IMORTAL | EXPEDITION 33",
       "data": "2025-05-15T18:00:09Z",
-      "views": 20765,
+      "views": 20764,
       "img": "https://i.ytimg.com/vi/9L9748hEUTM/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=9L9748hEUTM"
     },
