@@ -1,8 +1,76 @@
 {
-  "atualizadoEm": "2026-12-18T14:31:21.638Z",
+  "atualizadoEm": "2026-12-18T15:01:31.174Z",
   "noticias": [
     {
-      "t": "James Bond voltará: IO Interactive e Amazon MGM Studios confirmam sequência de 007: First Light",
+      "t": "Rayman Legends Retold recebe atualização com mais de 250 correções",
+      "d": "",
+      "link": "https://www.nintendoblast.com.br/2026/12/rayman-legends-retold-atualizacao-250-correcoes-switch2.html",
+      "fonte": "Nintendo Blast",
+      "data": "2026-12-18T14:51:29.000Z",
+      "c": "Geral",
+      "img": "",
+      "orig": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdFhWUkU5VTFmVXk0WG9kaTRsU2xZWHdDS3BqSDdvU1Y1RVEzY2pyX3NYUDNfV1N0dzd3VjYxRm1kekNfU01EV0gyN1NRZmU3Ni1XMnc1YnNHOU10bzFPcVpubnJxMGZhQ293bkljeGdtX2N0cXBURjk3QmNJQlctdkdyUjFjUmtqOUtwdEp4M0tZb0Jvc3NZbUViX3hVTVZRSFlZ?oc=5"
+    },
+    {
+      "t": "Nintendo quer usar inteligência artificial para reduzir tamanho dos jogos do Switch 2",
+      "d": "",
+      "link": "https://www.adrenaline.com.br/games/nintendo-quer-usar-inteligencia-artificial-para-reduzir-tamanho-dos-jogos-do-switch-2/",
+      "fonte": "Adrenaline",
+      "data": "2026-12-18T14:50:00.000Z",
+      "c": "Consoles",
+      "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/47-nintendo-switch-2-espaco.jpg",
+      "orig": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQM1Z6T2gxcmNDdGQ1enlJcU1DdmE4NnlRUzVYRXgzS09EX2FvZGhqYWhoSmh6SHllclNrcXFoNklRRTd2UVMtLWhCYmJ1RVFqZWsyVGl2QmtkZjNsYjRRLWZrOVhOSTdGemFrTkh0Xzdrc0N0V0tHZzNSZEFYOEUwUF9tUjFaX2lmWFJLYUhudGdpVkRjYzdpd0hrbGNnbklLbDVYaVhsRE1lRTdkUjZxWEN1eWZlM0VOdkplX0pZdw?oc=5"
+    },
+    {
+      "t": "Uma das maiores vozes dos animes estreia no Brasil com show no Anime Friends 2027",
+      "d": "LiSa estreia no país marcando presença no evento A cantora e compositora LiSA está oficialmente confirmada como o grande destaque do Anime Friends 2027. Marcando sua primeira apresentação no...",
+      "link": "https://br.ign.com/anime-friends/158674/uma-das-maiores-vozes-dos-animes-estreia-no-brasil-com-show-no-anime-friends-2027",
+      "fonte": "IGN Brasil",
+      "data": "2026-12-18T14:49:38.000Z",
+      "c": "Eventos",
+      "img": "https://sm.ign.com/ign_br/screenshot/default/lisa-loud-portrait-mid_321s.jpg"
+    },
+    {
+      "t": "Lag ou queda de FPS? Descubra o que está prejudicando suas partidas no Fortnite Infinite",
+      "d": "Fortnite Infinite está travando? Entenda as diferenças entre lag, FPS e perda de pacotes para identificar a origem do problema",
+      "link": "https://br.ign.com/descontos/158670/lag-ou-queda-de-fps-descubra-o-que-esta-prejudicando-suas-partidas-no-fortnite-infinite",
+      "fonte": "IGN Brasil",
+      "data": "2026-12-18T14:48:41.000Z",
+      "c": "PC",
+      "img": "https://sm.ign.com/ign_br/photo/default/fortnite-infinite-launch-8up-social-share-en-1796501228814_1814.jpg"
+    },
+    {
+      "t": "007 First Light: sequência está em desenvolvimento na IO Interactive",
+      "d": "",
+      "link": "https://www.nintendoblast.com.br/2026/12/007-first-light-sequencia-esta-em-desenvolvimento-na-io-interactive.html",
+      "fonte": "Nintendo Blast",
+      "data": "2026-12-18T14:46:29.000Z",
+      "c": "Geral",
+      "img": "",
+      "orig": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNa05HSVU3VGt2ZHBKV09qMGtNZnI2U3JPcVVfVUIta3hma2J1Z191VzFZLVNwV0g3Y0N6alFfNzktTWh1NkJ2NU9JaTdGNjdLWERxVG4zbklRaFZpUjBRcVpkcVAwUjZKaHB6ZEdpLXZPT0daQ3RVem00eDdCUUs2RXZiZUZOV1RjMndreDd1Rmt4OU10amJ2a1B3NTRRRXk5MFp1cC1rbUcwU0hldGFlek1KWQ?oc=5"
+    },
+    {
+      "t": "Nintendo anuncia Direct exclusivo para revelar primeiro trailer do live-action de The Legend of Zelda",
+      "d": "",
+      "link": "https://br.ign.com/the-legend-of-zelda-movie-live-action/158669/nintendo-anuncia-direct-exclusivo-para-revelar-primeiro-trailer-do-live-action-de-the-legend-of-zeld",
+      "fonte": "IGN Brasil",
+      "data": "2026-12-18T14:39:00.000Z",
+      "c": "Consoles",
+      "img": "https://sm.ign.com/t/ign_br/screenshot/default/legend-of-zelda-movie-update-eh2j_71n5.1200.jpg",
+      "orig": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNZWlZVVJndVloSUVlcUpxT0h2eW5MSFJBbjdCa1h4anBVT0hLX0pMMUk1YzZ0N2dOV09JLXNuT0FZV3lmMGRaYnMwY3VOZV9KdmJKMTFneU03a1huSVpTZXNjdnJ5WkxwQkpzenBkamFKOXMwaHZSZUxfdnlzRUZVSFBpVUVENmNpUHlnb1BtZjFEa3VqMUZnY0ZrTjNSUlhEZ1p1VmpQVmRuX055WTNrTEF3bThaQUZpVHVYTW1HY3doWHNkU3llYWxVUGxrUG9wbGtJbXVSanFKck9nT1g3S0hKQ09PbmZOZnRtSktzZHItZ2ZqRlAw?oc=5"
+    },
+    {
+      "t": "The Legend of Zelda: Nintendo anuncia Direct do live-action",
+      "d": "",
+      "link": "https://www.metropoles.com/colunas/metropoles-games/the-legend-of-zelda-nintendo-anuncia-direct-do-live-action",
+      "fonte": "Metrópoles",
+      "data": "2026-12-18T14:38:00.000Z",
+      "c": "Consoles",
+      "img": "https://i.metroimg.com/-sq9BhWSjcErp809FJgsPTuZkgRUYxfgHVi7AlrjgqI/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/a-lenda-de-zelda-uma-das-franquias-mais-famosas-dos-games-ganha-sua-primeira-adaptacao-live-action-para-os-cinemas-com-estreia-em-6-de-maio.jpg",
+      "orig": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbWNwUEI3N2JMWUEyeW9JZ0s4WHlQTkRDM0plblk5Zmt1WGZWTTZaR1J4Ukp6YUZwNXpLTWh2TldrcnlQQ0ZzRURVeG1YVTZZZU5fNEd2anpFOXNqWFVwTDBxQmZFcWdUVnd1ekxSOGZyTlBKNGNIMnlrOTU1a0hhekx4Z21oeVIyOVdoNk9zcEVjblFsMTFabnhEcjMxTm5KeXlYU19sdlYyUmR2OU5J?oc=5"
+    },
+    {
+      "t": "James Bond voltará: IO Interactive e Amazon MGM Studios confirmam desenvolvimento da sequência de 007: First Light",
       "d": "Mais missões para nosso agente do MI6 A IO Interactive e a Amazon MGM Studios revelaram hoje que 007: First Light ganhará uma sequência. O jogo, acompanhando uma das primeira missões de James...",
       "link": "https://br.ign.com/007-first-light/158667/james-bond-voltara-io-interactive-e-amazon-mgm-studios-confirmam-sequencia-de-007-first-light",
       "fonte": "IGN Brasil",
@@ -11,24 +79,13 @@
       "img": "https://sm.ign.com/ign_br/news/0/007-first-/007-first-light-is-getting-free-dlc-later-this-week_rkkg.jpg"
     },
     {
-      "t": "Samsung e NVIDIA anunciam HDR10+ no GeForce NOW para games com melhor visual na nuvem",
-      "d": "",
-      "link": "https://www.tudocelular.com/software/noticias/n269928/samsung-e-nvidia-anunciam-hdr10-plus-geforce-now.html",
-      "fonte": "TudoCelular.com",
-      "data": "2026-12-18T14:21:18.000Z",
-      "c": "PC",
-      "img": "",
-      "orig": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQ0FPMnhvMkxHNGhxbFB4QzdvZ0xvQ2xMeVlqM0RQbG42d2xpcEoyenFoNFNkU2lMX0xOY2l3TzV4UXltWEhTMDRjRWVnYzhGVVE4enFXaVNISHVPT0FtVllSM2sxb3ZaM184Yy1PZ2p5NnZ3V0I4Y2ExUkNWeHhnQjR5YjMxbUJlN2MyT0RlSEprUjdFbWFELUx3bDBwMDVaQkNCVXdxYjNPSE0?oc=5"
-    },
-    {
       "t": "Fenômeno que dominou as trilhas de animes e games: biografia do Stray Kids está no app do Skeelo; saiba como ler",
-      "d": "",
+      "d": "Descubra como o grupo de K-pop construiu sua trajetória e conquistou o público internacional em biografia disponível no app do Skeelo",
       "link": "https://br.ign.com/descontos/158646/fenomeno-que-dominou-as-trilhas-de-animes-e-games-biografia-do-stray-kids-esta-no-app-do-skeelo-saib",
       "fonte": "IGN Brasil",
-      "data": "2026-12-18T14:03:58.000Z",
+      "data": "2026-12-18T14:03:21.000Z",
       "c": "Geral",
-      "img": "https://sm.ign.com/t/ign_br/screenshot/default/fotojet-2026-12-17t201220298_upuq.1200.jpg",
-      "orig": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTlBKLTg5SGs0bTBMZHNCQVZ1WlNZMTNnTEpESlV5ZlVWQUtjVnYxUThHVGNPRXQzYWhYdnNRQ0M1ZFVPQ2FueTVGU1hRNmlYRUZDMHdvZU0zRkhIN2dteldjVHZfUjdPX1kxMDZNQ1pyY0dTNmJkNkNKNnpqMEVRRklFMnpsOEQ5MmxGUkkyYl9EUThLbWowNjNoV1FIQnpUT004aW0tMFFlT3ZsVzFBZ0hkdGliaXVIOXlzY3ltZGdyT2k2T2lPc0FaNHFzY1VPTEE?oc=5"
+      "img": "https://sm.ign.com/ign_br/screenshot/default/fotojet-2026-12-17t201220298_upuq.jpg"
     },
     {
       "t": "Frieren e a Jornada para o Além domina preferência dos fãs brasileiros e lidera rankings de 2026 e 2027",
@@ -38,36 +95,6 @@
       "data": "2026-12-18T14:01:20.000Z",
       "c": "Geral",
       "img": "https://sm.ign.com/ign_br/screenshot/default/cozy-game-that-will-give-me-frierens-vibe-v0-232vj5dzezdf1_4wpe.png"
-    },
-    {
-      "t": "Parece locadora dos anos 90, mas é a coleção de games do PS1 de um único fã",
-      "d": "",
-      "link": "https://www.hardware.com.br/noticias/parece-locadora-dos-anos-90-mas-e-a-colecao-de-games-do-ps1-de-um-unico-fa/",
-      "fonte": "Hardware.com.br",
-      "data": "2026-12-18T13:59:59.000Z",
-      "c": "Geral",
-      "img": "https://www.hardware.com.br/wp-content/uploads/2026/12/ps1-games-colecao.jpg",
-      "orig": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQb1g1OWRhVmRCdGpjOEw1S1ZnbHVYYUZPNXlBeVJKZnN1QThQbzE4MzNoOXVXY1hId2RyZl8zODNacWdSNk1kMDJQN0Q4M3RfcU1semZCSVljMkhERmtRVVZNbE5icjdJSUx1eEk2SC14UFR5aXgwRklXMUhyanN5bjJvUDdwQkhnNTRrY2dzMG9KVEEzeVhIaVBTMWRyUzdOYUlGQUxlVXRZRERENm1oZGt3?oc=5"
-    },
-    {
-      "t": "Soulburst Survivors: Slayer of the Demons chega ao Nintendo Switch em janeiro",
-      "d": "",
-      "link": "https://pizzafria.ig.com.br/news/soulburst-survivors-nintendo-switch/",
-      "fonte": "Pizza Fria",
-      "data": "2026-12-18T13:53:59.000Z",
-      "c": "Consoles",
-      "img": "https://pizzafria.ig.com.br/wp-content/uploads/2026/12/Soulburst_Survivors_Banner_1920x1080.png",
-      "orig": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9iVmxIYl96LUZwVHJZV1pPSDkyMXZ1UnZBZW9LNVR4VUotUndkVEo4aEdoSGtwWnF1OTdwY2JPVGNBcjBSSUhRUGI4WHFuZ0NyMmxsNVFkTHM4R2M5SGxZOElLS3hOZUVYYTdWeUx3MHVOQlo5RGdIOA?oc=5"
-    },
-    {
-      "t": "Nintendo Switch 2: Entenda a tecnologia de upscaling NDSR",
-      "d": "",
-      "link": "https://ultimaficha.com.br/2026/12/18/nintendo-switch-2-ndsr-upscaler/",
-      "fonte": "Última Ficha",
-      "data": "2026-12-18T13:50:59.000Z",
-      "c": "Consoles",
-      "img": "",
-      "orig": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1kVm1xYWVydGs2MDA4aklQMzdId21sWkctd3hxWHI2ZDgycURkM1ZYOENIU0J4bktrUkRRdkRqM0Y1dkhfWjN4OFR3NWhkc3VQY0p4Z2FrSTBEbGctVlRLdjlqSUotTm5HS085T19CeU54LU00eGZjZWFn?oc=5"
     },
     {
       "t": "Stanger Than Heaven libera demo nos consoles que mantém progresso no jogo completo",
@@ -133,33 +160,6 @@
       "data": "2026-12-18T11:27:07.000Z",
       "c": "Geral",
       "img": "https://sm.ign.com/ign_br/gallery/v/vehicles-i/vehicles-in-gta-6_1rme.jpg"
-    },
-    {
-      "t": "Bug em GTA 6 permite que jogadores registrem permanentemente um tanque ou qualquer outro veículo restrito",
-      "d": "Nesta semana, começaram a surgir vídeos de jogadores de GTA 6 conseguindo, de alguma forma, registrar tanques, barcos e outros veículos que normalmente são proibidos nas garagens. Isso significa...",
-      "link": "https://br.ign.com/grand-theft-auto-vi/158656/bug-em-gta-6-permite-que-jogadores-registrem-permanentemente-um-tanque-ou-qualquer-outro-veiculo-res",
-      "fonte": "IGN Brasil",
-      "data": "2026-12-18T11:27:07.000Z",
-      "c": "Geral",
-      "img": "https://sm.ign.com/ign_br/news/g/gta-6-expl/gta-6-exploit-lets-you-permanently-register-a-tank-or-any-ot_k7ft.jpg"
-    },
-    {
-      "t": "Manor Lords está chegando ao clímax: novo mapa e propriedades estão \"quase prontos\" no jogo de estratégia",
-      "d": "Alianças com rivais, propriedades rurais e novas regras comerciais A Slavic Magic anunciou mudanças experimentais no sistema de combustível e um novo tipo de cultivo.",
-      "link": "https://br.ign.com/manor-lords/158639/manor-lords-esta-chegando-ao-climax-novo-mapa-e-propriedades-estao-quase-prontos-no-jogo-de-estrateg",
-      "fonte": "IGN Brasil",
-      "data": "2026-12-18T11:00:27.000Z",
-      "c": "Lançamentos",
-      "img": "https://sm.ign.com/ign_br/screenshot/default/imagem_qdw8.jpg"
-    },
-    {
-      "t": "Crusader Kings 3: Royal Court Screenshots",
-      "d": "",
-      "link": "https://br.ign.com/crusader-kings-iii/158653/crusader-kings-3-royal-court-screenshots",
-      "fonte": "IGN Brasil",
-      "data": "2026-12-18T10:17:40.000Z",
-      "c": "Geral",
-      "img": "https://sm.ign.com/ign_br/gallery/c/crusader-k/crusader-kings-3-royal-court-screenshots_nkq1.jpg"
     },
     {
       "t": "Jogos de PC em oferta de Natal na Nuuvem; até 91% de desconto e cupom limitado",
@@ -280,7 +280,7 @@
       "data": "2026-12-14T02:38:00.000Z",
       "c": "Consoles",
       "img": "https://s2-techtudo.glbimg.com/7qq3RwmXztXFgJ9QXGJvvorK4JQ=/3840x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_08fbf48bc0524877943fe86e43087e7a/internal_photos/bs/2026/r/u/uQQxemQ2uLQMEFN1t7jA/gta6-sem-ps4.png",
-      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2543b336af4c2f839ff7c3f8ed2690&url=https%3a%2f%2fwww.techtudo.com.br%2fnoticias%2f2026%2f12%2fgta-para-ps4-edjogos.ghtml&c=7370000529798263449&mkt=pt-br"
+      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b254ac5ac1543d894659949bb701374&url=https%3a%2f%2fwww.techtudo.com.br%2fnoticias%2f2026%2f12%2fgta-para-ps4-edjogos.ghtml&c=7370000529798263449&mkt=pt-br"
     }
   ],
   "videos": [
