@@ -1,25 +1,6 @@
 {
-  "atualizadoEm": "2026-12-18T08:17:43.756Z",
+  "atualizadoEm": "2026-12-18T08:48:00.661Z",
   "noticias": [
-    {
-      "t": "8 jogos da Marvel para entrar no clima de Vingadores: Doutor Destino — e três deles são grátis",
-      "d": "",
-      "link": "https://www.estadao.com.br/tecmundo/voxel/8-jogos-da-marvel-para-entrar-no-clima-de-vingadores-doutor-destino-e-tres-deles-sao-gratis/",
-      "fonte": "TecMundo",
-      "data": "2026-12-18T08:00:00.000Z",
-      "c": "Ofertas",
-      "img": "https://www.estadao.com.br/resizer/v2/M6CK3QVZGZD25ICAIVADLEIUIM.jpg?quality=80&auth=e4e15df261634f6dafb57cdbbde6bb77955baf25bfe093e31d968bfec81d4f20&width=1150"
-    },
-    {
-      "t": "Sony descarta pressa para lançar PS6; entenda o motivo",
-      "d": "",
-      "link": "https://www.pichauarena.com.br/games/sony-ps6-descarta-pressa-motivo/",
-      "fonte": "Pichau Arena",
-      "data": "2026-12-18T01:52:58.000Z",
-      "c": "Lançamentos",
-      "img": "https://www.pichauarena.com.br/wp-content/uploads/2023/12/especificacoes-completas-do-ps5-pro-devem-vazar-este-mes-afirma-tom-henderson-101161.jpg.webp",
-      "orig": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBveWl1VnJ2OTdZTmlVSmYtYWtrbTRyY0ZLMEQzaS1HYkhaXzltZWRYM1ZiTTJMZ1hoS2wzcjExRmtIZUNuM3VETnBpa3NiY1Utc0J5NWpkQW5QVVkyZk9FQ3hyV2FYT1dvMnJ4bGF5VHNzSmZOd3VqcQ?oc=5"
-    },
     {
       "t": "Dragon Spira é lançado para Nintendo Switch 2",
       "d": "",
@@ -59,6 +40,16 @@
       "c": "Consoles",
       "img": "",
       "orig": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRDJtOG9CekFDVF9pN2JRSjVuREtZa3k4ZEJuakwzWWJQZlZVOXV4NDg4WG9rTVZlNV9uZnMxdWFxV1lxRWU4dzZjd1RqeUR1SFU1ci1PcXpBc2xHZEZwV2xMaVgxTHpCXzZnMXBRV3JmX1JxMmN3VUFqS0FIclgxY1ZxQzJuWm9Qa1ZNeENrM2hEOElEd283eEI5SzNHTzJRbkJ1VGNLd2ZNQkRueERRU0p1S3VDTWllNWZEOXVhWQ?oc=5"
+    },
+    {
+      "t": "O último jogo do Xbox Game Pass em 2026 já está disponível",
+      "d": "",
+      "link": "https://centralxbox.com.br/2026/12/17/o-ultimo-jogo-do-xbox-game-pass-em-2026-ja-esta-disponivel/",
+      "fonte": "Central Xbox",
+      "data": "2026-12-18T00:36:05.000Z",
+      "c": "Consoles",
+      "img": "https://centralxbox.com.br/wp-content/uploads/2025/10/xbox-game-pass.jpg",
+      "orig": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWDdzN2NqX09FbXhLZDIyb2o1SzFzejlnS0VNZ3lUbW80ZllWVkJIZDM3dHEtZUQxTzVVZXo4YTBMdjlIeGEtVVR5UlVwNG9sQ0x4RG5Vb2VhQUktVUpxSU9nUlpOR2tQU1Z6Zi1ZTzFDM3E3QW02WmhvNVlfWmx5OEJxamhGRVZIRjBoamZpdXBNNHJlbkxSeFZZeWFCUQ?oc=5"
     },
     {
       "t": "Jogos de PC em oferta de Natal na Nuuvem; até 91% de desconto e cupom limitado",
@@ -280,6 +271,15 @@
       "data": "2026-12-17T13:31:51.000Z",
       "c": "Geral",
       "img": "https://sm.ign.com/ign_br/news/m/marvels-om/marvels-ominous-avengers-doomsday-poster-makes-doctor-dooms_bdux.jpg"
+    },
+    {
+      "t": "Entendemos tão bem a estratégia da Capcom que podemos dizer como serão os próximos trailers de Resident Evil Veronica",
+      "d": "Desde RE 7, a Capcom parece ter aperfeiçoado um método para orquestrar o marketing em torno da franquia O remake de Code Veronica, mais uma vez, emprega um modelo que lembra os jogos de luta.",
+      "link": "https://br.ign.com/resident-evil-veronica/158603/entendemos-tao-bem-a-estrategia-da-capcom-que-podemos-dizer-como-serao-os-proximos-trailers-de-resid",
+      "fonte": "IGN Brasil",
+      "data": "2026-12-17T13:00:28.000Z",
+      "c": "Lançamentos",
+      "img": "https://sm.ign.com/ign_br/screenshot/default/imagem_xhja.jpg"
     }
   ],
   "videos": [
@@ -295,7 +295,7 @@
       "id": "xbr8w0tzNIQ",
       "t": "UBISOFT CONNECT SEM CONEXÃO COM A INTERNET | VEJA COMO RESOLVER!",
       "data": "2025-10-28T21:13:29Z",
-      "views": 8667,
+      "views": 8668,
       "img": "https://i.ytimg.com/vi/xbr8w0tzNIQ/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=xbr8w0tzNIQ"
     },
