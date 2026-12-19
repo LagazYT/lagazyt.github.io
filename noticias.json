@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-19T03:05:26.832Z",
+  "atualizadoEm": "2026-12-19T03:35:35.279Z",
   "noticias": [
     {
       "t": "Mega Man: Dual Override estreia em abril de 2027",
@@ -60,6 +60,16 @@
       "c": "PC",
       "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/samsung-leva-hdr10-gaming-ao-nvidia-geforce-now-no-primeiro-semestre-de-2027-cover.jpg",
       "orig": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTjZ1cVQwdzcyOWZXZWxDVEpJRlQ3V1E1T0lHZFRXVzAxWk95a29keDlEcHZiakpFRHlpbVppdm8tV2duRHJzNzdicVZZWElLeGZTSDNtQWU1X281WWJweDFWY0ktekN0NHh0YTNzcGJFand0c1JQVF81YmtEODBCVEN0TjVfdmIwbGJNLWhvYVk4VkpfNFpNbmhpZnFLUEtjR0t0Rk1sNkZRX1R4cmZybkZrUlg?oc=5"
+    },
+    {
+      "t": "Jogos da Electronic Arts em oferta na Steam com EA FC 27 por R$ 119 e mais",
+      "d": "",
+      "link": "https://www.adrenaline.com.br/games/pc-games/jogos-da-electronic-arts-em-oferta-na-steam-com-ea-fc-27-por-r-119-e-mais/",
+      "fonte": "Adrenaline",
+      "data": "2026-12-18T23:06:00.000Z",
+      "c": "Ofertas",
+      "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/11/EA-Sports-FC-27-Comentarista-IA.jpeg",
+      "orig": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZS1DOEVIdVZPR1hIeTIyR2JsWDBhekFIUHVCQk1vZWtsSVFPQTdyQ2gxdEdtOXFBa2pWaUVhZjZqOFJnYVFoQnBHeV9IeWJvUUw1YlhSZDE2bUV3LUtCMVlOdTNmZUI3OGFla1JVWnZWclhHb1hxQjVXX2N5Ym9ERXU5N3huMHZySVlaS2JOY1FOOTZ0MmtIWlUtQWZLQm05aVNEWmREOTRhOUlibEJRWHR2c3FJX0VnMTBr?oc=5"
     },
     {
       "t": "Alugar um PS5 ou um iPhone faz sentido? Veja o que está incluído em cada plano",
@@ -161,16 +171,6 @@
       "data": "2026-12-18T15:09:00.000Z",
       "c": "Geral",
       "img": "https://sm.ign.com/ign_br/photo/default/xlb1350-comp-ilm-v0009-1007-resized-1797361034462_y73f.jpg"
-    },
-    {
-      "t": "Jogos da Bandai Namco em oferta na Steam com até 90% de desconto",
-      "d": "",
-      "link": "https://www.adrenaline.com.br/games/pc-games/jogos-da-bandai-namco-em-oferta-na-steam-fim-de-ano/",
-      "fonte": "Adrenaline",
-      "data": "2026-12-18T15:00:00.000Z",
-      "c": "Ofertas",
-      "img": "https://www.adrenaline.com.br/wp-content/uploads/2024/06/dragon-ball-sparking-zero.jpg",
-      "orig": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOF90ODhqSkRHVkxxY3g0d0RySk5LRWoyX3RzLXVvVXJpM1BtNk1zWEVkbEFKLWRvSHVYZ2FfeVJIR0xXYjJYQTl6ZVBnc0d2RjVGYlhiUEdOelJ0bXE4MDhjSm1BbndiNEdXTW9jWmZZcDNxWG5IY091MVdUMGVfMENldXMtSThwdlVmR3NXYjhHYS05VEdvQW9oRzlFdw?oc=5"
     },
     {
       "t": "Nintendo quer usar inteligência artificial para reduzir tamanho dos jogos do Switch 2",
@@ -552,6 +552,16 @@
       "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/codyek.jpg",
       "hype": 1,
       "link": "https://www.igdb.com/games/no-more-bzzz"
+    },
+    {
+      "t": "Touhou Niku Danmaku",
+      "data": "2026-12-30",
+      "plats": [
+        "PC"
+      ],
+      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/codzqe.jpg",
+      "hype": 1,
+      "link": "https://www.igdb.com/games/touhou-niku-danmaku"
     },
     {
       "t": "ExoMecha",
@@ -4628,16 +4638,6 @@
       "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobx01.jpg",
       "hype": 2,
       "link": "https://www.igdb.com/games/remote-control--1"
-    },
-    {
-      "t": "Aftershock",
-      "data": "2027-02-01",
-      "plats": [
-        "PC"
-      ],
-      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9vvj.jpg",
-      "hype": 1,
-      "link": "https://www.igdb.com/games/aftershock"
     }
   ],
   "musicas": []
