@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-19T05:36:26.737Z",
+  "atualizadoEm": "2026-12-19T06:06:35.470Z",
   "noticias": [
     {
       "t": "Jogo de estratégia para PC de graça hoje - resgate agora!",
@@ -60,16 +60,6 @@
       "c": "PC",
       "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/samsung-leva-hdr10-gaming-ao-nvidia-geforce-now-no-primeiro-semestre-de-2027-cover.jpg",
       "orig": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTjZ1cVQwdzcyOWZXZWxDVEpJRlQ3V1E1T0lHZFRXVzAxWk95a29keDlEcHZiakpFRHlpbVppdm8tV2duRHJzNzdicVZZWElLeGZTSDNtQWU1X281WWJweDFWY0ktekN0NHh0YTNzcGJFand0c1JQVF81YmtEODBCVEN0TjVfdmIwbGJNLWhvYVk4VkpfNFpNbmhpZnFLUEtjR0t0Rk1sNkZRX1R4cmZybkZrUlg?oc=5"
-    },
-    {
-      "t": "Jogos da Electronic Arts em oferta na Steam com EA FC 27 por R$ 119 e mais",
-      "d": "",
-      "link": "https://www.adrenaline.com.br/games/pc-games/jogos-da-electronic-arts-em-oferta-na-steam-com-ea-fc-27-por-r-119-e-mais/",
-      "fonte": "Adrenaline",
-      "data": "2026-12-18T23:06:00.000Z",
-      "c": "Ofertas",
-      "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/11/EA-Sports-FC-27-Comentarista-IA.jpeg",
-      "orig": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZS1DOEVIdVZPR1hIeTIyR2JsWDBhekFIUHVCQk1vZWtsSVFPQTdyQ2gxdEdtOXFBa2pWaUVhZjZqOFJnYVFoQnBHeV9IeWJvUUw1YlhSZDE2bUV3LUtCMVlOdTNmZUI3OGFla1JVWnZWclhHb1hxQjVXX2N5Ym9ERXU5N3huMHZySVlaS2JOY1FOOTZ0MmtIWlUtQWZLQm05aVNEWmREOTRhOUlibEJRWHR2c3FJX0VnMTBr?oc=5"
     },
     {
       "t": "Alugar um PS5 ou um iPhone faz sentido? Veja o que está incluído em cada plano",
@@ -171,6 +161,16 @@
       "data": "2026-12-18T15:09:00.000Z",
       "c": "Geral",
       "img": "https://sm.ign.com/ign_br/photo/default/xlb1350-comp-ilm-v0009-1007-resized-1797361034462_y73f.jpg"
+    },
+    {
+      "t": "Jogos da Bandai Namco em oferta na Steam com até 90% de desconto",
+      "d": "",
+      "link": "https://www.adrenaline.com.br/games/pc-games/jogos-da-bandai-namco-em-oferta-na-steam-fim-de-ano/",
+      "fonte": "Adrenaline",
+      "data": "2026-12-18T15:00:00.000Z",
+      "c": "Ofertas",
+      "img": "https://www.adrenaline.com.br/wp-content/uploads/2024/06/dragon-ball-sparking-zero.jpg",
+      "orig": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOF90ODhqSkRHVkxxY3g0d0RySk5LRWoyX3RzLXVvVXJpM1BtNk1zWEVkbEFKLWRvSHVYZ2FfeVJIR0xXYjJYQTl6ZVBnc0d2RjVGYlhiUEdOelJ0bXE4MDhjSm1BbndiNEdXTW9jWmZZcDNxWG5IY091MVdUMGVfMENldXMtSThwdlVmR3NXYjhHYS05VEdvQW9oRzlFdw?oc=5"
     },
     {
       "t": "Uma das maiores vozes dos animes estreia no Brasil com show no Anime Friends 2027",
@@ -279,7 +279,7 @@
       "data": "2026-12-14T02:38:00.000Z",
       "c": "Consoles",
       "img": "https://s2-techtudo.glbimg.com/7qq3RwmXztXFgJ9QXGJvvorK4JQ=/3840x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_08fbf48bc0524877943fe86e43087e7a/internal_photos/bs/2026/r/u/uQQxemQ2uLQMEFN1t7jA/gta6-sem-ps4.png",
-      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2617d5dfee4f4aa5ff8ddd7959b537&url=https%3a%2f%2fwww.techtudo.com.br%2fnoticias%2f2026%2f12%2fgta-para-ps4-edjogos.ghtml&c=7370000529798263449&mkt=pt-br"
+      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b261ee6a8ee45da87f8a24bdaa13e01&url=https%3a%2f%2fwww.techtudo.com.br%2fnoticias%2f2026%2f12%2fgta-para-ps4-edjogos.ghtml&c=7370000529798263449&mkt=pt-br"
     }
   ],
   "videos": [
@@ -295,7 +295,7 @@
       "id": "xbr8w0tzNIQ",
       "t": "UBISOFT CONNECT SEM CONEXÃO COM A INTERNET | VEJA COMO RESOLVER!",
       "data": "2025-10-28T21:13:29Z",
-      "views": 8670,
+      "views": 8672,
       "img": "https://i.ytimg.com/vi/xbr8w0tzNIQ/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=xbr8w0tzNIQ"
     },
