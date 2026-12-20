@@ -1,6 +1,55 @@
 {
-  "atualizadoEm": "2026-12-20T17:02:24.595Z",
+  "atualizadoEm": "2026-12-20T17:32:31.741Z",
   "noticias": [
+    {
+      "t": "Nintendo patenteia compressão de jogos com IA que reduz arquivos sem perder nenhum dado",
+      "d": "",
+      "link": "https://www.hardware.com.br/games/compressao-neural-nintendo-transforma-cartuchos-switch-2/",
+      "fonte": "Hardware.com.br",
+      "data": "2026-12-20T17:16:39.000Z",
+      "c": "Consoles",
+      "img": "https://www.hardware.com.br/wp-content/uploads/2026/11/Jogos-de-Nintendo-Switch-2-comecam-a-funcionar-no-Mac-com-Donkey-Kong-Bananza-a-60-FPS.jpg",
+      "orig": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVzFDQnhzcnFVM1dkd1c4dU9pMmtnQnAyY1dxVHZQbFJQZG1EUXkyTDZKM0p4TGJCOHVOZWVDZ3RSX2UtVlJiN1g1RGdSaEhmU2lOMlVpU3lOcWpfNFdGV2JjTU1HMWRMQ2FsUUx0b1EtWnRRN1A3bjdBdlUzME1EaDZzNVY0UEM3OTE3MVNBTERYaUNWUmc?oc=5"
+    },
+    {
+      "t": "10 melhores jogos de luta de anime",
+      "d": "",
+      "link": "https://www.estadao.com.br/tecmundo/voxel/jogos-de-luta-de-anime-10-titulos-para-jogar/",
+      "fonte": "TecMundo",
+      "data": "2026-12-20T17:15:00.000Z",
+      "c": "Geral",
+      "img": "https://www.estadao.com.br/resizer/v2/Z5DAHRWM6FEBTNOUS3QM2E2ORU.jpg?quality=80&auth=14a4789e44626e9ad0de96b9b8c784596818c746f41ba62e2d68f0aaf8702690&width=710"
+    },
+    {
+      "t": "Epic Games libera Graveyard Keeper como jogo misterioso gratuito deste domingo",
+      "d": "",
+      "link": "https://sobralonline.com.br/epic-games-graveyard-keeper-gratis/",
+      "fonte": "Sobral Online",
+      "data": "2026-12-20T17:05:20.000Z",
+      "c": "Ofertas",
+      "img": "",
+      "orig": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1aWWR0eTNuNndqUGNFd0J0R2lwRVJPOWZQVkkzOXNMY1FIUU9lNGNQNXdSc1oxR2QzMlNSWTNFTXZOaGFsbW9idmJtR2VSdXNLVllBZGNCVWM1NlZmclAzZGlUS3Y1VHJoSG9sWEtqSl8?oc=5"
+    },
+    {
+      "t": "Heroic Games Launcher 3.0 beta: novo visual e lojas Steam e Itch.io",
+      "d": "",
+      "link": "https://diolinux.com.br/video/heroic-games-launcher-3-0.html",
+      "fonte": "Diolinux",
+      "data": "2026-12-20T17:00:00.000Z",
+      "c": "PC",
+      "img": "https://diolinux.com.br/wp-content/uploads/2026/12/heroic-games-launcher-3-0-capa.webp",
+      "orig": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBNN1U4cGtvRm8yeG1kRDNyejE5Yk5QWjJ0cEtPMEdyTlJ3R1JvelF3bGs4NHZEUkhoWDU1YUUweFhVWk9SWlpaVlAweFppRFVWX1B3R0hydGNqeWJGQ2pIYWxaQlBhRmV2MFh1Ug?oc=5"
+    },
+    {
+      "t": "Como games retratam o nazismo para novas gerações",
+      "d": "",
+      "link": "https://www.opovo.com.br/vidaearte/guia-vidaearte/2026/12/20/como-games-retratam-o-nazismo-para-novas-geracoes.html",
+      "fonte": "O POVO",
+      "data": "2026-12-20T17:00:00.000Z",
+      "c": "Geral",
+      "img": "https://www.opovo.com.br/_midias/jpg/2026/12/17/856x642/1_nekome_nazi_hunter-43360721.jpg",
+      "orig": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdDZXRFNFUm80SVFXREJYcjZtem5MZjg0VzhBVWczcERkVnA1TkVWVFBvc3ZtdktRd2xMZlE5eE9oaEE0T1JlN3JkN05NeE1yV2Vzc1Uyang3U28ycmxhWEltLTVkaHdaUVE5UE5idDNKZXRWWWozVElyY1lENnU2aGRZd1kxaUlOWk53N0F0TTdaa1JNMXU4LU9fem9VUG9WZ2JpMGJQZlFqY1EyVVYtbThoYmlFUQ?oc=5"
+    },
     {
       "t": "Jogo grátis misterioso da Epic Games está disponível, mas por tempo limitado; resgate agora (20)",
       "d": "",
@@ -9,47 +58,7 @@
       "data": "2026-12-20T16:45:09.000Z",
       "c": "Ofertas",
       "img": "https://www.estadao.com.br/resizer/v2/DCPBKO5EANDKPB7WPRWEH6SLZM.jpg?quality=80&auth=402bb8bd63667764294cbd0004c7f1246ecbb2ac296ae95d1f3354ac2e9de5e2&width=1200&height=630&focal=980,535",
-      "orig": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZlpuU0FiQUV3dzNGUmY0ZmNCMUI3TmJOeE1ab0xhYW81SG4tNW9ZMTZKeGNHay1HNWgwRmJRMkNXdVRhdk9xQ2FHQ0lQbkowcnlYeThTSnBrZ3RTZ0UzMHphVloyLVQwUTRFeVNyMnZIZGJTUEJiWWpKZlZIelY4TVpDOTIwYlNHdzJMVGFpZ1JmSXRINERkN1BCa0JaU3pMazNyWXhPSFktTFc1Vzc0dW9weXAwNF9EMXAzc000eU5JdE1wamFWWUZvWklUSGE4?oc=5"
-    },
-    {
-      "t": "Graveyard Keeper grátis na Epic Games Store até 21 de dezembro",
-      "d": "",
-      "link": "https://www.futurebehind.com/noticias/graveyard-keeper-gratis-epic-games-store/",
-      "fonte": "Future Behind",
-      "data": "2026-12-20T16:12:04.000Z",
-      "c": "Ofertas",
-      "img": "https://www.futurebehind.com/wp-content/uploads/2026/12/graveyard-keeper-epic-gratis.jpg",
-      "orig": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdUZjTjF3V1JVWVY5TEhWWkp3dGRkZS1SUUloYnZ2UUpMaGc4dFMwNTZDQWdHMGpvTC02ZWVpblVZalIzVEw3VlFIU2dPWldzWGViRXBtTWR3dVlrUVVCYnJKdTVxWmRwNEFxb0tBRFdBV25xbUlHQmhhdjEtaV9WV2E0UW4wQQ?oc=5"
-    },
-    {
-      "t": "Epic Games libera Graveyard Keeper de graça até 21 de dezembro",
-      "d": "",
-      "link": "https://criticalhits.com.br/ofertas/epic-games-libera-graveyard-keeper-de-graca-ate-21-de-dezembro/",
-      "fonte": "Critical Hits",
-      "data": "2026-12-20T16:09:46.000Z",
-      "c": "Ofertas",
-      "img": "https://criticalhits.com.br/wp-content/uploads/2026/12/epic-games-libera-graveyard-keeper-de-graca-ate-21-de-dezembro-featured.jpg",
-      "orig": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWFBtbEktZnVRZk9lMXBUZVNKZ09pZGN1RXhVMmZqN09WbzRaSmRMMHl6RThFNHJhbzJ2b2lmVjgwemo0QnpRc1RJU29sekhhNnlYcWxfQ2RTT3pFSEpSMUV6RVlrOGtVbHpGYm9vOXIxYk5wVmtSV05mSEtlNEFkejdPQkZ4UlVVbHhyYWI2eUczbHZFQXlQcXdzTGxtLWxk?oc=5"
-    },
-    {
-      "t": "Cronograma para as próximas manutenções da Nintendo – eShop, Switch Online e mais",
-      "d": "",
-      "link": "https://universonintendo.com/cronograma-para-as-proximas-manutencoes-da-nintendo-eshop-switch-online-e-mais/",
-      "fonte": "Universo Nintendo",
-      "data": "2026-12-20T16:02:32.000Z",
-      "c": "Consoles",
-      "img": "https://universonintendo.com/wp-content/uploads/2025/04/Manutencao-Ntdo.png",
-      "orig": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNV29nbEFtOXFHdGw4Yl9acnJLU253TXRNTGwtMEhGak84ajRYQWlFeXJZdmFWQUpMVGFZb19UaXFjS3RVd05VcGxxTGNxcGRsVHhfWnllNG5SVGZHWC1HWkN3Rk9HanNSV2JtanVzNDhqZEl5NjUySTRsOXc3a0lMb2RuTHdLZXRnSUxoQjZjRzdiX3NqcDRUQksxNURJQUtsWDdoVy1NaF82U3pf?oc=5"
-    },
-    {
-      "t": "Graveyard Keeper é o quinto jogo gratuito da Epic Games Store no Mystery Games 2026",
-      "d": "",
-      "link": "https://www.meugamer.com/noticias/graveyard-keeper-gratis-mystery-games-26/",
-      "fonte": "MeUGamer",
-      "data": "2026-12-20T15:57:06.000Z",
-      "c": "Ofertas",
-      "img": "",
-      "orig": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWWxKajc5ZmpiZ19mSVhPMmx4UWdjeEdRRTI4ZkFGRFV1dTRmRXNCcnM2TUNrbXV5azltNDY3ODJ2ejY4WEY2NTZyM1hBWkc5RlhZYUpOMlM1ekVrUzczbUpyQXhDV3hzSkFTT3J5THpHRnk2cGJDYXo0UHpiSGZkNw?oc=5"
+      "orig": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZlpuU0FiQUV3dzNGUmY0ZmNCMUI3TmJOeE1ab0xhYW81SG4tNW9ZMTZKeGNHay1HNWgwRmJRMkNXdVRhdk9xQ2FHQ0lQbkowcnlYeThTSnBrZ3RTZ0UzMHphVloyLVQwUTRFeVNyMnZIZGJTUEJiWWpKZlZIelY4TVpDOTIwYlNHdzJMVGFpZ1JmSXRINERkN1BCa0JaU3pMazNyWXhPSFktTFc1Vzc0dW9weXAwNF9EMXAzc000eU5JdE1wamFWWUZvWklUSGE40gHWAUFVX3lxTE01NEZna19DRGF5YmZqbERlTy0zUFlwOHhMOV94ZjZPRFlsYjU3VlpmZm0zakp6b2lNQXBPdnR6NEgySU1NdkNvZGpGVnExODZYbFBmVTgwdzlSdHEzSHlaY3hhdWNzZDhGTW5ZYmF0dENDQ3hOdEg5ZUtuNk95Y2o2alpoZzJqLWlpWkJ5d1dyNDdMMm1rZ19CNzNyTjdKcDg1MEVIbjc2QlNwbWdkQ2pCekw2dHZnQkNUY3hUQUZxdTNBSDMtZFVnMFMtZ2ZHejFXN09OeGc?oc=5"
     },
     {
       "t": "Super Metroid tem remaster com gráficos e mais aprimorados",
@@ -261,16 +270,6 @@
       "c": "Ofertas",
       "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/circle-empires.webp",
       "orig": "https://news.google.com/rss/articles/CBMiogFBVV95cUxON0xyVXV2Qkw1MnM2amFRUkt1bXlpZzVXSEg5bU4tb3R3MXdBb2tHWmFrMHh6dEhwZkd1RFdhWkJ6VWozU1R4VUZjbVRwem90dnIwU3RUMGhkZzJVUGFSOTNzcDNDaGJ3ZmFCVEphOWRhMUFYRlo2czVWUXRDbVI1d3hKNG5RNUpxdE9KVTBYVk5GVHdZMVV0b2dlU2dEQ190VUE?oc=5"
-    },
-    {
-      "t": "Samsung leva HDR10+ Gaming ao NVIDIA GeForce NOW no primeiro semestre de 2027",
-      "d": "",
-      "link": "https://www.adrenaline.com.br/nvidia/samsung-leva-hdr10-gaming-ao-nvidia-geforce-now-no-primeiro-semestre-de-2027/",
-      "fonte": "Adrenaline",
-      "data": "2026-12-19T01:23:00.000Z",
-      "c": "PC",
-      "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/samsung-leva-hdr10-gaming-ao-nvidia-geforce-now-no-primeiro-semestre-de-2027-cover.jpg",
-      "orig": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTjZ1cVQwdzcyOWZXZWxDVEpJRlQ3V1E1T0lHZFRXVzAxWk95a29keDlEcHZiakpFRHlpbVppdm8tV2duRHJzNzdicVZZWElLeGZTSDNtQWU1X281WWJweDFWY0ktekN0NHh0YTNzcGJFand0c1JQVF81YmtEODBCVEN0TjVfdmIwbGJNLWhvYVk4VkpfNFpNbmhpZnFLUEtjR0t0Rk1sNkZRX1R4cmZybkZrUlg?oc=5"
     },
     {
       "t": "Filme de Zelda terá Nintendo Direct na semana que vem",
