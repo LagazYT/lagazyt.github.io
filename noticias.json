@@ -1,12 +1,42 @@
 {
-  "atualizadoEm": "2026-12-20T11:06:41.302Z",
+  "atualizadoEm": "2026-12-20T11:36:48.197Z",
   "noticias": [
+    {
+      "t": "7 jogos que ficaram presos no Nintendo Wii",
+      "d": "",
+      "link": "https://canaltech.com.br/games/jogos-ficaram-presos-nintendo-wii/",
+      "fonte": "Canaltech",
+      "data": "2026-12-20T11:30:04.000Z",
+      "c": "Consoles",
+      "img": "https://tl.ctcdn.com.br/HuZgauY07MWZ67DnfClKI5LJ7bw=/1200x675/smart/filters:format(webp):quality(85)/a7e25285-c803-412f-b102-4383713a9660.png",
+      "orig": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBFVFByNlV6ME1HWTR4S3hMSWNKYXVycm5iN0F6UUVHdi1ielByMldPT3d0SEs4bDNGMnJvNk5VbUlyLURJMjh2LXk4RmdLalQzRVliOHdlblBvRHhBN1U5RF9maWs0cFdMV0RFVHpYcXNma2s?oc=5"
+    },
+    {
+      "t": "Irã proíbe vendas de 'GTA VI' por conteúdo de violência e nudez",
+      "d": "",
+      "link": "https://g1.globo.com/pop-arte/games/noticia/2026/12/20/ira-proibe-vendas-de-gta-vi-por-conteudo-de-violencia-e-nudez.ghtml",
+      "fonte": "G1",
+      "data": "2026-12-20T11:16:21.000Z",
+      "c": "Geral",
+      "img": "https://s2-g1.glbimg.com/4oTUTHczM3GcCgvEG_E4kzwhHuU=/1920x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/i/2/lCg38NSyOVjiEYujP0sQ/fotos-g1-1920-x-1080-px-3-.png",
+      "orig": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUXJ6WVJ2NmpmUnYzX041TnJJcUMzeC02NUlkRFNhTk44OG1ISGpwZzVnV25YRDJRSUZBc0FBeFlUT2pkeU9EcDhQSGFqMzk2cGgxRnBSX1dZdEktT0dkbDAtd2M5ZWhJc3haaE1VY1ZRajVwWkV2RkNKRG01NEVVYlRQMm5jRmhOMTR2bHNTVW5nWEtUV3hJZnJYaEtsSjFnSmYzRmhfV1dLdDcyM0dkZk9RWWY3cjd4NU1EY3Zhdw?oc=5"
+    },
+    {
+      "t": "Persona 4 Revival revela requisitos de PC e exige RTX 3070 Ti no recomendado",
+      "d": "",
+      "link": "https://criticalhits.com.br/games/persona-4-revival-revela-requisitos-de-pc-e-exige-rtx-3070-ti-no-recomendado/",
+      "fonte": "Critical Hits",
+      "data": "2026-12-20T11:15:02.000Z",
+      "c": "PC",
+      "img": "https://criticalhits.com.br/wp-content/uploads/2026/12/persona-4-revival-revela-requisitos-de-pc-e-exige-rtx-3070-ti-no-recomendado-featured.jpg",
+      "orig": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRkJPOFRYdGFtSENEclNrSjVIZ1hrWlVIZ1A3U0RHY0lUYjVBa1IzOGlnYkpBcGlpY0tVSGNhbWM0azZ1Z3FteEU4YWFxd3JtYTI2ZVNsVVA4ZzUtNmctSWZSTUh6cXpLMmprTXBvc1NnY2oxbEZLMGR4dTBEY2RRNEVsdHFkMlFtZDlsSHA0M2hsaXp6SG5GZi14VzBxMG5oLXFUcGZnZ0pydUVOWjVfVg?oc=5"
+    },
     {
       "t": "Promoção de Natal da Steam: 6 jogos para comprar com desconto",
       "d": "",
       "link": "https://fastcompanybrasil.com/games/promocao-natal-steam-6-jogos-comprar-desconto/",
       "fonte": "Fast Company Brasil",
-      "data": "2026-12-20T11:03:57.000Z",
+      "data": "2026-12-20T11:03:14.000Z",
       "c": "Ofertas",
       "img": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/Steam-promo.jpg",
       "orig": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOb3huZExHX01rRk16VmJnVDhjRzRQbzNxMjdBbVF2YlZrWF96SjlmelRZeWdWaXZzZWgyamRiN0JGakZXZFVPRW0xS2ZlNlFNODVZU21BQTNJbjhBZHZiOVBvVUxYWEM3M3UxemhEMXFhUjhicHVnTHlDYTItdGRpUm5vTmg1a3FRSXc?oc=5"
@@ -30,26 +60,6 @@
       "c": "Consoles",
       "img": "https://criticalhits.com.br/wp-content/uploads/2026/12/os-9-jrpgs-de-nintendo-64-mais-divertidos-desde-o-comeco-6.jpg",
       "orig": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUDZLNzlobkJRYWJvcmhocFhOT0l4YXBzQW0xUm83TTBXcHlMVEtxaUN2a3JadHhhQlhTS2pBTkdrVTVtQS11TVR1emdnTEFrQzBId2hHeTgzWjQ3d1VrRkFFeHlIdnl4RERpdVNFQXBpd1FRQUtEdUkydEhEWk43b1Jud05jbGNWN3ZHZmVnZDg4VEU3Q0E?oc=5"
-    },
-    {
-      "t": "XBOX libera jogo de ação estilo Hades de graça por tempo limitadíssimo",
-      "d": "",
-      "link": "https://www.tudocelular.com/jogos/noticias/n270003/xbox-jogo-gratis-20122026.html",
-      "fonte": "TudoCelular.com",
-      "data": "2026-12-20T10:05:16.000Z",
-      "c": "Ofertas",
-      "img": "",
-      "orig": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdHJkdWJhdjdXSExYOVdpVUZsZUdWSlJSX004YVhCdkJWNVB4Yk43a0FyU2xkSjFjd2RwcnlPbGhpWWEwY1dSN0Njb01yVllMdGFRbF8zOWpBbnQ5TjhkTzNlN01ESkJmVXMyZWM0alRLaEdqT0RDVDF6cHZTMFM0cVFaMWFXM1dC?oc=5"
-    },
-    {
-      "t": "Epic Games libera jogo misterioso gratuito e não revela o título antes do resgate",
-      "d": "",
-      "link": "https://www.bra1.com.br/tecnologia/id-754234/epic_games_libera_jogo_misterioso_gratuito_e_nao_revela_o_titulo_antes_do_resgate",
-      "fonte": "www.bra1.com.br",
-      "data": "2026-12-20T10:05:00.000Z",
-      "c": "Ofertas",
-      "img": "https://cdn.conexaohost.com.br/img/1200x675/3/0/webp/arquivos/1932/conteudo/posts/754234.jpg",
-      "orig": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQc215RVpaUkZsNmpZUE5NUmN6RnpfamQ4SnpaYmdDaWVCdFJGSlZJYUx6YkwwT0NPMGNCbncyMlh3TGtYTHZ4Z3B5Uy1HQVktZlF6MWhSY2J1MThuWXp1elk2M3dpbTJhcHRDMjhQNGFQTlNaLXpGYXpSU09GMldSTnRWclo1VndEQzVTbm5hMTRBOHBxUC1sQmZpaEhubWxwVEpVNF9sSFBadEM1ZkJCVnZ2TWREY0lVY2k4ejZHQUVBOWJO?oc=5"
     },
     {
       "t": "Jogador polonês envia SSD de edição limitada de Cyberpunk 2077 para reparo, mas Seagate supostamente descartou o dispositivo avaliado em mais de US$ 1.000",
@@ -234,16 +244,6 @@
       "c": "Ofertas",
       "img": "https://substackcdn.com/image/fetch/$s_!mY23!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa9deb74d-6f28-4bf3-8e45-f45619ea2cd9_1920x1080.jpeg",
       "orig": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORUpYdlJZWmp3TjQtc2pkdHpHU2VDa2cxNHVJZFRQRFBIYXdmWjJoa19rR1dPVE8zRnBvWW5HQktRb2thMUJlWTljWTZVS0RWclZ0LUg3RVpqZnd0c25CZkpZTjNjbWNEWi1iWm1OZE9ablVxaHBmU0c2aWU2YXpyWVNJUQ?oc=5"
-    },
-    {
-      "t": "Jogos da Electronic Arts em oferta na Steam com EA FC 27 por R$ 119 e mais",
-      "d": "",
-      "link": "https://www.adrenaline.com.br/games/pc-games/jogos-da-electronic-arts-em-oferta-na-steam-com-ea-fc-27-por-r-119-e-mais/",
-      "fonte": "Adrenaline",
-      "data": "2026-12-18T23:06:00.000Z",
-      "c": "Ofertas",
-      "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/11/EA-Sports-FC-27-Comentarista-IA.jpeg",
-      "orig": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZS1DOEVIdVZPR1hIeTIyR2JsWDBhekFIUHVCQk1vZWtsSVFPQTdyQ2gxdEdtOXFBa2pWaUVhZjZqOFJnYVFoQnBHeV9IeWJvUUw1YlhSZDE2bUV3LUtCMVlOdTNmZUI3OGFla1JVWnZWclhHb1hxQjVXX2N5Ym9ERXU5N3huMHZySVlaS2JOY1FOOTZ0MmtIWlUtQWZLQm05aVNEWmREOTRhOUlibEJRWHR2c3FJX0VnMTBr?oc=5"
     },
     {
       "t": "Filme de Zelda terá Nintendo Direct na semana que vem",
@@ -455,7 +455,7 @@
       "id": "GnGWWpjnYsk",
       "t": "CONSIGA TODAS HABILIDADES DO MONOCO FACILMENTE | EXPEDITION 33",
       "data": "2025-05-14T15:00:34Z",
-      "views": 4342,
+      "views": 4343,
       "img": "https://i.ytimg.com/vi/GnGWWpjnYsk/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=GnGWWpjnYsk"
     },
