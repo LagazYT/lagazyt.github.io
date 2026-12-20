@@ -1,6 +1,15 @@
 {
-  "atualizadoEm": "2026-12-20T15:01:55.066Z",
+  "atualizadoEm": "2026-12-20T15:32:01.501Z",
   "noticias": [
+    {
+      "t": "Super Metroid tem remaster com gráficos e mais aprimorados",
+      "d": "Um fã fez um remaster não oficial de Super Metroid e melhorou visuais, mecânicas e muito mais",
+      "link": "https://flowgames.gg/super-metroid-tem-remaster-graficos-mais-aprimorados/",
+      "fonte": "Flow Games",
+      "data": "2026-12-20T15:00:59.000Z",
+      "c": "Geral",
+      "img": "https://www.youtube.com/embed/E8W6UUqMByo"
+    },
     {
       "t": "GTA 6 Online: quando o modo multiplayer vai estrear e o que já sabemos",
       "d": "",
@@ -124,7 +133,7 @@
       "data": "2026-12-20T06:30:00.000Z",
       "c": "Consoles",
       "img": "https://www.bing.com/th?id=ONUT.kfaQArVQBTKP0zmaqjKogA&pid=News",
-      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b27ede095a14e59bd275b6d9ed33d18&url=https%3a%2f%2fcanaltech.com.br%2fgames%2fjogos-ficaram-presos-nintendo-wii%2f&c=17839838431048354364&mkt=pt-br"
+      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b27f4ee77bd479888bacc2e97025dc7&url=https%3a%2f%2fcanaltech.com.br%2fgames%2fjogos-ficaram-presos-nintendo-wii%2f&c=17839838431048354364&mkt=pt-br"
     },
     {
       "t": "Epic Games Store libera o seu 4º jogo de Natal grátis",
@@ -180,7 +189,7 @@
       "data": "2026-12-19T16:00:00.000Z",
       "c": "Consoles",
       "img": "https://www.bing.com/th?id=ONUT.pY0mV-5rzkafKCjhYCbbEg&pid=News",
-      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b27ede095a14e59bd275b6d9ed33d18&url=https%3a%2f%2fcriticalhits.com.br%2fgames%2fplaystation-switch-e-xbox-terao-jogos-removidos-e-servidores-desligados-na-virada-do-ano%2f&c=15975526647794526034&mkt=pt-br"
+      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b27f4ee77bd479888bacc2e97025dc7&url=https%3a%2f%2fcriticalhits.com.br%2fgames%2fplaystation-switch-e-xbox-terao-jogos-removidos-e-servidores-desligados-na-virada-do-ano%2f&c=15975526647794526034&mkt=pt-br"
     },
     {
       "t": "fds - O que esperar de GTA 6 em 2027",
@@ -272,16 +281,6 @@
       "c": "Ofertas",
       "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/circle-empires.webp",
       "orig": "https://news.google.com/rss/articles/CBMiogFBVV95cUxON0xyVXV2Qkw1MnM2amFRUkt1bXlpZzVXSEg5bU4tb3R3MXdBb2tHWmFrMHh6dEhwZkd1RFdhWkJ6VWozU1R4VUZjbVRwem90dnIwU3RUMGhkZzJVUGFSOTNzcDNDaGJ3ZmFCVEphOWRhMUFYRlo2czVWUXRDbVI1d3hKNG5RNUpxdE9KVTBYVk5GVHdZMVV0b2dlU2dEQ190VUE?oc=5"
-    },
-    {
-      "t": "Samsung leva HDR10+ Gaming ao NVIDIA GeForce NOW no primeiro semestre de 2027",
-      "d": "",
-      "link": "https://www.adrenaline.com.br/nvidia/samsung-leva-hdr10-gaming-ao-nvidia-geforce-now-no-primeiro-semestre-de-2027/",
-      "fonte": "Adrenaline",
-      "data": "2026-12-19T01:23:00.000Z",
-      "c": "PC",
-      "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/samsung-leva-hdr10-gaming-ao-nvidia-geforce-now-no-primeiro-semestre-de-2027-cover.jpg",
-      "orig": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTjZ1cVQwdzcyOWZXZWxDVEpJRlQ3V1E1T0lHZFRXVzAxWk95a29keDlEcHZiakpFRHlpbVppdm8tV2duRHJzNzdicVZZWElLeGZTSDNtQWU1X281WWJweDFWY0ktekN0NHh0YTNzcGJFand0c1JQVF81YmtEODBCVEN0TjVfdmIwbGJNLWhvYVk4VkpfNFpNbmhpZnFLUEtjR0t0Rk1sNkZRX1R4cmZybkZrUlg?oc=5"
     }
   ],
   "videos": [
