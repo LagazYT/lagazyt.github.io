@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-20T00:12:25.535Z",
+  "atualizadoEm": "2026-12-20T00:42:32.178Z",
   "noticias": [
     {
       "t": "Epic Games Store libera o seu 4º jogo de Natal grátis",
@@ -290,7 +290,7 @@
       "id": "xbr8w0tzNIQ",
       "t": "UBISOFT CONNECT SEM CONEXÃO COM A INTERNET | VEJA COMO RESOLVER!",
       "data": "2025-10-28T21:13:29Z",
-      "views": 8679,
+      "views": 8676,
       "img": "https://i.ytimg.com/vi/xbr8w0tzNIQ/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=xbr8w0tzNIQ"
     },
@@ -378,7 +378,7 @@
       "id": "gZSUZuB5jJ0",
       "t": "PICTO INSANO MUITO ROUBADO TENHA MAIS TURNOS | EXPEDITION 33",
       "data": "2025-05-22T17:01:01Z",
-      "views": 2415,
+      "views": 2414,
       "img": "https://i.ytimg.com/vi/gZSUZuB5jJ0/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=gZSUZuB5jJ0"
     },
@@ -482,7 +482,7 @@
       "id": "ItfN9mTJiJY",
       "t": "ELDEN RING - COMO PEGAR A ALGEMA DE MOHG | ATUALIZADO 2025!",
       "data": "2024-07-16T15:30:04Z",
-      "views": 3857,
+      "views": 3856,
       "img": "https://i.ytimg.com/vi/ItfN9mTJiJY/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=ItfN9mTJiJY"
     }
@@ -3794,6 +3794,16 @@
       "link": "https://www.igdb.com/games/midgardr"
     },
     {
+      "t": "Happy Dumplings",
+      "data": "2027-01-09",
+      "plats": [
+        "PC"
+      ],
+      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/codzjq.jpg",
+      "hype": 1,
+      "link": "https://www.igdb.com/games/happy-dumplings"
+    },
+    {
       "t": "To Kill a God",
       "data": "2027-01-12",
       "plats": [
@@ -4623,16 +4633,6 @@
       "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa33r.jpg",
       "hype": 1,
       "link": "https://www.igdb.com/games/stabjack"
-    },
-    {
-      "t": "Remote Control",
-      "data": "2027-01-29",
-      "plats": [
-        "PC"
-      ],
-      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobx01.jpg",
-      "hype": 3,
-      "link": "https://www.igdb.com/games/remote-control--1"
     }
   ],
   "musicas": []
