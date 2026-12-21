@@ -1,6 +1,16 @@
 {
-  "atualizadoEm": "2026-12-21T02:38:14.514Z",
+  "atualizadoEm": "2026-12-21T03:08:20.649Z",
   "noticias": [
+    {
+      "t": "PlayStation celebra jogos físicos em publicação apagada apesar de encerrar as vendas de discos para PS5",
+      "d": "",
+      "link": "https://www.notebookcheck.info/PlayStation-celebra-jogos-fisicos-em-publicacao-apagada-apesar-de-encerrar-as-vendas-de-discos-para-PS5.1484900.0.html",
+      "fonte": "Notebookcheck.info",
+      "data": "2026-12-21T02:42:42.000Z",
+      "c": "Consoles",
+      "img": "https://www.notebookcheck.info/fileadmin/Notebooks/News/_nc5/PS5DiscHolidayBanner.jpg",
+      "orig": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNX3NydW8zM0Y4b3RjcWFzVWc5OXhRVDRpOTFYOUJMZE5RS0ZTQS1BX3hib196UlNzcHBVMHRLdjlhUHdlMTdRZXVRWC1NbjF0QkNZZGVwMElIM3R4enF2SFNUSjNZUUItLTI5cnFkYWctNVZpb19SU0w2NTQ4OHJvelhBbUtEd2hlT3E2TFRaQ1d2VHJzVDdXLU9RblFjSlZOVkd6Z1ZvQlVUSEdENnVSd3VNT1Z4Nm5pSEhUVWtFZDZsem85RTF5alNCUG9taWI3b0k3azlFVXlfV0tmYnA1bVA2RQ?oc=5"
+    },
     {
       "t": "God of War Laufey é o jogo PlayStation previsto para 2027 com mais pré-encomendas",
       "d": "",
@@ -28,7 +38,7 @@
       "fonte": "Nintendo Blast",
       "data": "2026-12-21T00:35:13.000Z",
       "c": "Geral",
-      "img": "",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiRGrWPdGrdN-6-JlCxNV_Z6UWb5eVSYbS4wEyt6krdWlIJ4n11bBvhK0La3nh9Fc9Jyk2k8Df2KX5dpy2OEx5IL26mXuCRN99BtFP6gtQ1AQEzz1s-JHS70lvNO6ECdr9ngGDAeBnDxmyNa5jtMv6qWDMfUqEULfGRmxJEgxUA_IKZu8XJzlt05bfYmJ55/w1200-h630-p-k-no-nu/star-wars-knights-of-the-old-republic-remake-announceme_8a09ce07.jpeg",
       "orig": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUExxNnJFNzFiQVBJWjdMUEJTbGVVeHVIZV9jMWpnejZPbjhGSnpJRVpQNkMyRDJLWm9hRTZFdE9BSU0xd0R1SEM1ZHJvSkd2T2VWdmNLVFlqN0h3bkFqa1E2TG9VWXNualp4NE5nZjl0RmdtWW5FN3FpaUZaV3FhX00td0kyRm05dW1EN0RCc0JpOHRQNm5FVjRLSmFGVXVEVDE2M1pZcEZVOGZ0MVA3QWRjbmlobDBvU2c?oc=5"
     },
     {
@@ -40,16 +50,6 @@
       "c": "Geral",
       "img": "https://meups.com.br/wp-content/uploads/2025/11/007-First-Light-1.jpg",
       "orig": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMXItWGhaWndFZ1hUWHJ2dXZ3MGw0ZWZqbHY4VlZuWGlkcHIwRS1yMXgzU0lQU1RjS0ZDRldjQ3FVcW54RmRnMmU4WXEtN0VaRlJMZjluRHJRRG5WT1BDMVpHdlNtcW03clRXVTBiYUNXMGlOdTRfbmFzYTlQLTQ0Njc5OXlnNlVoY21kdFluR05PZi1QWVE?oc=5"
-    },
-    {
-      "t": "Konami sofre ataque hacker que pode afetar milhões",
-      "d": "",
-      "link": "https://meups.com.br/noticias/konami-sofre-ataque-hacker-que-pode-afetar-milhoes/",
-      "fonte": "MeuPlayStation",
-      "data": "2026-12-21T00:18:10.000Z",
-      "c": "Geral",
-      "img": "https://meups.com.br/wp-content/uploads/2023/02/konami.jpg",
-      "orig": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNXdvMVhaa2E5WkJGc3l3dnBkbEpESzdaaTU1Vlk4R2w2RU96dEIyb2VuaXpoX1MwWUJlanhGU1BUU2dzelFDOWdVTWVLa3pCYjBTMmxEWHh2a21Ba3FYTHdaeXNkWkJMTXVEMDNSZkxPVENhNllUUEJVNXd5TW1oWGNrVXJ5eHJf?oc=5"
     },
     {
       "t": "GTA 6 no Steam Deck: jogo recebe port para Linux, superando 30 FPS e com 97% de jogabilidade",
@@ -447,7 +447,7 @@
       "id": "9L9748hEUTM",
       "t": "PICTO INSANO MUITO ROUBADO FIQUE IMORTAL | EXPEDITION 33",
       "data": "2025-05-15T18:00:09Z",
-      "views": 20796,
+      "views": 20799,
       "img": "https://i.ytimg.com/vi/9L9748hEUTM/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=9L9748hEUTM"
     },
