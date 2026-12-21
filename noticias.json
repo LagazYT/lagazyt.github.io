@@ -1,6 +1,16 @@
 {
-  "atualizadoEm": "2026-12-21T08:09:54.878Z",
+  "atualizadoEm": "2026-12-21T08:40:02.663Z",
   "noticias": [
+    {
+      "t": "Xbox Game Pass: 8 jogos saem do catálogo a 31 de dezembro",
+      "d": "",
+      "link": "https://www.futurebehind.com/noticias/xbox-game-pass-oito-jogos-saem-31-dezembro/",
+      "fonte": "Future Behind",
+      "data": "2026-12-21T08:10:45.000Z",
+      "c": "Consoles",
+      "img": "https://www.futurebehind.com/wp-content/uploads/2026/12/xbox-game-pass-dezembro-saidas-visions-of-mana.jpg",
+      "orig": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbXlLdmlSSTZiOGh1ZDZWZXlKWHh0Q0E3RGlUd25ZV1Y2U3J2UWg3WmFEdEU4bURMdVJTUzQ1aTE3eXZGWkVyNHQ4T1JjUzBlRE44eU5rTGwwcm8yWnYzZzF4TFluZXYtS1IxOHJyblJQRGkxM280RkNTNFJxLWFadnhiWDlyTU5U?oc=5"
+    },
     {
       "t": "Mídia física volta a crescer após polêmica dos discos do PlayStation",
       "d": "",
@@ -40,16 +50,6 @@
       "c": "Consoles",
       "img": "https://universonintendo.com/wp-content/uploads/2026/10/Coral-Island-KEYART-22.jpg",
       "orig": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVG5CQUN5eU9YelVmQ1NMaGxCaExjOVVVaFVFb1F2SUhVUDVaMUxsMmNxdFROTzZ4bFZYWXI0VHBKLU9kYTM2YnhrSjQ2c2hTLTJJVzJ5RWo4NGEwQUppaEdxWHlQYUtvV2FVUWwteU5XU2RjNzFPQ3djOEdZSlBRbnl6VDBuUjdVOF9lX0czRmRJWlc1cWlCMnM2VjhnenhpSXl2bVZsYw?oc=5"
-    },
-    {
-      "t": "Hyrule Warriors: Age of Calamity – Definitive Edition tem capa física revelada com pequenas atualizações",
-      "d": "",
-      "link": "https://www.nintendoblast.com.br/2026/12/hyrule-warriors-age-of-calamity-definitive-edition-tem-capa-fisica-revelada-com-pequenas-atualizacoes.html",
-      "fonte": "Nintendo Blast",
-      "data": "2026-12-21T03:45:43.000Z",
-      "c": "Lançamentos",
-      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg0cjx1M6EwBwe6Umq-Ay_ILIrtgPMJQnZo3nRK5k5ytsQvQ1j0MMBJdPUrkLkuLAK6Q-0Ok28D1cp-lVvuFbBY4s4H77syx8w2eov5Zzle0IGS3S9iLGxxPJU5gZq21YzeSAdtLQv3ok4f6nVoi6bSpjoOlzHx3OaVao0nntaqXFT25sB3bYVIvA3hUvbw/w1200-h630-p-k-no-nu/hyrule%20warriors.jpg",
-      "orig": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOdDN4S2c0NXVUQWdWaW4tQXFLMzNVQkhnTGh6V0hqUldRTmxMVTdPWS12N3RLcTUtbVpkWGk3MHVDNTItMjNLOWk5SFUwZVZyRDU2TURBaTFsdFJ5Vi1WWWZGOWpVYnFEcndwUGY1WTRyTDVLZDA2bUxZV3ZhdnVoem8yWnI0RHk0TGJtTm0tdEVlYkFURHE2NE1pc2FvUjJIc1Yxa0ZMVEk3dUpUbHdvUnFweWc1aFY2TXlmTk1GX0ZOdmVQNUx2b3ZjYnZVQ1R0Q3ByRGllWER3MHdQWW90Tg?oc=5"
     },
     {
       "t": "GTA 6 no Steam Deck: jogo recebe port para Linux, superando 30 FPS e com 97% de jogabilidade",
@@ -287,7 +287,7 @@
       "id": "fu7tRT_y3is",
       "t": "GOD OF WAR 3 REMASTERED - NATIVE PC PORT RTX 5070 | 1440P 60 FPS",
       "data": "2026-10-12T17:27:55Z",
-      "views": 1222,
+      "views": 1223,
       "img": "https://i.ytimg.com/vi/fu7tRT_y3is/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=fu7tRT_y3is"
     },
@@ -295,7 +295,7 @@
       "id": "xbr8w0tzNIQ",
       "t": "UBISOFT CONNECT SEM CONEXÃO COM A INTERNET | VEJA COMO RESOLVER!",
       "data": "2025-10-28T21:13:29Z",
-      "views": 8708,
+      "views": 8710,
       "img": "https://i.ytimg.com/vi/xbr8w0tzNIQ/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=xbr8w0tzNIQ"
     },
