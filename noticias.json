@@ -1,6 +1,24 @@
 {
-  "atualizadoEm": "2026-12-21T23:43:22.390Z",
+  "atualizadoEm": "2026-12-22T00:13:29.835Z",
   "noticias": [
+    {
+      "t": "Meus jogos favoritos de 2026 — Fernando Lorde",
+      "d": "",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbk9NSHEtYXVUaXZBcEhJZzNhZ0wzcjlld1d1dWhEdFJLSzB5d2JZNkpsNkxKRWozai15YkZkZHRwejhlU3NuRzNOYk1BTzhQVW1JVnBBUHBLaHlfeHg0UnlmUnVaRHRDU2o2dG1ENVdSbEcxdGxqUzBYUHIwTWM1Q3N1Q29BNlpt?oc=5",
+      "fonte": "Nintendo Blast",
+      "data": "2026-12-22T00:02:27.000Z",
+      "c": "Geral",
+      "img": ""
+    },
+    {
+      "t": "Promoção de Fim de Ano da Steam traz Resident Evil, Cyberpunk e mais jogos com até 80% de desconto",
+      "d": "",
+      "link": "https://www.estadao.com.br/tecmundo/voxel/promocao-de-fim-de-ano-da-steam-traz-resident-evil-cyberpunk-e-mais-jogos-com-ate-80-de-desconto/",
+      "fonte": "TecMundo",
+      "data": "2026-12-22T00:00:00.000Z",
+      "c": "Ofertas",
+      "img": "https://www.estadao.com.br/resizer/v2/BGRHXOPYVVEEZCLUUO7NPOPXF4.jpg?quality=80&auth=c4b55ab953911f2c49de2cc566f96f611d3ad88d92a842c197f0838839132cc0&width=710"
+    },
     {
       "t": "PlayStation Store inicia Promoção de Fim de Ano 2026; veja destaques",
       "d": "",
@@ -47,16 +65,6 @@
       "data": "2026-12-21T22:13:55.000Z",
       "c": "Ofertas",
       "img": "https://sm.ign.com/ign_br/screenshot/default/imagem_evrx.jpg"
-    },
-    {
-      "t": "Fashion Mall Story – Nintendo Switch 2 Edition lança nesta semana no Ocidente",
-      "d": "",
-      "link": "https://universonintendo.com/fashion-mall-story-nintendo-switch-2-edition-lanca-nesta-semana-no-ocidente/",
-      "fonte": "Universo Nintendo",
-      "data": "2026-12-21T21:59:37.000Z",
-      "c": "Consoles",
-      "img": "https://universonintendo.com/wp-content/uploads/2026/12/Fashion-Mall-Story-KEYART.jpg",
-      "orig": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWmRkclJLdzRHZlVkdzVINUZHRUhMRWhTSHNSOEhjNUNFYWJ4NDRhb2xCSDhqUlV6NmtDYnN5X3NRNW9hUFcwM1hpejdqVlZNV2M4UTNqRkdXT0lKaGVta0xZTF9mQS13Z0ZtU3pqT1lQTkdraDhJaVQtdElCWkE5SHB2TFNTQWswN2FJQTM5UTE4bUYwT2NLaVhmN3B4dUt3WmVxRlBxZWo?oc=5"
     },
     {
       "t": "Power bank i2GO de 10.000 mAh por menos de R$ 70 no Mercado Livre",
@@ -258,16 +266,6 @@
       "data": "2026-12-21T11:32:09.000Z",
       "c": "Lançamentos",
       "img": "https://flowgames.gg/wp-content/uploads/2024/10/image-5-1-1044x587.jpg"
-    },
-    {
-      "t": "Confira os 9 jogos de videogame mais aguardados de 2027",
-      "d": "Depois dos lançamentos de 2026 na indústria dos videogames, o calendário de 2027 traz títulos como \"Fable\", \"Tomb Raider\", \"Resident Evil\", \"Kirby\" e \"Final Fantasy VII\" ...",
-      "link": "https://www.opovo.com.br/vidaearte/guia-vidaearte/2026/12/21/confira-os-9-jogos-de-videogame-mais-aguardados-de-2027.html",
-      "fonte": "Bing Notícias – Games",
-      "data": "2026-12-21T08:03:00.000Z",
-      "c": "Lançamentos",
-      "img": "https://www.bing.com/th?id=ONUT.hkg2TustsqcW4b_s5fejGA&pid=News",
-      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29b9963578476ebc1080de37677ee3&url=https%3a%2f%2fwww.opovo.com.br%2fvidaearte%2fguia-vidaearte%2f2026%2f12%2f21%2fconfira-os-9-jogos-de-videogame-mais-aguardados-de-2027.html&c=17838394401789339188&mkt=pt-br"
     },
     {
       "t": "GTA 6 no Steam Deck: jogo recebe port para Linux, superando 30 FPS e com 97% de jogabilidade",
