@@ -1,13 +1,31 @@
 {
-  "atualizadoEm": "2026-12-22T18:58:01.178Z",
+  "atualizadoEm": "2026-12-22T19:28:07.812Z",
   "noticias": [
     {
-      "t": "Falha relatada nos servidores do Xbox afeta jogadores e serviços na nuvem",
+      "t": "Xbox Live volta ao normal após queda global",
       "d": "",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWGJtTlZvbnpVREllWkw4WFBvYXdTWXNqZENFWEJzcWxNeTRjQXBVTjFOWDhlazRJdFhya2hUZmthcTN6VGFVanQ2d3FhWmNXd3h6ZzB4OGY2V3JYWTlMV1pHUktxWTRlNWZJWEFwLW5xQ1JJMUdBbWdYaEZfRnVaaEUwVU9ralZ4UFhLMGhrRzdvOWd6NzUzS29ZREVYekFOSlZyNjFhbU5qWmUy?oc=5",
-      "fonte": "Critical Hits",
-      "data": "2026-12-22T18:49:54.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQOExtSmFPU0VpOTJoczM1RldyRHkzdkFlb2xEXzBBbjdRSWlodWZXLURMT25zRk5UMWlVUklOY1pnM0tNZVBIeUdxOGRxR0VpdlJfVzgzNW9EdXVHNENpT2h5SFUyRm1EOElvTlRtanpTdDRjR3hjVjNkQXBVcVdhb0NCTnk5VkxR?oc=5",
+      "fonte": "Alternativa Nerd",
+      "data": "2026-12-22T19:04:40.000Z",
       "c": "Consoles",
+      "img": ""
+    },
+    {
+      "t": "A história do primeiro vídeo brasileiro de Minecraft no YouTube",
+      "d": "",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORUNqajA5NjRiTVFZdzNsXzhkRHNSb2VHNTFTRVduaFhMazRWV21sUWNrMHFZZUtNekttSFpFRF9wNDZoUk5sd2psdHhWRVlGMnlRV0ZSSHJQbllmcU41b1hfN3hSakhnT211cmZlNTBzU1NjZ1ROZlU3dnctLV9RMkllQTFTYW1vd1V1TUtNRGJMT0sxTDI1eUZPY091M2dtQ0psX3B3?oc=5",
+      "fonte": "XBOX Wire",
+      "data": "2026-12-22T19:00:34.000Z",
+      "c": "Geral",
+      "img": ""
+    },
+    {
+      "t": "Jogos de PC por menos de R$ 20 em oferta de fim de ano; até 95% de desconto",
+      "d": "",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQ0JUMHVhLWk5VTdTODI3eVRhV01EMnNPNDZ2aE9YT1RkaDM4V28wVWZibHdlZzUwdFdSbG95UllHZ3NweVdWN0RmSDI3Q0ZPMzFSSG82M3NDb3c4NHRyb210b2Q4VHh6dFhfN3BQMkgxbkx0Q056a3ZodWdlVjZoeTR3MjRlM2ZjMjhoNm1NU2tOTUVSZlRBeXQ0bUZDTGNYZFJSNnJKa1dBMUo3Vzgtb2FZVVNqZUpnQlE?oc=5",
+      "fonte": "Adrenaline",
+      "data": "2026-12-22T19:00:00.000Z",
+      "c": "Ofertas",
       "img": ""
     },
     {
@@ -15,7 +33,7 @@
       "d": "",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQjRaeW9Bb0lOa1pISXF3TTdBSjU0SVdUQnhJd3lUU1FxQmMwSVdwdzBJUjRmdl8xY0FHWk53QUxYeTJBSW5RajVYOVNmTnBPTWdlcjZicnA5bWRJSWd0OTJtSGUwVWY4X3Nnc3A5dGpKT096V0E5SGJ5VFVYTk5yR1dZSF9jQldkbVlzVnNvM2hjSnJlX3BLMjFXUjBlQQ?oc=5",
       "fonte": "Fast Company Brasil",
-      "data": "2026-12-22T18:36:24.000Z",
+      "data": "2026-12-22T18:49:54.000Z",
       "c": "Consoles",
       "img": ""
     },
@@ -26,24 +44,6 @@
       "fonte": "PSX Brasil",
       "data": "2026-12-22T18:29:13.000Z",
       "c": "Geral",
-      "img": ""
-    },
-    {
-      "t": "Xbox Live fica fora do ar e compromete acesso a jogos e serviços da Microsoft",
-      "d": "",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOSDNhN1ZoSjNaYm5XQ0ZJRlljMk9IaHBYYThMR3VSSUVrWVB2dUxFa3RFa2JYdVczLWotRUc1Q2tQTHlTZU0wazl2bGhLWmUxa1ZCT0tJbmJicFRnemNDNmlEejZaZFh0Q1dtdG1uM1pYazB4bWhGWWdVUmlvOGxIN0dmeXpHVXVBNG55V3NpaVRtT3ZtQTVMc1JFeEVERGI0T3A0c0lncDFtQ0pwbHpBWFpFdHpoaXV0WWl5WmhrbWlPd1ZraUdNeDBHSzREUTZXdG10b2pXbmlKMEFJbTZiQg?oc=5",
-      "fonte": "Times Brasil | CNBC",
-      "data": "2026-12-22T18:20:00.000Z",
-      "c": "Consoles",
-      "img": ""
-    },
-    {
-      "t": "Xbox fora do ar? Instabilidade impede login e abertura de jogos hoje (22)",
-      "d": "",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYUthNFBfTk1GNVJlck4tUE1ydDlTTWZoVmlEWmd6aGExVVJBdmxWd1k5M3pPdFdoYTR4N213TzFIMVN5UGM4akREMnRGYnlnc3VmTlhab0Flb3J6VktRZUhrVHRNSkVGazAxVDA1VWhTNlJNUFRRZVdyRXRUb0o0ZGl3SEg1OVN3dElLNWdRQ0JHejRVQUxjVTJOdi1rY2YyWTc3Y3lYS2gzLVZOYTJpZjZhTdIBuAFBVV95cUxNWVVnVUJBOGx3UFAzYjExeDBHc0RkWDZoMG9oRW1LRnFtTnJJcThCSlBNMEdOeFMtOTVHOVcxTnF2Sm52WnB6eW9UYXVpSXQ3cFJvbngxaHcxdmpETnlSNlk5dWNvM3RIUldXS2hBeUQ4YTJ4MFpHZjVvTERaUFIwSE1PdmFFWG1oOWlnSzQwSVFVRFgxckc0alEwd1M3MDhSUlJ6LXNub3ZuT3c0SzV1X0wtVkxISVgw?oc=5",
-      "fonte": "Estadão",
-      "data": "2026-12-22T18:11:57.000Z",
-      "c": "Consoles",
       "img": ""
     },
     {
@@ -63,15 +63,6 @@
       "data": "2026-12-22T17:09:32.000Z",
       "c": "Ofertas",
       "img": "https://sm.ign.com/ign_br/screenshot/default/dualsense-battle-yellow-capa-1280x720_ft1p.jpg"
-    },
-    {
-      "t": "A história do primeiro vídeo brasileiro de Minecraft no YouTube",
-      "d": "Jogo foi lançado em 2009 Este conteúdo foi feito em parceria com o Xbox Wire Brasil. Alguns anos atrás, os conteúdos sobre Minecraft alcançam 1 trilhão de visualizações no YouTube mundialmente....",
-      "link": "https://br.ign.com/minecraft/158752/a-historia-do-primeiro-video-brasileiro-de-minecraft-no-youtube",
-      "fonte": "IGN Brasil",
-      "data": "2026-12-22T17:00:36.000Z",
-      "c": "Consoles",
-      "img": "https://sm.ign.com/ign_br/screenshot/default/re-20261215-154841-0000_47mu.png"
     },
     {
       "t": "Arknights: Endfield 2.0 expande seus horizontes e se destaca com um combate divertido | Preview",
@@ -274,6 +265,16 @@
       "data": "2026-12-21T14:35:46.000Z",
       "c": "PC",
       "img": ""
+    },
+    {
+      "t": "10 jogos que podiam ter chegado ao Nintendo Switch 2 em 2026",
+      "d": "O ano de 2026 foi repleto de grandes lançamentos e experiências marcantes para quase todos os jogadores. Quando dizemos “quase”, é importante lembrar quem foi e ...",
+      "link": "https://canaltech.com.br/games/jogos-podiam-ter-lancado-nintendo-switch-2-2026/",
+      "fonte": "Bing Notícias – Games",
+      "data": "2026-12-20T13:30:00.000Z",
+      "c": "Consoles",
+      "img": "https://www.bing.com/th?id=ONUT.xTTVFe8Gg5-EdNl_yQ2ePg&pid=News",
+      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2acf44b0f149f082513bb90c5f7f67&url=https%3a%2f%2fcanaltech.com.br%2fgames%2fjogos-podiam-ter-lancado-nintendo-switch-2-2026%2f&c=11855795341403764267&mkt=pt-br"
     }
   ],
   "videos": [
@@ -441,7 +442,7 @@
       "id": "9L9748hEUTM",
       "t": "PICTO INSANO MUITO ROUBADO FIQUE IMORTAL | EXPEDITION 33",
       "data": "2025-05-15T18:00:09Z",
-      "views": 20809,
+      "views": 20810,
       "img": "https://i.ytimg.com/vi/9L9748hEUTM/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=9L9748hEUTM"
     },
@@ -481,7 +482,7 @@
       "id": "ItfN9mTJiJY",
       "t": "ELDEN RING - COMO PEGAR A ALGEMA DE MOHG | ATUALIZADO 2025!",
       "data": "2024-07-16T15:30:04Z",
-      "views": 3873,
+      "views": 3880,
       "img": "https://i.ytimg.com/vi/ItfN9mTJiJY/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=ItfN9mTJiJY"
     }
