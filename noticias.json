@@ -1,30 +1,57 @@
 {
-  "atualizadoEm": "2026-12-22T17:57:48.194Z",
+  "atualizadoEm": "2026-12-22T18:27:54.280Z",
   "noticias": [
+    {
+      "t": "Pragmata ganha nova DLC grátis para fechar o ano bem",
+      "d": "Pragmata ganha DLC temática de Cup Noodles com skins para Hugh e Diana",
+      "link": "https://flowgames.gg/pragmata-skins-dlc-cup-noodles-download/",
+      "fonte": "Flow Games",
+      "data": "2026-12-22T18:27:18.000Z",
+      "c": "Ofertas",
+      "img": "https://www.youtube.com/embed/T-2fBJh99EU"
+    },
+    {
+      "t": "Xbox Live fica fora do ar e compromete acesso a jogos e serviços da Microsoft",
+      "d": "",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOSDNhN1ZoSjNaYm5XQ0ZJRlljMk9IaHBYYThMR3VSSUVrWVB2dUxFa3RFa2JYdVczLWotRUc1Q2tQTHlTZU0wazl2bGhLWmUxa1ZCT0tJbmJicFRnemNDNmlEejZaZFh0Q1dtdG1uM1pYazB4bWhGWWdVUmlvOGxIN0dmeXpHVXVBNG55V3NpaVRtT3ZtQTVMc1JFeEVERGI0T3A0c0lncDFtQ0pwbHpBWFpFdHpoaXV0WWl5WmhrbWlPd1ZraUdNeDBHSzREUTZXdG10b2pXbmlKMEFJbTZiQg?oc=5",
+      "fonte": "Times Brasil | CNBC",
+      "data": "2026-12-22T18:20:00.000Z",
+      "c": "Consoles",
+      "img": ""
+    },
+    {
+      "t": "Falha no Xbox Live deixa jogadores sem acesso a contas e jogos digitais nesta terça",
+      "d": "",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWnE4Yy1RajQ5Njduako0TFRyYnliWlI2Y3JGTFh4dWI2RENScGlLbmZ2ZlJGQ1FMcnNqc2JKUmhVY1dCNnExbTlteU9BUGJ2Y0ZvZ2pxWi1lWjJhb2Vpel9heXFkWFFMYlVYOUVLU0RBbkFMby1aemNJT1lCOFY5ZHJuazF5a2NKcml6ekZvZ3ZaUQ?oc=5",
+      "fonte": "BPMoney",
+      "data": "2026-12-22T18:06:19.000Z",
+      "c": "Consoles",
+      "img": ""
+    },
+    {
+      "t": "Xbox Live volta à ativa depois de queda global",
+      "d": "",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNLVg0RHQ3R3o5S0ZPTVJFQXB5NTdYbTN4YnFwVjluOWZYUFp6VFY0RUgtaTdWaFU1b1ZVdVRnVk1VcXEtRmQxZHlJQjB5bzRKVXNRVDRxckU4alJLdXFTV09jTmppemIwTndEdjlWZTdBWi1weGptdm9UNDRiNmU2SnQzRkZTQQ?oc=5",
+      "fonte": "Omelete",
+      "data": "2026-12-22T18:03:00.000Z",
+      "c": "Consoles",
+      "img": ""
+    },
+    {
+      "t": "Defensor da IA, CEO da Epic Games quer limitar treinamento de inteligência artificial no Fortnite",
+      "d": "",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQNE04OGo4VFZiRE5MUTZPUUJqbTZQanU4dDBwaFBVV21IanVWdXc4WWpKNkUtNF9mejVBVjd3R2QwbkV3RVZzSTJTNkdIX3ZMeUlQTlphaUY5NW12RTlJMnlfNEg0RXNrd3ZsNXZ2SUNvbm9MZnpjQ1hXR1hyVDF4MFNVbUV3OEdHVkRLcnVQd3FvaUU0YnlMU3pXaVFUcFZ4UktIQVlfZFNJRzJnUXBHZXdZVGE2Y0NSQU8yZHBjWlA1YlZUZUZLSW5JeUZoeHlybElHdk5R0gHbAUFVX3lxTFBEVDJqdWdBNUg5QzUzR0h2SzFzQ3F6c0RaT2VzMGl2cDZMRk91aE5VcTFVWWE4M0RPb0ROamR3alNtYzB1WV9MVmZXdGpmTE5iOE1KbnZlTkVzbE9uUVVnNlU3LWFvalkwSGJEaHdpQ3RrSUNDQWE2Rk1xOHBPcngtN3BqcjRoTGlxSzQ2TkVSeTdaNTNIbUszakJjVGZlZ2l6UHlmZWlrYU9SMHZOQjV1Q1J5VkFLanFOM1NnRkVLX1ZZbUVvTHluYmJNeGtOTnNRLVJhMThLWW1JQQ?oc=5",
+      "fonte": "Estadão",
+      "data": "2026-12-22T18:00:00.000Z",
+      "c": "Geral",
+      "img": ""
+    },
     {
       "t": "CTO do Xbox promete melhorias para evitar novas quedas",
       "d": "",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQ1h2dTBuV3VoX25qOURNRFFQVlRqOGJDMk50bFh5aXNsbUFRQ3M2aVpRT0ozTXR6TUNLdTJvZS1Kd3dEU3N5bW1NOHVqWnFmMzBlTmJYbmpsR0VqbTQ0Zm9pMXU2ZEFCa1JCSnpFRUJRTHJIajNLXzliclVPdVZsVElYcDBOQ1R6d2Fva1RkY0R0VE4xTkJhdg?oc=5",
       "fonte": "Central Xbox",
       "data": "2026-12-22T17:54:37.000Z",
-      "c": "Consoles",
-      "img": ""
-    },
-    {
-      "t": "GTA 6: o jogo estará disponível para Nintendo Switch ou Switch 2?",
-      "d": "",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUUN0ZGtVbTdsLUZZNk02b3A1aE5yQUlRTlRpcnY2dmxmWl8wTDdnLTBaSllkT2piRWF5UFRQc19TZTM4WFRsZzBsLTg2R0NqeGtmb0dDZk9VM2xWRzFXb0NNV3ExS2ZZRzBYMHoyblZETE93WHhkY09wdWF4aG45czJKM1U4cUllRjhVSVB0cFU4QWowN1QwSDNmUGR6YkRlWWRyVnZNMHJycmxXdFpoTWZsWG9xczZIdGhhd1V1VHZRZk41S1l5VW5iT0l6TC05b3piWQ?oc=5",
-      "fonte": "Sortir à Paris",
-      "data": "2026-12-22T17:26:49.000Z",
-      "c": "Consoles",
-      "img": ""
-    },
-    {
-      "t": "XBOX sofre apagão global, derruba Game Pass e barra GTA 6",
-      "d": "",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOU3I5a1lwcGhvZVc0V0xYYjBmNWdiM3dkSS1OaW1oODVoMTdKZExtdzE5UmJXdFdkdUp2SHJ6SmdGek5taTVBdU9FdWp3VWFxVWFEYXZReGY0d1lORGxkclJTMkQzdTRRa0R1OVdvQ01YQ3ZSTUJyS2pNaUR5OEh5LUtjZDAwLWtqSVViSVFqUW0zUQ?oc=5",
-      "fonte": "Canaltech",
-      "data": "2026-12-22T17:13:55.000Z",
       "c": "Consoles",
       "img": ""
     },
@@ -38,15 +65,6 @@
       "img": "https://sm.ign.com/ign_br/screenshot/default/dualsense-battle-yellow-capa-1280x720_ft1p.jpg"
     },
     {
-      "t": "Methodical Games abre vagas de trabalho para o próximo Halo",
-      "d": "",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbjRud3lxT0lndU10MncycnhEa2RZYzU3MWhYbU5KVEFlVFEySnVJNEpWUnh4Nk1FX0pxekZUR0cyMEhQSHBkZ3BZUG44SFRlR2tvTHhHR2FqS1hmN04wT20waUZpYzI3MG5tc2RlRlJVYzRDTTNlay1WMnN3dE1TanNBUFBsQnpyYWlua1hDVEZrUUwtbS1YZjRIbGc?oc=5",
-      "fonte": "Adrenaline",
-      "data": "2026-12-22T17:05:00.000Z",
-      "c": "Geral",
-      "img": ""
-    },
-    {
       "t": "A história do primeiro vídeo brasileiro de Minecraft no YouTube",
       "d": "Jogo foi lançado em 2009 Este conteúdo foi feito em parceria com o Xbox Wire Brasil. Alguns anos atrás, os conteúdos sobre Minecraft alcançam 1 trilhão de visualizações no YouTube mundialmente....",
       "link": "https://br.ign.com/minecraft/158752/a-historia-do-primeiro-video-brasileiro-de-minecraft-no-youtube",
@@ -54,15 +72,6 @@
       "data": "2026-12-22T17:00:36.000Z",
       "c": "Consoles",
       "img": "https://sm.ign.com/ign_br/screenshot/default/re-20261215-154841-0000_47mu.png"
-    },
-    {
-      "t": "Falha no Xbox impede jogadores de acessar contas e jogos digitais",
-      "d": "",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZ3dsSUNfUkI0TjdkRHZJelcxWFVwenhKUzR0U181V0NpOGtGM0pGMExzbFpIR3A1dHpBUk5TUHptdFROaEdjSGJMOEw1REZXZm9zRlB4S1JXR3ZwS0VQeHVXdFh3dEY2VUJUaGNHT3pwRFk0S3IxdGl2N2N5TlgtdkQ2MW1iWkx0dDFKR21NOThZVUt5VFZJd1liUmVQS09qR01pSXVWODVoRHlMaHNtaVNhODM2eHJsZzcwU2lKVjNqc2F6?oc=5",
-      "fonte": "UOL",
-      "data": "2026-12-22T17:00:08.000Z",
-      "c": "Consoles",
-      "img": ""
     },
     {
       "t": "Arknights: Endfield 2.0 expande seus horizontes e se destaca com um combate divertido | Preview",
@@ -202,6 +211,15 @@
       "orig": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZEZ3amxuUXJnM1phR2RwUTVsanVBUGY4dzdFeHpSVjgxcFlQUEFVYmR3dFhfelJKS01OQzZlb3ZCX2JqSzlNcExpWFNJcERGM3J5T3E5MUp2VmlSSTdJSDliSWtodXc3Y1lKeVBxcWtkWmVsbnZyaUdpMEIwYXIyVHBfQWVfeWJYTmR4dU5Ja1EyMExzSXhDMWlSRzhRVHlNazZLTkNKQkdqQUh1?oc=5"
     },
     {
+      "t": "Xbox fora do ar? Instabilidade impede login e abertura de jogos hoje (22)",
+      "d": "",
+      "link": "https://www.estadao.com.br/tecmundo/voxel/xbox-fora-do-ar-instabilidade-impede-login-e-abertura-de-jogos-hoje-22/",
+      "fonte": "TecMundo",
+      "data": "2026-12-22T12:40:00.000Z",
+      "c": "Consoles",
+      "img": "https://www.estadao.com.br/resizer/v2/ZRJSIPD6FVE4BGLZ34ICHCTYTA.jpg?quality=80&auth=588e9a3c070696b79f4b1b188070924a5648a7b66df9c92f2151cf0708d9a63a&width=710"
+    },
+    {
       "t": "Xbox apresenta instabilidade nos serviços nesta terça (22)",
       "d": "Jogadores do Xbox podem não conseguir fazer login em seus perfis nesta terça (22) devido a instabilidades no serviço",
       "link": "https://flowgames.gg/xbox-apresenta-instabilidade-servicos-nesta-terca-22/",
@@ -256,25 +274,6 @@
       "data": "2026-12-21T14:48:16.000Z",
       "c": "Lançamentos",
       "img": "https://flowgames.gg/wp-content/uploads/2025/09/007_keyart_1920-1080-clean.jpg"
-    },
-    {
-      "t": "Space Manbow faz 37 anos: o MSX2 da Konami não precisava de placa de vídeo",
-      "d": "",
-      "link": "https://gamehall.com.br/space-manbow-faz-37-anos-o-msx2-da-konami-nao-precisava-de-placa-de-video/",
-      "fonte": "GameHall",
-      "data": "2026-12-21T14:35:46.000Z",
-      "c": "PC",
-      "img": "https://gamehall.com.br/wp-content/uploads/2026/12/tpLv7UZ2nrZYbEPt.webp",
-      "orig": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSzhaR2dmN1ZzR0VlNVNCTFZhODJvckZPNExTZy1XeEhrYnRiQTdpUm4zVlZ6RnJQNjBhc1ZEcWhVTk5pNlh1RVJMbk9HS1E2LUZDTVBUTFBVc1RWaERDU3BoVjh3OW42amVfZk5ISllMdzdUNUxaZ3pmWlhiU18tZnA3TzFBVGU4U203ODlGNnpnY0dFR3Z6UnQ4UUJ4YUXSAacBQVVfeXFMTWxoVl9oYXp1YURlX3RDVDlRRGNxRnNKQThZRnpWOGluZU1PZ1JPREkxZG9VUW9VT1RfOVlFUXYxdTJDN0RKbGlOMC1tOTh1OE1MaXd3N3ZhdzMwUnhpcVZVcDRtS0hQcVJGeXdzV3VQN1VTRGhQNkx1dHdHVmxCLWlOYkNFT0F3dnBTOFlsR0J4WVlDSU5DQUY3MUM4eTIzQm9KUUpVR00?oc=5"
-    },
-    {
-      "t": "Os lançamentos da Netflix desta semana (21 a 27/12)",
-      "d": "Para esta semana, o destaque da Netflix fica com a chegada do filme \"Missão Cruzada 2\". Confira os demais lançamentos!",
-      "link": "https://flowgames.gg/os-lancamentos-da-netflix-desta-semana-21-a-27-12/",
-      "fonte": "Flow Games",
-      "data": "2026-12-21T14:18:42.000Z",
-      "c": "Lançamentos",
-      "img": "https://www.youtube.com/embed/SI7iVa5LIt4"
     }
   ],
   "videos": [
