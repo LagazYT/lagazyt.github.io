@@ -1,61 +1,64 @@
 {
-  "atualizadoEm": "2026-12-22T00:13:29.835Z",
+  "atualizadoEm": "2026-12-22T01:36:04.932Z",
   "noticias": [
+    {
+      "t": "Jogos de PC por menos de R$ 15 em oferta de fim de ano; até 95% de desconto",
+      "d": "",
+      "link": "https://www.adrenaline.com.br/games/pc-games/jogos-de-pc-por-menos-de-15-reais-fim-de-ano/",
+      "fonte": "Adrenaline",
+      "data": "2026-12-22T01:24:00.000Z",
+      "c": "Ofertas",
+      "img": "https://www.adrenaline.com.br/wp-content/uploads/2025/09/control-ultimate-edition.webp",
+      "orig": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNDczYlpQTUxOOC1NOWRYNE5PVU5JdUhBdWo3NDRKT2R4Z1U4ZU9uMVJwT0xhRG1nLUV2UnJvRW1MaXVyZnlBbFUzYzd1Mmg0c0lRc2lXRVA2YjZ1LUVfZkdfa1JqT19nckNxc0VfVkNoeXRHYnp4ZzhETFV5Z19DUllYUl91WDd3QlV2TERYV2gwUWVo?oc=5"
+    },
+    {
+      "t": "Coleção 30 anos disponível! Blister Triplo Pokémon TCG surge em estoque em loja oficial na Amazon",
+      "d": "Três boosters, carta promocional laminada e adesivos temáticos: escolha entre Lucario e Exeggutor de Alola, conheça as novidades da edição comemorativa e leve o seu pela loja oficial da marca....",
+      "link": "https://br.ign.com/descontos/158721/colecao-30-anos-disponivel-blister-triplo-pokemon-tcg-surge-em-estoque-em-loja-oficial-na-amazon",
+      "fonte": "IGN Brasil",
+      "data": "2026-12-22T01:12:21.000Z",
+      "c": "Ofertas",
+      "img": "https://sm.ign.com/ign_br/screenshot/default/ign-13_d187.jpg"
+    },
+    {
+      "t": "Natal em 8 Bits fez de um Nintendo o presente impossível da Sessão da Tarde",
+      "d": "",
+      "link": "https://glp4.com/noticia/natal-em-8-bits-fez-de-um-nintendo-o-presente-impossivel-da-sessao-da-tarde",
+      "fonte": "Site GLP4",
+      "data": "2026-12-22T01:03:19.000Z",
+      "c": "Consoles",
+      "img": "https://glp4.com/imagem-social/posts/2026/12/15718_natal-em-8-bits-fez-de-um-nintendo-o-presente-impossivel-da-sessao-da-tarde-4c1ac2a3.jpg.jpg?v=og5-1797901411-l0",
+      "orig": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYk1XSTdZaElpRFVrUXZWZFJsOTN6b0xFRHdlbFllYmVhSm4wb1o4a3VGOU1fYXJ0WEFhOW5ZNEYwSWx3SXZNRnVIdUhENnM5MFRYbS1QYU9ZS291S25CNkkxVjR0OXRDYTNqQkVKM0U4c2pPSWQ4UFRUenR5TkI3RmZjd2t0Q1BOQ2cyNU15Wkp1M0tmVnYtS3lfNDJLUHpWMGc?oc=5"
+    },
+    {
+      "t": "Epic Games revela novo jogo grátis que pode ser resgatado até amanhã",
+      "d": "",
+      "link": "https://www.oficinadanet.com.br/games/75071-epic-games-revela-novo-jogo-gratis-que-pode-ser-resgatado-ate-amanha",
+      "fonte": "Oficina da Net",
+      "data": "2026-12-22T00:26:06.000Z",
+      "c": "Ofertas",
+      "img": "https://www.oficinadanet.com.br/imagens/post/75071/game-2_top-left.jpg",
+      "orig": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUkcwSlMtSWhKRTQ1eXc1aWYweE1uMGNIRC16SW9zbUx0TmlJYmw5VlRWSHdPTFhDUkpqRlBOdW1obEh3X0JNSFh1U1RYNjBtMkItQ2ZMakRabEk3VjFMQldFZXYxb1pULTc3eHBKaTBrX0Z0QW9idU5ObVV3ZEp4LVVnU0VlR3FJZjVwZlA4bVUtUDVNMWFGODNIVTU4aUtYcmJNcURWVXRURjBUWW1TZjVB0gG3AUFVX3lxTE1qWWpvcHBFWmt4UEQ5UVUzXzAzQmtKejFfLV9FVGE2QW9sWnRVd2VNclRvWlMwZmthWkNPWURDVUx4OEJmd2lrUWVRalZBVTF5ZXdHOXNnQlphcFpndlNMZmlYZkQtRXA3LWpvVE1oZTl6S2lPV3FUX2E2dktRZnEzM2pScGdSUlVHMjRpNmlBTmZZZlAzU0lEZk02LWtGZ2RYUjNROE1KbHlEQ0dYOUJQTnc5SWRuaw?oc=5"
+    },
     {
       "t": "Meus jogos favoritos de 2026 — Fernando Lorde",
       "d": "",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbk9NSHEtYXVUaXZBcEhJZzNhZ0wzcjlld1d1dWhEdFJLSzB5d2JZNkpsNkxKRWozai15YkZkZHRwejhlU3NuRzNOYk1BTzhQVW1JVnBBUHBLaHlfeHg0UnlmUnVaRHRDU2o2dG1ENVdSbEcxdGxqUzBYUHIwTWM1Q3N1Q29BNlpt?oc=5",
+      "link": "https://www.nintendoblast.com.br/2026/12/jogos-favoritos-2026-fernando-lorde.html",
       "fonte": "Nintendo Blast",
-      "data": "2026-12-22T00:02:27.000Z",
+      "data": "2026-12-22T00:01:56.000Z",
       "c": "Geral",
-      "img": ""
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiHWjirJ95vjqgrf0SOsgJqRmeZcdX3HKgaN9V8l28AkTXIb-Okhb5CVqjFP4KzcXpazzeEiu7fIkNqJDIFSI-Xo08hLQHQQQ3qrVkTltA-UvYDEPSrPjASAcHHy0OfLhCfNBekdOHy3iqaoxhcQFSZLDHc5kGKW3NjuWvCvz11IIG9H5SG5xImIQmp0iuN/w1200-h630-p-k-no-nu/melhores%20do%20ano.jpg",
+      "orig": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbk9NSHEtYXVUaXZBcEhJZzNhZ0wzcjlld1d1dWhEdFJLSzB5d2JZNkpsNkxKRWozai15YkZkZHRwejhlU3NuRzNOYk1BTzhQVW1JVnBBUHBLaHlfeHg0UnlmUnVaRHRDU2o2dG1ENVdSbEcxdGxqUzBYUHIwTWM1Q3N1Q29BNlpt?oc=5"
     },
     {
-      "t": "Promoção de Fim de Ano da Steam traz Resident Evil, Cyberpunk e mais jogos com até 80% de desconto",
+      "t": "God of War Laufey lidera pré-vendas do PS5 para 2027; Xbox tem dois jogos no top 5",
       "d": "",
-      "link": "https://www.estadao.com.br/tecmundo/voxel/promocao-de-fim-de-ano-da-steam-traz-resident-evil-cyberpunk-e-mais-jogos-com-ate-80-de-desconto/",
-      "fonte": "TecMundo",
-      "data": "2026-12-22T00:00:00.000Z",
-      "c": "Ofertas",
-      "img": "https://www.estadao.com.br/resizer/v2/BGRHXOPYVVEEZCLUUO7NPOPXF4.jpg?quality=80&auth=c4b55ab953911f2c49de2cc566f96f611d3ad88d92a842c197f0838839132cc0&width=710"
-    },
-    {
-      "t": "PlayStation Store inicia Promoção de Fim de Ano 2026; veja destaques",
-      "d": "",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeExPbkZQMVl4UTktM2p2Q1RUNUFpalN1TVctcFV0NHlhMGtvZU1GR2RiWWFJQ1ZXLUlmbXJhV29yUlY5X1kxblFsWXhSMDZDX3owYVYxTEpvdEQ0RHBqSUxvd2hxcjZaazE0SXJ2bk5CcGFGZlczZmxzT19YbHZ6VE5KamM1amlC?oc=5",
-      "fonte": "Última Ficha",
-      "data": "2026-12-21T23:11:03.000Z",
-      "c": "Ofertas",
-      "img": ""
-    },
-    {
-      "t": "Dois jogos de PS5 deixam a PlayStation Store em 22 de dezembro",
-      "d": "",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUDJVVkVCeXBMOFIteVg0TUhSZlN0RzFkX0dHdDZSRjl3SThadHRscExZWG9TU2lqNXk1SFdJcWtSRWw4UHNMcmlGdWdzeGI3c1ZLSUp0bTdGUUdQVzZRc2VBdWRsMjdiNGJ0aUpMYUtyZ29XUHU3Nmk0QlpZemdaS1R6RE9OeHFsX3FtbW9TRHUzQ3dveVk4TDdjZEQwUQ?oc=5",
-      "fonte": "Critical Hits",
-      "data": "2026-12-21T22:53:55.000Z",
+      "link": "https://www.gamersegames.com.br/2026/12/21/god-of-war-laufey-lidera-pre-vendas-do-ps5-para-2027-xbox-tem-dois-jogos-no-top-5/",
+      "fonte": "Gamers & Games",
+      "data": "2026-12-21T23:49:40.000Z",
       "c": "Consoles",
-      "img": ""
-    },
-    {
-      "t": "Demonic Mahjong está gratuito na Epic Games Store até 22 de dezembro",
-      "d": "",
-      "link": "https://www.eurogamer.pt/demonic-mahjong-esta-gratuito-na-epic-games-store-ate-22-de-dezembro",
-      "fonte": "Eurogamer.pt",
-      "data": "2026-12-21T22:26:10.000Z",
-      "c": "Ofertas",
-      "img": "https://assetsio.gnwcdn.com/Epic-Games_NXYzix7.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "orig": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQb2xBWER0UjdPeGxOTXBsV0VjOGwwRHc0SUNkT2xDRFRGQmZaWE5yM0h3bnlydTJ1QXZ1cHlQb3VHakFlbmVRc200VmRyLUsxRVp0cE5xeWZJbE9FVGlGQXJ5SmdlV1lqMExhSkRLYndodnFRclJZdTdSM1B1VTFneGFWb0dPSzlfS19pNVY5clYxd2FPdzdhZQ?oc=5"
-    },
-    {
-      "t": "PlayStation inicia Promoção de Férias; grandes jogos em oferta",
-      "d": "",
-      "link": "https://www.adrenaline.com.br/games/playstation/playstation-inicia-promocao-de-ferias-grandes-jogos-em-oferta/",
-      "fonte": "Adrenaline",
-      "data": "2026-12-21T22:17:00.000Z",
-      "c": "Ofertas",
-      "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/08/resident-evil-requiem-5.webp",
-      "orig": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaTlVSC16OFFzUGFYWjlEaW5UbEJkWjN2anU3SUhtYUNaOE1uTlMwSTNMR2NsYkxsVGFYNlpYWjZlSm1TcmE4eVRTSTRkbGZsNUIwcno2a3Q5U1Q5WDNzS3RhLWFHQ3VqZUMtakNwOHc1cXl1cHJSNWs1c2tKZFBJVF9oR0pvTWtMZ3ByMGVSQkdvS203aTdlSGx4dkJiWFBWY2NMc2ZYNTlwTFNzdl84?oc=5"
+      "img": "",
+      "orig": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdlRpZVNFTDRXcGw5OW11b0YzelZYV1c2R3hjNnhJSnkzWkxBTHg3d0tQLTk2c1JpcGtsT1pJQXBRSG12VDRyT3RUWXVoNTc4NXBRRUlCLUlYZjF1MUx2SlRvOU1lWTdTcHNzU3VrWlJaMTBOM0hkOFVENXNEUVoxaENmYTJwM1hvWjdwXzRmVXdwS0dJZDh6TjFHRGVjLUpocE5FYUJwWFFPbFo2V0pOWHBBZlhFV0lQSVR0LWJubTRkSU3SAcgBQVVfeXFMTkNoSDBPenRFbmM0dU1CQ2g5bHNkRW9RcnhHekdzVzdRdXNyMk53enNkT0JmM01ydC01TzVfcEowcmF5ZUZUUUw0clRtX1R6ZWRWVFNFUmx5cmU5YnVMSllFYTZyYVFUdHJtSkp1SldSY0xjMVIyalpVdU9vQndhSkIwVVQyWW9HNGlTRWthanNBel9TejFJYmQ0RGUwZlp1ZXFxcnh5ZGZqdkd0THRjUkc5MzBKQ1p4eGZTcnZ3eENzbzRvd0Q4Q0g?oc=5"
     },
     {
       "t": "Um dos exclusivos de PS5 mais comentados do ano, Marvel’s Wolverine está por menos de R$ 200",
@@ -166,15 +169,6 @@
       "img": "https://flowgames.gg/wp-content/uploads/2023/12/image-2023-12-13T164914.498.jpg"
     },
     {
-      "t": "Game Boy de LEGO chega ao menor preço do ano na Amazon",
-      "d": "Réplica de 421 peças vem com cartuchos de Super Mario Land e Zelda",
-      "link": "https://br.ign.com/descontos/158705/game-boy-de-lego-chega-ao-menor-preco-do-ano-na-amazon",
-      "fonte": "IGN Brasil",
-      "data": "2026-12-21T15:42:21.000Z",
-      "c": "Lançamentos",
-      "img": "https://sm.ign.com/ign_br/screenshot/default/lego-game-boy-72046-capa-1280x720_s81d.jpg"
-    },
-    {
       "t": "IO Interactive e Amazon anunciam sequência de 007 First Light",
       "d": "Sequência foi confirmada após ótima recepção de 007 First Light",
       "link": "https://flowgames.gg/oficial-007-first-light-tem-sequencia-em-producao/",
@@ -276,6 +270,16 @@
       "c": "PC",
       "img": "",
       "orig": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQa3FOM2p1azFzSjNxOHdBTC1tQnpmLXhPa21maGhnNWI0Wi0wQ1ZHMlVNNWd4cWpqcFZUV1VTUzlKVXVxV1VfSW1sUHJiNGd4UUhhbWlicThOUks0ZVRCUk5SZXVwU04tTnpjWXF3M0IzQlA5MDVhdXoxa2dXemVic0hla1ROeFpnbE41bnBGLWV2SjBnZkF3Qk1HOTNQM2lta1Q0ZVJlUGkwUkk0Qmc?oc=5"
+    },
+    {
+      "t": "Jogo de gerenciamento de cemitérios para PC de graça hoje - resgate agora!",
+      "d": "",
+      "link": "https://www.adrenaline.com.br/games/pc-games/jogo-de-gerenciamento-de-cemiterios-para-pc-de-graca-hoje-resgate-agora/",
+      "fonte": "Adrenaline",
+      "data": "2026-12-20T17:40:00.000Z",
+      "c": "Ofertas",
+      "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/04/Graveyard-Keeper-Gratuito-Tinybuild-Receitas-DLCs.jpeg",
+      "orig": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNmtsOThMTHhOWGc5V0xBTnVRRG9FMjV2cXVYRkVSbTdhVmczQ0lER1pHdmQzeG1QaW9MTE9zX1k3VEhmdnVQLTdKWkhjSnhWT2ZadzZaRHJNeWZqSjdrQ0ZGcGZUQy0wSnlfNlUyWi1IVEZXak0zNDduc09IeXNlZE01OV9XTVVqelNyekdISkNGV3FmdUF1dEJTYlRjR1VFYmtlQldldnNWQ3JpUHJVQzJQWWtKelVK?oc=5"
     }
   ],
   "videos": [
@@ -459,7 +463,7 @@
       "id": "ugGDjTdbvpU",
       "t": "MELHOR ARMA PARA MAELLE APÓS O NERF | EXPEDITION 33!",
       "data": "2025-05-13T17:30:14Z",
-      "views": 5584,
+      "views": 5585,
       "img": "https://i.ytimg.com/vi/ugGDjTdbvpU/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=ugGDjTdbvpU"
     },
