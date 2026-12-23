@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-23T07:12:16.946Z",
+  "atualizadoEm": "2026-12-23T07:42:24.014Z",
   "noticias": [
     {
       "t": "Veja os principais games com lançamento previsto para 2027",
@@ -4260,6 +4260,16 @@
       "link": "https://www.igdb.com/games/forza-horizon-6-racers-paradise"
     },
     {
+      "t": "Drawing Impostor",
+      "data": "2027-01-21",
+      "plats": [
+        "PC"
+      ],
+      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/codzmv.jpg",
+      "hype": 1,
+      "link": "https://www.igdb.com/games/drawing-impostor"
+    },
+    {
       "t": "Janet DeMornay is a Slumlord (and a witch)",
       "data": "2027-01-22",
       "plats": [
@@ -4638,16 +4648,6 @@
       "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobwwb.jpg",
       "hype": 3,
       "link": "https://www.igdb.com/games/foxy-dumplings"
-    },
-    {
-      "t": "Every Wednesday",
-      "data": "2027-02-01",
-      "plats": [
-        "PC"
-      ],
-      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc6ed.jpg",
-      "hype": 2,
-      "link": "https://www.igdb.com/games/every-wednesday"
     }
   ],
   "musicas": []
