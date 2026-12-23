@@ -1,6 +1,16 @@
 {
-  "atualizadoEm": "2026-12-23T23:13:44.701Z",
+  "atualizadoEm": "2026-12-23T23:43:51.170Z",
   "noticias": [
+    {
+      "t": "Babel chega ao catálogo da Nuntius Games para PC e consoles",
+      "d": "",
+      "link": "https://criticalhits.com.br/games/babel-chega-ao-catalogo-da-nuntius-games-para-pc-e-consoles/",
+      "fonte": "Critical Hits",
+      "data": "2026-12-23T23:26:22.000Z",
+      "c": "PC",
+      "img": "https://criticalhits.com.br/wp-content/uploads/2026/12/babel-chega-ao-catalogo-da-nuntius-games-para-pc-e-consoles-featured.jpg",
+      "orig": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPODF4Qks3S2t3SVJSQWxwSnFfZUlLOGhObHNNQ0NubUpfak01c3AxWUQ1Rzd1ekZYcktGYjd1ZzQxemEtTTgwakNKZDZhNGRXUGtvTXF2ay03dlZPemRCdl9WS1VyUWZvVFAxdkxrTzdER055V2VNZ3BDaGk4T0pxSlhwNm13ZHRhVjJJTTJxekFlRTJGRm00MFNR?oc=5"
+    },
     {
       "t": "LEGO Os Incríveis é removido da Nintendo eShop",
       "d": "",
@@ -270,16 +280,6 @@
       "data": "2026-12-22T14:43:40.000Z",
       "c": "Lançamentos",
       "img": "https://www.youtube.com/embed/wYCyTf-ljz8"
-    },
-    {
-      "t": "GTA para PS4: porque o jogo roda no Xbox One, mas não no console da Sony",
-      "d": "Vai ter GTA 6 para PS4? Entenda situação do console, Switch 2 e outros Quais as plataformas confirmadas de GTA 6? Por que GTA 6 sai no Xbox One e não no PlayStation 4? Limitações técnicas do PS4...",
-      "link": "https://www.techtudo.com.br/noticias/2026/12/gta-para-ps4-edjogos.ghtml",
-      "fonte": "Bing Notícias – Games",
-      "data": "2026-12-14T02:38:00.000Z",
-      "c": "Consoles",
-      "img": "https://s2-techtudo.glbimg.com/7qq3RwmXztXFgJ9QXGJvvorK4JQ=/3840x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_08fbf48bc0524877943fe86e43087e7a/internal_photos/bs/2026/r/u/uQQxemQ2uLQMEFN1t7jA/gta6-sem-ps4.png",
-      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c55a328f8409eaa6e3300165b45b1&url=https%3a%2f%2fwww.techtudo.com.br%2fnoticias%2f2026%2f12%2fgta-para-ps4-edjogos.ghtml&c=7370000529798263449&mkt=pt-br"
     }
   ],
   "videos": [
@@ -447,7 +447,7 @@
       "id": "9L9748hEUTM",
       "t": "PICTO INSANO MUITO ROUBADO FIQUE IMORTAL | EXPEDITION 33",
       "data": "2025-05-15T18:00:09Z",
-      "views": 20837,
+      "views": 20840,
       "img": "https://i.ytimg.com/vi/9L9748hEUTM/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=9L9748hEUTM"
     },
