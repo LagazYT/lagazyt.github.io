@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-23T00:39:57.521Z",
+  "atualizadoEm": "2026-12-23T01:10:06.392Z",
   "noticias": [
     {
       "t": "Steam revela os jogos mais vendidos da semana no PC; veja o ranking",
@@ -188,16 +188,6 @@
       "img": "https://www.youtube.com/embed/wYCyTf-ljz8"
     },
     {
-      "t": "Nintendo Switch 2 lidera vendas de consoles em 2026 nos EUA, Reino Unido e Japão",
-      "d": "O console da Nintendo superou PS5 e Xbox nos três mercados; Grand Theft Auto VI liderou as vendas de jogos nos EUA e no Reino Unido.",
-      "link": "https://criticalhits.com.br/games/nintendo-switch-2-lidera-vendas-de-consoles-em-2026-nos-eua-reino-unido-e-japao/",
-      "fonte": "Bing Notícias – Games",
-      "data": "2026-12-22T14:35:00.000Z",
-      "c": "Consoles",
-      "img": "https://www.bing.com/th?id=ONUT.HpowvXi-Ai4fD_llpkAVOA&pid=News",
-      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b185aab1a4a4a9071d6f0ec98e93c&url=https%3a%2f%2fcriticalhits.com.br%2fgames%2fnintendo-switch-2-lidera-vendas-de-consoles-em-2026-nos-eua-reino-unido-e-japao%2f&c=2649834251893880800&mkt=pt-br"
-    },
-    {
       "t": "Os filmes mais pirateados da semana via torrent (14 a 20/12)",
       "d": "Veja quais são os 10 filmes que mais foram pirateados durante a última semana via torrent",
       "link": "https://flowgames.gg/filmes-mais-pirateados-semana-via-torrent-14-a-20-12/",
@@ -280,6 +270,16 @@
       "data": "2026-12-21T14:48:16.000Z",
       "c": "Lançamentos",
       "img": "https://flowgames.gg/wp-content/uploads/2025/09/007_keyart_1920-1080-clean.jpg"
+    },
+    {
+      "t": "GTA para PS4: porque o jogo roda no Xbox One, mas não no console da Sony",
+      "d": "Vai ter GTA 6 para PS4? Entenda situação do console, Switch 2 e outros Quais as plataformas confirmadas de GTA 6? Por que GTA 6 sai no Xbox One e não no PlayStation 4? Limitações técnicas do PS4...",
+      "link": "https://www.techtudo.com.br/noticias/2026/12/gta-para-ps4-edjogos.ghtml",
+      "fonte": "Bing Notícias – Games",
+      "data": "2026-12-14T02:38:00.000Z",
+      "c": "Consoles",
+      "img": "https://s2-techtudo.glbimg.com/7qq3RwmXztXFgJ9QXGJvvorK4JQ=/3840x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_08fbf48bc0524877943fe86e43087e7a/internal_photos/bs/2026/r/u/uQQxemQ2uLQMEFN1t7jA/gta6-sem-ps4.png",
+      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b1f68610e4dabb53dc8d2d9f7b07f&url=https%3a%2f%2fwww.techtudo.com.br%2fnoticias%2f2026%2f12%2fgta-para-ps4-edjogos.ghtml&c=7370000529798263449&mkt=pt-br"
     }
   ],
   "videos": [
@@ -447,7 +447,7 @@
       "id": "9L9748hEUTM",
       "t": "PICTO INSANO MUITO ROUBADO FIQUE IMORTAL | EXPEDITION 33",
       "data": "2025-05-15T18:00:09Z",
-      "views": 20810,
+      "views": 20818,
       "img": "https://i.ytimg.com/vi/9L9748hEUTM/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=9L9748hEUTM"
     },
