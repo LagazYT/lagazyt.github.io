@@ -1,6 +1,16 @@
 {
-  "atualizadoEm": "2026-12-23T22:58:31.236Z",
+  "atualizadoEm": "2026-12-23T23:13:44.701Z",
   "noticias": [
+    {
+      "t": "LEGO Os Incríveis é removido da Nintendo eShop",
+      "d": "",
+      "link": "https://universonintendo.com/lego-os-incriveis-e-removido-da-nintendo-eshop/",
+      "fonte": "Universo Nintendo",
+      "data": "2026-12-23T22:58:36.000Z",
+      "c": "Consoles",
+      "img": "https://universonintendo.com/wp-content/uploads/2026/12/LEGO-Os-Incriveis-KEYART.jpg",
+      "orig": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQeV9aVng4TGdIandVM0psWFJ5UmE2UWczVllDMmx1QXBLb09SbjJPYXJyaTVVTFpKSXRISDNXVjlGWjlIWWxjYXdYRVJtSFB2VXlQM1JiYmZYamNRZ1hzUlJMSE1UVENXSjFieHlMQlNqYTFYSzhqY3JRaWVCLWNtNGtn?oc=5"
+    },
     {
       "t": "Limited Run Games cancela edição física de Rondo of Blood",
       "d": "",
@@ -30,16 +40,6 @@
       "c": "Consoles",
       "img": "https://www.estadao.com.br/resizer/v2/ERTZQCCJCFBUZPQOGKKS2QQVOA.jpg?quality=80&auth=67e2ad1e704377914f68f2a21d9b07693aec096c8dc57d269605b4da3243582a&width=1200&height=630&smart=true",
       "orig": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPelhQNUZqaGtIRTFJbzdneFppaDU2WWh2bmlLaEhmSC11QU93Rkc1cGR2MG5QTjlkSkJfSUJ4TXZzLXlhMzNkZlc1X1JDdXdXMUt5YVZ6dHFodWpSM0RRUlAzZXdFNzRDZmtvOWxJX09WcEhGazd3WUFCU1k4T0NOaEN2LVNkd2oyRkdjTnNQX0hWMlBQZU9XQlR6RjlNZ28wNWh0TURQLXQyaEhpdTFwTA?oc=5"
-    },
-    {
-      "t": "AQUAPLUS mira 2027 para Jasmine e project kizuna",
-      "d": "",
-      "link": "https://universonintendo.com/aquaplus-mira-2027-para-jasmine-e-project-kizuna/",
-      "fonte": "Universo Nintendo",
-      "data": "2026-12-23T22:10:13.000Z",
-      "c": "Geral",
-      "img": "https://universonintendo.com/wp-content/uploads/2026/12/AQUAPLUS-logo-editorial.png",
-      "orig": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdDhsLW1tRUVISFVrQmZwUjZwRnNoTFRxblZpU2oxN2VMT0tQZXg2RTVYWVhrUm9vZklOZUxXU1MxbnpOVm1XWHZqQ3FKanRzNFRZN0x1OExTS0YyMnhTeW1aR0dNMmJVQ200S0lxVDNNQVlzSXZuV29CRzg4aE9tZWxZQVE?oc=5"
     },
     {
       "t": "IGN (K-Pop): K-drama ou videogame?",
@@ -279,7 +279,7 @@
       "data": "2026-12-14T02:38:00.000Z",
       "c": "Consoles",
       "img": "https://s2-techtudo.glbimg.com/7qq3RwmXztXFgJ9QXGJvvorK4JQ=/3840x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_08fbf48bc0524877943fe86e43087e7a/internal_photos/bs/2026/r/u/uQQxemQ2uLQMEFN1t7jA/gta6-sem-ps4.png",
-      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c52125e0c4f3fb76fcb05b0aaaf9c&url=https%3a%2f%2fwww.techtudo.com.br%2fnoticias%2f2026%2f12%2fgta-para-ps4-edjogos.ghtml&c=7370000529798263449&mkt=pt-br"
+      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c55a328f8409eaa6e3300165b45b1&url=https%3a%2f%2fwww.techtudo.com.br%2fnoticias%2f2026%2f12%2fgta-para-ps4-edjogos.ghtml&c=7370000529798263449&mkt=pt-br"
     }
   ],
   "videos": [
@@ -447,7 +447,7 @@
       "id": "9L9748hEUTM",
       "t": "PICTO INSANO MUITO ROUBADO FIQUE IMORTAL | EXPEDITION 33",
       "data": "2025-05-15T18:00:09Z",
-      "views": 20838,
+      "views": 20837,
       "img": "https://i.ytimg.com/vi/9L9748hEUTM/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=9L9748hEUTM"
     },
@@ -455,7 +455,7 @@
       "id": "GnGWWpjnYsk",
       "t": "CONSIGA TODAS HABILIDADES DO MONOCO FACILMENTE | EXPEDITION 33",
       "data": "2025-05-14T15:00:34Z",
-      "views": 4349,
+      "views": 4348,
       "img": "https://i.ytimg.com/vi/GnGWWpjnYsk/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=GnGWWpjnYsk"
     },
@@ -471,7 +471,7 @@
       "id": "uOAqwQcFWjs",
       "t": "PICTO INSANO CAUSE 100% DE QUEBRA NO INIMIGO | EXPEDITION 33!",
       "data": "2025-05-12T21:01:03Z",
-      "views": 2474,
+      "views": 2472,
       "img": "https://i.ytimg.com/vi/uOAqwQcFWjs/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=uOAqwQcFWjs"
     },
