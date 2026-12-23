@@ -1,6 +1,54 @@
 {
-  "atualizadoEm": "2026-12-23T12:56:36.910Z",
+  "atualizadoEm": "2026-12-23T13:26:43.669Z",
   "noticias": [
+    {
+      "t": "13Z: The Zodiac Trials chega ao Xbox Series X|S em 14 de janeiro",
+      "d": "",
+      "link": "https://xboxers.com.br/13z-the-zodiac-trials-chega-ao-xbox-series-xs-em-14-de-janeiro/",
+      "fonte": "Xboxers",
+      "data": "2026-12-23T13:16:05.000Z",
+      "c": "Consoles",
+      "img": "https://i0.wp.com/xboxers.com.br/wp-content/uploads/2026/12/embed_1-12.jpg?fit=1999%2C1146&ssl=1",
+      "orig": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRkpQdzJVUm8xQUtwOUJzRlFZYWdxVzV5U0dHeXdCcFF6Q1ZuajdtSWxOWnU4RGdDamlYYUw5YjBVbm8tZlFtOGVleXVCSWxYRDVaZnlLTWxsUVhSd3VVSUJqaW42cWFWV29TRlUweWtad3hUeFZrUVREREFibDlocHRwalZCWmZJaHhQbndfSQ?oc=5"
+    },
+    {
+      "t": "PlayStation libera três jogos grátis na PS Store sem exigir PS Plus",
+      "d": "",
+      "link": "https://criticalhits.com.br/games/playstation-libera-tres-jogos-gratis-na-ps-store-sem-exigir-ps-plus/",
+      "fonte": "Critical Hits",
+      "data": "2026-12-23T13:08:40.000Z",
+      "c": "Ofertas",
+      "img": "https://criticalhits.com.br/wp-content/uploads/2026/12/playstation-libera-tres-jogos-gratis-na-ps-store-sem-exigir-ps-plus-featured-scaled.jpg",
+      "orig": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOY3lDT3ZtNlRpel9iZTFSeUp3T3pkSXdQTlJMUWdNUk1NdnFwVFRpZTBuZl96YmltUElTemx1SEI3MHpWQ1BGLWZoaTJ1eXRSSWNfMTNVc0h4bm1hcEg5T2JuR0xfRjNFWFJjR2txWEFnVVRjRWt3eHVHUE44ZWtuWUNDeHBkNEQ0NlFnd1BhRXNkV09uLWpBOW5sdVpBQjhRR3pSVw?oc=5"
+    },
+    {
+      "t": "Team Cherry anuncia segunda DLC de Hollow Knight: Silksong para 2027",
+      "d": "Conteúdo extra será gratuito Hollow Knight: Silksong ganhará mais um DLC gratuito. Intitulado Steelslayer e com lançamento previsto para algum momento de 2027, o conteúdo coloca o jogador frente a...",
+      "link": "https://br.ign.com/hollow-knight-silksong-1/158772/team-cherry-anuncia-segunda-dlc-de-hollow-knight-silksong-para-2027",
+      "fonte": "IGN Brasil",
+      "data": "2026-12-23T13:01:35.000Z",
+      "c": "Ofertas",
+      "img": "https://sm.ign.com/ign_br/news/h/hollow-kni/hollow-knight-silksong-announces-steelslayer-a-new-free-dlc_crye.jpg"
+    },
+    {
+      "t": "Xenoblade Chronicles 3 – Nintendo Switch 2 Edition – Vale a Pena – Review",
+      "d": "",
+      "link": "https://criticalhits.com.br/reviews/xenoblade-chronicles-3-nintendo-switch-2-edition-vale-a-pena-review/",
+      "fonte": "Critical Hits",
+      "data": "2026-12-23T12:57:36.000Z",
+      "c": "Consoles",
+      "img": "https://criticalhits.com.br/wp-content/uploads/2026/12/d8a29de1ef9c5ad18a985215e832a934f9ac077bd4ca3b4663a9a2c7a35e9383.jpg",
+      "orig": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOFBwMGZWRVc1Z3pJMTVLazl1N2RIX19Sb2ktbFJ0dVIzclQ0V0JZb0xWd0MtT1ZkS2VBX0pITVoteldfWlNkc2pWcmt3WnZvWjZ2NndpZ3VyNEtSektQR1JMaUVNYl9WOXFxVy1SNjNybmlaSFBMOXY1M0FfakZYaThzZnZEQVU0RThRUVlpcEJGeEVFQkU5ZXloa0kyT2hnc2F1TVU0TQ?oc=5"
+    },
+    {
+      "t": "Lenda de Hollywood e ícone dos filmes faroeste, Clint Eastwood morre aos 96 anos",
+      "d": "O ator, diretor e produtor deixa um legado longo e lendário A lenda de Hollywood Clint Eastwood faleceu aos 96 anos, segundo o The New York Times . Eastwood teria morrido em sua casa em Carmel, na...",
+      "link": "https://br.ign.com/million-dollar-baby/158769/lenda-de-hollywood-e-icone-dos-filmes-faroeste-clint-eastwood-morre-aos-96-anos",
+      "fonte": "IGN Brasil",
+      "data": "2026-12-23T12:55:03.000Z",
+      "c": "Geral",
+      "img": "https://sm.ign.com/ign_br/news/c/clint-east/clint-eastwood-dead-at-96_v7xp.jpg"
+    },
     {
       "t": "PlayStation | Patente da Sony revela controle que pode antecipar comandos dos jogadores",
       "d": "",
@@ -31,26 +79,6 @@
       "orig": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQQ0FRdGRHMk1DNG9XYVVYc3E0VVdoWkdEU295aHRTbWJWNnRPVkZjekduVHdaZWZxUWJTWmdYTUNVTEEzQThjcy1nMUNuMlhSNFlNdGUwb0RKS3JMQTI0X095N0xOalZUOGN4SUJ3NzdHN0VQbW1mU050Z2s0U3hqX19sOFZlaDhKeFZ6alNQblpRLXlBZ2s3c0FyWkw5a2pwVDVzeVRmLWY0VXFCbThEXzNYQVg2QTdQZ0hvR0E4dVRaYWZZ?oc=5"
     },
     {
-      "t": "Nintendo libera moldes de Natal de Super Mario para imprimir em casa",
-      "d": "",
-      "link": "https://criticalhits.com.br/games/nintendo-libera-moldes-de-natal-de-super-mario-para-imprimir-em-casa/",
-      "fonte": "Critical Hits",
-      "data": "2026-12-23T12:25:02.000Z",
-      "c": "Consoles",
-      "img": "https://criticalhits.com.br/wp-content/uploads/2026/12/nintendo-libera-moldes-de-natal-de-super-mario-para-imprimir-em-casa-featured.webp",
-      "orig": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPU1V0V2lvX3VFNS1TR3ZjR1ZDQk5WSU9RVkRGR2lvZGtaOVJZOWlGaXZQNXM2Ylk3b29vSE5GTHBFelVhd1FqVEtvQ3JyOWYwUGZxVTRXQ2dpRFRxN2F0TnMzU09VVVZ2ZnhxZE9vdHdabmlmVklUTmhzMzhHOUZZM3V0clNCS2x0Z2kyRE9ieHhCX2pMeEpVdmNkNEdiVzBZLXdKdGFn?oc=5"
-    },
-    {
-      "t": "Nintendo abre festas de fim de ano com promoções esmagadoras",
-      "d": "",
-      "link": "https://canaltech.com.br/games/nintendo-abre-festas-de-fim-de-ano-com-promocoes-esmagadoras/",
-      "fonte": "Canaltech",
-      "data": "2026-12-23T12:21:00.000Z",
-      "c": "Ofertas",
-      "img": "https://tl.ctcdn.com.br/DHI6Gcak0yNb999jLWjNfJQQCls=/1200x675/smart/filters:format(webp):quality(85)/7890bae8-55ac-418e-943d-ede5ece42bc7.jpg",
-      "orig": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRXU1SDcyRlBOaVJZUDlwNFBjYTVURzVvS0RESFBhMmhGanNMMUEwM3dnM3A0NzM5eWZGWWZ5NHR0Ty16YlQ1TWtiR0JHblJsSnBRSmFMZUhHc0w3UlI0U2xlY05BTEJsYTFUTUtQVnRJZlZwRExRZWVNZVZSY2NEcEFuR3JjXzhaNG5ubmRKN1lqU1ZZNlB3?oc=5"
-    },
-    {
       "t": "Hollow Knight: Silksong – Steelslayer vai ser a segunda expansão gratuita do game",
       "d": "",
       "link": "https://www.adrenaline.com.br/games/hollow-knight-silksong-steelslayer-vai-ser-a-segunda-expansao-gratuita-do-game/",
@@ -59,16 +87,6 @@
       "c": "Geral",
       "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/Hollow-Knight-Silksong-Steelslayer.jpeg",
       "orig": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNW5tWThXOW1jMjlGeDc2eDdLbDVFWnFIOGU2SDNSREMzYnIxYWJJRC1IXzlGRm12WFNYOEthY0E1Wm1Hd3o4Vy1EZ09GTWQ0cHJYbE1PeldWZjJuT2t2WUt3ekVjalU2bEI5YzU4Q0g2MXItMUhpYmhtV1pSZzl4Sk9OWk5LYlVuQlJaUUJHT1c3MWNrc0k4cjBPbzFPOEExWFBzeGE5cXh2azhCSzJ1U2dfejNVQQ?oc=5"
-    },
-    {
-      "t": "Star Wars: KOTOR Remake não chega ao Xbox Game Pass no lançamento e erro em trailer vazado ganha explicação surpreendente",
-      "d": "",
-      "link": "https://gamecentral.com.br/post/star-wars-kotor-remake-nao-chega-ao-xbox-game-pass-no-lancamento-e-erro-em-trailer-vazado-ganha-explicacao-surpreendente",
-      "fonte": "gamecentral.com.br",
-      "data": "2026-12-23T12:19:12.000Z",
-      "c": "Consoles",
-      "img": "https://midia.gamecentral.com.br/uploads/20261211-182553-3a8902283227cacf.webp",
-      "orig": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPUDRKWTZ0VTlxNmZaUEpVQkFTaDRDWEV1LVJTSlU3YlJLYW1oMUVEWFlBeTY5cjAzdnVwV2k1QXgwOEpqT1hSME5KNUNpVUktT0FSN1lQLW1KTWs4RmtOUGMzbDFDSDRRZUs5OVpiT1h6VlREY3JDZ3pFemtLSGdKeHgwbWJrN3ZsVlgzbjVzRUFkNHJfQS0ycWdaVG10eVB4V1V2U3YxcVoxQmxSdFFCd2pMbGN0b3R0X2stMURrZ3dpZC1Tb095UTdVenlCRzhOZWxfZTFRang4R29CYmdvcnpLb2ctZTg?oc=5"
     },
     {
       "t": "Jogos da Ubisoft em oferta na Nuuvem; até 90% de desconto",
@@ -189,24 +207,6 @@
       "data": "2026-12-22T16:54:44.000Z",
       "c": "Geral",
       "img": "https://sm.ign.com/ign_br/video/a/arknights-/arknights-warfarin-combat_vpxr.jpg"
-    },
-    {
-      "t": "Shigeru Miyamoto presta homenagem ao falecido Sam Neill após confirmar papel de Rei Rhoam em The Legend of Zelda",
-      "d": "“Há um membro do elenco sobre o qual gostaria de falar brevemente\"",
-      "link": "https://br.ign.com/the-legend-of-zelda-movie-live-action/158745/shigeru-miyamoto-presta-homenagem-ao-falecido-sam-neill-apos-confirmar-papel-de-rei-rhoam-em-the-leg",
-      "fonte": "IGN Brasil",
-      "data": "2026-12-22T16:38:36.000Z",
-      "c": "Geral",
-      "img": "https://sm.ign.com/ign_br/news/s/shigeru-mi/shigeru-miyamoto-pays-tribute-to-the-late-sam-neill-after-co_vk36.jpg"
-    },
-    {
-      "t": "iPhone 16e de 128 GB por apenas R$ 3 mil na Amazon",
-      "d": "Celular da Apple traz chip A18, tela OLED de 6,1 polegadas e gravação em 4K",
-      "link": "https://br.ign.com/descontos/158747/iphone-16e-de-128-gb-por-apenas-r-3-mil-na-amazon",
-      "fonte": "IGN Brasil",
-      "data": "2026-12-22T16:36:50.000Z",
-      "c": "Geral",
-      "img": "https://sm.ign.com/ign_br/screenshot/default/iphon16e_jz8f.jpg"
     },
     {
       "t": "Epic Games Store libera o seu 6º jogo de Natal grátis",
