@@ -1,12 +1,22 @@
 {
-  "atualizadoEm": "2026-12-23T11:26:04.580Z",
+  "atualizadoEm": "2026-12-23T11:56:16.753Z",
   "noticias": [
+    {
+      "t": "Stranger Than Heaven | SEGA anuncia arma gratuita e disponibiliza demo para PS5 e Xbox Series",
+      "d": "",
+      "link": "https://www.jwave.com.br/2026/12/stranger-than-heaven-sega-ps5-e-xbox-series/",
+      "fonte": "jwave.com.br",
+      "data": "2026-12-23T11:42:40.000Z",
+      "c": "Consoles",
+      "img": "https://www.jwave.com.br/wp-content/uploads/2026/12/STRANGER-THAN-HEAVEN1.jpg",
+      "orig": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbks0bWNYQ1RmNnBnbUJRRnVsNEdjdENsOU5sMnI2ZUpETGswb2tmcXNyLXJhT3pZNG9fN3B5RzllN1NzQTJXTUZaNHJOdTF1NWFHUnFXQk0zS2NvRHNnRVJXT0txNFBraHpscTgxMHBEMFJZY0I3SzJIdTVpTzNUZU0ySQ?oc=5"
+    },
     {
       "t": "Console Archives Raiden DX será lançado em 24 de dezembro para Switch 2",
       "d": "",
       "link": "https://www.nintendoblast.com.br/2026/12/console-archives-raiden-dx-lancamento-24-dezembro-switch2.html",
       "fonte": "Nintendo Blast",
-      "data": "2026-12-23T11:25:08.000Z",
+      "data": "2026-12-23T11:24:37.000Z",
       "c": "Consoles",
       "img": "",
       "orig": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWHNWVlZIdEU2TktOYXNtSWNtU1NtUDJjRUY4V0NlejdKYzN2eVYzcHZrejZRc1ZhWjlERzNqZU5GeEZub0d6dGpfdU1udWFycTBSaVVfcmV2SHd5a0tza2Vja05IYWk3Yi05dEdGbTZYTEFWazQ5WHg0WXlocDRYYzlsZHFuNXFWc21jTk1TX2tNVnhqTmhGY0c0NEp4ZVpmajY1RC1R?oc=5"
@@ -42,16 +52,6 @@
       "orig": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcXViRk1randrZkxoMUtfaXRXdXhVVUVsc2g3Sm1udGFKZnNMTFBnYm85WGptNGNMVGRuY0pTRk5hUUp1OVpDcjBrUk0wMS1GckJDaTVfWGZNbVQtMlNvV2xhNEZFb0c5MkJhS2ktOTMxRzU3bTFvVHVla091R3F2OUluTHFqWGM?oc=5"
     },
     {
-      "t": "Inazuma Eleven RE é adiado para 2027",
-      "d": "",
-      "link": "https://www.nintendoblast.com.br/2026/12/inazuma-eleven-re-adiado-para-202.html",
-      "fonte": "Nintendo Blast",
-      "data": "2026-12-23T10:39:16.000Z",
-      "c": "Geral",
-      "img": "",
-      "orig": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcHBhdWxSM0hCUFdkSWRpTllKWlZiU3F4ZEpzcEk4NkF6ZF9tR2dkQU14MmhGaEtmbG1uQ3FXOUpWWmpYeFpUZzZTRzhTdkJoYzZoTThZSXVzUWN1WUVRQXlEZXg2aTlLWXI1a3lHQTNOYk5tQWFaOWxOUnYwTk5LRkJlQVVWdw?oc=5"
-    },
-    {
       "t": "Fã de LEGO quer montar conjunto de O Senhor dos Anéis, mas encontra uma peça que pertence ao PlayStation",
       "d": "Tom de cinza pode ter sido responsável pelo erro A fabricante dinamarquês permite a intercambialidade de peças entre diferentes modelos, mas não foi esse o caso desta vez.",
       "link": "https://br.ign.com/lego/158717/fa-de-lego-quer-montar-conjunto-de-o-senhor-dos-aneis-mas-encontra-uma-peca-que-pertence-ao-playstat",
@@ -68,6 +68,26 @@
       "data": "2026-12-23T09:00:28.000Z",
       "c": "PC",
       "img": "https://sm.ign.com/ign_br/screenshot/default/amanz-wlxbhskw7du-unsplash_kzsg.jpg"
+    },
+    {
+      "t": "Steam revela os jogos mais vendidos da semana no PC; veja o ranking",
+      "d": "",
+      "link": "https://www.adrenaline.com.br/games/pc-games/steam-revela-os-jogos-mais-vendidos-da-semana-no-pc-veja-o-ranking-2/",
+      "fonte": "Adrenaline",
+      "data": "2026-12-23T00:14:00.000Z",
+      "c": "PC",
+      "img": "https://www.adrenaline.com.br/wp-content/uploads/2023/12/elden-ring-malenia.jpg",
+      "orig": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQS0dXYTlURGJTZWd3WC1laFl2NUU1NUJ6NkxCZ3QwblNWMDdEejJPSGt1LTE2U0Iya3ozSVAyVnJoZzhZdGdDbE1zeUx1OGNNSERoZVo2aWFER2JlVkhTT2RSQXZZN05kWW5QMGJKMG1aTDlKZWNZNng0VVVyV252Mm5QSUVDWGVjcGtFeVFqaWd3enJrOWxEUzRYcTl4TEp4QTNOOXg2RU1yZm12dlJnNWQ0OWc?oc=5"
+    },
+    {
+      "t": "Jogo Dungeon Crawler para PC de graça hoje - resgate agora!",
+      "d": "",
+      "link": "https://www.adrenaline.com.br/games/pc-games/jogo-dungeon-crawler-para-pc-de-graca-hoje-resgate-agora/",
+      "fonte": "Adrenaline",
+      "data": "2026-12-22T19:53:00.000Z",
+      "c": "Ofertas",
+      "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/dungeon-crawler.webp",
+      "orig": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObUFyeTExUnh1MDQyc0ZWNmZsQ0JFUndFdS1CTXhLdGVyM05sWFNwTDExbEQzdDNHaGJmLVAwVTJ4N01MUkpaamU5dnNtUVRaRE0tWUtVNzczM09NVEJENXFUQUJYbkhUNXlSNHFhNUJIQm11M2R1TmY0LUdKLUxqY2xrSkNCUXZXSWtTZlJNMExQbjB1YjlGWlZZbHNjNUstcy1faQ?oc=5"
     },
     {
       "t": "Todos os easter eggs, personagens, inimigos e menções a outros jogos no primeiro trailer do live-action de The Legend of Zelda",
@@ -185,7 +205,7 @@
       "data": "2026-12-22T14:35:00.000Z",
       "c": "Consoles",
       "img": "https://www.bing.com/th?id=ONUT.HpowvXi-Ai4fD_llpkAVOA&pid=News",
-      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2bafc83b3d47e6b9d771f6612dfaa1&url=https%3a%2f%2fcriticalhits.com.br%2fgames%2fnintendo-switch-2-lidera-vendas-de-consoles-em-2026-nos-eua-reino-unido-e-japao%2f&c=2649834251893880800&mkt=pt-br"
+      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2bb6d9e9244e519d7ed5ea2e89926d&url=https%3a%2f%2fcriticalhits.com.br%2fgames%2fnintendo-switch-2-lidera-vendas-de-consoles-em-2026-nos-eua-reino-unido-e-japao%2f&c=2649834251893880800&mkt=pt-br"
     },
     {
       "t": "Os filmes mais pirateados da semana via torrent (14 a 20/12)",
@@ -197,6 +217,16 @@
       "img": "https://www.youtube.com/embed/OCvR-nay2K0"
     },
     {
+      "t": "Os 10 melhores jogos de PC em 2026, segundo o Metacritic",
+      "d": "",
+      "link": "https://www.adrenaline.com.br/games/10-melhores-jogos-pc-2026-metacritic-ranking-notas/",
+      "fonte": "Adrenaline",
+      "data": "2026-12-22T13:24:00.000Z",
+      "c": "PC",
+      "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/10-melhores-jogos-pc-2026-metacritic-ranking-notas-12.jpg",
+      "orig": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSXNBeWszQ1ZpUnJlWldwdkNDVlEtNDRMdXdRVnJVVmlqR3h0SzlrRU1IRGxoUXpmUVc0MExTVnU5bmpDcXlZMTVFaDN6RXNMeWdfQVBGYUEzdEczMFlIbF9Ra0U3ZGNRNkZabm1DdjNqMHozYVUwSWJZa0VKLVpjTnh0bU5ISDgwMW5lQ2RwWjc?oc=5"
+    },
+    {
       "t": "Como jogar Disney Lorcana com a família no Natal",
       "d": "Como jogar Disney Lorcana com a família na ceia: regras para três ou mais jogadores, Pack Rush com a mesa cheia, caixas cooperativas e a logística da noite.",
       "link": "https://flowgames.gg/jogar-disney-lorcana-familia-natal/",
@@ -206,6 +236,16 @@
       "img": "https://flowgames.gg/wp-content/uploads/2026/12/Captura-de-tela-2026-12-16-134809.png"
     },
     {
+      "t": "Jogos da Warner Bros. em oferta na Nuuvem; até 95% de desconto",
+      "d": "",
+      "link": "https://www.adrenaline.com.br/games/pc-games/jogos-da-warner-bros-em-oferta-na-nuuvem-ate-95-de-desconto-11/",
+      "fonte": "Adrenaline",
+      "data": "2026-12-22T13:00:00.000Z",
+      "c": "Ofertas",
+      "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/01/mortal-kombat-conjunto-deus-ancestral.webp",
+      "orig": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZEZ3amxuUXJnM1phR2RwUTVsanVBUGY4dzdFeHpSVjgxcFlQUEFVYmR3dFhfelJKS01OQzZlb3ZCX2JqSzlNcExpWFNJcERGM3J5T3E5MUp2VmlSSTdJSDliSWtodXc3Y1lKeVBxcWtkWmVsbnZyaUdpMEIwYXIyVHBfQWVfeWJYTmR4dU5Ja1EyMExzSXhDMWlSRzhRVHlNazZLTkNKQkdqQUh1?oc=5"
+    },
+    {
       "t": "Xbox apresenta instabilidade nos serviços nesta terça (22)",
       "d": "Jogadores do Xbox podem não conseguir fazer login em seus perfis nesta terça (22) devido a instabilidades no serviço",
       "link": "https://flowgames.gg/xbox-apresenta-instabilidade-servicos-nesta-terca-22/",
@@ -213,6 +253,16 @@
       "data": "2026-12-22T12:24:13.000Z",
       "c": "Consoles",
       "img": "https://flowgames.gg/wp-content/uploads/2026/09/image-20-2.jpg"
+    },
+    {
+      "t": "Seu jogo está engasgando? Ferramenta gratuita ajuda a descobrir o motivo",
+      "d": "",
+      "link": "https://www.adrenaline.com.br/softwares/seu-jogo-esta-engasgando-ferramenta-gratuita-ajuda-a-descobrir-o-motivo/",
+      "fonte": "Adrenaline",
+      "data": "2026-12-22T02:59:00.000Z",
+      "c": "Geral",
+      "img": "https://www.adrenaline.com.br/wp-content/uploads/2025/08/nova-radeon-rx-9060-e-oficial-mas-so-estara-disponivel-em-sistemas-selecionados-cover-Copia.jpg",
+      "orig": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORmRvV050THBfcFBKQkZkUVBXU0tNM2o2R1pRZ2lXSkwySUhjemw3LVJZTkJkNDhzeTg0X0pEMFhDQ3VoNG9WZjZLel9BWFVJbjRUMVpuMk10LXpVdEV4SHRXOTRPdHBqdnBEd1pWNkxFanlHLVdURFh2X2xxQ3B6NnZLOGhqUHFZYnAtOVF0NEJiT2QzU0FucHhabTFDZlNXUkU5SWtzY3FqaHl4UnJxcGFR?oc=5"
     },
     {
       "t": "A 1312 Interactive quer lançar 7 jogos até o meio de 2027!",
@@ -231,55 +281,6 @@
       "data": "2026-12-21T17:56:25.000Z",
       "c": "Geral",
       "img": "https://flowgames.gg/wp-content/uploads/2026/12/evo-brazil-2027-camisa.jpg"
-    },
-    {
-      "t": "IO Interactive e Amazon anunciam sequência de 007 First Light",
-      "d": "Sequência foi confirmada após ótima recepção de 007 First Light",
-      "link": "https://flowgames.gg/oficial-007-first-light-tem-sequencia-em-producao/",
-      "fonte": "Flow Games",
-      "data": "2026-12-21T14:48:16.000Z",
-      "c": "Lançamentos",
-      "img": "https://flowgames.gg/wp-content/uploads/2025/09/007_keyart_1920-1080-clean.jpg"
-    },
-    {
-      "t": "Confira os 9 jogos de videogame mais aguardados de 2027",
-      "d": "Depois dos lançamentos de 2026 na indústria dos videogames, o calendário de 2027 traz títulos como \"Fable\", \"Tomb Raider\", \"Resident Evil\", \"Kirby\" e \"Final Fantasy VII\" ...",
-      "link": "https://www.opovo.com.br/vidaearte/guia-vidaearte/2026/12/21/confira-os-9-jogos-de-videogame-mais-aguardados-de-2027.html",
-      "fonte": "Bing Notícias – Games",
-      "data": "2026-12-21T08:03:00.000Z",
-      "c": "Lançamentos",
-      "img": "https://www.bing.com/th?id=ONUT.hkg2TustsqcW4b_s5fejGA&pid=News",
-      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2bafc83b3d47e6b9d771f6612dfaa1&url=https%3a%2f%2fwww.opovo.com.br%2fvidaearte%2fguia-vidaearte%2f2026%2f12%2f21%2fconfira-os-9-jogos-de-videogame-mais-aguardados-de-2027.html&c=17838394401789339188&mkt=pt-br"
-    },
-    {
-      "t": "10 jogos que podiam ter chegado ao Nintendo Switch 2 em 2026",
-      "d": "O ano de 2026 foi repleto de grandes lançamentos e experiências marcantes para quase todos os jogadores. Quando dizemos “quase”, é importante lembrar quem foi e ...",
-      "link": "https://canaltech.com.br/games/jogos-podiam-ter-lancado-nintendo-switch-2-2026/",
-      "fonte": "Bing Notícias – Games",
-      "data": "2026-12-20T13:30:00.000Z",
-      "c": "Consoles",
-      "img": "https://www.bing.com/th?id=ONUT.xTTVFe8Gg5-EdNl_yQ2ePg&pid=News",
-      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2bafc83b3d47e6b9d771f6612dfaa1&url=https%3a%2f%2fcanaltech.com.br%2fgames%2fjogos-podiam-ter-lancado-nintendo-switch-2-2026%2f&c=11855795341403764267&mkt=pt-br"
-    },
-    {
-      "t": "XBOX em 2026: como foi o ano da Microsoft nos videogames",
-      "d": "O XBOX tem passado por anos instáveis, para dizer o mínimo. A marca começou muito bem na geração, mas logo foi perdendo o fôlego, especialmente em meados de 202 ...",
-      "link": "https://canaltech.com.br/games/xbox-como-foi-ano-2026-videogames/",
-      "fonte": "Bing Notícias – Games",
-      "data": "2026-12-18T18:00:00.000Z",
-      "c": "Consoles",
-      "img": "https://www.bing.com/th?id=ONUT.eF9Q2_zh4FQgA4ChkTJxQw&pid=News",
-      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2bafc83b3d47e6b9d771f6612dfaa1&url=https%3a%2f%2fcanaltech.com.br%2fgames%2fxbox-como-foi-ano-2026-videogames%2f&c=11349715038512779433&mkt=pt-br"
-    },
-    {
-      "t": "GTA 6 registra o maior lançamento de um videogame da história dos Estados Unidos",
-      "d": "GTA 6 registra o maior lançamento da história dos EUA em receita de vendas. Confira os números da Circana e o impacto no mercado de games.",
-      "link": "https://olhardigital.com.br/2026/12/18/games-e-consoles/gta-6-maior-lancamento-historia-estados-unidos-vendas/",
-      "fonte": "Bing Notícias – Games",
-      "data": "2026-12-18T05:00:00.000Z",
-      "c": "Lançamentos",
-      "img": "https://img.odcdn.com.br/wp-content/uploads/2026/12/Jason_and_Lucia_Motel_landscape-1.jpg",
-      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2bafc83b3d47e6b9d771f6612dfaa1&url=https%3a%2f%2folhardigital.com.br%2f2026%2f12%2f18%2fgames-e-consoles%2fgta-6-maior-lancamento-historia-estados-unidos-vendas%2f&c=4834110905244615138&mkt=pt-br"
     }
   ],
   "videos": [
