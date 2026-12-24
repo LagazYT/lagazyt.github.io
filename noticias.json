@@ -1,6 +1,66 @@
 {
-  "atualizadoEm": "2026-12-24T16:12:21.608Z",
+  "atualizadoEm": "2026-12-24T16:42:30.638Z",
   "noticias": [
+    {
+      "t": "Die in the Dungeon é lançado para Xbox Series X|S e PC",
+      "d": "",
+      "link": "https://pizzafria.ig.com.br/news/die-in-the-dungeon-xbox/",
+      "fonte": "Pizza Fria",
+      "data": "2026-12-24T16:35:50.000Z",
+      "c": "PC",
+      "img": "https://pizzafria.ig.com.br/wp-content/uploads/2026/12/die-in-the-dungeon-xbox-2.jpg",
+      "orig": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE51a09Vek1wNlhtT1JTZUFoUmVmVWlWdE4xQnAwajVHZ3VBTDhReVBoUUJjWDZTSU1TcVNmSmc0NFQ3dTE1Z1c1ZkNiYTJwQUhHa3I0cFE0VGZUb1Q0NnNOUVFveEZZdG1x?oc=5"
+    },
+    {
+      "t": "Sea of Stars está grátis na Epic Games por 24 horas",
+      "d": "",
+      "link": "https://www.terra.com.br/gameon/sea-of-stars-esta-gratis-na-epic-games-por-24-horas,764e14470ab0b2c28db5db847dc781edf494n23t.html",
+      "fonte": "Terra",
+      "data": "2026-12-24T16:32:00.000Z",
+      "c": "Ofertas",
+      "img": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/24/sea-of-stars-epic-r1g3ry7f525u.jpg",
+      "orig": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQ0JZNVFwa19qY1Q5eWJUS1g2TV9MSnpvb2h5VnVXWHg2UmcyU1N1Q2E4a1I2Q2k4Um1BeGJUUGJISlE3ejRTa0F2QkQ3OUx6RkxpZEpvbWVPMF9BckRGdnY2VGljQVQ1SFh2QXVNMVhlVzlJa0pONDNyNEFPWlkzNi01b3R0dFplN0QwN2lGaFUxOXVyS281UlZ4ZXcxd1pfblp2Nkdab1BsSDFjaUlDMi1rM2VQWjY1N19oTWJXeGtqc3l2bWk4RQ?oc=5"
+    },
+    {
+      "t": "Sea of Stars está de graça para PC na Epic até as 13h desta sexta (25); veja como pegar o RPG",
+      "d": "",
+      "link": "https://epicgeek.com.br/sea-of-stars-gratis-pc-epic-games-store-natal-2026/",
+      "fonte": "EpicGeek",
+      "data": "2026-12-24T16:31:01.000Z",
+      "c": "Ofertas",
+      "img": "https://epicgeek.com.br/wp-content/uploads/2026/12/sea-of-stars-gratis-epic-pc-natal.jpg",
+      "orig": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZHpvcVJrNGc0N0ladUxHRjdaMW5mSno1empWaEVybUhzd3ViaDVsOEVFOFVUeGdNR1UtbnNFckhsbnJ0b1RJZGtDUHotaVZfaUlNSjlxbVd5aWQ0UnQySkxXenhuNlhkbk5TTk1WQ0R4WWdKbXdHdm94b1N3dy1HMQ?oc=5"
+    },
+    {
+      "t": "Jogo Sea of Stars para PC de graça neste Natal - resgate agora!",
+      "d": "",
+      "link": "https://www.adrenaline.com.br/games/pc-games/jogo-sea-of-stars-para-pc-de-graca-neste-natal-resgate-agora/",
+      "fonte": "Adrenaline",
+      "data": "2026-12-24T16:25:00.000Z",
+      "c": "Ofertas",
+      "img": "https://www.adrenaline.com.br/wp-content/uploads/2023/09/Proximo-game-dos-criadores-de-Sea-of-Stars-vai-ter-o-equilibrio-como-tema.jpg",
+      "orig": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNM2JPYzZteFR6aDRFLWFhWTE3XzVYZEdhSlZ2cWQyLUtaT2MxVUl1YlBFWDNtMHhJQVoxUlJYOXR1ZENucTU4YURCT08yRlg3OW9WQ0QwVkZVVmVTZHpsUTRtZGRlUTBxcEpmcTNmeVU0allRU0JGWnZpMV9VZEpsNUNmWHJmOTgxYjBfQ0J4V1d2cW50SWNBMGlWbllJYjdhSkpMNVR0RHpMdw?oc=5"
+    },
+    {
+      "t": "Epic Games Store Mobile libera jogo grátis para Android e iOS nesta véspera de Natal",
+      "d": "",
+      "link": "https://www.tudocelular.com/jogos/noticias/n270337/epic-games-store-mobile-jogo-gratis-24122026.html",
+      "fonte": "TudoCelular.com",
+      "data": "2026-12-24T16:15:57.000Z",
+      "c": "Ofertas",
+      "img": "",
+      "orig": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNHJGeDE4aEFWcEZyb05CQzllY1lfb1ozMGVnNHNDME41M0RKUzVvTEZ1aDVVc0FzdjRjT3BuLUJhZndsQWJnRXl4cVJ4VXQ4b1c3SWhEQnJ5cXdaaWM2cXlWWUtLZ3ZWSFNybk1UUzZpcTN0R0pvYW10MVF1SHNKcUdsVWoxaEphZllfQmVZY3lyM1Zqb0trREhnYVQtc055TkE?oc=5"
+    },
+    {
+      "t": "Nintendo compra controle da PUX, de reconhecimento de imagem",
+      "d": "",
+      "link": "https://www.terra.com.br/gameon/nintendo-compra-controle-da-pux-de-reconhecimento-de-imagem,5cfccf269e3a92880166f55ce8db9a5au3shqby4.html",
+      "fonte": "Terra",
+      "data": "2026-12-24T16:14:00.000Z",
+      "c": "Consoles",
+      "img": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/24/nintendo-logo-s1goc6nbwjsn.jpg",
+      "orig": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNR0pFWGdqaVY5V0h3S0k3aEdHVmVIeUM5Ry0xbUtFXzdka20tUlFlVWpsN2w5UTdGVWtuZ091TXJ3cnBYSWR2d0lWellMQ1o0SVpCcHJKcmZScVNpeFN2Q3lZU0FvSHdBelBrRThOSFRWYTVxR1BETkZIclZlb0F2OUF2TTN5ZzJJQkYwb1VEVWtaOGNyRkhhU01YMlgxUTlhRDZhdDRRLWxTTDhWZnQ1cl95OUdCT2pVYkI4MkJ2NTYyUnRvcUI5VC1BY3k5NFlNdVU0?oc=5"
+    },
     {
       "t": "Sea of Stars é o 8º jogo de Natal grátis da Epic Games Store!",
       "d": "Visite a Epic Games Store para baixar agora mesmo o jogo grátis Sea of Stars",
@@ -9,26 +69,6 @@
       "data": "2026-12-24T16:10:11.000Z",
       "c": "Ofertas",
       "img": "https://flowgames.gg/wp-content/uploads/2023/08/image-2023-08-28T102214.950-1044x587.jpg"
-    },
-    {
-      "t": "Com alta de 74%, videogames são os presentes mais vendidos do Natal",
-      "d": "",
-      "link": "https://www.metropoles.com/brasil/com-alta-de-74-videogames-sao-os-presentes-mais-vendidos-do-natal",
-      "fonte": "Metrópoles",
-      "data": "2026-12-24T16:07:00.000Z",
-      "c": "Geral",
-      "img": "https://i.metroimg.com/uusERtcOc5MtM3POK2SjlMcrEdb6LtqNZZUyQqRMxq0/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2025/01/06112357/videogame-jogos-jogar.jpg",
-      "orig": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOanJ6aHhVQVVmbDlENFpGcktqNW1vNVBnVmF6YmZjX0psUExCaG55dGpTTjNEUzVDRDA2YmI2RFJmbTFQQ2NuVTZwRGJsMDA3Q0VFamh2d3JkUnJHWHI3OEp5QXJYOG4ycU5YeHdXc0NrTUF5RUoydTZ0SDJQM3BhLWduVWk1MTJtYjNsd24tMWJwOEk1Q0F5SkJsU004THps?oc=5"
-    },
-    {
-      "t": "Epic Games Store libera o nono jogo grátis misterioso do período natalino de 2026",
-      "d": "",
-      "link": "https://www.tudocelular.com/jogos/noticias/n270333/epic-games-store-jogo-gratis-24122026.html",
-      "fonte": "TudoCelular.com",
-      "data": "2026-12-24T16:03:52.000Z",
-      "c": "Ofertas",
-      "img": "",
-      "orig": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMHBVMHF1ZlA5bGF1N0pCa01felpqVEhLYmNTQWtIVnVrRXJiWTBaUnYxWFJaenVYWWJ1dFgtOUNaQTlpaVlpTmR2bE9QV2lZLTRlOElPVHRlM2Nmc19sTkNSS0pDX01mTDcxT3g3RTM5eXFKRHlxYnRwQUFJV1diNlR2dnFMQ0NGMmpXY2NZdk82UFNDZHY0Rw?oc=5"
     },
     {
       "t": "Epic Games traz 15 jogos GRÁTIS no fim de 2026; veja lista COMPLETA",
@@ -56,36 +96,6 @@
       "data": "2026-12-24T16:00:30.000Z",
       "c": "Lançamentos",
       "img": "https://sm.ign.com/ign_br/screenshot/default/re-20261221-111923-0000_cpvf.jpg"
-    },
-    {
-      "t": "7 consoles temáticos de Zelda mais bonitos",
-      "d": "",
-      "link": "https://canaltech.com.br/games/consoles-tematicos-zelda-mais-bonitos/",
-      "fonte": "Canaltech",
-      "data": "2026-12-24T16:00:00.000Z",
-      "c": "Geral",
-      "img": "https://tl.ctcdn.com.br/W4FatJtDEMQiGIkZzVOcxFI9t9A=/1200x675/smart/filters:format(webp):quality(85)/d3d3e06e-cdf2-4b25-ac14-e82d3be06ef1.png",
-      "orig": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAwTEJlTE96SkJRbS1MeWtRRG5mRlBEU1RkR2dSLUVDRXpZR0s1YlNidGJWUE1xRHA3bjFtWjBiTWNMTkpJTUhPQUlsaEhFSFY2cUpzaVNCNjc1a1h3eFJHYnFTUy1XZWF6UVNxQlU5Zk81QkNrcjdmXw?oc=5"
-    },
-    {
-      "t": "5 Games para brigar com a família no Natal",
-      "d": "",
-      "link": "https://www.omelete.com.br/games/5-games-para-brigar-com-a-familia-no-natal",
-      "fonte": "Omelete",
-      "data": "2026-12-24T15:26:00.000Z",
-      "c": "Geral",
-      "img": "https://cdn.ome.lt/gnR_eo3XwB8IJCieIhYCNC6f8fQ=/1200x630/smart/filters:format(webp)/extras/conteudos/imagem_2026-12-24_120348891.png",
-      "orig": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSnhfdDVUcmo0Qk5zMlVNd3FfNUgwSGR3QlhqcWtHaV9PeTdKb3g1Y1J4N0lJOTBHTzNlS0FucmhBMnd5V1Fkd0pBNlRaVzBhZExPdVlBZnRBOEdwX3ptRk85RjRXNlF5SGdVZXEwTHRDOThtUFlLN1JJRlExRlZlWQ?oc=5"
-    },
-    {
-      "t": "Trailer de The Legend of Zelda pode ter batido recorde",
-      "d": "",
-      "link": "https://www.metropoles.com/colunas/metropoles-games/trailer-de-the-legend-of-zelda-pode-ter-batido-recorde",
-      "fonte": "Metrópoles",
-      "data": "2026-12-24T15:17:00.000Z",
-      "c": "Lançamentos",
-      "img": "https://i.metroimg.com/u_2dz6K2DKWypZLyOtGqkMx3cq8Q6YjQKEiQJ8PXBWI/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/zelda-1.jpg",
-      "orig": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZU5XRmtnenNNWEV4dzFMYkJ3dmN1UHl6ZjZFM3ZHcWVTVTlCNW5qMjM1REI1VVNxbk80d3pzQmEzMUFoMVVESG4wV2Q1MVVrTjctbktHUXFYbjV0SlNhWFdXLVdvS3RkMm5JZnNnUnVDek5QUTVXN1VkMlB3SkVPVUw1a0dYY29uNWJ3cUd5cWl0Sms5ZTRjNGlGdnp5SUZSUmVHS0p5cjlvQQ?oc=5"
     },
     {
       "t": "Oferta natalina: versão do diretor de Death Stranding para PS5 por menos de R$ 100 na Amazon",
@@ -190,16 +200,6 @@
       "img": "https://www.youtube.com/embed/ueMeGOgZUiU"
     },
     {
-      "t": "Jogos da Capcom em oferta na Nuuvem; até 88% de desconto",
-      "d": "",
-      "link": "https://www.adrenaline.com.br/games/pc-games/jogos-da-capcom-em-oferta-na-nuuvem-ate-88-de-desconto-3/",
-      "fonte": "Adrenaline",
-      "data": "2026-12-24T12:09:00.000Z",
-      "c": "Ofertas",
-      "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/08/resident-evil-requiem-5.webp",
-      "orig": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOS2Eta05nUVhjLUtONV8ta3o3WkZ5S1UweGQ1OFd1Ui1rdEFJUVRIQy1rNk9yRnNMU0NvX3VLWFpLbldYRFFILWRmNVpsV2toc0ZjeXpuYTQwV212WFpMUDNMQ01sOExZTnRONXRSMlhUUS1tRElzV09KXy11Uzc1c2xsaGlpakJjY0x6TTBNRzJwMDFoQ2x1NmpDejgwNUlhZTlsSw?oc=5"
-    },
-    {
       "t": "Path of Exile 2 tem uma build que você não precisa apertar nenhum botão, é só simplesmente correr por aí e coletar itens",
       "d": "Com uma configuração bastante incomum para a Caçadora em Path of Exile 2, você pode incinerar sem esforço hordas inteiras de monstros Tenho que admitir que, à medida que vou ficando mais velho,...",
       "link": "https://br.ign.com/path-of-exile-2/158759/path-of-exile-2-tem-uma-build-que-voce-nao-precisa-apertar-nenhum-botao-e-so-simplesmente-correr-por",
@@ -216,26 +216,6 @@
       "data": "2026-12-24T11:00:29.000Z",
       "c": "Lançamentos",
       "img": "https://sm.ign.com/ign_br/feature/i/i-hope-the/i-hope-the-witcher-3-songs-of-the-past-lets-us-say-goodbye-t_p2vy.jpg"
-    },
-    {
-      "t": "Videogames dominam vendas on-line no Natal, e jogos disparam 333%; veja ranking",
-      "d": "Consoles somam R$ 658 milhões na primeira quinzena e impulsionam comércio eletrônico, que caminha para fechar dezembro com receita de R$ 39,8 bilhões, alta de 14,5% comparado ao ano anterior ...",
-      "link": "https://oglobo.globo.com/economia/negocios/noticia/2026/12/24/videogames-dominam-vendas-on-line-no-natal-e-jogos-disparam-333percent-veja-ranking.ghtml",
-      "fonte": "Bing Notícias – Games",
-      "data": "2026-12-24T07:05:00.000Z",
-      "c": "Geral",
-      "img": "https://www.bing.com/th?id=ONUT.w5fxnVbWOtP41Bw1aNI6ww&pid=News",
-      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2d4461f40742ca9b0230f3d82547c9&url=https%3a%2f%2foglobo.globo.com%2feconomia%2fnegocios%2fnoticia%2f2026%2f12%2f24%2fvideogames-dominam-vendas-on-line-no-natal-e-jogos-disparam-333percent-veja-ranking.ghtml&c=5789953857142865454&mkt=pt-br"
-    },
-    {
-      "t": "The Forest Watches fica grátis na Steam e traz terror de 30 minutos",
-      "d": "",
-      "link": "https://gamehall.com.br/the-forest-watches-gratis-steam-terror/",
-      "fonte": "GameHall",
-      "data": "2026-12-23T23:49:10.000Z",
-      "c": "Ofertas",
-      "img": "https://gamehall.com.br/wp-content/uploads/2026/12/ss_563b93e9c723a9abd936eac58f74a3a38f02782b.1920x1080.webp",
-      "orig": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9HcE1qb1RyT3VPMmc0LXIwdmRUYXZHNTFHdUxwd1ZaX3pIWWduTTVaYnNBT09jM3JhOVRkODRmWEIyMk5fTEktN0pFZkFMMF96QTgzRmdPendvTXd1VWE0YmxDUWhCbTRMT0k3elVrZGrSAXhBVV95cUxNN29sU2pvOW9USExhSV9EWnBfZFRsYm1jTTRSOWUzNVhSLVZFNDhEVExnZWI4S3poVjJkRWdWYTRPdjVVOTRMNzZwLUtiTWxwdWJNcUFQU29VZENmRzd1NjFab055RzFYRGZlOHlQdXh5cTRkcGhEbWM?oc=5"
     },
     {
       "t": "Epic Games Store libera o seu 7º jogo de Natal grátis",
@@ -281,6 +261,25 @@
       "data": "2026-12-23T12:44:06.000Z",
       "c": "Geral",
       "img": "https://www.youtube.com/embed/11xwP8pDCL4"
+    },
+    {
+      "t": "Vem mais aí! Hollow Knight Silksong anuncia nova DLC grátis para 2027",
+      "d": "A 2ª DLC de Hollow Knight Silksong, Steelslayer, promete mais conteúdos para o jogo em 2027",
+      "link": "https://flowgames.gg/hollow-knight-silksong-anuncia-nova-dlc-gratis-2027/",
+      "fonte": "Flow Games",
+      "data": "2026-12-23T12:02:08.000Z",
+      "c": "Ofertas",
+      "img": "https://www.youtube.com/embed/CEJm5_Rj8VY"
+    },
+    {
+      "t": "GTA para PS4: porque o jogo roda no Xbox One, mas não no console da Sony",
+      "d": "Vai ter GTA 6 para PS4? Entenda situação do console, Switch 2 e outros Quais as plataformas confirmadas de GTA 6? Por que GTA 6 sai no Xbox One e não no PlayStation 4? Limitações técnicas do PS4...",
+      "link": "https://www.techtudo.com.br/noticias/2026/12/gta-para-ps4-edjogos.ghtml",
+      "fonte": "Bing Notícias – Games",
+      "data": "2026-12-14T02:38:00.000Z",
+      "c": "Consoles",
+      "img": "https://s2-techtudo.glbimg.com/7qq3RwmXztXFgJ9QXGJvvorK4JQ=/3840x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_08fbf48bc0524877943fe86e43087e7a/internal_photos/bs/2026/r/u/uQQxemQ2uLQMEFN1t7jA/gta6-sem-ps4.png",
+      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2d4b7057b54f9e9f295b3481511294&url=https%3a%2f%2fwww.techtudo.com.br%2fnoticias%2f2026%2f12%2fgta-para-ps4-edjogos.ghtml&c=7370000529798263449&mkt=pt-br"
     }
   ],
   "videos": [
