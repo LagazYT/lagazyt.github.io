@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-24T02:14:31.836Z",
+  "atualizadoEm": "2026-12-24T02:44:38.113Z",
   "noticias": [
     {
       "t": "Nintendo traz de volta ícones especiais de 2026 para o Switch Online",
@@ -2919,19 +2919,6 @@
       "link": "https://www.igdb.com/games/oddinary-farm"
     },
     {
-      "t": "Hoa 2",
-      "data": "2026-12-31",
-      "plats": [
-        "Xbox",
-        "Switch 2",
-        "PC",
-        "PS5"
-      ],
-      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobqpz.jpg",
-      "hype": 2,
-      "link": "https://www.igdb.com/games/hoa-2"
-    },
-    {
       "t": "Invisum Piscium",
       "data": "2026-12-31",
       "plats": [
@@ -4647,6 +4634,16 @@
       "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocmbb.jpg",
       "hype": 1,
       "link": "https://www.igdb.com/games/sunset-artisan-chocolate"
+    },
+    {
+      "t": "Game Quest: The Backlog Battler",
+      "data": "2027-02-02",
+      "plats": [
+        "PC"
+      ],
+      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaerx.jpg",
+      "hype": 1,
+      "link": "https://www.igdb.com/games/game-quest-the-backlog-battler"
     }
   ],
   "musicas": []
