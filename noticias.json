@@ -1,6 +1,15 @@
 {
-  "atualizadoEm": "2026-12-23T23:43:51.170Z",
+  "atualizadoEm": "2026-12-24T00:13:58.586Z",
   "noticias": [
+    {
+      "t": "Novo jogo grátis misterioso da Epic Games já está disponível; resgate agora (23)",
+      "d": "",
+      "link": "https://www.estadao.com.br/tecmundo/voxel/novo-jogo-gratis-misterioso-da-epic-games-ja-esta-disponivel-resgate-agora-23/",
+      "fonte": "TecMundo",
+      "data": "2026-12-24T00:00:00.000Z",
+      "c": "Ofertas",
+      "img": "https://www.estadao.com.br/resizer/v2/WYEQTQCGABH63FGSK4WRXXYKSA.jpg?quality=80&auth=6ab5d75f07365498a32c9e4ee29f166ba9efb02a245abc9645c195961634130e&width=710"
+    },
     {
       "t": "Babel chega ao catálogo da Nuntius Games para PC e consoles",
       "d": "",
@@ -40,16 +49,6 @@
       "c": "Geral",
       "img": "https://universonintendo.com/wp-content/uploads/2025/12/Hollow-Knight-Silksong-–-DLC-Sea-of-Sorrow.jpg",
       "orig": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQnFkWUZYVVFuYVpueE5xUFBSbXJBU19ZLWpSdjRqZlQ2NVdIMTY1cmt2SklPSDJNM0FUVVRwVWJ4TmJYcmVNUm9YTU1Vd0FPSW0xamtBdGJxY2Mydl9BSGp6eGwwQXFJZXY2RmRlSE1vYk11NDlIVHdLOWN3ZGk4NGtDQ1FJSlZvODMxd2JrR29nV1RLai1OeURJdnRHbWxKcGNCVHhOZkRxZll1RVZfUXF6NWZrMHc?oc=5"
-    },
-    {
-      "t": "Control Resonant e mais jogos de Xbox com até 95% OFF; confira",
-      "d": "",
-      "link": "https://www.estadao.com.br/em-alta/tecmundo/voxel/control-resonant-e-mais-jogos-de-xbox-com-ate-95-off-confira/",
-      "fonte": "Estadão",
-      "data": "2026-12-23T22:33:38.000Z",
-      "c": "Consoles",
-      "img": "https://www.estadao.com.br/resizer/v2/ERTZQCCJCFBUZPQOGKKS2QQVOA.jpg?quality=80&auth=67e2ad1e704377914f68f2a21d9b07693aec096c8dc57d269605b4da3243582a&width=1200&height=630&smart=true",
-      "orig": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPelhQNUZqaGtIRTFJbzdneFppaDU2WWh2bmlLaEhmSC11QU93Rkc1cGR2MG5QTjlkSkJfSUJ4TXZzLXlhMzNkZlc1X1JDdXdXMUt5YVZ6dHFodWpSM0RRUlAzZXdFNzRDZmtvOWxJX09WcEhGazd3WUFCU1k4T0NOaEN2LVNkd2oyRkdjTnNQX0hWMlBQZU9XQlR6RjlNZ28wNWh0TURQLXQyaEhpdTFwTA?oc=5"
     },
     {
       "t": "IGN (K-Pop): K-drama ou videogame?",
@@ -487,22 +486,12 @@
       "id": "ItfN9mTJiJY",
       "t": "ELDEN RING - COMO PEGAR A ALGEMA DE MOHG | ATUALIZADO 2025!",
       "data": "2024-07-16T15:30:04Z",
-      "views": 3891,
+      "views": 3893,
       "img": "https://i.ytimg.com/vi/ItfN9mTJiJY/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=ItfN9mTJiJY"
     }
   ],
   "lancamentos": [
-    {
-      "t": "Dendron 64",
-      "data": "2026-12-24",
-      "plats": [
-        "PC"
-      ],
-      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocmpc.jpg",
-      "hype": 1,
-      "link": "https://www.igdb.com/games/dendron-64"
-    },
     {
       "t": "No More BzZz",
       "data": "2026-12-29",
@@ -4647,6 +4636,16 @@
       "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc2a7.jpg",
       "hype": 2,
       "link": "https://www.igdb.com/games/calame"
+    },
+    {
+      "t": "Sunset Artisan Chocolate",
+      "data": "2027-02-01",
+      "plats": [
+        "PC"
+      ],
+      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocmbb.jpg",
+      "hype": 1,
+      "link": "https://www.igdb.com/games/sunset-artisan-chocolate"
     }
   ],
   "musicas": []
