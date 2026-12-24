@@ -1,6 +1,15 @@
 {
-  "atualizadoEm": "2026-12-24T07:16:02.686Z",
+  "atualizadoEm": "2026-12-24T07:46:08.320Z",
   "noticias": [
+    {
+      "t": "Night Delivery chega ao Switch 2 e Switch no Japão com final inédito",
+      "d": "",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUGRhaDVqbHU5LWJXOFJqX2dCTFlReTJSdnBJRmlMWGs0eERwT3M0Rm1POU02dENLVVA5U1RZd2sxZ3Y3a19uQ2dadTBpOGtHSGtOVnBHcVBhUi15c3FkdF91RmRqTGMzMlZaT1RrZ2owUmdaRjduYWFkOWNRSUJCbHM4aVRFY1BoMl8wNGFDM09YUmUwLTMtWl85U3I3WTg?oc=5",
+      "fonte": "Universo Nintendo",
+      "data": "2026-12-24T07:15:28.000Z",
+      "c": "Consoles",
+      "img": ""
+    },
     {
       "t": "Helle’s Undersea City Project será lançado para o Switch em 7 de janeiro no Japão",
       "d": "",
@@ -40,16 +49,6 @@
       "c": "Consoles",
       "img": "https://universonintendo.com/wp-content/uploads/2026/10/Rhythm-Doctor-KEYART-7.jpg",
       "orig": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMWdpVFppS0hWWTFIdjZEdzZHMVFRdW5sLTZLNDRSZEVzWFVNU2NmVmNVUGtmYkhSMUlPbjZrZ2ZuOUp6TzI1SGdBck51OTVIVWduSWhxbUJBSGpaLWI5dVJLSnctSmpSS0ZhMW1KbURLVF9kUkFMWGJNVVgyRkR0czBLd3o2aEIxUVIwRlZ1VzRJOTVWQ0ZDOGRTWnY5VTQ3T0lr?oc=5"
-    },
-    {
-      "t": "Shikhondo: Blue Pieta ganha data para lançamento físico no Japão",
-      "d": "",
-      "link": "https://universonintendo.com/shikhondo-blue-pieta-ganha-data-para-lancamento-fisico-no-japao/",
-      "fonte": "Universo Nintendo",
-      "data": "2026-12-24T04:29:42.000Z",
-      "c": "Lançamentos",
-      "img": "https://universonintendo.com/wp-content/uploads/2026/12/Shikhondo-Blue-Pieta-KEYART.jpg",
-      "orig": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcmJMWkM1TGpBak1pV0FibEVyYjAtSHQ2ZXZ3Q1p6VVlOVTJDTVRwczFMMTc2bnZCZC1QTzhMd19KWEVZWk5LcUdfOEwtZzA2a1ozejRsZlBFcW4taHJsUGt6bGp3NTIySlRiU2JmdWhTa0h4dFBWeFRXemVQc1pwc3NaZHo3cVctTVU5c2ZKeVdDb3oxR2xVWQ?oc=5"
     },
     {
       "t": "The Forest Watches fica grátis na Steam e traz terror de 30 minutos",
@@ -254,16 +253,6 @@
       "img": "https://www.youtube.com/embed/CEJm5_Rj8VY"
     },
     {
-      "t": "Videogame portátil: 7 opções para comprar neste Natal",
-      "d": "Lista reúne consoles que funcionam em qualquer lugar para presentear neste Natal, com preços a partir de R$ 218; confira modelos de Nintendo, Asus, Lenovo e mais ...",
-      "link": "https://www.techtudo.com.br/listas/2026/12/videogame-portatil-7-opcoes-para-comprar-neste-natal-edqualcomprarjg.ghtml",
-      "fonte": "Bing Notícias – Games",
-      "data": "2026-12-23T01:00:00.000Z",
-      "c": "Consoles",
-      "img": "https://www.bing.com/th?id=ONUT.Otm97ap05QD62x5HMwingA&pid=News",
-      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2cc6b0d02f47be9a7a70c938b5295e&url=https%3a%2f%2fwww.techtudo.com.br%2flistas%2f2026%2f12%2fvideogame-portatil-7-opcoes-para-comprar-neste-natal-edqualcomprarjg.ghtml&c=11715350403027139837&mkt=pt-br"
-    },
-    {
       "t": "Pragmata ganha nova DLC grátis para fechar o ano bem",
       "d": "Pragmata ganha DLC temática de Cup Noodles com skins para Hugh e Diana",
       "link": "https://flowgames.gg/pragmata-skins-dlc-cup-noodles-download/",
@@ -280,6 +269,15 @@
       "data": "2026-12-22T16:16:33.000Z",
       "c": "Ofertas",
       "img": "https://www.youtube.com/embed/gBz5NZfXCw4"
+    },
+    {
+      "t": "Filme de The Legend of Zelda ganha trailer espetacular",
+      "d": "Filme chega aos cinemas em 30 de abril de 2027",
+      "link": "https://flowgames.gg/filme-the-legend-of-zelda-ganha-trailer-espetacular/",
+      "fonte": "Flow Games",
+      "data": "2026-12-22T14:43:40.000Z",
+      "c": "Lançamentos",
+      "img": "https://www.youtube.com/embed/wYCyTf-ljz8"
     }
   ],
   "videos": [
@@ -295,7 +293,7 @@
       "id": "xbr8w0tzNIQ",
       "t": "UBISOFT CONNECT SEM CONEXÃO COM A INTERNET | VEJA COMO RESOLVER!",
       "data": "2025-10-28T21:13:29Z",
-      "views": 8729,
+      "views": 8730,
       "img": "https://i.ytimg.com/vi/xbr8w0tzNIQ/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=xbr8w0tzNIQ"
     },
@@ -463,7 +461,7 @@
       "id": "ugGDjTdbvpU",
       "t": "MELHOR ARMA PARA MAELLE APÓS O NERF | EXPEDITION 33!",
       "data": "2025-05-13T17:30:14Z",
-      "views": 5585,
+      "views": 5586,
       "img": "https://i.ytimg.com/vi/ugGDjTdbvpU/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=ugGDjTdbvpU"
     },
@@ -471,7 +469,7 @@
       "id": "uOAqwQcFWjs",
       "t": "PICTO INSANO CAUSE 100% DE QUEBRA NO INIMIGO | EXPEDITION 33!",
       "data": "2025-05-12T21:01:03Z",
-      "views": 2474,
+      "views": 2475,
       "img": "https://i.ytimg.com/vi/uOAqwQcFWjs/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=uOAqwQcFWjs"
     },
@@ -487,7 +485,7 @@
       "id": "ItfN9mTJiJY",
       "t": "ELDEN RING - COMO PEGAR A ALGEMA DE MOHG | ATUALIZADO 2025!",
       "data": "2024-07-16T15:30:04Z",
-      "views": 3893,
+      "views": 3894,
       "img": "https://i.ytimg.com/vi/ItfN9mTJiJY/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=ItfN9mTJiJY"
     }
