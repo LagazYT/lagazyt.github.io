@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-24T07:46:08.320Z",
+  "atualizadoEm": "2026-12-24T08:16:15.350Z",
   "noticias": [
     {
       "t": "Night Delivery chega ao Switch 2 e Switch no Japão com final inédito",
@@ -51,15 +51,6 @@
       "orig": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMWdpVFppS0hWWTFIdjZEdzZHMVFRdW5sLTZLNDRSZEVzWFVNU2NmVmNVUGtmYkhSMUlPbjZrZ2ZuOUp6TzI1SGdBck51OTVIVWduSWhxbUJBSGpaLWI5dVJLSnctSmpSS0ZhMW1KbURLVF9kUkFMWGJNVVgyRkR0czBLd3o2aEIxUVIwRlZ1VzRJOTVWQ0ZDOGRTWnY5VTQ3T0lr?oc=5"
     },
     {
-      "t": "The Forest Watches fica grátis na Steam e traz terror de 30 minutos",
-      "d": "",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9HcE1qb1RyT3VPMmc0LXIwdmRUYXZHNTFHdUxwd1ZaX3pIWWduTTVaYnNBT09jM3JhOVRkODRmWEIyMk5fTEktN0pFZkFMMF96QTgzRmdPendvTXd1VWE0YmxDUWhCbTRMT0k3elVrZGrSAXhBVV95cUxNN29sU2pvOW9USExhSV9EWnBfZFRsYm1jTTRSOWUzNVhSLVZFNDhEVExnZWI4S3poVjJkRWdWYTRPdjVVOTRMNzZwLUtiTWxwdWJNcUFQU29VZENmRzd1NjFab055RzFYRGZlOHlQdXh5cTRkcGhEbWM?oc=5",
-      "fonte": "GameHall",
-      "data": "2026-12-23T23:49:10.000Z",
-      "c": "Ofertas",
-      "img": ""
-    },
-    {
       "t": "IGN (K-Pop): K-drama ou videogame?",
       "d": "Desafiamos a gente mesma a adivinhar quatro sinopses sem saber o nome; e o resultado surpreendeu demais! 🎮📺 A ação frenética de Uma Loja para Assassinos, o clima de cozy game de Amor, Doce Amor,...",
       "link": "https://br.ign.com/cinema-tv/158804/ign-k-pop-k-drama-ou-videogame",
@@ -94,46 +85,6 @@
       "data": "2026-12-23T18:39:15.000Z",
       "c": "Ofertas",
       "img": "https://sm.ign.com/ign_br/news/s/stellar-bl/stellar-blade-2-wont-be-published-by-sony-potentially-hintin_sm2q.jpg"
-    },
-    {
-      "t": "Hawked: data de lançamento, plataformas, review e notícias",
-      "d": "",
-      "link": "https://criticalhits.com.br/hubs/jogos/hawked/",
-      "fonte": "Critical Hits",
-      "data": "2026-12-23T18:36:34.000Z",
-      "c": "Lançamentos",
-      "img": "https://images.igdb.com/igdb/image/upload/t_1080p/ar24n7.jpg",
-      "orig": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5sbjQyRU84eHc0ZFFtVmZRa19HSVpTbC12a0FseDJCOW56VWktblZDQjd1X1hyNlJwamZXdTJEaFdtNlVJTFdSZC1Lb3B1LW5hU3J5c0FVd1ZuUQ?oc=5"
-    },
-    {
-      "t": "Assassin's Creed 3: data de lançamento, plataformas, review e notícias",
-      "d": "",
-      "link": "https://criticalhits.com.br/hubs/jogos/assassins-creed-3/",
-      "fonte": "Critical Hits",
-      "data": "2026-12-23T18:36:34.000Z",
-      "c": "Lançamentos",
-      "img": "https://images.igdb.com/igdb/image/upload/t_1080p/nl8cteiookvfx563sp7j.jpg",
-      "orig": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1xZmJPcE1FTC1JOXVHNVotQS1Yd3E3N2lkNkN0VnZZbXhxTFc1Tk9Rd05RUFFhNUFuRS1EUGQwRTBIa04wOV94eFlxOFk2MzA4clNOaDFyT0dCVzZ4OHlwSEZOSnpISkp4?oc=5"
-    },
-    {
-      "t": "Resident Evil Veronica: data de lançamento, plataformas, review e notícias",
-      "d": "",
-      "link": "https://criticalhits.com.br/hubs/jogos/resident-evil-veronica/",
-      "fonte": "Critical Hits",
-      "data": "2026-12-23T18:36:33.000Z",
-      "c": "Lançamentos",
-      "img": "https://images.igdb.com/igdb/image/upload/t_1080p/ar77by.jpg",
-      "orig": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9zaTNUeGV1Xy1aUXlkakJoaUFWeHMwY2M4dGdham51MHh6RUtYWm1ERWdNSGhPMDcxYnV0d1BndXRJcUxQOUQxclRHZ0huLVoyZzNEb2J4Y1FiR2hvU3kxWmlLRzhhZGppVnVfOWozWQ?oc=5"
-    },
-    {
-      "t": "Friday the 13th: The Game: data de lançamento, plataformas, review e notícias",
-      "d": "",
-      "link": "https://criticalhits.com.br/hubs/jogos/friday-the-13th-the-game/",
-      "fonte": "Critical Hits",
-      "data": "2026-12-23T18:36:00.000Z",
-      "c": "Lançamentos",
-      "img": "https://images.igdb.com/igdb/image/upload/t_1080p/ar4cu.jpg",
-      "orig": "https://news.google.com/rss/articles/CBMickFVX3lxTE9iMFFqT0xFTGRqQzN5S18zV1gyd3lGX3RBZVJ2LVF3OWVEZmFtRHNrbmlIRlEtNTR4VDNkNnI1bDJMTVBDTElpdkZnekRNWmRmamNpcGhNT0NBT2FQb09WVnBKdXNmY0ZRM1VxbnZkcFNBdw?oc=5"
     },
     {
       "t": "Epic Games Store libera o seu 7º jogo de Natal grátis",
@@ -278,6 +229,56 @@
       "data": "2026-12-22T14:43:40.000Z",
       "c": "Lançamentos",
       "img": "https://www.youtube.com/embed/wYCyTf-ljz8"
+    },
+    {
+      "t": "GTA para PS4: porque o jogo roda no Xbox One, mas não no console da Sony",
+      "d": "Vai ter GTA 6 para PS4? Entenda situação do console, Switch 2 e outros Quais as plataformas confirmadas de GTA 6? Por que GTA 6 sai no Xbox One e não no PlayStation 4? Limitações técnicas do PS4...",
+      "link": "https://www.techtudo.com.br/noticias/2026/12/gta-para-ps4-edjogos.ghtml",
+      "fonte": "Bing Notícias – Games",
+      "data": "2026-12-14T02:38:00.000Z",
+      "c": "Consoles",
+      "img": "https://s2-techtudo.glbimg.com/7qq3RwmXztXFgJ9QXGJvvorK4JQ=/3840x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_08fbf48bc0524877943fe86e43087e7a/internal_photos/bs/2026/r/u/uQQxemQ2uLQMEFN1t7jA/gta6-sem-ps4.png",
+      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2cd4cb03b84ca6999b4c57995626d5&url=https%3a%2f%2fwww.techtudo.com.br%2fnoticias%2f2026%2f12%2fgta-para-ps4-edjogos.ghtml&c=7370000529798263449&mkt=pt-br"
+    },
+    {
+      "t": "Tietê Plaza recebe exposição inédita do Museu do Videogame",
+      "d": "São Paulo receberá o Museu do Videogame, exposição itinerante do Brasil que resgata a história dos videogames, no Tietê Plaza entre os dias 7 de fevereiro a 1º de março de 2026. Com entrada...",
+      "link": "https://br.ign.com/games/150604/news/tiete-plaza-recebe-exposicao-inedita-do-museu-do-videogame",
+      "fonte": "Bing Notícias – Games",
+      "data": "2026-02-05T05:46:00.000Z",
+      "c": "Geral",
+      "img": "https://sm.ign.com/t/ign_br/screenshot/default/blob_exh2.1200.png",
+      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2cd4cb03b84ca6999b4c57995626d5&url=https%3a%2f%2fbr.ign.com%2fgames%2f150604%2fnews%2ftiete-plaza-recebe-exposicao-inedita-do-museu-do-videogame&c=17418328602887826805&mkt=pt-br"
+    },
+    {
+      "t": "Adicione ou remova cidades para acompanhar alertas",
+      "d": "Na ordem natural das coisas, tudo tem seu início, meio e fim. Na indústria gamer não é diferente, já que a evolução das tecnologias fez com que os consoles chegasssem até o nível atual de excelência.",
+      "link": "https://www.otempo.com.br/tecnologia-e-games/2025/6/17/nintendo-playstation-e-xbox-os-videogames-ja-caminham-para-a-nova-geracao",
+      "fonte": "Bing Notícias – Games",
+      "data": "2025-06-19T12:48:00.000Z",
+      "c": "Lançamentos",
+      "img": "",
+      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2cd4cb03b84ca6999b4c57995626d5&url=https%3a%2f%2fwww.otempo.com.br%2ftecnologia-e-games%2f2025%2f6%2f17%2fnintendo-playstation-e-xbox-os-videogames-ja-caminham-para-a-nova-geracao&c=15220045915208673651&mkt=pt-br"
+    },
+    {
+      "t": "Nintendo, Xbox e PlayStation: veja quais são os jogos exclusivos de cada videogame",
+      "d": "Ao longo de sua história, a indústria dos jogos eletrônicos sempre contou com uma grande variedade de empresas fornecendo produtos e serviços. Entretanto, com o passar dos anos, a quantidade se ...",
+      "link": "https://www.otempo.com.br/tecnologia-e-games/2025/1/29/nintendo-xbox-e-playstation-veja-quais-sao-os-jogos-exclusivos-de-cada-videogame",
+      "fonte": "Bing Notícias – Games",
+      "data": "2025-01-29T03:00:00.000Z",
+      "c": "Consoles",
+      "img": "",
+      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2cd4cb03b84ca6999b4c57995626d5&url=https%3a%2f%2fwww.otempo.com.br%2ftecnologia-e-games%2f2025%2f1%2f29%2fnintendo-xbox-e-playstation-veja-quais-sao-os-jogos-exclusivos-de-cada-videogame&c=2348274847134431533&mkt=pt-br"
+    },
+    {
+      "t": "Microsoft quer levar Xbox Game Pass ao PlayStation 5 e Nintendo Switch",
+      "d": "A Microsoft deseja levar o Xbox Game Pass para mais plataformas, entre elas consoles como PlayStation 5 (PS5), PS4 e Nintendo Switch, segundo o chefe financeiro da divisão Xbox, Tim Stuart....",
+      "link": "https://www.techtudo.com.br/noticias/2023/11/microsoft-quer-levar-xbox-game-pass-ao-playstation-5-e-nintendo-switch-edjogos.ghtml",
+      "fonte": "Bing Notícias – Games",
+      "data": "2023-11-30T09:56:00.000Z",
+      "c": "Consoles",
+      "img": "https://s2-techtudo.glbimg.com/1uGfTUIv8fsQD6hLhHuxJSHoSjc=/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_08fbf48bc0524877943fe86e43087e7a/internal_photos/bs/2023/q/Q/JE6GyhSxKqrCrL72fPxw/xbox-live-gold-game-pass-core-series-x-s-one-microsoft.jpg",
+      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2cd4cb03b84ca6999b4c57995626d5&url=https%3a%2f%2fwww.techtudo.com.br%2fnoticias%2f2023%2f11%2fmicrosoft-quer-levar-xbox-game-pass-ao-playstation-5-e-nintendo-switch-edjogos.ghtml&c=1392914101852315879&mkt=pt-br"
     }
   ],
   "videos": [
