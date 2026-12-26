@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-26T23:00:35.110Z",
+  "atualizadoEm": "2026-12-26T23:30:41.290Z",
   "noticias": [
     {
       "t": "PlayStation Store recebeu cinco novos jogos gratuitos para PS5 e PS4",
@@ -271,7 +271,7 @@
       "data": "2026-12-25T01:00:00.000Z",
       "c": "Consoles",
       "img": "https://www.bing.com/th?id=ONUT.HGRwulr2T9JI-pC6ntFrvQ&pid=News",
-      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b304710da9149c5800e33b29a020908&url=https%3a%2f%2fwww.techtudo.com.br%2flistas%2f2026%2f12%2fps5-nintendo-switch-e-mais-6-consoles-para-comprar-ainda-neste-natal-edqualcomprarjg.ghtml&c=5175476491673140886&mkt=pt-br"
+      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b304e1e532c47e896101bb734a49749&url=https%3a%2f%2fwww.techtudo.com.br%2flistas%2f2026%2f12%2fps5-nintendo-switch-e-mais-6-consoles-para-comprar-ainda-neste-natal-edqualcomprarjg.ghtml&c=5175476491673140886&mkt=pt-br"
     },
     {
       "t": "Sea of Stars é o 8º jogo de Natal grátis da Epic Games Store!",
@@ -488,7 +488,7 @@
       "id": "ItfN9mTJiJY",
       "t": "ELDEN RING - COMO PEGAR A ALGEMA DE MOHG | ATUALIZADO 2025!",
       "data": "2024-07-16T15:30:04Z",
-      "views": 3918,
+      "views": 3919,
       "img": "https://i.ytimg.com/vi/ItfN9mTJiJY/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=ItfN9mTJiJY"
     }
@@ -2757,16 +2757,6 @@
       "link": "https://www.igdb.com/games/star-wrath"
     },
     {
-      "t": "Primal Survival",
-      "data": "2026-12-31",
-      "plats": [
-        "PC"
-      ],
-      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobudh.jpg",
-      "hype": 1,
-      "link": "https://www.igdb.com/games/primal-survival"
-    },
-    {
       "t": "Pileus Bad Trip",
       "data": "2026-12-31",
       "plats": [
@@ -4264,6 +4254,27 @@
       "link": "https://www.igdb.com/games/trifolium-the-adventures-of-gary-pretzelneck"
     },
     {
+      "t": "Teamcrafter",
+      "data": "2027-01-26",
+      "plats": [
+        "PC",
+        "Switch"
+      ],
+      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa2pd.jpg",
+      "hype": 2,
+      "link": "https://www.igdb.com/games/teamcrafter"
+    },
+    {
+      "t": "Gate Guard Simulator",
+      "data": "2027-01-26",
+      "plats": [
+        "PC"
+      ],
+      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod3ke.jpg",
+      "hype": 9,
+      "link": "https://www.igdb.com/games/gate-guard-simulator"
+    },
+    {
       "t": "Street Fighter 6: Year 4 - Tifa",
       "data": "2027-01-26",
       "plats": [
@@ -4632,20 +4643,6 @@
       "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc6ed.jpg",
       "hype": 2,
       "link": "https://www.igdb.com/games/every-wednesday"
-    },
-    {
-      "t": "Calame",
-      "data": "2027-02-01",
-      "plats": [
-        "Xbox",
-        "Switch 2",
-        "PC",
-        "PS5",
-        "Switch"
-      ],
-      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc2a7.jpg",
-      "hype": 2,
-      "link": "https://www.igdb.com/games/calame"
     }
   ],
   "musicas": []
