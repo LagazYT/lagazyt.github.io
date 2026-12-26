@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-26T04:11:11.370Z",
+  "atualizadoEm": "2026-12-26T04:41:17.120Z",
   "noticias": [
     {
       "t": "Scarlett deixa o PC da sala com cara de console",
@@ -47,7 +47,7 @@
       "fonte": "Nintendo Blast",
       "data": "2026-12-26T00:00:17.000Z",
       "c": "Geral",
-      "img": "",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiCUwLFhvxgeo2plkY8zYZlZuY1HNE1jsSNdvuK0Q7t6hyphenhyphennPxTpPdN2Ku1eJZgJ6o8TTVLUHW6MCET_QKjIPSIz0yHXV5jDGflVktSoaggjnNfKdNW4KMaFdTLALIqjjj5oqezm3LQHqD8kYePdQ0VYpa910lmjnYwMD-siWJP8i7JDgqRpi8GJ7NwBu0A/w1200-h630-p-k-no-nu/jogo-do-mario-bros-1-.webp",
       "orig": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPaDRZY2RQa1JwQlJMdDdWclJHa1V4by1mbXN4aWhFRVZ6VVpvRGpsdU9HYmRZV2xiWTgzdHpYOXpyc05QQmlMenVnN3NLanE0U0MxY0tIbWthQ3NTVlVMZFFENVpVR3J4Z1h3LWFpYmVVUFhjRmpfYmFQdUlMZXlPWDlkLVppNWhRdFJHMmY2dw?oc=5"
     },
     {
@@ -214,7 +214,7 @@
       "data": "2026-12-25T01:00:00.000Z",
       "c": "Consoles",
       "img": "https://www.bing.com/th?id=ONUT.HGRwulr2T9JI-pC6ntFrvQ&pid=News",
-      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f3e5cfe684761b60c2f02af866d7a&url=https%3a%2f%2fwww.techtudo.com.br%2flistas%2f2026%2f12%2fps5-nintendo-switch-e-mais-6-consoles-para-comprar-ainda-neste-natal-edqualcomprarjg.ghtml&c=5175476491673140886&mkt=pt-br"
+      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f456a38ee4c97b070e6a12a2a8a23&url=https%3a%2f%2fwww.techtudo.com.br%2flistas%2f2026%2f12%2fps5-nintendo-switch-e-mais-6-consoles-para-comprar-ainda-neste-natal-edqualcomprarjg.ghtml&c=5175476491673140886&mkt=pt-br"
     },
     {
       "t": "Sea of Stars está de graça para PC na Epic até as 13h desta sexta (25); veja como pegar o RPG",
@@ -265,16 +265,6 @@
       "img": "https://www.youtube.com/embed/mma-iB6CZuI"
     },
     {
-      "t": "Nintendo foi a melhor empresa de games de 2026, Xbox a plataforma mais inovadora e PlayStation a pior do ano",
-      "d": "Nintendo foi a melhor empresa de games de 2026, Xbox liderou em inovação e PlayStation decepcionou com decisões sobre jogos, preços e mídia física.",
-      "link": "https://www.teratime.com.br/news/nintendo-foi-a-melhor-empresa-de-games-de-2026-xbox-a-plataforma-mais-inovadora-e-playstation-a-pior-do-ano",
-      "fonte": "Bing Notícias – Games",
-      "data": "2026-12-24T14:47:00.000Z",
-      "c": "Consoles",
-      "img": "https://www.bing.com/th?id=ONUT.9djxx63QuTAlijX6b1iZwQ&pid=News",
-      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f3e5cfe684761b60c2f02af866d7a&url=https%3a%2f%2fwww.teratime.com.br%2fnews%2fnintendo-foi-a-melhor-empresa-de-games-de-2026-xbox-a-plataforma-mais-inovadora-e-playstation-a-pior-do-ano&c=12639466593201770040&mkt=pt-br"
-    },
-    {
       "t": "5 filmes divertidos para curtir com a família no Natal",
       "d": "Não sabe quais filmes assistir nesse Natal? Veja algumas sugestões aqui",
       "link": "https://flowgames.gg/feliz-natal-5-filmes-divertidos-curtir-com-a-familia/",
@@ -282,6 +272,15 @@
       "data": "2026-12-24T13:00:29.000Z",
       "c": "Geral",
       "img": "https://www.youtube.com/embed/ueMeGOgZUiU"
+    },
+    {
+      "t": "Epic Games Store libera o seu 7º jogo de Natal grátis",
+      "d": "Veja qual é o novo jogo gratuito liberado pela Epic Games Store no final de ano de 2026",
+      "link": "https://flowgames.gg/epic-games-store-libera-7-jogo-gratis-natal-2026/",
+      "fonte": "Flow Games",
+      "data": "2026-12-23T17:47:52.000Z",
+      "c": "Ofertas",
+      "img": "https://www.youtube.com/embed/gBz5NZfXCw4"
     }
   ],
   "videos": [
