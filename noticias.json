@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-26T00:40:02.424Z",
+  "atualizadoEm": "2026-12-26T01:10:10.050Z",
   "noticias": [
     {
       "t": "Scarlett deixa o PC da sala com cara de console",
@@ -10,6 +10,16 @@
       "c": "PC",
       "img": "https://uploads.sempreupdate.com.br/2026/12/evnvNPGW-10_mini_pc_monitor_escritorio-1536x864.webp",
       "orig": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1SYk16R1pnek5nX0VVOThNRE1RWlBkSE9XelA4cmY4WTlPeFBQc1d6WFFHYlZiZEVjN3F6ZXlEUFI5T2RGV3lic2UtNFZZMnlrSEtuTGxkV3JjN1dpaVdMQVVQMG5hM3BUdVFhYlBNQUlZWXc?oc=5"
+    },
+    {
+      "t": "DLSS 5 chega a oito jogos e frustra expectativa do anúncio",
+      "d": "",
+      "link": "https://espacodopovo.com.br/dlss-5-hype-e-fracasso/",
+      "fonte": "Espaço do Povo",
+      "data": "2026-12-26T00:23:23.000Z",
+      "c": "PC",
+      "img": "https://espacodopovo.com.br/wp-content/uploads/2026/12/DLSS-5-do-hype-ao-fracasso-na-adocao-de-jogos.jpg",
+      "orig": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE50QnZ6NTVDeERYV1pWTXJsd1Y5V2xSUExoRHZZc1k5dFhlYVpiSzBuNm01M0pOTlA3VkZCTDhVZDlWdjFmYnNyWDBGZGNKTTFHeUk2bG5BYUtxRGVrYW9UMQ?oc=5"
     },
     {
       "t": "GTA 6 em números: vendas, recordes e curiosidades",
@@ -41,6 +51,16 @@
       "orig": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPaDRZY2RQa1JwQlJMdDdWclJHa1V4by1mbXN4aWhFRVZ6VVpvRGpsdU9HYmRZV2xiWTgzdHpYOXpyc05QQmlMenVnN3NLanE0U0MxY0tIbWthQ3NTVlVMZFFENVpVR3J4Z1h3LWFpYmVVUFhjRmpfYmFQdUlMZXlPWDlkLVppNWhRdFJHMmY2dw?oc=5"
     },
     {
+      "t": "Paralives vende 1 milhão de cópias e vira alternativa aos Sims",
+      "d": "",
+      "link": "https://espacodopovo.com.br/paralives-vende-1-milhao-alternativa-sims/",
+      "fonte": "Espaço do Povo",
+      "data": "2026-12-25T23:41:42.000Z",
+      "c": "Geral",
+      "img": "https://espacodopovo.com.br/wp-content/uploads/2026/12/capa-53.jpg",
+      "orig": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA1RnkxU3RiNm9URmI0Zll4M2g5a2MwSGN0QjNOcEdCbm1BaHhsRWg5SHJNVlFsYm1FNHdxazZCYzBNaWx1LTkwTDJCNTZwVGkzS0lZWE4xUGNka1RuRm10aldHOEZRb3hrQy1rOGszMnFHaWVzLWtiQVVB?oc=5"
+    },
+    {
       "t": "Nintendo compra a PUX, empresa especializada em reconhecimento de imagem por IA",
       "d": "",
       "link": "https://www.otakupt.com/jogos/nintendo-compra-pux-reconhecimento-imagem-ia/",
@@ -49,26 +69,6 @@
       "c": "Consoles",
       "img": "https://www.otakupt.com/wp-content/uploads/2026/12/PUX-visual.jpg",
       "orig": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdElxemlZMTgwSHJZU3dFc1ZKZFk2VnpDSDdlNkNGTFlqMUVuRjBUTnc4RElpLTY0bWJoVnQ0TVVGS09zblc0Y1JZZ2pPYVhTbWNmampIQ2ZnMXlOaFhkOWI5Tkd1ZElrNkctNFhHUnZFaE1NbTFMeGdXT2FMWl9wcw?oc=5"
-    },
-    {
-      "t": "Orbitals e mais jogos para Switch com até 90% OFF na eShop",
-      "d": "",
-      "link": "https://www.estadao.com.br/tecmundo/voxel/orbitals-e-mais-jogos-para-switch-com-ate-90-off-na-eshop/",
-      "fonte": "Estadão",
-      "data": "2026-12-25T22:30:00.000Z",
-      "c": "Consoles",
-      "img": "https://www.estadao.com.br/resizer/v2/TFQENTPYIZDHDNZCNME26YCNMY.jpg?quality=80&auth=8a46e0e14025dce9c3fad4da379cea0d241345c30d3420d5dc8e95f7133ef6be&width=1200&height=630&smart=true",
-      "orig": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZXNMZ25udEVlSUN2a2FLZVk5azVtMHRhNXRZbGJ0YWxNMlMxOWxzbXhRQzQtTHN2MmZrU0RLMnNObUR1cmhSVFJUek55dVktX3c2NGt5NXBOM2Z0QWo4WXBnbFV6T2pDSkxZVHVkY2Q1MVhldVRKcU1Hczc4R1VYbi1sT1NJTzdrRE9XN2hPdmpPVDU4WEFabTNiazBLZy10SnfSAacBQVVfeXFMTlNKc0RPRDhVOURGVXdDZHZMUHl6cl9RTXk5SEdEcVNIUnlabDJiOC1IWVJSdUp2VDFRTm1LNWRZM0tPTkdEY2VFR1NtbEpOaE9aN1pBZ3BqWjBBb1B6aXA5M0VmQUdQNnk1X2tMSXptOTBrWXgtMHk5eUYxejVTNzdENnFDNmFkVTUxU0VOcjdmS3dVUXpiTHBxQnRYN0tXZ1E3RllXWm8?oc=5"
-    },
-    {
-      "t": "Epic Games Store libera Deathloop de graça no PC, mas você tem pouco tempo para resgatar",
-      "d": "",
-      "link": "https://gamecentral.com.br/post/epic-games-store-libera-deathloop-de-graca-no-pc-mas-voce-tem-pouco-tempo-para-resgatar",
-      "fonte": "gamecentral.com.br",
-      "data": "2026-12-25T22:20:37.000Z",
-      "c": "Ofertas",
-      "img": "https://midia.gamecentral.com.br/uploads/20261225-221932-d3db83c6554f053c.webp",
-      "orig": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRjlMRlN5NmtJU0JhZERQUE5qTVRMTDdwQl8xQU04WmF6cjRGY28tRF9PbElwM3dNY0ZIRExIUmtNTVRvazF1X0x1WVdiMnZhbHRZLUZzYnhvazQzcFQ3OFgxWTRLZHlVeVRNQ3hqb2otRkE3VGQtczhIQVZoYUhnMFAyNEJCRWIwQ1hvV3B3b3p0MnJBenFUb005VFp2LXZ1SXBWbDlqMVZvRHlBMzhIVTQzTTh0RWw2aEtF?oc=5"
     },
     {
       "t": "Resident Evil em oferta! Jogos da saga para PS5 ficam até 21% mais baratos em promoção de fim de ano da Amazon",
@@ -214,7 +214,7 @@
       "data": "2026-12-25T01:00:00.000Z",
       "c": "Consoles",
       "img": "https://www.bing.com/th?id=ONUT.HGRwulr2T9JI-pC6ntFrvQ&pid=News",
-      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f0cde0ab84c26ae4746d657e2b9cf&url=https%3a%2f%2fwww.techtudo.com.br%2flistas%2f2026%2f12%2fps5-nintendo-switch-e-mais-6-consoles-para-comprar-ainda-neste-natal-edqualcomprarjg.ghtml&c=5175476491673140886&mkt=pt-br"
+      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f13ee158940a1babb10c5f92cdea5&url=https%3a%2f%2fwww.techtudo.com.br%2flistas%2f2026%2f12%2fps5-nintendo-switch-e-mais-6-consoles-para-comprar-ainda-neste-natal-edqualcomprarjg.ghtml&c=5175476491673140886&mkt=pt-br"
     },
     {
       "t": "Sea of Stars está de graça para PC na Epic até as 13h desta sexta (25); veja como pegar o RPG",
@@ -296,7 +296,7 @@
       "id": "xbr8w0tzNIQ",
       "t": "UBISOFT CONNECT SEM CONEXÃO COM A INTERNET | VEJA COMO RESOLVER!",
       "data": "2025-10-28T21:13:29Z",
-      "views": 8738,
+      "views": 8741,
       "img": "https://i.ytimg.com/vi/xbr8w0tzNIQ/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=xbr8w0tzNIQ"
     },
@@ -472,7 +472,7 @@
       "id": "uOAqwQcFWjs",
       "t": "PICTO INSANO CAUSE 100% DE QUEBRA NO INIMIGO | EXPEDITION 33!",
       "data": "2025-05-12T21:01:03Z",
-      "views": 2479,
+      "views": 2480,
       "img": "https://i.ytimg.com/vi/uOAqwQcFWjs/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=uOAqwQcFWjs"
     },
@@ -488,7 +488,7 @@
       "id": "ItfN9mTJiJY",
       "t": "ELDEN RING - COMO PEGAR A ALGEMA DE MOHG | ATUALIZADO 2025!",
       "data": "2024-07-16T15:30:04Z",
-      "views": 3909,
+      "views": 3910,
       "img": "https://i.ytimg.com/vi/ItfN9mTJiJY/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=ItfN9mTJiJY"
     }
