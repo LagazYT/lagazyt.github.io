@@ -1,15 +1,93 @@
 {
-  "atualizadoEm": "2026-12-26T12:25:00.567Z",
+  "atualizadoEm": "2026-12-26T14:58:19.404Z",
   "noticias": [
     {
-      "t": "MELTY BLOOD: TYPE LUMINA atinge a marca de 800,000 cópias vendidas",
+      "t": "Helle's Undersea City Project chega ao Nintendo Switch",
       "d": "",
-      "link": "https://nintendoboy.com.br/2026/12/melty-blood-type-lumina-atinge-a-marca-de-800000-copias-vendidas/",
-      "fonte": "NintendoBoy",
-      "data": "2026-12-26T12:09:32.000Z",
+      "link": "https://projectn.com.br/helles-undersea-city-project-nintendo-switch-janeiro-2027/",
+      "fonte": "projectn.com.br",
+      "data": "2026-12-26T14:51:39.000Z",
+      "c": "Consoles",
+      "img": "https://projectn.com.br/wp-content/uploads/2026/12/Helles-Undersea-City-Project-destaque.jpg",
+      "orig": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOaFJXNjZhVE8zWWpwcEMwWWVJSWlYSXBjaWtYa0lJYmZ6RG5KWklmYWZrNEs0LTVXc05QRGlqSVRka2pmY012bUNEWTBld1BnRWJfUXRJUldod29JNlU2RFFiWnB3Z1lLSVVhNzJmZHo4c2ZZX0YzczBEYjJ2VWo0OFp6Q0pOMWdXNWc?oc=5"
+    },
+    {
+      "t": "Eiji Aonuma acredita que o Switch 2 ainda tem potencial inexplorado",
+      "d": "",
+      "link": "https://universonintendo.com/eiji-aonuma-acredita-que-o-switch-2-ainda-tem-potencial-inexplorado/",
+      "fonte": "Universo Nintendo",
+      "data": "2026-12-26T14:50:38.000Z",
+      "c": "Consoles",
+      "img": "https://universonintendo.com/wp-content/uploads/2026/06/The-Legend-of-Zelda-Ocarina-of-Time-KEYART-1.jpg",
+      "orig": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTGVBc1YwdjN2OENSdm4xWGdrS2llVXhCRUFHalA2cmF6cUxrMzRMSm8tNThxV3VUS3NtZEVNR3hUSXB4TUxZVklxeGJOQjNTazRJbUc5S1F6dEx6LTNhUTBYTUlVU0hUZEVpYWs3SHVxNEhoUGEzb2pYckhwRVhpbkpsZ21GY2ZuQmdxLXo0RDZRaDI4ei1FTU5YczNmdw?oc=5"
+    },
+    {
+      "t": "Os jogos mais vendidos do PS5, Xbox Series X|S e Switch 2 até 2026; GTA 6 já lidera com folga",
+      "d": "",
+      "link": "https://gamecentral.com.br/post/os-jogos-mais-vendidos-do-ps5-xbox-series-xs-e-switch-2-ate-2026-gta-6-ja-lidera-com-folga",
+      "fonte": "gamecentral.com.br",
+      "data": "2026-12-26T14:42:20.000Z",
+      "c": "Consoles",
+      "img": "https://midia.gamecentral.com.br/uploads/20261226-142507-0a60f6b549a77da2.webp",
+      "orig": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQ2UtTktPZGN4Rzc1VDc5Y2pCOEhaLXhydEVyUnpyVWh0RWNLZExYcUtENDJKRmo2c0JtNGtsMGhkckI3akIyT050NnRreFdaT3B6c2J3YjRyMkszSS1NNVNqNXRHcGtYMlRQdks1VFZvTTNPTThWZkVadm9ySTQ2NWw3MXRnUElNcHQ2U1gyQ3NzTEtIZnFqWTlTckFQODdZY19GWUNHSHdVVi1WSFRkOXBETVNfR2VMM1gtaUtYOA?oc=5"
+    },
+    {
+      "t": "Nintendo PlayStation: SDK, BIOS e código de Night Trap e Sewer Shark terão aparecido em discos antigos",
+      "d": "",
+      "link": "https://www.futurebehind.com/noticias/nintendo-playstation-sdk-bios/",
+      "fonte": "Future Behind",
+      "data": "2026-12-26T14:07:49.000Z",
+      "c": "Consoles",
+      "img": "https://www.futurebehind.com/wp-content/uploads/2026/12/nintendo-playstation-sdk-bios.jpg",
+      "orig": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9NN1hyRWhud3oyYjgwM0ZQRHo0UjRYZGNLdEhUbXpaM3FfOUJ4R1R6OXlTbWt5SXRnaWIwQTVJRzhtZXFMQlFNSUxCTFl2MTU5YkFsekVQT29hLXJKNUlYMXpDY3hmT28yNGI5N012SmFhNzlGcVNF?oc=5"
+    },
+    {
+      "t": "Sony diz não ter pressa para lançar o PS6, mesmo com sucesso de ‘GTA 6’",
+      "d": "",
+      "link": "https://rollingstone.com.br/rs-gaming/sony-diz-nao-ter-pressa-para-lancar-o-ps6-mesmo-com-sucesso-de-gta-6/",
+      "fonte": "Rolling Stone Brasil",
+      "data": "2026-12-26T14:05:24.000Z",
+      "c": "Lançamentos",
+      "img": "https://rollingstone.com.br/wp-content/uploads/2026/04/ps5-Chesnot-Getty-Images-foto-jornalistica-1438610077.jpg",
+      "orig": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSXRfSGlfXzl2OVROdHJybkVRRE9wYXRXRnJyM0k5Tld0ZlR3YmZhaERGMFZZQy16VTdEY3RNUllrRXk1QnI2ZWtiVUYzSmRHLUdEYkVjTXJlYnItLXg5QktrTWxxUFhfYWhLcTZCTmV0R1g4QWlzWGozdU5nZTNEc3dwaFU5NU50aEZ2Z282Z09vaGdhQmdoT1NBRmdRcGg3WC1SeTRqRXhhcE0?oc=5"
+    },
+    {
+      "t": "007 First Light e mais jogos para PC com até 95% OFF na Steam",
+      "d": "",
+      "link": "https://www.estadao.com.br/tecmundo/voxel/007-first-light-e-mais-jogos-para-pc-com-ate-95-off-na-steam/",
+      "fonte": "Estadão",
+      "data": "2026-12-26T14:00:00.000Z",
+      "c": "PC",
+      "img": "https://www.estadao.com.br/resizer/v2/5OYWNS23TFDRZB7WOCHNK3Z32I.jpg?quality=80&auth=5207305e45c6103a8982dfe726c870bdc1e9ec4ced10689fb95b04083c55e9d7&width=1200&height=630&smart=true",
+      "orig": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQM0daZkdtYVNmelNIN2ZNcm16dVNYSUQxRWdMMjJNM2tJbzNTMzBHUEpjOWxlTEViay04SEY3b2xfd0JnS2JnQTZQVy1FZWJFaHZGMUtjVGYxbGxWV0VDLTJYajZjeVBrSWl5dXozdWtDLVZZa2NCbFh6N3d5T2h3OXdyQVhoSS1ueEdzaV9TczNJdTZSa3YwTm81SmhMek9MMlZkYlZR0gGrAUFVX3lxTE81OTB4eTItd3UxZ3hhNHVRYUMtd0hDWDNnNzlIc3dIdlU2TU5XU1lXNEM4bkpYbmhWa2NkaDNzenl5YjV3ejBVSmhkV2l0Z2pKcGhxaWV0RjJnUHRmU0VIUWs1V2hURnUtUk5BM3dSMEwyZnltcjliNEpJVjZqMUxxSXE0N05RMzAxRmk4RmpWTThxUTNQd0VNS3I0VXlqRlhuVUI2a1VNcF9Ccw?oc=5"
+    },
+    {
+      "t": "“Nem mesmo a Sony é dona dele”: o “Zelda do PlayStation original” reaparece após 29 anos com uma versão remasterizada cuja legalidade muitos questionam",
+      "d": "Sem o apoio da Matrix Software, o lançamento de Alundra para PC, como uma suposta remasterização do RPG original, gerou muita discussão Se você ficou empolgado recentemente ao descobrir que um dos...",
+      "link": "https://br.ign.com/playstation/158791/nem-mesmo-a-sony-e-dona-dele-o-zelda-do-playstation-original-reaparece-apos-29-anos-com-uma-versao-r",
+      "fonte": "IGN Brasil",
+      "data": "2026-12-26T13:03:20.000Z",
+      "c": "PC",
+      "img": "https://sm.ign.com/ign_br/screenshot/default/1200-800-2_66b1.jpg"
+    },
+    {
+      "t": "Silo, série da Apple TV, tem mistério que vai te prender até o fim",
+      "d": "Com três temporadas, Silo terá sua quarta e última temporada em 2027",
+      "link": "https://flowgames.gg/silo-apple-tv-tem-misterio-vai-te-prender-ate-o-fim/",
+      "fonte": "Flow Games",
+      "data": "2026-12-26T13:00:09.000Z",
       "c": "Geral",
-      "img": "https://nintendoboy.com.br/wp-content/uploads/2026/12/melty-blood-type-lumina.jpg",
-      "orig": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMXp2ak1OelBVOGF0SGNCcXVOdDltNUFyMy15SjRwUUhzRFEwdEFRUjNYNzRfLTJqSVMxRmg4U3BURjk5Y2RudzdfT2lEaU9vYlB0RFMtaGY3QjZ2LUN4d0xoRjZFbW93VzNFdTlaN0Fza0g1T0llQlRxQ1luR0M2TWdMcml4cm5ubDlRQWxIWVZ3SmxoWGY1NTROT0xvUWI1Rnc?oc=5"
+      "img": "https://www.youtube.com/embed/xgijWjgHiFo"
+    },
+    {
+      "t": "MegaBrowser leva DLSS 5 a jogos de navegador",
+      "d": "",
+      "link": "https://sempreupdate.com.br/megabrowser-dlss-5-jogos-navegador/",
+      "fonte": "SempreUpdate",
+      "data": "2026-12-26T12:30:00.000Z",
+      "c": "PC",
+      "img": "https://uploads.sempreupdate.com.br/2026/12/0IM8GI99-megabrowser-dlss-5-jogos-navegador.webp",
+      "orig": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBNRDRhQW96SllMZmd4VUE2ckZQV2tsNEpNV1FQaE1qN0Fqb0M0THhMejI2Z1VFTVJLM3k4R2ttNXoxR19BTkpueVRCRjVuXzk0OXVlSXNabzVLcVVQLW1JaHZIWW12ZXVQaUxaZDFmY2c?oc=5"
     },
     {
       "t": "Este jogo de Naruto vem fazendo sucesso na China há mais de 10 anos e os fãs finalmente poderão jogá-lo no Ocidente muito em breve",
@@ -19,46 +97,6 @@
       "data": "2026-12-26T12:03:21.000Z",
       "c": "Lançamentos",
       "img": "https://sm.ign.com/ign_br/screenshot/default/blob_7kfs.jpg"
-    },
-    {
-      "t": "Como Asha Sharma se saiu como chefona do XBOX em 2026?",
-      "d": "",
-      "link": "https://canaltech.com.br/games/como-asha-sharma-se-saiu-como-chefona-do-xbox-em-2026/",
-      "fonte": "Canaltech",
-      "data": "2026-12-26T12:00:06.000Z",
-      "c": "Consoles",
-      "img": "https://tl.ctcdn.com.br/E1AAbIsQLvJ0a7ngF7IM67EmwzM=/1200x675/smart/filters:format(webp):quality(85)/b114111a-3590-409f-8956-5b84bd0c0ed3.png",
-      "orig": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPU3EzN044SHkwazhOakVNMjQyRW53X0ZlUXJpSURwalZDZUlCSlVFM3h2Z29NQXNOWWVMYmt1aUd1OGo5UTJPLXVNZlRBZXp5WkNsUktqSVczLTFNMkFNV3lsS0dhVzhtdEJ5V1pWdk9vbTVCTU1CalhlMWg0UENHeGVXcUpRaHhZbFd0N3Zn?oc=5"
-    },
-    {
-      "t": "Danganronpa 2×2 – Spike Chunsoft alerta sobre vazamento de conteúdo antes do lançamento",
-      "d": "",
-      "link": "https://universonintendo.com/danganronpa-2x2-spike-chunsoft-alerta-sobre-vazamento-de-conteudo-antes-do-lancamento/",
-      "fonte": "Universo Nintendo",
-      "data": "2026-12-26T11:49:52.000Z",
-      "c": "Lançamentos",
-      "img": "https://universonintendo.com/wp-content/uploads/2026/09/Danganronpa-2×2-KEYART.jpg",
-      "orig": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcVY1NndSRV9DcS02X1FpbVJxQ3dzSm9tSVY0SE5YTU5NSVNlS1RySWJDOWh3YjdHTjVqcXpxYW1MSXNENHdvTU51MEdfclJNWEZIaTAwQ1RrLTdVSjFETzBDUW04aUlHaUpXcFAtNFVrYTJSX0hrMUV6LWRaQkVVZFpPUkFDOEJfMk5pXzVHaUs0Z2JUb0QzUHJlMXdEc1ZjLTVSMWZZOXp2WFNyblBpTllOU0duZw?oc=5"
-    },
-    {
-      "t": "Hachigatsu Sanjuuni Nichi Endless Summer Break; é anunciado para o Switch 2 e Switch",
-      "d": "",
-      "link": "https://universonintendo.com/hachigatsu-sanjuuni-nichi-endless-summer-break-e-anunciado-para-o-switch-2-e-switch/",
-      "fonte": "Universo Nintendo",
-      "data": "2026-12-26T11:49:52.000Z",
-      "c": "Consoles",
-      "img": "https://universonintendo.com/wp-content/uploads/2026/12/Hachigatsu-Sanjuunichi-Endless-Summer-Break-KEYART.jpg",
-      "orig": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQeWhNMm5KYm1RUDJGWDBKdm9BalVPTWFuWkxldEE5OXVDM3Qwd29yVXdRZHlkYjVGeWhCcWJOandwemRyVjA5ajgtNzdmTVlDeEZ4UkpZVVZkY05hNWZKcEVEaUNPNzFFRFRIcHlxTmtmZFZCb0hNM1VWN2hVSGc3dFg1aC02akpmTC0waktFN3hkWDR1SkRfa0o3S1Vld3JwY0RndGhlc0RlcFRzUUg2TUducw?oc=5"
-    },
-    {
-      "t": "Xenoblade Chronicles 3 - Nintendo Switch 2 Edition (análise) | A derradeira edição de um JRPG maravilhoso",
-      "d": "",
-      "link": "https://geekinout.pt/artigos/xenoblade-chronicles-3-nintendo-switch-2-edition-analise",
-      "fonte": "Geekinout",
-      "data": "2026-12-26T11:43:00.000Z",
-      "c": "Consoles",
-      "img": "",
-      "orig": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSzRLRHJJUjYzVUh6YmhXdXAxN2NXenltTVJ6TjVETENNMGVPZWx0b3NqbmhjdjU4eVlVTU1lZFdNc25sRFdWaHV0MlRsWHc4Z004X2ZIQk95NEo4RGstQUxZN2lfQXhUN0ZnTGdsRWVjc0NjWnZqLTdxeW5sY25fRGtpUmY4S2c0M3gtWmFR?oc=5"
     },
     {
       "t": "Na cola de GTA 6, Fable escolheu o momento perfeito para voltar",
@@ -199,15 +237,6 @@
       "img": "https://www.youtube.com/embed/0ABhNnsO4Fw"
     },
     {
-      "t": "\"Vou sair da indústria\": ele trabalhou em um jogo por cinco anos, mas alguém o copiou em 20 minutos usando o ChatGPT",
-      "d": "Desenvolvedor indie ficou desiludido após ver seu trabalho ser copiado com IA O criador afirma que várias pessoas zombaram de seus anos de trabalho após replicarem seu jogo com inteligência...",
-      "link": "https://br.ign.com/spgp-super-polygon-grand-prix/158802/vou-sair-da-industria-ele-trabalhou-em-um-jogo-por-cinco-anos-mas-alguem-o-copiou-em-20-minutos-usan",
-      "fonte": "IGN Brasil",
-      "data": "2026-12-25T13:03:20.000Z",
-      "c": "Geral",
-      "img": "https://sm.ign.com/ign_br/screenshot/default/imagem_nrgk.jpg"
-    },
-    {
       "t": "5 jogos curtos para zerar no Natal",
       "d": "À procura de jogos curtinhos para zerar no fim do ano? O Flow Games preparou uma seleção deles; confira",
       "link": "https://flowgames.gg/5-jogos-curtos-para-zerar-no-natal/",
@@ -224,27 +253,7 @@
       "data": "2026-12-25T01:00:00.000Z",
       "c": "Consoles",
       "img": "https://www.bing.com/th?id=ONUT.HGRwulr2T9JI-pC6ntFrvQ&pid=News",
-      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2fb218334c40a8967c6358a99e98aa&url=https%3a%2f%2fwww.techtudo.com.br%2flistas%2f2026%2f12%2fps5-nintendo-switch-e-mais-6-consoles-para-comprar-ainda-neste-natal-edqualcomprarjg.ghtml&c=5175476491673140886&mkt=pt-br"
-    },
-    {
-      "t": "Sea of Stars está de graça para PC na Epic até as 13h desta sexta (25); veja como pegar o RPG",
-      "d": "",
-      "link": "https://epicgeek.com.br/sea-of-stars-gratis-pc-epic-games-store-natal-2026/",
-      "fonte": "EpicGeek",
-      "data": "2026-12-24T16:31:01.000Z",
-      "c": "Ofertas",
-      "img": "https://epicgeek.com.br/wp-content/uploads/2026/12/sea-of-stars-gratis-epic-pc-natal.jpg",
-      "orig": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZHpvcVJrNGc0N0ladUxHRjdaMW5mSno1empWaEVybUhzd3ViaDVsOEVFOFVUeGdNR1UtbnNFckhsbnJ0b1RJZGtDUHotaVZfaUlNSjlxbVd5aWQ0UnQySkxXenhuNlhkbk5TTk1WQ0R4WWdKbXdHdm94b1N3dy1HMQ?oc=5"
-    },
-    {
-      "t": "Jogo Sea of Stars para PC de graça neste Natal - resgate agora!",
-      "d": "",
-      "link": "https://www.adrenaline.com.br/games/pc-games/jogo-sea-of-stars-para-pc-de-graca-neste-natal-resgate-agora/",
-      "fonte": "Adrenaline",
-      "data": "2026-12-24T16:25:00.000Z",
-      "c": "Ofertas",
-      "img": "https://www.adrenaline.com.br/wp-content/uploads/2023/09/Proximo-game-dos-criadores-de-Sea-of-Stars-vai-ter-o-equilibrio-como-tema.jpg",
-      "orig": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNM2JPYzZteFR6aDRFLWFhWTE3XzVYZEdhSlZ2cWQyLUtaT2MxVUl1YlBFWDNtMHhJQVoxUlJYOXR1ZENucTU4YURCT08yRlg3OW9WQ0QwVkZVVmVTZHpsUTRtZGRlUTBxcEpmcTNmeVU0allRU0JGWnZpMV9VZEpsNUNmWHJmOTgxYjBfQ0J4V1d2cW50SWNBMGlWbllJYjdhSkpMNVR0RHpMdw?oc=5"
+      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2fd60673654607845059db8aa84028&url=https%3a%2f%2fwww.techtudo.com.br%2flistas%2f2026%2f12%2fps5-nintendo-switch-e-mais-6-consoles-para-comprar-ainda-neste-natal-edqualcomprarjg.ghtml&c=5175476491673140886&mkt=pt-br"
     },
     {
       "t": "Sea of Stars é o 8º jogo de Natal grátis da Epic Games Store!",
@@ -272,15 +281,6 @@
       "data": "2026-12-24T13:00:29.000Z",
       "c": "Geral",
       "img": "https://www.youtube.com/embed/ueMeGOgZUiU"
-    },
-    {
-      "t": "Epic Games Store libera o seu 7º jogo de Natal grátis",
-      "d": "Veja qual é o novo jogo gratuito liberado pela Epic Games Store no final de ano de 2026",
-      "link": "https://flowgames.gg/epic-games-store-libera-7-jogo-gratis-natal-2026/",
-      "fonte": "Flow Games",
-      "data": "2026-12-23T17:47:52.000Z",
-      "c": "Ofertas",
-      "img": "https://www.youtube.com/embed/gBz5NZfXCw4"
     }
   ],
   "videos": [
@@ -296,7 +296,7 @@
       "id": "xbr8w0tzNIQ",
       "t": "UBISOFT CONNECT SEM CONEXÃO COM A INTERNET | VEJA COMO RESOLVER!",
       "data": "2025-10-28T21:13:29Z",
-      "views": 8743,
+      "views": 8745,
       "img": "https://i.ytimg.com/vi/xbr8w0tzNIQ/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=xbr8w0tzNIQ"
     },
@@ -488,7 +488,7 @@
       "id": "ItfN9mTJiJY",
       "t": "ELDEN RING - COMO PEGAR A ALGEMA DE MOHG | ATUALIZADO 2025!",
       "data": "2024-07-16T15:30:04Z",
-      "views": 3913,
+      "views": 3914,
       "img": "https://i.ytimg.com/vi/ItfN9mTJiJY/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=ItfN9mTJiJY"
     }
