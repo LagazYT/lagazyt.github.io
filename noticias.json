@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-26T22:30:29.576Z",
+  "atualizadoEm": "2026-12-26T23:00:35.110Z",
   "noticias": [
     {
       "t": "PlayStation Store recebeu cinco novos jogos gratuitos para PS5 e PS4",
@@ -271,7 +271,7 @@
       "data": "2026-12-25T01:00:00.000Z",
       "c": "Consoles",
       "img": "https://www.bing.com/th?id=ONUT.HGRwulr2T9JI-pC6ntFrvQ&pid=News",
-      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b304002c8f34d909481bf2cc7cf1b97&url=https%3a%2f%2fwww.techtudo.com.br%2flistas%2f2026%2f12%2fps5-nintendo-switch-e-mais-6-consoles-para-comprar-ainda-neste-natal-edqualcomprarjg.ghtml&c=5175476491673140886&mkt=pt-br"
+      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b304710da9149c5800e33b29a020908&url=https%3a%2f%2fwww.techtudo.com.br%2flistas%2f2026%2f12%2fps5-nintendo-switch-e-mais-6-consoles-para-comprar-ainda-neste-natal-edqualcomprarjg.ghtml&c=5175476491673140886&mkt=pt-br"
     },
     {
       "t": "Sea of Stars é o 8º jogo de Natal grátis da Epic Games Store!",
@@ -296,7 +296,7 @@
       "id": "xbr8w0tzNIQ",
       "t": "UBISOFT CONNECT SEM CONEXÃO COM A INTERNET | VEJA COMO RESOLVER!",
       "data": "2025-10-28T21:13:29Z",
-      "views": 8747,
+      "views": 8749,
       "img": "https://i.ytimg.com/vi/xbr8w0tzNIQ/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=xbr8w0tzNIQ"
     },
@@ -328,7 +328,7 @@
       "id": "eC8zHzW_tcc",
       "t": "KANABO LENDÁRIO PILAR VENENOSO COM O DANO INSANO | ASSASSINS CREED SHADOWS",
       "data": "2025-06-18T14:01:06Z",
-      "views": 185,
+      "views": 188,
       "img": "https://i.ytimg.com/vi/eC8zHzW_tcc/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=eC8zHzW_tcc"
     },
@@ -344,7 +344,7 @@
       "id": "0ZIRBuW6lqE",
       "t": "KATANA LENDARIA ZÉFIRO TURQUESA PARA O YASUKE | ASSASSINS CREED SHADOWS!",
       "data": "2025-06-16T14:00:02Z",
-      "views": 206,
+      "views": 207,
       "img": "https://i.ytimg.com/vi/0ZIRBuW6lqE/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=0ZIRBuW6lqE"
     },
@@ -384,7 +384,7 @@
       "id": "gZSUZuB5jJ0",
       "t": "PICTO INSANO MUITO ROUBADO TENHA MAIS TURNOS | EXPEDITION 33",
       "data": "2025-05-22T17:01:01Z",
-      "views": 2417,
+      "views": 2418,
       "img": "https://i.ytimg.com/vi/gZSUZuB5jJ0/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=gZSUZuB5jJ0"
     },
@@ -456,7 +456,7 @@
       "id": "GnGWWpjnYsk",
       "t": "CONSIGA TODAS HABILIDADES DO MONOCO FACILMENTE | EXPEDITION 33",
       "data": "2025-05-14T15:00:34Z",
-      "views": 4353,
+      "views": 4354,
       "img": "https://i.ytimg.com/vi/GnGWWpjnYsk/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=GnGWWpjnYsk"
     },
@@ -488,7 +488,7 @@
       "id": "ItfN9mTJiJY",
       "t": "ELDEN RING - COMO PEGAR A ALGEMA DE MOHG | ATUALIZADO 2025!",
       "data": "2024-07-16T15:30:04Z",
-      "views": 3916,
+      "views": 3918,
       "img": "https://i.ytimg.com/vi/ItfN9mTJiJY/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=ItfN9mTJiJY"
     }
@@ -801,16 +801,6 @@
       "link": "https://www.igdb.com/games/viccp-2-core"
     },
     {
-      "t": "Spaceman Memories",
-      "data": "2026-12-31",
-      "plats": [
-        "PC"
-      ],
-      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc17s.jpg",
-      "hype": 4,
-      "link": "https://www.igdb.com/games/spaceman-memories"
-    },
-    {
       "t": "April '86",
       "data": "2026-12-31",
       "plats": [
@@ -889,16 +879,6 @@
       "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocccw.jpg",
       "hype": 1,
       "link": "https://www.igdb.com/games/archetype-blue"
-    },
-    {
-      "t": "Swordeye",
-      "data": "2026-12-31",
-      "plats": [
-        "PC"
-      ],
-      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobd45.jpg",
-      "hype": 1,
-      "link": "https://www.igdb.com/games/swordeye"
     },
     {
       "t": "Infernae",
@@ -4383,6 +4363,36 @@
       "link": "https://www.igdb.com/games/mirth-island"
     },
     {
+      "t": "Spaceman Memories",
+      "data": "2027-01-28",
+      "plats": [
+        "PC"
+      ],
+      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc17s.jpg",
+      "hype": 4,
+      "link": "https://www.igdb.com/games/spaceman-memories"
+    },
+    {
+      "t": "Swordeye",
+      "data": "2027-01-28",
+      "plats": [
+        "PC"
+      ],
+      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobd45.jpg",
+      "hype": 1,
+      "link": "https://www.igdb.com/games/swordeye"
+    },
+    {
+      "t": "Agama Versus Bugs",
+      "data": "2027-01-28",
+      "plats": [
+        "PC"
+      ],
+      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co89jg.jpg",
+      "hype": 1,
+      "link": "https://www.igdb.com/games/agama-versus-bugs"
+    },
+    {
       "t": "Warhammer 40,000: Dark Heresy",
       "data": "2027-01-28",
       "plats": [
@@ -4548,6 +4558,16 @@
       "link": "https://www.igdb.com/games/remote-control--1"
     },
     {
+      "t": "Wretched Tales: Cinderella",
+      "data": "2027-01-29",
+      "plats": [
+        "PC"
+      ],
+      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/code0e.jpg",
+      "hype": 2,
+      "link": "https://www.igdb.com/games/wretched-tales-cinderella"
+    },
+    {
       "t": "Sunset Artisan Chocolate",
       "data": "2027-01-30",
       "plats": [
@@ -4626,28 +4646,6 @@
       "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc2a7.jpg",
       "hype": 2,
       "link": "https://www.igdb.com/games/calame"
-    },
-    {
-      "t": "Game Quest: The Backlog Battler",
-      "data": "2027-02-02",
-      "plats": [
-        "PC"
-      ],
-      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaerx.jpg",
-      "hype": 1,
-      "link": "https://www.igdb.com/games/game-quest-the-backlog-battler"
-    },
-    {
-      "t": "Elta: Defy All Gods",
-      "data": "2027-02-02",
-      "plats": [
-        "Xbox",
-        "PC",
-        "PS5"
-      ],
-      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocrge.jpg",
-      "hype": 14,
-      "link": "https://www.igdb.com/games/elta-defy-all-gods"
     }
   ],
   "musicas": []
