@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-26T15:58:34.964Z",
+  "atualizadoEm": "2026-12-26T16:28:41.991Z",
   "noticias": [
     {
       "t": "Time to Wake up será lançado em 7 de janeiro",
@@ -252,7 +252,7 @@
       "data": "2026-12-25T01:00:00.000Z",
       "c": "Consoles",
       "img": "https://www.bing.com/th?id=ONUT.HGRwulr2T9JI-pC6ntFrvQ&pid=News",
-      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2fe4262713488cbc85f1aad51a64f4&url=https%3a%2f%2fwww.techtudo.com.br%2flistas%2f2026%2f12%2fps5-nintendo-switch-e-mais-6-consoles-para-comprar-ainda-neste-natal-edqualcomprarjg.ghtml&c=5175476491673140886&mkt=pt-br"
+      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2feb36296949e28a234acd5d122cf4&url=https%3a%2f%2fwww.techtudo.com.br%2flistas%2f2026%2f12%2fps5-nintendo-switch-e-mais-6-consoles-para-comprar-ainda-neste-natal-edqualcomprarjg.ghtml&c=5175476491673140886&mkt=pt-br"
     },
     {
       "t": "Sea of Stars está de graça para PC na Epic até as 13h desta sexta (25); veja como pegar o RPG",
@@ -534,19 +534,6 @@
       "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2spn.jpg",
       "hype": 1,
       "link": "https://www.igdb.com/games/heart-of-muriet"
-    },
-    {
-      "t": "Pocket Wheels",
-      "data": "2026-12-31",
-      "plats": [
-        "Xbox",
-        "PC",
-        "PS5",
-        "Switch"
-      ],
-      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9j4h.jpg",
-      "hype": 4,
-      "link": "https://www.igdb.com/games/pocket-wheels"
     },
     {
       "t": "Gravity Blasters",
@@ -4647,6 +4634,16 @@
       "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocrge.jpg",
       "hype": 14,
       "link": "https://www.igdb.com/games/elta-defy-all-gods"
+    },
+    {
+      "t": "Flock Off!",
+      "data": "2027-02-03",
+      "plats": [
+        "PC"
+      ],
+      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc7ha.jpg",
+      "hype": 1,
+      "link": "https://www.igdb.com/games/flock-off"
     }
   ],
   "musicas": []
