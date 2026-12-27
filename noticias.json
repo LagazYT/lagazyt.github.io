@@ -1,6 +1,15 @@
 {
-  "atualizadoEm": "2026-12-27T20:26:53.093Z",
+  "atualizadoEm": "2026-12-27T20:56:59.257Z",
   "noticias": [
+    {
+      "t": "Amazon dá 37% de desconto no headset sem fio Redragon Zeus Pro",
+      "d": "Modelo tem áudio 7.1 virtual e três opções de conexão",
+      "link": "https://br.ign.com/descontos/158817/amazon-da-37-de-desconto-no-headset-sem-fio-redragon-zeus-pro",
+      "fonte": "IGN Brasil",
+      "data": "2026-12-27T20:35:01.000Z",
+      "c": "Ofertas",
+      "img": "https://sm.ign.com/ign_br/screenshot/default/redragon-zeus-pro-capa-1280x720_ymv2.jpg"
+    },
     {
       "t": "Remake de System Shock para PS5 por menos de R$ 100 em mídia física",
       "d": "Clássico de terror sci-fi de 1994 com gráficos refeitos está em oferta na Amazon",
@@ -22,13 +31,12 @@
     },
     {
       "t": "Pacote com Super Mario Galaxy 1 e 2 está quase R$ 100 mais barato na Amazon",
-      "d": "",
+      "d": "Coletânea em mídia física está com cupom promocional e ainda roda no Switch 2",
       "link": "https://br.ign.com/descontos/158815/pacote-com-super-mario-galaxy-1-e-2-esta-quase-r-100-mais-barato-na-amazon",
       "fonte": "IGN Brasil",
-      "data": "2026-12-27T18:19:27.000Z",
-      "c": "Geral",
-      "img": "https://sm.ign.com/t/ign_br/screenshot/default/galaxy1-2_h6f7.1200.jpg",
-      "orig": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNckJrUUY1akFES1lBS0hVNzJLYnNYbmtwWVlYcnVlNzVxak1DY3ZOdUJ5OVY3QS0zNy1ha0pXQUtJaVE2bngzMFlpRXZtTm51QXRUM050LS1nU2hITFNrTWI3UEtZU1Z4dFFSUzlGajNnbHdXcjFqYVpxVm11b2FBUVZEb2lQVlN5MFlXS21NOENGS05XRjhHbkVoSWNTQnVMSWtNaVgxaTlSSy01LVVv?oc=5"
+      "data": "2026-12-27T18:16:32.000Z",
+      "c": "Ofertas",
+      "img": "https://sm.ign.com/ign_br/screenshot/default/galaxy1-2_h6f7.jpg"
     },
     {
       "t": "Monument Valley 3 está grátis na Epic Games por 24 horas",
@@ -67,6 +75,15 @@
       "data": "2026-12-27T17:58:53.000Z",
       "c": "Ofertas",
       "img": "https://sm.ign.com/ign_br/screenshot/default/galaxy-buds_wx8w.jpg"
+    },
+    {
+      "t": "Modder transforma Xbox Series S em console portátil que consegue rodar até 1 hora de GTA VI",
+      "d": "",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNW1Fa1BkN2VJak9lb3YwM2t3QXVDR3JVWlI2NnpCMjBmX0FmdVBzTW5jVlR4LUU2RXdiMlBSdExwQVU5VzRFOGh4VFR3ZDlmempKWk0wWmNLVC11bHpsSl9RUTBILVgtMUNSTlRZTjFkU0x0WmxjQ3oxNG5UeHd6ODJ2YjVRcnk4dVpwdnBMbS1lSFFYZmc?oc=5",
+      "fonte": "Hardware.com.br",
+      "data": "2026-12-27T17:49:44.000Z",
+      "c": "Consoles",
+      "img": ""
     },
     {
       "t": "Epic Games Store libera o seu 11º jogo de Natal grátis",
@@ -227,25 +244,6 @@
       "img": "https://www.youtube.com/embed/xgijWjgHiFo"
     },
     {
-      "t": "Este jogo de Naruto vem fazendo sucesso na China há mais de 10 anos e os fãs finalmente poderão jogá-lo no Ocidente muito em breve",
-      "d": "Naruto Mobile chegará ao resto do mundo com um novo nome e já tem uma data de lançamento Há mais de uma década os fãs de Naruto fora da China só têm podido conhecer o Naruto Mobile por meio dos...",
-      "link": "https://br.ign.com/naruto/158790/este-jogo-de-naruto-vem-fazendo-sucesso-na-china-ha-mais-de-10-anos-e-os-fas-finalmente-poderao-joga",
-      "fonte": "IGN Brasil",
-      "data": "2026-12-26T12:03:21.000Z",
-      "c": "Lançamentos",
-      "img": "https://sm.ign.com/ign_br/screenshot/default/blob_7kfs.jpg"
-    },
-    {
-      "t": "Os jogos mais vendidos do PS5, Xbox Series X|S e Switch 2 até 2026; GTA 6 já lidera com folga",
-      "d": "Um levantamento realizado pela GameCentral revela os jogos mais vendidos da atual geração no PS5, Xbox Series X|S e Nintendo Switch 2. GTA 6 lidera nos consoles da Sony e da Microsoft, enquanto...",
-      "link": "https://gamecentral.com.br/post/os-jogos-mais-vendidos-do-ps5-xbox-series-xs-e-switch-2-ate-2026-gta-6-ja-lidera-com-folga",
-      "fonte": "Bing Notícias – Games",
-      "data": "2026-12-26T06:39:00.000Z",
-      "c": "Consoles",
-      "img": "https://www.bing.com/th?id=ONUT.HfnmmwG2TQeyWUsMbzhm5g&pid=News",
-      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b317488851449e5bce0fd0883bb5e07&url=https%3a%2f%2fgamecentral.com.br%2fpost%2fos-jogos-mais-vendidos-do-ps5-xbox-series-xs-e-switch-2-ate-2026-gta-6-ja-lidera-com-folga&c=14976517804029028348&mkt=pt-br"
-    },
-    {
       "t": "Corre! Deathloop é o 9º jogo de Natal grátis da Epic Games Store!",
       "d": "Visite a Epic Games Store para baixar agora mesmo o jogo grátis Deathloop",
       "link": "https://flowgames.gg/deathloop-9-jogo-gratis-natal-epic-games-store/",
@@ -280,7 +278,7 @@
       "data": "2026-12-25T01:00:00.000Z",
       "c": "Consoles",
       "img": "https://www.bing.com/th?id=ONUT.HGRwulr2T9JI-pC6ntFrvQ&pid=News",
-      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b317488851449e5bce0fd0883bb5e07&url=https%3a%2f%2fwww.techtudo.com.br%2flistas%2f2026%2f12%2fps5-nintendo-switch-e-mais-6-consoles-para-comprar-ainda-neste-natal-edqualcomprarjg.ghtml&c=5175476491673140886&mkt=pt-br"
+      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b317b98b61443868c177e692a5eed85&url=https%3a%2f%2fwww.techtudo.com.br%2flistas%2f2026%2f12%2fps5-nintendo-switch-e-mais-6-consoles-para-comprar-ainda-neste-natal-edqualcomprarjg.ghtml&c=5175476491673140886&mkt=pt-br"
     }
   ],
   "videos": [
