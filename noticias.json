@@ -1,6 +1,25 @@
 {
-  "atualizadoEm": "2026-12-27T18:08:37.444Z",
+  "atualizadoEm": "2026-12-27T18:38:44.196Z",
   "noticias": [
+    {
+      "t": "Pacote com Super Mario Galaxy 1 e 2 está quase R$ 100 mais barato na Amazon",
+      "d": "Coletânea em mídia física está com cupom promocional e ainda roda no Switch 2",
+      "link": "https://br.ign.com/descontos/158815/pacote-com-super-mario-galaxy-1-e-2-esta-quase-r-100-mais-barato-na-amazon",
+      "fonte": "IGN Brasil",
+      "data": "2026-12-27T18:16:32.000Z",
+      "c": "Ofertas",
+      "img": "https://sm.ign.com/ign_br/screenshot/default/galaxy1-2_h6f7.jpg"
+    },
+    {
+      "t": "Monument Valley 3 está grátis na Epic Games por 24 horas",
+      "d": "",
+      "link": "https://www.terra.com.br/gameon/monument-valley-3-esta-gratis-na-epic-games-por-24-horas,e92c0971bb11ef7e16da8c9f60ed41d7op6a512d.html",
+      "fonte": "Terra",
+      "data": "2026-12-27T18:14:00.000Z",
+      "c": "Ofertas",
+      "img": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/27/monument-valley-3-t4sxg8zzpxsz.jpg",
+      "orig": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOWGlQQy1nOHNtdmhQOHpsUHhrOXRZZmNJekUyTlFrekIxN0JTUElkYmxTQ0p1UmJRRkRZTWd1RDIxbWJ5MmtMdzZsSjY0N05sLXNVb2w4bkdDVWNOZERxVVZJV1haeTlTeW1qeFY0b3FwNUVOeWlXMjZCMW9LbjJUbmYzbHNQa0RWOHdiS0Fwd0xSMnoxTTBTbWdDUUctc01OWmZoTmVSYlhOb2pzLW15RDJMLUFYdkJBQ3RSanhlV1hvZ0thRTB4dzdlcXEzbVE?oc=5"
+    },
     {
       "t": "Ever Fables é um conto de fadas sombrio onde crescer é proibido — anunciado para PS5, Xbox, Switch 2 e PC",
       "d": "",
@@ -21,6 +40,15 @@
       "img": "https://www.youtube.com/embed/2jr3gMy59sE"
     },
     {
+      "t": "Oferta de fim de ano deixa Galaxy Buds Core por apenas R$ 173 na Amazon",
+      "d": "Fone sem fio da Samsung oferece até 35 horas de reprodução",
+      "link": "https://br.ign.com/descontos/158814/oferta-de-fim-de-ano-deixa-galaxy-buds-core-por-apenas-r-173-na-amazon",
+      "fonte": "IGN Brasil",
+      "data": "2026-12-27T17:58:53.000Z",
+      "c": "Ofertas",
+      "img": "https://sm.ign.com/ign_br/screenshot/default/galaxy-buds_wx8w.jpg"
+    },
+    {
       "t": "Modder transforma Xbox Series S em console portátil que consegue rodar até 1 hora de GTA VI",
       "d": "",
       "link": "https://www.hardware.com.br/tecnologia/modder-transforma-xbox-series-s-em-console-portatil/",
@@ -39,26 +67,6 @@
       "c": "Ofertas",
       "img": "https://www.oficinadanet.com.br/imagens/post/75204/monument-valey-3_top-left.jpg",
       "orig": "https://news.google.com/rss/articles/CBMitgFBVV95cUxON2dLMXZGdVlZa3lOVHk3QWhod29wTWRxQzVCYTZDNTZmdGRtNG5EdFBQbTZWVG1QY2hCT3gxZU5Bel8yT3VtNTVvejRBRXloaEVQbmhCNDJxSEhCVDVENXIzMnViQnFfUEdGNUV1TUM2U2V2RGQ3YXVPMFBVYUh3REdlSHowbkYzd1U3ZDJKcGFkZWRIUmpodVVNbmxBWUJvSWZpXzJNeEdySTBqbmxvcGozanp4Z9IBuwFBVV95cUxPN2VsM3ZkdEhuT0JSaFRQZkRScWxKVGY2eFduaXFjNlhiYzFzeDZ4Tm52Q2NSQkktbGhZSE11WEVTaEQ5azl4bGM0MUtNcUpxdGViRVZVbTRxbHMtSHZmUG41czlvRlNyZm9SaEtKNVRWX3hQcmc2enVTRHFZT3F4M0VieUNBc1VZVXlEMVNmWHVPaXFsNlhoREZHdklHWWRxTEpfbERUZGVDWEtiRUMtSVgzbFRMVGM5ZzZN?oc=5"
-    },
-    {
-      "t": "Super Nintendo, de Keza MacDonald",
-      "d": "",
-      "link": "https://poltronanerd.com.br/livros/super-nintendo-de-keza-macdonald-216880/",
-      "fonte": "Poltrona Nerd",
-      "data": "2026-12-27T17:28:40.000Z",
-      "c": "Consoles",
-      "img": "https://poltronanerd.com.br/wp-content/uploads/2026/12/Imagem-Principal-Poltrona-Nerd-1.png",
-      "orig": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbW9fcm40bGtnNWxScFg3TGpldXVTemJJZzI2R2g5YS1pT1Bua2ZsZHo4azdFaVRGQXc5MGdiQlVwMTVad1ExMktQWlhEOUVZU2dYUjBXNG5iR0RIMG8ycXVyLURfTXJtN0RHZWpjOTNGYWNFV2dUa0NOZDlvX3Y3ag?oc=5"
-    },
-    {
-      "t": "GTA 6 pode ganhar opção para reduzir efeito de vinheta",
-      "d": "",
-      "link": "https://cromossomonerd.com.br/games/gta-6-pode-corrigir-efeito-visual-vinheta/",
-      "fonte": "Cromossomo Nerd",
-      "data": "2026-12-27T17:26:01.000Z",
-      "c": "Geral",
-      "img": "https://cromossomonerd.com.br/wp-content/uploads/2026/12/Jason_and_Lucia_16.05-d133mx68ku-scaled.jpg",
-      "orig": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMEh5eUt5OWJaLXFiemtmeldzbmxPLU9lVkJhenEzNU5LUXNwYUJyOU9fYURyWHNGbU1ieE5IZ2VWVnJ4TVJQeXNFNm91aGNJZ2ZMN1JXX3NJalFlWTdPLTRuYl9fejR5WVRScGRlYmNGRUdfYnZYdkJiSnplenVpUXdRNTY?oc=5"
     },
     {
       "t": "Epic Games Store libera o seu 11º jogo de Natal grátis",
@@ -237,24 +245,6 @@
       "img": "https://sm.ign.com/ign_br/feature/o/on-the-hee/on-the-heels-of-gta-6-fable-picked-the-perfect-moment-to-ret_gr4x.jpg"
     },
     {
-      "t": "God of War Laufey Story Trailer The Game Awards 2026 - Screenshots",
-      "d": "",
-      "link": "https://br.ign.com/god-of-war-laufey/158781/god-of-war-laufey-story-trailer-the-game-awards-2026-screenshots",
-      "fonte": "IGN Brasil",
-      "data": "2026-12-26T09:03:20.000Z",
-      "c": "Eventos",
-      "img": "https://sm.ign.com/ign_br/gallery/g/god-of-war/god-of-war-laufey-story-trailer-the-game-awards-2026-screens_a8f9.jpg"
-    },
-    {
-      "t": "Sem Kratos, God of War: Laufey é uma oportunidade ousada e empolgante para expandir seu universo",
-      "d": "A Santa Monica Studio criou um mundo que se tornou muito mais do que seu morador mais famoso Kratos merece um tempinho de folga. O cara passou duas décadas abrindo caminho pela mitologia a base de...",
-      "link": "https://br.ign.com/god-of-war-laufey/158780/sem-kratos-god-of-war-laufey-e-uma-oportunidade-ousada-e-empolgante-para-expandir-seu-universo",
-      "fonte": "IGN Brasil",
-      "data": "2026-12-26T09:03:20.000Z",
-      "c": "Geral",
-      "img": "https://sm.ign.com/ign_br/feature/w/without-kr/without-kratos-god-of-war-laufey-is-a-bold-exciting-opportun_s2x9.jpg"
-    },
-    {
       "t": "Corre! Deathloop é o 9º jogo de Natal grátis da Epic Games Store!",
       "d": "Visite a Epic Games Store para baixar agora mesmo o jogo grátis Deathloop",
       "link": "https://flowgames.gg/deathloop-9-jogo-gratis-natal-epic-games-store/",
@@ -280,6 +270,16 @@
       "data": "2026-12-25T15:00:15.000Z",
       "c": "Geral",
       "img": "https://www.youtube.com/embed/0ABhNnsO4Fw"
+    },
+    {
+      "t": "PS5, Nintendo Switch e mais: 6 consoles para comprar ainda neste Natal",
+      "d": "Conheça videogames da PlayStation, Xbox e Nintendo com diferentes configurações e faixas de preço para presentear neste fim de ano; modelos custam a partir de R$ 1.740 ...",
+      "link": "https://www.techtudo.com.br/listas/2026/12/ps5-nintendo-switch-e-mais-6-consoles-para-comprar-ainda-neste-natal-edqualcomprarjg.ghtml",
+      "fonte": "Bing Notícias – Games",
+      "data": "2026-12-25T01:00:00.000Z",
+      "c": "Consoles",
+      "img": "https://www.bing.com/th?id=ONUT.HGRwulr2T9JI-pC6ntFrvQ&pid=News",
+      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b315b30e2834b838c986a647dd6a83c&url=https%3a%2f%2fwww.techtudo.com.br%2flistas%2f2026%2f12%2fps5-nintendo-switch-e-mais-6-consoles-para-comprar-ainda-neste-natal-edqualcomprarjg.ghtml&c=5175476491673140886&mkt=pt-br"
     }
   ],
   "videos": [
