@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-27T04:02:19.380Z",
+  "atualizadoEm": "2026-12-27T04:32:25.219Z",
   "noticias": [
     {
       "t": "Epic Games Store solta o jogo UNBEATABLE de graça",
@@ -183,6 +183,16 @@
       "img": "https://sm.ign.com/ign_br/gallery/g/god-of-war/god-of-war-laufey-story-trailer-the-game-awards-2026-screens_a8f9.jpg"
     },
     {
+      "t": "Os jogos mais vendidos do PS5, Xbox Series X|S e Switch 2 até 2026; GTA 6 já lidera com folga",
+      "d": "Um levantamento realizado pela GameCentral revela os jogos mais vendidos da atual geração no PS5, Xbox Series X|S e Nintendo Switch 2. GTA 6 lidera nos consoles da Sony e da Microsoft, enquanto...",
+      "link": "https://gamecentral.com.br/post/os-jogos-mais-vendidos-do-ps5-xbox-series-xs-e-switch-2-ate-2026-gta-6-ja-lidera-com-folga",
+      "fonte": "Bing Notícias – Games",
+      "data": "2026-12-26T06:39:00.000Z",
+      "c": "Consoles",
+      "img": "https://www.bing.com/th?id=ONUT.HfnmmwG2TQeyWUsMbzhm5g&pid=News",
+      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3094d6fb494167a022b4f154a65321&url=https%3a%2f%2fgamecentral.com.br%2fpost%2fos-jogos-mais-vendidos-do-ps5-xbox-series-xs-e-switch-2-ate-2026-gta-6-ja-lidera-com-folga&c=14976517804029028348&mkt=pt-br"
+    },
+    {
       "t": "Coleção 30 anos em oferta! Blister Duplo aparece em menor preço histórico na loja oficial Pokémon TCG na Amazon",
       "d": "Um Pikachu raro em cada booster, cartas laminadas e clássicos de volta: a festa de três décadas cabe em um kit com moeda. Veja o que a expansão traz, confira o valor do dia na loja oficial da...",
       "link": "https://br.ign.com/descontos/158812/colecao-30-anos-em-oferta-blister-duplo-aparece-em-menor-preco-historico-na-loja-oficial-pokemon-tcg",
@@ -264,23 +274,14 @@
       "img": "https://www.youtube.com/embed/AvHklBn_wPU"
     },
     {
-      "t": "PS5, Nintendo Switch e mais: 6 consoles para comprar ainda neste Natal",
-      "d": "Conheça videogames da PlayStation, Xbox e Nintendo com diferentes configurações e faixas de preço para presentear neste fim de ano; modelos custam a partir de R$ 1.740 ...",
-      "link": "https://www.techtudo.com.br/listas/2026/12/ps5-nintendo-switch-e-mais-6-consoles-para-comprar-ainda-neste-natal-edqualcomprarjg.ghtml",
+      "t": "Missões e eventos de Natal nos games: 5 momentos marcantes",
+      "d": "Relembre cinco missões e eventos de Natal nos games que marcaram época, de Batman: Arkham Origins e Hitman a GTA Online e Fortnite.",
+      "link": "https://ovicio.com.br/missoes-e-eventos-de-natal-nos-games-5-momentos-marcantes/",
       "fonte": "Bing Notícias – Games",
-      "data": "2026-12-25T01:00:00.000Z",
-      "c": "Consoles",
-      "img": "https://www.bing.com/th?id=ONUT.HGRwulr2T9JI-pC6ntFrvQ&pid=News",
-      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b308dc747cc471f876c03f0a5c0fb58&url=https%3a%2f%2fwww.techtudo.com.br%2flistas%2f2026%2f12%2fps5-nintendo-switch-e-mais-6-consoles-para-comprar-ainda-neste-natal-edqualcomprarjg.ghtml&c=5175476491673140886&mkt=pt-br"
-    },
-    {
-      "t": "Sea of Stars é o 8º jogo de Natal grátis da Epic Games Store!",
-      "d": "Visite a Epic Games Store para baixar agora mesmo o jogo grátis Sea of Stars",
-      "link": "https://flowgames.gg/sea-of-stars-jogo-gratis-natal-8-epic-games-store/",
-      "fonte": "Flow Games",
-      "data": "2026-12-24T16:10:11.000Z",
-      "c": "Ofertas",
-      "img": "https://flowgames.gg/wp-content/uploads/2023/08/image-2023-08-28T102214.950-1044x587.jpg"
+      "data": "2026-12-25T08:30:00.000Z",
+      "c": "Eventos",
+      "img": "https://www.bing.com/th?id=ONUT.oJ1XJEXFRC30pNMRd4v2GQ&pid=News",
+      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3094d6fb494167a022b4f154a65321&url=https%3a%2f%2fovicio.com.br%2fmissoes-e-eventos-de-natal-nos-games-5-momentos-marcantes%2f&c=11658144098036849329&mkt=pt-br"
     }
   ],
   "videos": [
@@ -3778,7 +3779,7 @@
         "PS5"
       ],
       "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/codw7e.jpg",
-      "hype": 115,
+      "hype": 116,
       "link": "https://www.igdb.com/games/ananta"
     },
     {
