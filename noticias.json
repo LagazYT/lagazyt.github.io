@@ -1,6 +1,65 @@
 {
-  "atualizadoEm": "2026-12-28T14:52:44.981Z",
+  "atualizadoEm": "2026-12-28T15:22:52.601Z",
   "noticias": [
+    {
+      "t": "Rogue Flight recebe versão para Nintendo Switch 2",
+      "d": "",
+      "link": "https://www.nintendoblast.com.br/2026/12/rogue-flight-switch-2.html",
+      "fonte": "Nintendo Blast",
+      "data": "2026-12-28T15:21:27.000Z",
+      "c": "Consoles",
+      "img": "https://lh3.googleusercontent.com/-5rLzmThmCg8/azJ7Y_9hwSI/AAAAAAABnbE/kECg_TIUjy0hMppIH1PvJLB-0GqVKvl9wCNcBGAsYHQ/w1200-h630-p-k-no-nu/rogue-flight-switch-2.jpg",
+      "orig": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5NUmNSZjFlbjh4dkRXempIeDZqVkpNUTNTNVl1T0Z1TmNTV1N1TmxBMTJNSm9sX0NkZnhuVDlDVXRiMm5KV0xLLUpmdko4LUljSk54RHp2SlF6V2FCMmJLVjQycHlXTmExaE12QXB3UXppZWVITmc?oc=5"
+    },
+    {
+      "t": "Últimas horas: Nintendo Switch tem a melhor oferta em meses em até 12x",
+      "d": "",
+      "link": "https://tecnoblog.net/achados/ultimas-horas-nintendo-switch-tem-a-melhor-oferta-em-meses-em-ate-12x/",
+      "fonte": "Tecnoblog",
+      "data": "2026-12-28T15:17:21.000Z",
+      "c": "Ofertas",
+      "img": "https://files.tecnoblog.net/wp-content/uploads/2026/02/nintendo-switch-lcd-melhor-oferta.jpg",
+      "orig": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNM3ViQnNNcnVuXzNWdHdWM3dvaTFRUkg3N0RUR3VrazhJenYtSkJZYk55cVU2ODBDMzJ5YlVhZTB5a1I3S0xjc1phVVlDbzBxMlY4eTZpRjZ0Tkg1Zjl1Q0E1RDNhZHY3RUUxZ1JyQ2VJcjl4NUZXcUVlMW9fTVQ2dGpla0tybXVOMmpUUEppMC1BMTNHN1dlQy1CNU50M2JQTkE?oc=5"
+    },
+    {
+      "t": "Nova política do PlayStation permite treinar IAs com dados de jogadores",
+      "d": "",
+      "link": "https://www.estadao.com.br/em-alta/tecmundo/ciberseguranca/nova-politica-do-playstation-permite-treinar-ias-com-dados-de-jogadores/",
+      "fonte": "Estadão",
+      "data": "2026-12-28T15:06:45.000Z",
+      "c": "Consoles",
+      "img": "https://www.estadao.com.br/resizer/v2/PBKCNEQ5BVE6NLA4NRJLZ2DW3M.jpg?quality=80&auth=ba84e26737555c4bd6cc98dcf30b0266b4040d6d0013e9819d5a481420266a09&width=1200&height=630&smart=true",
+      "orig": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNdlAxRnlETG9mMVdvcGlQQVV6NmI1VVFMNGN0bEpzQVRxOVJ2cGlqZm50Z2Z2MnB6SVFpWDV5b2VuOThhd0pGRFgtNWhoc0VIam1jeVNoQWliM3ZsNWkzM2RDNEN2S2xrTEZXb25HdnpTQXpvZTVjNEMwcHlTeC1WYzVobEp6V1RuV0tJUGlmVVdxMi0wTjQ2ZHRvNWNkd0tmTmV5NmxfeHVvR1pNUmNCZ1RFZFZkNmV1RGV5endfV3lHWWNBSmFhLTdQRQ?oc=5"
+    },
+    {
+      "t": "Steam recebe 5 jogos grátis nesta semana! Veja lista e resgate (25)",
+      "d": "",
+      "link": "https://www.estadao.com.br/tecmundo/voxel/steam-recebe-5-jogos-gratis-nesta-semana-veja-lista-e-resgate-25-2/",
+      "fonte": "Estadão",
+      "data": "2026-12-28T15:05:14.000Z",
+      "c": "Ofertas",
+      "img": "https://www.estadao.com.br/resizer/v2/C4SDYPRFX5HZLNAFJA25WKBWZE.jpg?quality=80&auth=624eeae614443b6f0136b319ac5d7ab737d3eb3adbc63fbc7e01ccb1ccc4aa85&width=1200&height=630&smart=true",
+      "orig": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWUFrdkZIMmFDa204ZmctOU1ya3RPV2RSb3pub29LUzNnVkJOYWpUNTVRNFd3Z2VFNmQ3N1RTcFlLM3pkUC1xeXZmVExrYzhKT0k0WnExRXVCMUlLS3Vsdk5iYXpvMDdBdGtuUUxjVUZqaHR6aV83d3hER0c4LWFTU21hZFpsM3kxTmxiZ005MzNHNlBDUE14YWFMc3RIM2hQR0ZVNGxjZ2F6elNfLXfSAbMBQVVfeXFMUC1ZbmJXb09JYk1Jczk4dHdablpEYmhuSHlCOVhGaDdIYmZUQ0tKZzY5SlRGVGlrUzhpM19zODl3eUJjNWpkWFhYR1d4TXBTV3VoUHdMdHVub2J3RlNLdnNpaG90ZG5yakFERXZjN3hSVVVET0xtZk80NmEtazFtVXg5R2hfQTZnQW9OYmNNc0VkUlRNeGczaGFDRVB2dFhwUkNZeF9yaUx6Vi1IYjQ3bWdxQVE?oc=5"
+    },
+    {
+      "t": "Intergalactic chega supostamente no fim de 2027 ao PS5",
+      "d": "Segundo um site, Intergalactic: The Heretic Prophet terá novidades e também chega em 2027",
+      "link": "https://flowgames.gg/intergalactic-chega-supostamente-no-fim-de-2027-ao-ps5/",
+      "fonte": "Flow Games",
+      "data": "2026-12-28T15:04:33.000Z",
+      "c": "Consoles",
+      "img": "https://flowgames.gg/wp-content/uploads/2024/12/Intergalactic-nova-franquia-da-Naughty-Dog.jpg"
+    },
+    {
+      "t": "Slime Rancher 2 tem lançamento previsto para 12 de janeiro no Switch 2",
+      "d": "",
+      "link": "https://universonintendo.com/slime-rancher-2-tem-lancamento-previsto-para-12-de-janeiro-no-switch-2/",
+      "fonte": "Universo Nintendo",
+      "data": "2026-12-28T15:01:11.000Z",
+      "c": "Consoles",
+      "img": "https://universonintendo.com/wp-content/uploads/2026/10/Slime-Rancher-2-KEYART.png",
+      "orig": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTVRtZ0pWR0x6S3Riemd0UTRwNndYUHpmd0xzLVlCSk15Wk0yaEhLOXJPTUZoSGtmR2dXWXNEQU0zMnRVTkotMFRVdmZYb1BicVpVZmVWMkpYX0RUb05TWnNMeFRxUU82MHltU3oyVW5pTmdhRnpiMGhzQno3UU8tdTF5WWVSX0ozazJ5Y21jODdHTnFMaXNVbURfc2lZWmtnd0E?oc=5"
+    },
     {
       "t": "Dentista passa a aceitar cartas de Pokémon como pagamento de consultas",
       "d": "Iniciativa ajuda colecionadores a cuidarem de seus dentes Um dentista mexicano passou a aceitar cartas Pokémon como forma de pagamento por consultas. O Dr. David Ochoa, que também é um fã de longa...",
@@ -9,56 +68,6 @@
       "data": "2026-12-28T14:36:24.000Z",
       "c": "Geral",
       "img": "https://sm.ign.com/ign_br/screenshot/default/re-20261228-112807-0000_3j7p.jpg"
-    },
-    {
-      "t": "Os melhores jogos de 2026: 10 games que marcaram o ano",
-      "d": "",
-      "link": "https://atl.clicrbs.com.br/sofa-e-pipoca/noticia/2026/12/os-melhores-jogos-de-2026-10-games-que-marcaram-o-ano-cmxz6tizx00oa017mk5yioovt.html",
-      "fonte": "Rede Atlântida",
-      "data": "2026-12-28T14:30:17.000Z",
-      "c": "Geral",
-      "img": "https://www.rbsdirect.com.br/filestore/7/9/0/4/1/2/6_89b02cf70789f76/6214097_2240d24ff2179c1.webp?w=512&h=256",
-      "orig": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOTWZuWXFZcWY4REZwUzFiaXZTS0RmbjFVekhlSW4wZTNTS3lpVjVOV1RDMUduNC05ODE2ajVrQmVoMzd5MXhqYVVPVERLczJwaU44SnZ6WjdudkV3c3J3c1Y1TUppTXV3ZnBkT25rbC1tRHluWVBXWTB3MHdSX1BTYWhGNWFxcXhKWUJrLTdRUjZtTGlIalI1ejcwelBEZ3ZUQnRrUzY4WURab3hyaktBaWZoZEQtWWJKb2ZxMVMzcEVRMkdiM3FFMjNDR3FQamhfZmhfWDZhcG4?oc=5"
-    },
-    {
-      "t": "PlayStation poderá usar dados pessoais dos jogadores para treinar modelos de IA",
-      "d": "",
-      "link": "https://gamecentral.com.br/post/playstation-podera-usar-dados-pessoais-dos-jogadores-para-treinar-modelos-de-ia",
-      "fonte": "gamecentral.com.br",
-      "data": "2026-12-28T14:22:32.000Z",
-      "c": "Consoles",
-      "img": "https://midia.gamecentral.com.br/uploads/20261228-141828-1137fc5bec605e7c.webp",
-      "orig": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRHExbzFvUDhNNXJMenk3N05VZ29SekFsU3k3UXhXdUtndlB5U0x5SEtIVWt2YlVzRXowbTdWVVhzZkNvNVBQdVh0WTJqMzdLQzlZZlZaMUZqZkNRT3MtYXdIWlRqbFlrS3FlYkZRTFZEcV9YOHJ0TGVfa1ZqcUVrXzhPQVA0dGV6bmFPUnd2a2F1VG5lVFo0QWE5WFFQTmpBVWZ0Y1BLTzN0MXJ1V2ZXZw?oc=5"
-    },
-    {
-      "t": "PlayStation poderá usar dados de jogadores para treinar IA",
-      "d": "",
-      "link": "https://meups.com.br/noticias/playstation-podera-usar-dados-de-jogadores-para-treinar-ia/",
-      "fonte": "MeuPlayStation",
-      "data": "2026-12-28T14:17:07.000Z",
-      "c": "Consoles",
-      "img": "https://meups.com.br/wp-content/uploads/2026/12/PlayStation-1.jpg",
-      "orig": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNM2NyYWJaYnF2YklHaGRtSHNYMkZDLWhHb2RHU0JaNGVaM01HQ3FiOUZKQ0xSeHJmcXQyenBIdXZkQVN3T1NYUEdlX1JLSVNnNXhHYlVPQngwajJLZTZOb2h2S21VNjFNQ2dtbERjSmswcm9SRmJVY2pxeWwtcGx0X1FjVHVLUWFsdVUyc1R2T0VId3M?oc=5"
-    },
-    {
-      "t": "Novo headset do PlayStation tem um recurso que você deveria prestar atenção",
-      "d": "",
-      "link": "https://meups.com.br/noticias/novo-headset-do-playstation-recurso-prestar-atencao/",
-      "fonte": "MeuPlayStation",
-      "data": "2026-12-28T14:02:26.000Z",
-      "c": "Consoles",
-      "img": "https://meups.com.br/wp-content/uploads/2026/12/PlayStation-Pulse-Wireless.jpg",
-      "orig": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQa0E1RWF0Zzg1Ykdnekl2QldBaldVcVNjZzBFTmdoQnk1WHJPaDlpQ3VvMG5MMnRqOHRGUkU2OF9kOTdqTWFBUzEydm5ieElOdWZkcHc4TFJMQko1WW5TRXFacVllRTZUMHhYdmlzdDVxOS1aVVhsVTFYRmtEdUZHc3hqcW1zVkhkdXc?oc=5"
-    },
-    {
-      "t": "PlayStation usará dados de jogadores para treinar IA",
-      "d": "",
-      "link": "https://ultimaficha.com.br/2026/12/28/playstation-politica-privacidade-treinamento-ia/",
-      "fonte": "Última Ficha",
-      "data": "2026-12-28T13:56:16.000Z",
-      "c": "Consoles",
-      "img": "",
-      "orig": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdWtpa19wT0FyaWNTdGNlUzB0a1FCbnNRajRXWTk5Ni1KMWh1NGpEeERDMlMzTFpDWGhaMW1yQTdjSHZVZW9EZFBNVEZHYmRnLTBXT3lGMW1uWTFXN2FtUXNKNDBkWjNxZVpYRWNoYXlSODh5bTZ3SlQ3aXRPd3I4djlrUlI1Z0lhcl81UWVZUQ?oc=5"
     },
     {
       "t": "O que esperar do Xbox em 2027",
@@ -143,26 +152,6 @@
       "img": "https://flowgames.gg/wp-content/uploads/2023/12/Jurassic-Park-Survival-Announcement-Trailer-00-02-03-1044x587.jpg"
     },
     {
-      "t": "Shawn Layden quer um Xbox forte para rivalizar com PlayStation",
-      "d": "O ex-presidente da divisão americana do PlayStation diz que a recuperação do Xbox fortaleceria as duas plataformas e citou a Nintendo à parte.",
-      "link": "https://criticalhits.com.br/games/shawn-layden-quer-um-xbox-forte-para-rivalizar-com-playstation/",
-      "fonte": "Bing Notícias – Games",
-      "data": "2026-12-28T04:22:00.000Z",
-      "c": "Consoles",
-      "img": "https://www.bing.com/th?id=ONUT.uYyVqQvOf_qpVnkIVgytpQ&pid=News",
-      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3277b842e54997ae7d11a3f84ac7c7&url=https%3a%2f%2fcriticalhits.com.br%2fgames%2fshawn-layden-quer-um-xbox-forte-para-rivalizar-com-playstation%2f&c=2143956130203785708&mkt=pt-br"
-    },
-    {
-      "t": "Os 5 remakes mais vendidos da história dos games",
-      "d": "Conheça cinco dos remakes mais vendidos da história dos games e entenda por que a indústria investe tanto na reconstrução de jogos clássicos.",
-      "link": "https://olhardigital.com.br/2026/12/28/games-e-consoles/remakes-mais-vendidos-historia-games/",
-      "fonte": "Bing Notícias – Games",
-      "data": "2026-12-28T02:59:00.000Z",
-      "c": "Geral",
-      "img": "https://www.bing.com/th?id=ONUT.eGA873Hmg0PuwbBVFJUdEA&pid=News",
-      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3277b842e54997ae7d11a3f84ac7c7&url=https%3a%2f%2folhardigital.com.br%2f2026%2f12%2f28%2fgames-e-consoles%2fremakes-mais-vendidos-historia-games%2f&c=6527877413874733049&mkt=pt-br"
-    },
-    {
       "t": "Nintendo Switch 2 desbloqueado roda Dark Souls III pelo Steamgrator",
       "d": "",
       "link": "https://criticalhits.com.br/games/nintendo-switch-2-desbloqueado-roda-dark-souls-iii-pelo-steamgrator/",
@@ -238,14 +227,13 @@
       "img": "https://flowgames.gg/wp-content/uploads/2023/12/image-2023-12-13T164914.498.jpg"
     },
     {
-      "t": "Steam Machine: o que é, quanto custa e por que ficou tão caro",
+      "t": "Astro Bot na PS Plus, Alan Wake 2 baratinho e mais! Veja as indicações de games",
       "d": "",
-      "link": "https://espacodopovo.com.br/steam-machine-valve-preco-brasil/",
-      "fonte": "Espaço do Povo",
-      "data": "2026-12-27T13:10:53.000Z",
-      "c": "PC",
-      "img": "https://espacodopovo.com.br/wp-content/uploads/2026/12/capa-61.jpg",
-      "orig": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9WZ0NSRFlvbWdlT2NGeVpLeWNYeG9kMDM4dmM1cXlXV0d5U1BRSlVqMU9rVlh5SFl3aUgtMDJ0S05GcnAxTUhkOWVRWDdFTTNWRjc3Q2p1aFFOUS1PUDE5NmstNVlkSTJ3VjY4M0h3?oc=5"
+      "link": "https://www.estadao.com.br/tecmundo/voxel/astro-bot-na-ps-plus-alan-wake-2-baratinho-e-mais-veja-as-indicacoes-de-games/",
+      "fonte": "TecMundo",
+      "data": "2026-12-27T14:00:00.000Z",
+      "c": "Geral",
+      "img": "https://www.estadao.com.br/resizer/v2/3V24JFK3PRPVDCW6E3TJ3P5Q2Y.jpg?quality=80&auth=2bf37ed2c3d7346fa642678234c406739472605798d9d2d021c2cb93465d0b63&width=710"
     },
     {
       "t": "6 jogos coop divertidos para curtir com a família e amigos",
@@ -282,6 +270,15 @@
       "data": "2026-12-26T13:00:09.000Z",
       "c": "Geral",
       "img": "https://www.youtube.com/embed/xgijWjgHiFo"
+    },
+    {
+      "t": "Corre! Deathloop é o 9º jogo de Natal grátis da Epic Games Store!",
+      "d": "Visite a Epic Games Store para baixar agora mesmo o jogo grátis Deathloop",
+      "link": "https://flowgames.gg/deathloop-9-jogo-gratis-natal-epic-games-store/",
+      "fonte": "Flow Games",
+      "data": "2026-12-25T18:18:34.000Z",
+      "c": "Ofertas",
+      "img": "https://flowgames.gg/wp-content/uploads/2023/08/ps-plus-deathloop-deixa-catalogo-2023.jpg"
     }
   ],
   "videos": [
@@ -449,7 +446,7 @@
       "id": "9L9748hEUTM",
       "t": "PICTO INSANO MUITO ROUBADO FIQUE IMORTAL | EXPEDITION 33",
       "data": "2025-05-15T18:00:09Z",
-      "views": 20887,
+      "views": 20888,
       "img": "https://i.ytimg.com/vi/9L9748hEUTM/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=9L9748hEUTM"
     },
