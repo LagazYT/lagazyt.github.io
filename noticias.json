@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-28T05:29:53.885Z",
+  "atualizadoEm": "2026-12-28T06:00:00.843Z",
   "noticias": [
     {
       "t": "GTA VI chegou e está na Amazon: confira os melhores jogos para Xbox em oferta agora",
@@ -295,7 +295,7 @@
       "id": "xbr8w0tzNIQ",
       "t": "UBISOFT CONNECT SEM CONEXÃO COM A INTERNET | VEJA COMO RESOLVER!",
       "data": "2025-10-28T21:13:29Z",
-      "views": 8756,
+      "views": 8760,
       "img": "https://i.ytimg.com/vi/xbr8w0tzNIQ/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=xbr8w0tzNIQ"
     },
@@ -431,7 +431,7 @@
       "id": "NKfEJDWhkmw",
       "t": "PICTO INSANO MUITO ROUBADO ESCUDO INFINITO | EXPEDITION 33",
       "data": "2025-05-17T17:00:21Z",
-      "views": 6793,
+      "views": 6795,
       "img": "https://i.ytimg.com/vi/NKfEJDWhkmw/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=NKfEJDWhkmw"
     },
@@ -3782,6 +3782,16 @@
       "link": "https://www.igdb.com/games/required-synergy-workshop-deja-damnation"
     },
     {
+      "t": "Ruff Day",
+      "data": "2027-01-15",
+      "plats": [
+        "PC"
+      ],
+      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod8s8.jpg",
+      "hype": 2,
+      "link": "https://www.igdb.com/games/ruff-day"
+    },
+    {
       "t": "Smash Slime",
       "data": "2027-01-15",
       "plats": [
@@ -4630,16 +4640,6 @@
       "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobwwb.jpg",
       "hype": 3,
       "link": "https://www.igdb.com/games/foxy-dumplings"
-    },
-    {
-      "t": "Every Wednesday",
-      "data": "2027-02-01",
-      "plats": [
-        "PC"
-      ],
-      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc6ed.jpg",
-      "hype": 2,
-      "link": "https://www.igdb.com/games/every-wednesday"
     }
   ],
   "musicas": []
