@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-28T03:29:02.813Z",
+  "atualizadoEm": "2026-12-28T03:59:10.482Z",
   "noticias": [
     {
       "t": "GTA VI chegou e está na Amazon: confira os melhores jogos para Xbox em oferta agora",
@@ -255,16 +255,6 @@
       "img": "https://www.youtube.com/embed/xgijWjgHiFo"
     },
     {
-      "t": "Como Asha Sharma se saiu como chefona do XBOX em 2026?",
-      "d": "Em 23 de fevereiro de 2026, numa sexta-feira pouco depois das 18h, a Microsoft fez um anúncio bombástico: Phil Spencer não era mais CEO da divisão de games da B ...",
-      "link": "https://canaltech.com.br/games/como-asha-sharma-se-saiu-como-chefona-do-xbox-em-2026/",
-      "fonte": "Bing Notícias – Games",
-      "data": "2026-12-26T07:00:00.000Z",
-      "c": "Consoles",
-      "img": "https://www.bing.com/th?id=ONUT.C2nV3b20-jZ-vor4XPMi-w&pid=News",
-      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b31d77b46744ebf9dbe91c898a19763&url=https%3a%2f%2fcanaltech.com.br%2fgames%2fcomo-asha-sharma-se-saiu-como-chefona-do-xbox-em-2026%2f&c=11502189755414137370&mkt=pt-br"
-    },
-    {
       "t": "Corre! Deathloop é o 9º jogo de Natal grátis da Epic Games Store!",
       "d": "Visite a Epic Games Store para baixar agora mesmo o jogo grátis Deathloop",
       "link": "https://flowgames.gg/deathloop-9-jogo-gratis-natal-epic-games-store/",
@@ -281,6 +271,15 @@
       "data": "2026-12-25T18:00:54.000Z",
       "c": "Geral",
       "img": "https://flowgames.gg/wp-content/uploads/2026/12/Alienware-15.jpg"
+    },
+    {
+      "t": "6 RPGs relaxantes para aproveitar no fim de ano",
+      "d": "O Flow Games preparou uma lista com 6 RPGs relaxantes para curtir nesse fim de ano. Confira!",
+      "link": "https://flowgames.gg/6-rpgs-relaxantes-para-aproveitar-no-fim-de-ano/",
+      "fonte": "Flow Games",
+      "data": "2026-12-25T15:00:15.000Z",
+      "c": "Geral",
+      "img": "https://www.youtube.com/embed/0ABhNnsO4Fw"
     }
   ],
   "videos": [
@@ -480,7 +479,7 @@
       "id": "0B4-LV8vwI8",
       "t": "ARMA MUITO ROUBADA PARA O MONOCO + PICTO INSANO | EXPEDITION 33!",
       "data": "2025-05-11T16:00:01Z",
-      "views": 3179,
+      "views": 3180,
       "img": "https://i.ytimg.com/vi/0B4-LV8vwI8/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=0B4-LV8vwI8"
     },
