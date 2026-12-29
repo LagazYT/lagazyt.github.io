@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-29T21:49:33.291Z",
+  "atualizadoEm": "2026-12-29T22:19:38.891Z",
   "noticias": [
     {
       "t": "Jumanji: Mundo Real leva aventura às ruas e aos games do Brasil",
@@ -271,7 +271,7 @@
       "data": "2026-12-29T09:40:00.000Z",
       "c": "Consoles",
       "img": "https://www.bing.com/th?id=ONUT.VdGa93Cn_0MHiE09uVL98w&pid=News",
-      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b342aeabf7e42928c39ca7839267149&url=https%3a%2f%2fmanualdosgames.com%2fplaystation-precisa-de-um-xbox-forte%2f&c=8931041315328485559&mkt=pt-br"
+      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3431f8343448a3bd61aaca2c96c034&url=https%3a%2f%2fmanualdosgames.com%2fplaystation-precisa-de-um-xbox-forte%2f&c=8931041315328485559&mkt=pt-br"
     },
     {
       "t": "Polêmica! Médicos querem hospitais mais seguros em GTA 6",
@@ -488,7 +488,7 @@
       "id": "ItfN9mTJiJY",
       "t": "ELDEN RING - COMO PEGAR A ALGEMA DE MOHG | ATUALIZADO 2025!",
       "data": "2024-07-16T15:30:04Z",
-      "views": 3934,
+      "views": 3935,
       "img": "https://i.ytimg.com/vi/ItfN9mTJiJY/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=ItfN9mTJiJY"
     }
@@ -3423,6 +3423,16 @@
       "link": "https://www.igdb.com/games/vectorfall"
     },
     {
+      "t": "Idlescape",
+      "data": "2027-01-08",
+      "plats": [
+        "PC"
+      ],
+      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe3au.jpg",
+      "hype": 2,
+      "link": "https://www.igdb.com/games/idlescape"
+    },
+    {
       "t": "Zaos",
       "data": "2027-01-08",
       "plats": [
@@ -4618,16 +4628,6 @@
       "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocqim.jpg",
       "hype": 1,
       "link": "https://www.igdb.com/games/ever-after-again-a-stories-adventure"
-    },
-    {
-      "t": "Overcharge",
-      "data": "2027-01-28",
-      "plats": [
-        "PC"
-      ],
-      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/codem9.jpg",
-      "hype": 1,
-      "link": "https://www.igdb.com/games/overcharge"
     }
   ],
   "musicas": []
