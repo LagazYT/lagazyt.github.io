@@ -1,6 +1,55 @@
 {
-  "atualizadoEm": "2026-12-29T13:41:42.231Z",
+  "atualizadoEm": "2026-12-29T14:11:52.331Z",
   "noticias": [
+    {
+      "t": "Google Gemini terá ‘jogo do dinossauro’ igual ao do Chrome em breve",
+      "d": "",
+      "link": "https://www.estadao.com.br/tecmundo/inteligencia-artificial/google-gemini-tera-jogo-do-dinossauro-igual-ao-do-chrome-em-breve/",
+      "fonte": "TecMundo",
+      "data": "2026-12-29T14:00:00.000Z",
+      "c": "Geral",
+      "img": "https://www.estadao.com.br/resizer/v2/6X2LQMQJGFGAPITGP35O2GMGGE.jpg?quality=80&auth=75ca8cec476a92ff15cbd969310727a9be4cf80087383bb9385dcc3432568a38&width=1150"
+    },
+    {
+      "t": "GTA 6: ator processa Rockstar Games por suposto uso de sua aparência no game",
+      "d": "",
+      "link": "https://veja.abril.com.br/tecnologia/gta-6-ator-processa-rockstar-games-por-suposto-uso-de-sua-aparencia-no-game/",
+      "fonte": "VEJA",
+      "data": "2026-12-29T13:54:51.000Z",
+      "c": "Geral",
+      "img": "https://veja.abril.com.br/wp-content/uploads/2026/12/gta-6.jpg?quality=70&strip=info&resize=1200,630&crop=1",
+      "orig": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaXNFbThId2JOZm4xTEpNZS1mSjY4RXhZcG1zNDNqZHNnVTJoc180cUJnWENROHByYmVoUjNwY3FmUUFkVWdOZ0VFWmFWUEZsUGZrSVdnZGR1X1ZJeFEydjRwUThaQ3VxMGpBekluSlRmZEE5S3JYY2NYU1BTeHBrazcwem90blNNQ2Vad3lfVjFtMF8ybTdKdDd4bUZYVURSNlYwZkkwZ1BvQ0dyQVBIbzVXbw?oc=5"
+    },
+    {
+      "t": "Lançamentos físicos para Switch 2 e Switch — Janeiro de 2027",
+      "d": "",
+      "link": "https://nintendoboy.com.br/2026/12/lancamentos-fisicos-para-switch-2-e-switch-janeiro-de-2027/",
+      "fonte": "NintendoBoy",
+      "data": "2026-12-29T13:24:10.000Z",
+      "c": "Consoles",
+      "img": "https://nintendoboy.com.br/wp-content/uploads/2026/12/lancamentos-Mensal-2027-1.webp",
+      "orig": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNjBhclEtUGFJS3RjQ0R2R3V0SmJhVk1QOURsUXhsY1BIaFc3d0R3VnY5cWtMeXZVeVhVbTBqWURxVnBoTm9KWWFWZ1VMUmg0ZmI4N2M1N1RmQWI2QnQxUmRGWFhvVngtRHJwZGdhVDhkLTB6NFRPa3d1WER2S3U4UkhIZVdCaThvS1BJaEJDbkptWU5ZVU14ZWNR?oc=5"
+    },
+    {
+      "t": "Dos brasileiros da Cacareco Games, “Raider Kid and the Ruby Chest” chega para consoles",
+      "d": "",
+      "link": "https://www.hu3br.com/dos-brasileiros-da-cacareco-games-raider-kid-and-the-ruby-chest-chega-para-consoles/",
+      "fonte": "Hu3br",
+      "data": "2026-12-29T13:22:59.000Z",
+      "c": "Lançamentos",
+      "img": "https://www.hu3br.com/wp-content/uploads/2026/12/Raider-Kid-destaque.jpg",
+      "orig": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOU2hDVjVPczBJNDFBRjhiczE5LXl3SFpEMHdIMTdHcUY0ZEJUUm11QjlyalFBZzZNMDZiWmY5QkdQQmVhWHpNN3czbzVTQm1pX0NCOHZUWUw5UTBTLW02V2RITmM1NXN3THJPQ1BPLXdWdEMwR3VSN2Q0dUdGNXdDUWdpRVlzQmRhU21sdThWNUZIMXlZbmRtYnZIV2QzbFhOSHBwSHpVdy1MUQ?oc=5"
+    },
+    {
+      "t": "Fate/EXTRA Record | Novo trailer revela arenas",
+      "d": "",
+      "link": "https://cromossomonerd.com.br/games/fate-extra-record-trailer-arenas/",
+      "fonte": "Cromossomo Nerd",
+      "data": "2026-12-29T13:18:34.000Z",
+      "c": "Lançamentos",
+      "img": "https://cromossomonerd.com.br/wp-content/uploads/2026/12/fate-extra-record-combate.jpg",
+      "orig": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1zZVQxZlEwUUxzV3lKTGYwaGs5WG9HZ01LMG9iRTh2dm9JU2xCbzlFV2hkeFFMRllKUjVQNzNHVmJkWUdGZjR4QklSRGNNck9McHJtakdzOWJ5cEZTNnAwUFhYLWJ5ZlhvQzFsY21vSHRqdnlaVnBfMA?oc=5"
+    },
     {
       "t": "MTT S180, a nova GPU gamer da Moore Threads, vem com 96GB de memória e 920GB/s de banda",
       "d": "",
@@ -10,6 +59,16 @@
       "c": "Geral",
       "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/moore-threads-mtt-s180-gpu-96gb.jpg",
       "orig": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQT1lqM3Zvbk9BY0hrSEJuNndvVV9fdHdXdFlvR0dpUGlPcXJEcHpXNWJsS1F5RV9vSlBaQ2p1UVJzYURWOXpMd2taR1BGQWRUN0lUMktaeEZicS16UDU0WTAzU1hfTnNBMHV6NW9JUjRKeVJVZXNyYm90WXBoUmtWbFJWNlN5UEFVY3Jaak5fS2U5SlV3bXpLS1NITnFYMkt0Z1NlUklDejUySmhUOUYtcXJtVEZjZ3hRLWc1ZFZyT0YxNXc?oc=5"
+    },
+    {
+      "t": "Ator processa Rockstar Games por usar a sua imagem em GTA 6",
+      "d": "",
+      "link": "https://www.eurogamer.pt/ator-processa-rockstar-games-por-alegado-uso-da-sua-imagem-em-gta-6",
+      "fonte": "Eurogamer.pt",
+      "data": "2026-12-29T13:02:20.000Z",
+      "c": "Geral",
+      "img": "https://assetsio.gnwcdn.com/Boobie_Ike_03_hlQfyVE.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "orig": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONjlHQm5fSWJZWTlCS3FTMXZvTUJfR0pOcXZNR3NZVHVlLU1La1ZPcm11NndaRC1GOUgxVzFIdEFfM1FteGQ4Sm9lN1A0aFo0OWFnaE94ZVM1a1dPSGotWURFQUxBVDVNakVJTkFTdG5LZk1abmkyN1NucmVNdFRSTGdhTVpRN2Q1bzRxWXA5bDZxU0dZenE0?oc=5"
     },
     {
       "t": "In Pictures: Harry Potter Season 1 Characters Full List",
@@ -221,65 +280,6 @@
       "data": "2026-12-27T16:52:59.000Z",
       "c": "Ofertas",
       "img": "https://www.youtube.com/embed/R0BGVxbWmHE"
-    },
-    {
-      "t": "6 jogos coop divertidos para curtir com a família e amigos",
-      "d": "Veja opções de jogos cooperativos para aproveitar nas férias",
-      "link": "https://flowgames.gg/jogos-coop-divertidos-para-curtir-a-familia-e-amigos/",
-      "fonte": "Flow Games",
-      "data": "2026-12-27T13:00:18.000Z",
-      "c": "Geral",
-      "img": "https://www.youtube.com/embed/jWtOvbyXuQU"
-    },
-    {
-      "t": "PS5, Nintendo Switch e mais: 6 consoles para comprar ainda neste Natal",
-      "d": "Conheça videogames da PlayStation, Xbox e Nintendo com diferentes configurações e faixas de preço para presentear neste fim de ano; modelos custam a partir de R$ 1.740 ...",
-      "link": "https://www.techtudo.com.br/listas/2026/12/ps5-nintendo-switch-e-mais-6-consoles-para-comprar-ainda-neste-natal-edqualcomprarjg.ghtml",
-      "fonte": "Bing Notícias – Games",
-      "data": "2026-12-25T01:00:00.000Z",
-      "c": "Consoles",
-      "img": "https://www.bing.com/th?id=ONUT.HGRwulr2T9JI-pC6ntFrvQ&pid=News",
-      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b33b88f0c0643939d4fd3ea6cac09aa&url=https%3a%2f%2fwww.techtudo.com.br%2flistas%2f2026%2f12%2fps5-nintendo-switch-e-mais-6-consoles-para-comprar-ainda-neste-natal-edqualcomprarjg.ghtml&c=5175476491673140886&mkt=pt-br"
-    },
-    {
-      "t": "GTA para PS4: porque o jogo roda no Xbox One, mas não no console da Sony",
-      "d": "Vai ter GTA 6 para PS4? Entenda situação do console, Switch 2 e outros Quais as plataformas confirmadas de GTA 6? Por que GTA 6 sai no Xbox One e não no PlayStation 4? Limitações técnicas do PS4...",
-      "link": "https://www.techtudo.com.br/noticias/2026/12/gta-para-ps4-edjogos.ghtml",
-      "fonte": "Bing Notícias – Games",
-      "data": "2026-12-14T02:38:00.000Z",
-      "c": "Consoles",
-      "img": "https://s2-techtudo.glbimg.com/7qq3RwmXztXFgJ9QXGJvvorK4JQ=/3840x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_08fbf48bc0524877943fe86e43087e7a/internal_photos/bs/2026/r/u/uQQxemQ2uLQMEFN1t7jA/gta6-sem-ps4.png",
-      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b33b88f0c0643939d4fd3ea6cac09aa&url=https%3a%2f%2fwww.techtudo.com.br%2fnoticias%2f2026%2f12%2fgta-para-ps4-edjogos.ghtml&c=7370000529798263449&mkt=pt-br"
-    },
-    {
-      "t": "Tietê Plaza recebe exposição inédita do Museu do Videogame",
-      "d": "São Paulo receberá o Museu do Videogame, exposição itinerante do Brasil que resgata a história dos videogames, no Tietê Plaza entre os dias 7 de fevereiro a 1º de março de 2026. Com entrada...",
-      "link": "https://br.ign.com/games/150604/news/tiete-plaza-recebe-exposicao-inedita-do-museu-do-videogame",
-      "fonte": "Bing Notícias – Games",
-      "data": "2026-02-05T05:46:00.000Z",
-      "c": "Geral",
-      "img": "https://sm.ign.com/t/ign_br/screenshot/default/blob_exh2.1200.png",
-      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b33b88f0c0643939d4fd3ea6cac09aa&url=https%3a%2f%2fbr.ign.com%2fgames%2f150604%2fnews%2ftiete-plaza-recebe-exposicao-inedita-do-museu-do-videogame&c=17418328602887826805&mkt=pt-br"
-    },
-    {
-      "t": "Adicione ou remova cidades para acompanhar alertas",
-      "d": "Na ordem natural das coisas, tudo tem seu início, meio e fim. Na indústria gamer não é diferente, já que a evolução das tecnologias fez com que os consoles chegasssem até o nível atual de excelência.",
-      "link": "https://www.otempo.com.br/tecnologia-e-games/2025/6/17/nintendo-playstation-e-xbox-os-videogames-ja-caminham-para-a-nova-geracao",
-      "fonte": "Bing Notícias – Games",
-      "data": "2025-06-19T12:48:00.000Z",
-      "c": "Lançamentos",
-      "img": "",
-      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b33b88f0c0643939d4fd3ea6cac09aa&url=https%3a%2f%2fwww.otempo.com.br%2ftecnologia-e-games%2f2025%2f6%2f17%2fnintendo-playstation-e-xbox-os-videogames-ja-caminham-para-a-nova-geracao&c=15220045915208673651&mkt=pt-br"
-    },
-    {
-      "t": "Nintendo, Xbox e PlayStation: veja quais são os jogos exclusivos de cada videogame",
-      "d": "Ao longo de sua história, a indústria dos jogos eletrônicos sempre contou com uma grande variedade de empresas fornecendo produtos e serviços. Entretanto, com o passar dos anos, a quantidade se ...",
-      "link": "https://www.otempo.com.br/tecnologia-e-games/2025/1/29/nintendo-xbox-e-playstation-veja-quais-sao-os-jogos-exclusivos-de-cada-videogame",
-      "fonte": "Bing Notícias – Games",
-      "data": "2025-01-29T03:00:00.000Z",
-      "c": "Consoles",
-      "img": "",
-      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b33b88f0c0643939d4fd3ea6cac09aa&url=https%3a%2f%2fwww.otempo.com.br%2ftecnologia-e-games%2f2025%2f1%2f29%2fnintendo-xbox-e-playstation-veja-quais-sao-os-jogos-exclusivos-de-cada-videogame&c=2348274847134431533&mkt=pt-br"
     }
   ],
   "videos": [
