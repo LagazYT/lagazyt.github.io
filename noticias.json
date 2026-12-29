@@ -1,6 +1,16 @@
 {
-  "atualizadoEm": "2026-12-29T02:43:09.693Z",
+  "atualizadoEm": "2026-12-29T03:13:16.060Z",
   "noticias": [
+    {
+      "t": "Ator de GTA 6 diz que videogames são \"perda de tempo\" e revela que nunca jogou o game",
+      "d": "",
+      "link": "https://cinesiageek.com.br/ator-de-gta-6-diz-que-videogames-sao-perda-de-tempo-e-revela-que-nunca-jogou-o-game/",
+      "fonte": "Cinesia Geek",
+      "data": "2026-12-29T02:51:14.000Z",
+      "c": "Lançamentos",
+      "img": "https://cinesiageek.com.br/wp-content/uploads/2026/12/Kordell-Grant-GTA-6.webp",
+      "orig": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeGhRYURJMWVnZmh6YWNGVjNMTTRUaHB4US10OWtxeU9pN2poMXcwVUJWRzJxcHc1OEFkRWtUWktSWWg5OG5VTVN2UkZYN1hDcjlxeFpYTmY1Q3JHaGRDR3hWZGxWTjBZcm9oUVdiVDI0aExaeV9HdGRGNEFvTjZyUDNWeDNjSW1RQlM1V1AxMU54al9zdll0b2pYT296bWREYW9vUFdLQ0ttX2xVMXdfQg?oc=5"
+    },
     {
       "t": "Dragon Ball FighterZ terá novo patch de balanceamento em 2027",
       "d": "",
@@ -8,7 +18,7 @@
       "fonte": "Nintendo Blast",
       "data": "2026-12-29T02:27:34.000Z",
       "c": "Geral",
-      "img": "",
+      "img": "https://lh3.googleusercontent.com/-zn8dWnE-0J0/azMYXed3abI/AAAAAAAAj1o/94lilq11yZoBpnlPfAlTpb1jvi7w6hYSgCNcBGAsYHQ/w1200-h630-p-k-no-nu/dragon-ball-fighterz-patch-balanceamento.jpg",
       "orig": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPX0dYUjM4Q0NOa09PTl9ZYkhFajM2NVZ2ZE5JbVpHcTJNRXliQ0NPZzVoRlFuV1VjR0xyazZfaENDQ3lQQVJOcVdrWHFiNlV2T2FVbnRaVXRIQU15dmdsYnpQOHJDMlZQVkwwMjB0US1sVS1qMGJvVUtPc0RYd3ItN1VfN3lsNFBXaXBTN0pOcw?oc=5"
     },
     {
@@ -40,16 +50,6 @@
       "c": "Geral",
       "img": "https://universonintendo.com/wp-content/uploads/2026/12/analise-tanuki-pons-summer-capa.png",
       "orig": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0tell4YlNndGhhcENHTlBWRnM0RU44N1QxRmwtNlZBSnExd2k4cHRKOFI3TndFUllOSVZsbkRjU1oyVDhEZ0Qtc3gxLWk2OURHYXZYODdCcGZEaGFKdW5IaUZEYkYtV3M?oc=5"
-    },
-    {
-      "t": "Alien: Isolation volta a estar gratuito na Epic Games Store até amanhã",
-      "d": "",
-      "link": "https://www.eurogamer.pt/alien-isolation-volta-a-estar-gratuito-na-epic-games-store-ate-amanha",
-      "fonte": "Eurogamer.pt",
-      "data": "2026-12-28T22:53:10.000Z",
-      "c": "Ofertas",
-      "img": "https://assetsio.gnwcdn.com/Alien-Isolation_l6SzoxM.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "orig": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVFpmbmNQS0xzbzBONm9UUklZekMyTmlocFVCdm84OVpzQ3RISzlIS0xtMzctcC1nd2tJNTdVdUlNUkEwbUZjeGZCTWF3cjBfMHFPbmQwcDVQSmFqNDdjMjNHaGxOdDR2VHQySWhsS3hiMm5IOTF1QkNlZ2ZuV3ZkUm1maUJSZ05WQThzVW1mamhjZVMtdzR0SFhR?oc=5"
     },
     {
       "t": "Para jogar e trabalhar: monitor de 24\" da LG de 144 Hz e 1 ms em promoção no Mercado Livre",
@@ -399,7 +399,7 @@
       "id": "pmcNtnPu_64",
       "t": "PICTO SECRETO INSANO TENHA VARIOS ESCUDOS | EXPEDITION 33",
       "data": "2025-05-20T14:01:21Z",
-      "views": 3591,
+      "views": 3592,
       "img": "https://i.ytimg.com/vi/pmcNtnPu_64/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=pmcNtnPu_64"
     },
@@ -447,7 +447,7 @@
       "id": "9L9748hEUTM",
       "t": "PICTO INSANO MUITO ROUBADO FIQUE IMORTAL | EXPEDITION 33",
       "data": "2025-05-15T18:00:09Z",
-      "views": 20893,
+      "views": 20895,
       "img": "https://i.ytimg.com/vi/9L9748hEUTM/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=9L9748hEUTM"
     },
