@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-29T00:12:37.829Z",
+  "atualizadoEm": "2026-12-29T00:42:43.850Z",
   "noticias": [
     {
       "t": "Nintendo Switch 2 em 2027: Confira nossas previsões para o novo ano do híbrido",
@@ -3722,6 +3722,26 @@
       "link": "https://www.igdb.com/games/required-synergy-workshop-deja-damnation"
     },
     {
+      "t": "Hellsino",
+      "data": "2027-01-15",
+      "plats": [
+        "PC"
+      ],
+      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coclv5.jpg",
+      "hype": 1,
+      "link": "https://www.igdb.com/games/hellsino"
+    },
+    {
+      "t": "Medium Rare",
+      "data": "2027-01-15",
+      "plats": [
+        "PC"
+      ],
+      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocqw1.jpg",
+      "hype": 1,
+      "link": "https://www.igdb.com/games/medium-rare--2"
+    },
+    {
       "t": "Ruff Day",
       "data": "2027-01-15",
       "plats": [
@@ -4236,7 +4256,7 @@
       "plats": [
         "PC"
       ],
-      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc5qw.jpg",
+      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe31q.jpg",
       "hype": 5,
       "link": "https://www.igdb.com/games/lenin-street-geek-shop"
     },
@@ -4613,26 +4633,6 @@
       "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/codem9.jpg",
       "hype": 1,
       "link": "https://www.igdb.com/games/overcharge"
-    },
-    {
-      "t": "Heroes Frontiers",
-      "data": "2027-01-28",
-      "plats": [
-        "PC"
-      ],
-      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/codfra.jpg",
-      "hype": 1,
-      "link": "https://www.igdb.com/games/heroes-frontiers"
-    },
-    {
-      "t": "How 2D Girl Ends Up in Siberia",
-      "data": "2027-01-28",
-      "plats": [
-        "PC"
-      ],
-      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/codurl.jpg",
-      "hype": 1,
-      "link": "https://www.igdb.com/games/how-2d-girl-ends-up-in-siberia"
     }
   ],
   "musicas": []
