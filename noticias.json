@@ -1,6 +1,16 @@
 {
-  "atualizadoEm": "2026-12-29T02:13:01.639Z",
+  "atualizadoEm": "2026-12-29T02:43:09.693Z",
   "noticias": [
+    {
+      "t": "Dragon Ball FighterZ terá novo patch de balanceamento em 2027",
+      "d": "",
+      "link": "https://www.nintendoblast.com.br/2026/12/dragon-ball-fighterz-patch-balanceamento.html",
+      "fonte": "Nintendo Blast",
+      "data": "2026-12-29T02:27:34.000Z",
+      "c": "Geral",
+      "img": "",
+      "orig": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPX0dYUjM4Q0NOa09PTl9ZYkhFajM2NVZ2ZE5JbVpHcTJNRXliQ0NPZzVoRlFuV1VjR0xyazZfaENDQ3lQQVJOcVdrWHFiNlV2T2FVbnRaVXRIQU15dmdsYnpQOHJDMlZQVkwwMjB0US1sVS1qMGJvVUtPc0RYd3ItN1VfN3lsNFBXaXBTN0pOcw?oc=5"
+    },
     {
       "t": "O NOVO XBOX! GRANDES MUDANÇAS EM 2027 E ANÚNCIOS DE PESO EM JANEIRO!",
       "d": "",
@@ -40,16 +50,6 @@
       "c": "Ofertas",
       "img": "https://assetsio.gnwcdn.com/Alien-Isolation_l6SzoxM.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "orig": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVFpmbmNQS0xzbzBONm9UUklZekMyTmlocFVCdm84OVpzQ3RISzlIS0xtMzctcC1nd2tJNTdVdUlNUkEwbUZjeGZCTWF3cjBfMHFPbmQwcDVQSmFqNDdjMjNHaGxOdDR2VHQySWhsS3hiMm5IOTF1QkNlZ2ZuV3ZkUm1maUJSZ05WQThzVW1mamhjZVMtdzR0SFhR?oc=5"
-    },
-    {
-      "t": "BOARDING DENIED para Nintendo Switch - Site Oficial da Nintendo para Brasil",
-      "d": "",
-      "link": "https://www.nintendo.com/pt-br/store/products/boarding-denied-switch/",
-      "fonte": "Nintendo",
-      "data": "2026-12-28T22:28:22.000Z",
-      "c": "Consoles",
-      "img": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto/f_auto/dpr_2.0/store/software/switch/70010000142884/bfe88e2f036842b31784f14894166a8d46fa2ca9291f09c1ddee90e3d1b3d337",
-      "orig": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9ENUFTc0tQd01zVWpScFZTVmFYSG5pTXlOUXRhbHh5UkozZndWeGJSWUh0TkJmRFNoWGhpYjdldHBKVWk2aU83RG10Qy1ydnpvX0pYeXZrOU5YU3ZJbDZybHpaZkV3a2lERld3M2lzcVhMZVpoRjEwLQ?oc=5"
     },
     {
       "t": "Para jogar e trabalhar: monitor de 24\" da LG de 144 Hz e 1 ms em promoção no Mercado Livre",
@@ -447,7 +447,7 @@
       "id": "9L9748hEUTM",
       "t": "PICTO INSANO MUITO ROUBADO FIQUE IMORTAL | EXPEDITION 33",
       "data": "2025-05-15T18:00:09Z",
-      "views": 20895,
+      "views": 20893,
       "img": "https://i.ytimg.com/vi/9L9748hEUTM/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=9L9748hEUTM"
     },
@@ -1077,6 +1077,16 @@
       "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co88td.jpg",
       "hype": 1,
       "link": "https://www.igdb.com/games/ultra-mushroom"
+    },
+    {
+      "t": "Echo of Prypiat",
+      "data": "2026-12-31",
+      "plats": [
+        "PC"
+      ],
+      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co89vv.jpg",
+      "hype": 1,
+      "link": "https://www.igdb.com/games/echo-of-prypiat--1"
     },
     {
       "t": "HyperFatal",
@@ -4623,16 +4633,6 @@
       "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocqim.jpg",
       "hype": 1,
       "link": "https://www.igdb.com/games/ever-after-again-a-stories-adventure"
-    },
-    {
-      "t": "Overcharge",
-      "data": "2027-01-28",
-      "plats": [
-        "PC"
-      ],
-      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/codem9.jpg",
-      "hype": 1,
-      "link": "https://www.igdb.com/games/overcharge"
     }
   ],
   "musicas": []
