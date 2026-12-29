@@ -1,6 +1,35 @@
 {
-  "atualizadoEm": "2026-12-29T18:12:59.467Z",
+  "atualizadoEm": "2026-12-29T18:43:06.845Z",
   "noticias": [
+    {
+      "t": "Prudutor quer novas ondas de jogos de Silent Hill",
+      "d": "Motoi Okamoto pinta bom futuro para Silent Hill na revista Famitsu",
+      "link": "https://flowgames.gg/silent-hill-produtor-promete-novas-ondas-jogos/",
+      "fonte": "Flow Games",
+      "data": "2026-12-29T18:41:51.000Z",
+      "c": "Geral",
+      "img": "https://www.youtube.com/embed/qw57fR-zatE"
+    },
+    {
+      "t": "Sony muda política do PlayStation e autoriza uso de dados para treinar IA",
+      "d": "",
+      "link": "https://fastcompanybrasil.com/ia/sony-muda-politica-playstation-autoriza-uso-de-dados-treinar-ia/",
+      "fonte": "Fast Company Brasil",
+      "data": "2026-12-29T18:39:28.000Z",
+      "c": "Consoles",
+      "img": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/sony-treinamento-ia.jpg",
+      "orig": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVHAydUxHV1J6M2RBYnZtcEZmeFhza1N3N1VfZWM5TlNMaTZ5UjZ6bWZOSk52anNNYUZZamJ1UTh1emR1eVZGRjEtZVFQbmhHYk5wNEhWQXVhUmFyVVBiZXJMU0ZhVW4taEFETUkzY1FET21sZ1U0TExodFNiTWwxZms5Xy1BOVhPakF5aFNPTWlwbzFjWjNZdFBIU0R4UQ?oc=5"
+    },
+    {
+      "t": "Toyota premia desenhos de carros com Nintendo Switch e até R$ 28 mil",
+      "d": "",
+      "link": "https://motor1.uol.com.br/news/820342/concurso-desenho-carros-toyota-premio/",
+      "fonte": "Motor1.com Brasil",
+      "data": "2026-12-29T18:01:00.000Z",
+      "c": "Consoles",
+      "img": "",
+      "orig": "https://news.google.com/rss/articles/CBMiggFBVV95cUxON1lMd25VTVRUVzV6eElYUl9XVmxqU2JXMlB6OU5ZSE52WVBNWkp6clBVMWJXUXUxdC0yWHpxVWxET1RUemxaVERtSmhfejdLUnZqd19KTUFZNlk0dUdrcWgtMjVRdHlHcUtaNVVjV2hhcXFfdkNZRzZSdTlwSkRncDN3?oc=5"
+    },
     {
       "t": "Eita! Final Fantasy Tactics terá novidades em 2027",
       "d": "Embora o remaster de Final Fantasy Tactics tenha saído em 2025, teremos novo conteúdo para 2027",
@@ -49,26 +78,6 @@
       "c": "PC",
       "img": "https://pizzafria.ig.com.br/wp-content/uploads/2026/12/PC-gamer-novo-20-coisas-que-voce-precisa-fazer-antes-de-comecar-a-jogar-2.png",
       "orig": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5JVUxpbkxXazNvcjd6T2t3eUdJQVRqMHZsX0IzTlhZRzRwWlMzZUdiVy0yamJrTDBPSzR3NVVlYXhJLTFUZ1huaXdMVWpfMGxVeTJGdGJjWHlmaXNPcEM1UzJRTk93cG8tX25lSHpJZGhLeHJna3RpY0xIQQ?oc=5"
-    },
-    {
-      "t": "Xbox revela detalhes internos de seus principais estúdios de games",
-      "d": "",
-      "link": "https://ultimaficha.com.br/2026/12/29/xbox-bastidores-estudios/",
-      "fonte": "Última Ficha",
-      "data": "2026-12-29T17:34:39.000Z",
-      "c": "Consoles",
-      "img": "",
-      "orig": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1yRDZZYVdpR0RCQnhzbm8zRkw5Vl9SVjVXQy11eEhzVjdSZHJSVm1XMFd6Y29hSUIzRV9zMV9wU21lRlV0cVQ5eS0wQjltRE1vSmxENDEyUS1IX09Oc2NfVVpwQ0lmQ1F3SkNleHdpQXM?oc=5"
-    },
-    {
-      "t": "Xbox Wireless Controller Lunar New Year: Preço e detalhes",
-      "d": "",
-      "link": "https://ultimaficha.com.br/2026/12/29/xbox-lunar-new-year-special-edition-controller/",
-      "fonte": "Última Ficha",
-      "data": "2026-12-29T17:31:19.000Z",
-      "c": "Consoles",
-      "img": "",
-      "orig": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSGFYU3VHQ1M2ZmFadDdmVk5tbnFhSFdIcVlCTDhoMmRVX3ljb1lwNm8xWGJoellvcHNhV0FJZElOUXZNTC1pWGR3T3ZsMjM0cmN4ekVwdGtxNlZwS2pTSWd1d3luRlRUbVJTU25TTHgtNmVpRHN1VWhSdmhTdm9oRlV5U2dON014dEhBRzVB?oc=5"
     },
     {
       "t": "Steam divulga os jogos mais vendidos da semana no PC; veja o ranking",
@@ -271,15 +280,6 @@
       "data": "2026-12-28T16:41:28.000Z",
       "c": "Ofertas",
       "img": "https://flowgames.gg/wp-content/uploads/2024/08/12e8099c149a839a3a1e9255e65a9857629017fc6cd36e74cfc4a2f4f4c2e5c8-1044x587.jpg"
-    },
-    {
-      "t": "Final Fantasy 7 Revelation vai revelar mistério de 30 anos",
-      "d": "A equipe de Final Fantasy 7 Revelation sempre soube como seria o fim da trilogia, que envolve concluir um mistério",
-      "link": "https://flowgames.gg/final-fantasy-7-revelation-revelar-misterio-30-anos/",
-      "fonte": "Flow Games",
-      "data": "2026-12-28T15:34:56.000Z",
-      "c": "Lançamentos",
-      "img": "https://flowgames.gg/wp-content/uploads/2026/07/EGS_FINALFANTASYVIIREVELATION_SquareEnix_S1_2560x1440-dfbab10deabb472b8a621cf7f8efb3f9.jpg"
     }
   ],
   "videos": [
@@ -2311,16 +2311,6 @@
       "link": "https://www.igdb.com/games/where-winds-meet-the-imperial-palace"
     },
     {
-      "t": "Elevator",
-      "data": "2026-12-31",
-      "plats": [
-        "PC"
-      ],
-      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobo40.jpg",
-      "hype": 1,
-      "link": "https://www.igdb.com/games/elevator--4"
-    },
-    {
       "t": "Dyadem",
       "data": "2026-12-31",
       "plats": [
@@ -2339,16 +2329,6 @@
       "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob1dg.jpg",
       "hype": 1,
       "link": "https://www.igdb.com/games/beandejo"
-    },
-    {
-      "t": "Dungeon Gambler: All In, No Out",
-      "data": "2026-12-31",
-      "plats": [
-        "PC"
-      ],
-      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc71z.jpg",
-      "hype": 3,
-      "link": "https://www.igdb.com/games/dungeon-gambler-all-in-no-out"
     },
     {
       "t": "Pollinate or Die",
@@ -3359,6 +3339,16 @@
       "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coar1t.jpg",
       "hype": 1,
       "link": "https://www.igdb.com/games/watamari-part2-a-fake-marriage"
+    },
+    {
+      "t": "Elevator",
+      "data": "2027-01-01",
+      "plats": [
+        "PC"
+      ],
+      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobo40.jpg",
+      "hype": 1,
+      "link": "https://www.igdb.com/games/elevator--4"
     },
     {
       "t": "Alchemortis",
@@ -4628,6 +4618,18 @@
       "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocrli.jpg",
       "hype": 1,
       "link": "https://www.igdb.com/games/oarsome-adventures"
+    },
+    {
+      "t": "Ever After Again: A Stories Adventure",
+      "data": "2027-01-28",
+      "plats": [
+        "Xbox",
+        "PC",
+        "PS5"
+      ],
+      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocqim.jpg",
+      "hype": 1,
+      "link": "https://www.igdb.com/games/ever-after-again-a-stories-adventure"
     }
   ],
   "musicas": []
