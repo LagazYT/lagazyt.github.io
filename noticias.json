@@ -1,15 +1,6 @@
 {
-  "atualizadoEm": "2026-12-29T22:49:45.808Z",
+  "atualizadoEm": "2026-12-29T23:19:52.011Z",
   "noticias": [
-    {
-      "t": "Resident Evil Requiem e mais jogos da Steam com até 91% OFF na Nuuvem; confira",
-      "d": "",
-      "link": "https://www.estadao.com.br/tecmundo/voxel/resident-evil-requiem-e-mais-jogos-da-steam-com-ate-91-off-na-nuuvem-confira/",
-      "fonte": "TecMundo",
-      "data": "2026-12-29T22:30:00.000Z",
-      "c": "PC",
-      "img": "https://www.estadao.com.br/resizer/v2/AA3RWYCBHRFRZNLYCMM34IJYPA.png?quality=80&auth=07e74e952addfbec749ac3b1c51bd54b65d145b42f7886da83c711e0649cbcfb&width=710"
-    },
     {
       "t": "O retorno da estética do PlayStation original",
       "d": "",
@@ -44,7 +35,7 @@
       "t": "De Silent Hill a King’s Field, como os clássicos do PlayStation inspiram uma nova geração de jogos indies",
       "d": "",
       "link": "https://www.jwave.com.br/2026/12/de-silent-hill-a-kings-field-como-os-classicos-do-playstation-inspiram-uma-nova-geracao-de-jogos-indies/",
-      "fonte": "www.jwave.com.br",
+      "fonte": "jwave.com.br",
       "data": "2026-12-29T21:04:19.000Z",
       "c": "Consoles",
       "img": "https://www.jwave.com.br/wp-content/uploads/2026/12/939862070e33572616de9b26958219531d608585.webp",
@@ -280,7 +271,16 @@
       "data": "2026-12-29T09:40:00.000Z",
       "c": "Consoles",
       "img": "https://www.bing.com/th?id=ONUT.VdGa93Cn_0MHiE09uVL98w&pid=News",
-      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b343905ee144074a81970652804afd9&url=https%3a%2f%2fmanualdosgames.com%2fplaystation-precisa-de-um-xbox-forte%2f&c=8931041315328485559&mkt=pt-br"
+      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b344015b8cc4408bff0426e145ed03e&url=https%3a%2f%2fmanualdosgames.com%2fplaystation-precisa-de-um-xbox-forte%2f&c=8931041315328485559&mkt=pt-br"
+    },
+    {
+      "t": "Polêmica! Médicos querem hospitais mais seguros em GTA 6",
+      "d": "GTA 6 polemiza com missões de violência extrema em hospitais",
+      "link": "https://flowgames.gg/gta-6-medicos-americanos-polemica-hospital-violento/",
+      "fonte": "Flow Games",
+      "data": "2026-12-28T19:26:50.000Z",
+      "c": "Geral",
+      "img": "https://flowgames.gg/wp-content/uploads/2026/11/GTA-6-29.jpg"
     }
   ],
   "videos": [
@@ -448,7 +448,7 @@
       "id": "9L9748hEUTM",
       "t": "PICTO INSANO MUITO ROUBADO FIQUE IMORTAL | EXPEDITION 33",
       "data": "2025-05-15T18:00:09Z",
-      "views": 20905,
+      "views": 20904,
       "img": "https://i.ytimg.com/vi/9L9748hEUTM/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=9L9748hEUTM"
     },
@@ -456,7 +456,7 @@
       "id": "GnGWWpjnYsk",
       "t": "CONSIGA TODAS HABILIDADES DO MONOCO FACILMENTE | EXPEDITION 33",
       "data": "2025-05-14T15:00:34Z",
-      "views": 4359,
+      "views": 4358,
       "img": "https://i.ytimg.com/vi/GnGWWpjnYsk/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=GnGWWpjnYsk"
     },
@@ -488,7 +488,7 @@
       "id": "ItfN9mTJiJY",
       "t": "ELDEN RING - COMO PEGAR A ALGEMA DE MOHG | ATUALIZADO 2025!",
       "data": "2024-07-16T15:30:04Z",
-      "views": 3935,
+      "views": 3934,
       "img": "https://i.ytimg.com/vi/ItfN9mTJiJY/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=ItfN9mTJiJY"
     }
@@ -503,27 +503,6 @@
       "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/codzqe.jpg",
       "hype": 2,
       "link": "https://www.igdb.com/games/touhou-niku-danmaku"
-    },
-    {
-      "t": "ExoMecha",
-      "data": "2026-12-31",
-      "plats": [
-        "Xbox",
-        "PC"
-      ],
-      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/codcwt.jpg",
-      "hype": 4,
-      "link": "https://www.igdb.com/games/exomecha"
-    },
-    {
-      "t": "Gravity Blasters",
-      "data": "2026-12-31",
-      "plats": [
-        "PC"
-      ],
-      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa8ul.jpg",
-      "hype": 1,
-      "link": "https://www.igdb.com/games/gravity-blasters--1"
     },
     {
       "t": "Insect Worlds",
@@ -3358,6 +3337,36 @@
       "link": "https://www.igdb.com/games/online-obsession"
     },
     {
+      "t": "Fairy Springs",
+      "data": "2027-01-05",
+      "plats": [
+        "PC"
+      ],
+      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc9aq.jpg",
+      "hype": 1,
+      "link": "https://www.igdb.com/games/fairy-springs"
+    },
+    {
+      "t": "FFFF: Fatal Five Finger Fillet",
+      "data": "2027-01-05",
+      "plats": [
+        "PC"
+      ],
+      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocy45.jpg",
+      "hype": 1,
+      "link": "https://www.igdb.com/games/ffff-fatal-five-finger-fillet"
+    },
+    {
+      "t": "A Developer Nightmare",
+      "data": "2027-01-06",
+      "plats": [
+        "PC"
+      ],
+      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/codhhc.jpg",
+      "hype": 1,
+      "link": "https://www.igdb.com/games/a-developer-nightmare"
+    },
+    {
       "t": "Metropolia",
       "data": "2027-01-06",
       "plats": [
@@ -4618,16 +4627,6 @@
       "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocqim.jpg",
       "hype": 1,
       "link": "https://www.igdb.com/games/ever-after-again-a-stories-adventure"
-    },
-    {
-      "t": "Overcharge",
-      "data": "2027-01-28",
-      "plats": [
-        "PC"
-      ],
-      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/codem9.jpg",
-      "hype": 1,
-      "link": "https://www.igdb.com/games/overcharge"
     }
   ],
   "musicas": []
