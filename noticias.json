@@ -1,6 +1,16 @@
 {
-  "atualizadoEm": "2026-12-29T21:19:26.420Z",
+  "atualizadoEm": "2026-12-29T21:49:33.291Z",
   "noticias": [
+    {
+      "t": "Jumanji: Mundo Real leva aventura às ruas e aos games do Brasil",
+      "d": "",
+      "link": "https://alternativanerd.com.br/filmes/jumanji-mundo-real-leva-aventura-as-ruas-e-aos-games-do-brasil/",
+      "fonte": "Alternativa Nerd",
+      "data": "2026-12-29T21:11:44.000Z",
+      "c": "Geral",
+      "img": "https://uploads.alternativanerd.com.br/wp-content/uploads/2026/10/AN_Jumanji-Mundo-Real.webp",
+      "orig": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNjNJWjAyTXdCUXgzNXNsb1dpSHlJX05pdUZJQ3EyU2dLZ0Q0WkRJeWJFdzV4bzVLZFBHSXBWNTZQYXY2VHpTUTlMMFhONjk1bzcwYzllQldWOWY5VWtsRlc0Z1czdVRGaHhTaG5OdXNHLUl6cFBDSXBLeUJ2N2RNS2NkWUZoT1otbGt6QTgyYXpGaFIxQ2RuNklfVU51US1nUUM4?oc=5"
+    },
     {
       "t": "De Silent Hill a King’s Field, como os clássicos do PlayStation inspiram uma nova geração de jogos indies",
       "d": "",
@@ -261,7 +271,7 @@
       "data": "2026-12-29T09:40:00.000Z",
       "c": "Consoles",
       "img": "https://www.bing.com/th?id=ONUT.VdGa93Cn_0MHiE09uVL98w&pid=News",
-      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3423d91bc047a48c7d0c343188a4b9&url=https%3a%2f%2fmanualdosgames.com%2fplaystation-precisa-de-um-xbox-forte%2f&c=8931041315328485559&mkt=pt-br"
+      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b342aeabf7e42928c39ca7839267149&url=https%3a%2f%2fmanualdosgames.com%2fplaystation-precisa-de-um-xbox-forte%2f&c=8931041315328485559&mkt=pt-br"
     },
     {
       "t": "Polêmica! Médicos querem hospitais mais seguros em GTA 6",
@@ -271,15 +281,6 @@
       "data": "2026-12-28T19:26:50.000Z",
       "c": "Geral",
       "img": "https://flowgames.gg/wp-content/uploads/2026/11/GTA-6-29.jpg"
-    },
-    {
-      "t": "Saber gostaria de continuar Mass Effect após fim da Bioware",
-      "d": "A Bioware foi fechada e Mass Effect agora está enterrado, mas a Saber pode possivelmente continuar a série",
-      "link": "https://flowgames.gg/saber-gostaria-continuar-mass-effect-apos-fim-bioware/",
-      "fonte": "Flow Games",
-      "data": "2026-12-28T18:49:48.000Z",
-      "c": "Geral",
-      "img": "https://flowgames.gg/wp-content/uploads/2023/08/Mass-Effect-Legendary-Edition-10.jpg"
     }
   ],
   "videos": [
@@ -1530,16 +1531,6 @@
       "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa24x.jpg",
       "hype": 1,
       "link": "https://www.igdb.com/games/100-amsterdam-cats"
-    },
-    {
-      "t": "Haunted Room! Urami-chan",
-      "data": "2026-12-31",
-      "plats": [
-        "PC"
-      ],
-      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa28x.jpg",
-      "hype": 3,
-      "link": "https://www.igdb.com/games/haunted-room-urami-chan"
     },
     {
       "t": "Killer Aces Volleyball",
@@ -4627,6 +4618,16 @@
       "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocqim.jpg",
       "hype": 1,
       "link": "https://www.igdb.com/games/ever-after-again-a-stories-adventure"
+    },
+    {
+      "t": "Overcharge",
+      "data": "2027-01-28",
+      "plats": [
+        "PC"
+      ],
+      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/codem9.jpg",
+      "hype": 1,
+      "link": "https://www.igdb.com/games/overcharge"
     }
   ],
   "musicas": []
