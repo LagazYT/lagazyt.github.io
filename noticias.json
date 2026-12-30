@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-30T04:51:33.703Z",
+  "atualizadoEm": "2026-12-30T05:21:40.412Z",
   "noticias": [
     {
       "t": "Xbox anuncia controle Lunar New Year Special Edition por US$ 79,99",
@@ -271,7 +271,7 @@
       "data": "2026-12-29T09:40:00.000Z",
       "c": "Consoles",
       "img": "https://www.bing.com/th?id=ONUT.VdGa93Cn_0MHiE09uVL98w&pid=News",
-      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b348dd2cd414d5f91419034e6c26f97&url=https%3a%2f%2fmanualdosgames.com%2fplaystation-precisa-de-um-xbox-forte%2f&c=8931041315328485559&mkt=pt-br"
+      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3494e1859e4b8ba9e91870701020ff&url=https%3a%2f%2fmanualdosgames.com%2fplaystation-precisa-de-um-xbox-forte%2f&c=8931041315328485559&mkt=pt-br"
     },
     {
       "t": "Polêmica! Médicos querem hospitais mais seguros em GTA 6",
@@ -320,7 +320,7 @@
       "id": "-4zg_Y74HoA",
       "t": "KUSARIGAMA LENDARIA FLOR DA MORTE é MUITO DANO | ASSASSINS CREED SHADOWS!",
       "data": "2025-06-19T20:00:00Z",
-      "views": 278,
+      "views": 277,
       "img": "https://i.ytimg.com/vi/-4zg_Y74HoA/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=-4zg_Y74HoA"
     },
@@ -432,7 +432,7 @@
       "id": "NKfEJDWhkmw",
       "t": "PICTO INSANO MUITO ROUBADO ESCUDO INFINITO | EXPEDITION 33",
       "data": "2025-05-17T17:00:21Z",
-      "views": 6798,
+      "views": 6797,
       "img": "https://i.ytimg.com/vi/NKfEJDWhkmw/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=NKfEJDWhkmw"
     },
@@ -464,7 +464,7 @@
       "id": "ugGDjTdbvpU",
       "t": "MELHOR ARMA PARA MAELLE APÓS O NERF | EXPEDITION 33!",
       "data": "2025-05-13T17:30:14Z",
-      "views": 5598,
+      "views": 5597,
       "img": "https://i.ytimg.com/vi/ugGDjTdbvpU/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=ugGDjTdbvpU"
     },
@@ -2345,6 +2345,16 @@
       "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod4tw.jpg",
       "hype": 1,
       "link": "https://www.igdb.com/games/i-can-offer-you-flowers"
+    },
+    {
+      "t": "No Reason To Climb",
+      "data": "2026-12-31",
+      "plats": [
+        "PC"
+      ],
+      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobc7m.jpg",
+      "hype": 1,
+      "link": "https://www.igdb.com/games/no-reason-to-climb"
     },
     {
       "t": "Dadum The Dice",
@@ -4617,16 +4627,6 @@
       "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe3c5.jpg",
       "hype": 1,
       "link": "https://www.igdb.com/games/how-2d-girl-ends-up-in-siberia"
-    },
-    {
-      "t": "Shardbreakers",
-      "data": "2027-01-29",
-      "plats": [
-        "PC"
-      ],
-      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa1kh.jpg",
-      "hype": 1,
-      "link": "https://www.igdb.com/games/shardbreakers"
     }
   ],
   "musicas": []
