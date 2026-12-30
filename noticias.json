@@ -1,55 +1,14 @@
 {
-  "atualizadoEm": "2026-12-30T18:16:37.867Z",
+  "atualizadoEm": "2026-12-30T18:46:45.527Z",
   "noticias": [
     {
-      "t": "Jogos da PlayStation Plus de janeiro de 2027 incluem quatro aventuras",
-      "d": "",
-      "link": "https://alternativanerd.com.br/games/jogos-da-playstation-plus-de-janeiro-de-2027-incluem-quatro-aventuras/",
-      "fonte": "Alternativa Nerd",
-      "data": "2026-12-30T18:10:26.000Z",
-      "c": "Consoles",
-      "img": "https://uploads.alternativanerd.com.br/wp-content/uploads/2025/08/AN_Ghost-of-Yotei-Legends.jpg",
-      "orig": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSENUSE1SWGdpWjI3NjAzTUhuM2stWUN4T2J0Sm1aWl9vYVlXSHFkY3dNWTQ0cWhFVFQwZlFnQlJ3R3lEVlBHbDlpbGJfTmdDNndRWE5mTE80M19vLUw4NENld0lJLU1lT0RsQU5xNWRHOWNPamJ2MlVCTEFRM3F6QmRwM19NQTJpa1dRXy1nY1BwdXBoaGY3WHpwV2stdk9ZdlRDSjlYVkozZ1U?oc=5"
-    },
-    {
-      "t": "Xbox Ano Novo Lunar: design de produto, cultura e coleção",
-      "d": "",
-      "link": "https://comlimao.com/design/xbox-ano-novo-lunar-design-controle/",
-      "fonte": "comlimao.com",
-      "data": "2026-12-30T18:02:16.000Z",
-      "c": "Consoles",
-      "img": "https://comlimao.com/wp-content/uploads/2026/12/05-xbox-lunar-briefing56.webp",
-      "orig": "https://news.google.com/rss/articles/CBMickFVX3lxTE5XZDZoMUtTZVpUQms0eGpBZ2RNQ1lzekNhSUh2TEF5VHp1aE1CU0VCcVdDX2Q5bjY1UG1ma2dXWnpBYmVvTDFmaEdLQi1zTVBSdllyaGRTSllnek96dk93aTNZUDJaSDR5T2hCcUNMaDNBdw?oc=5"
-    },
-    {
-      "t": "Ex-chefe do PlayStation revela bastidores surpreendentes da guerra de consoles e detalhe muda a visão dos fãs",
-      "d": "",
-      "link": "https://gamecentral.com.br/post/ex-chefe-do-playstation-revela-bastidores-surpreendentes-da-guerra-de-consoles-e-detalhe-muda-a-visao-dos-fas",
-      "fonte": "gamecentral.com.br",
-      "data": "2026-12-30T17:58:22.000Z",
-      "c": "Consoles",
-      "img": "https://midia.gamecentral.com.br/uploads/20261230-175725-a6343e2b32fa4758.webp",
-      "orig": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUi05VTJSSS1PTE9qWnFHVVQ3RWh6UkR1cER4MTNXVGE2dm9jZmZsaG5VQ2gyWGx2c3prZEFROXBENm5mc2ZjdEZxUThreTVXRU9zTkV1c3YwSWZsZF9rUWdPYTFmZzhPSG1rNWZBcm5ad1dLeF9tbWNMQnhFMmRlM0lDUXJVYl9ZbzBURzVwNGl0RnJsUlhJc1JLS1FmaFc4R05OaFJ6c1pHR1FBQ2V0a2hZU2FzdElnZTBZY3lybjBpZ1pNMzJxVFZSenYxT2pyNktxeFg5TTA?oc=5"
-    },
-    {
-      "t": "Another Crab's Treasure é o jogo grátis desta quarta-feira (30) na Epic Games Store",
-      "d": "",
-      "link": "https://www.gameblast.com.br/2026/12/another-crab-treasure-gratis-epic-games-store-30-dezembro.html",
-      "fonte": "GameBlast",
-      "data": "2026-12-30T17:57:40.000Z",
-      "c": "Ofertas",
-      "img": "",
-      "orig": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSF9PWEs4bGJOVDhJSWRpd2FsNXZVYnJxeVczeUtJMGJYUHpuSk1wU0dsTDZVcTZGZ3FvTnRORUtGV01xcUVrcHFoYjdGUnpJeEd4ZlZIQjdlakZIa3JpbXNvQTN1ZUR0aU1ka2NGcTNRUENGU1BmYmRSbENheXJobDlBZDFyRDN0eTFCeURRNHNSMVJRZDV0ZXRWNjBwcVZi?oc=5"
-    },
-    {
-      "t": "Another Crab's Treasure está gratuito na Epic Games Store até amanhã",
-      "d": "",
-      "link": "https://www.eurogamer.pt/another-crabs-treasure-esta-gratuito-na-epic-games-store-ate-amanha",
-      "fonte": "Eurogamer.pt",
-      "data": "2026-12-30T17:57:10.000Z",
-      "c": "Ofertas",
-      "img": "https://assetsio.gnwcdn.com/free-games-Epic-Games.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "orig": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQVRDU1V4OFMzaXRBdktEOUE1am5nWi1iMEg4eGhLaWtZc3J4NjFrWFZkNjk5aGNPQmRBM1VUV3Q0Z0pZMk14Um9LM2pFMGJRUXB2LThldjdSaW5Hd3JYRkRRWVNOWEU2REtDV05La1VPZWxkNV9Wckg5T3oxZTdvM1ZyMG1wdUNXbHhzak9IU2NHZXZYR2ln?oc=5"
+      "t": "YouTuber viaja para Key Lento e encontra personagens secundários de GTA 6 ao visitar locais icônicos do jogo",
+      "d": "O YouTuber The Scenic Gamer foi a Key Largo, na Flórida, local que serviu de inspiração para Key Lento",
+      "link": "https://br.ign.com/grand-theft-auto-vi/158919/youtuber-viaja-para-key-lento-e-encontra-personagens-secundarios-de-gta-6-ao-visitar-locais-iconicos",
+      "fonte": "IGN Brasil",
+      "data": "2026-12-30T18:25:31.000Z",
+      "c": "Geral",
+      "img": "https://sm.ign.com/ign_br/news/y/youtuber-t/youtuber-travels-to-real-key-lento-and-meets-gta-6-npcs-whil_e61w.jpg"
     },
     {
       "t": "Vencedor do GOTY 2024, Astro Bot está com mais de 30% de desconto na Amazon",
@@ -219,15 +178,6 @@
       "img": "https://sm.ign.com/ign_br/screenshot/default/imagem_wemr.jpg"
     },
     {
-      "t": "Qual foi o jogo de PS1 visualmente mais impressionante que levou o console ao limite?",
-      "d": "Os truques técnicos de alguns clássicos para tirar o máximo do PlayStation 1 De Vagrant Story a Crash Bandicoot 3, os games que nos fizeram esquecer as limitações de um console que, em teoria, já...",
-      "link": "https://br.ign.com/playstation-1/158855/qual-foi-o-jogo-de-ps1-visualmente-mais-impressionante-que-levou-o-console-ao-limite",
-      "fonte": "IGN Brasil",
-      "data": "2026-12-30T09:00:32.000Z",
-      "c": "Consoles",
-      "img": "https://sm.ign.com/ign_br/screenshot/default/imagem_ks4c.jpg"
-    },
-    {
       "t": "17 jogos fod@s que você deixou passar em 2026",
       "d": "O ano de 2026 foi recheado de jogos insanos, mas alguns ficaram esquecidos pelo público! Veja as gemas escondidas",
       "link": "https://flowgames.gg/17-jogos-fods-que-voce-deixou-passar-em-2026/",
@@ -271,7 +221,7 @@
       "data": "2026-12-29T16:00:00.000Z",
       "c": "Consoles",
       "img": "https://www.bing.com/th?id=ONUT.5FX_EVoXuzXxgZDSBlwd8w&pid=News",
-      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b354a81c52c402e9c5ea4d692dbd18c&url=https%3a%2f%2fwww.tuaradio.com.br%2fnoticias%2fentretenimento%2f30-12-2026%2fplaystation-5-e-nintendo-switch-2-ficaram-mais-caros-em-2026-confira-os-precos-no-brasil&c=9213876710579139987&mkt=pt-br"
+      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3551916039460da5f1855610b7ac94&url=https%3a%2f%2fwww.tuaradio.com.br%2fnoticias%2fentretenimento%2f30-12-2026%2fplaystation-5-e-nintendo-switch-2-ficaram-mais-caros-em-2026-confira-os-precos-no-brasil&c=9213876710579139987&mkt=pt-br"
     },
     {
       "t": "GTA 6 já tem recurso requisitado por fãs escondido no código",
@@ -281,6 +231,55 @@
       "data": "2026-12-29T15:23:20.000Z",
       "c": "Geral",
       "img": "https://flowgames.gg/wp-content/uploads/2026/11/GTA-6-8.jpg"
+    },
+    {
+      "t": "GTA 6: a cobertura completa do Flow Games!",
+      "d": "Confira a lista com todas as dezenas de matérias do Flow Games sobre GTA 6",
+      "link": "https://flowgames.gg/gta-6-tudo-sobre-o-jogo-ps5-xbox-series/",
+      "fonte": "Flow Games",
+      "data": "2026-12-29T15:07:44.000Z",
+      "c": "Geral",
+      "img": "https://www.youtube.com/embed/Y8x_j-h_i3g"
+    },
+    {
+      "t": "PlayStation precisa de um Xbox forte, afirma ex-chefe da marca",
+      "d": "PlayStation e Xbox precisam de uma concorrência saudável, segundo Shawn Layden, ex-chefe da divisão de games da Sony.",
+      "link": "https://manualdosgames.com/playstation-precisa-de-um-xbox-forte/",
+      "fonte": "Bing Notícias – Games",
+      "data": "2026-12-29T09:40:00.000Z",
+      "c": "Consoles",
+      "img": "https://www.bing.com/th?id=ONUT.VdGa93Cn_0MHiE09uVL98w&pid=News",
+      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3551916039460da5f1855610b7ac94&url=https%3a%2f%2fmanualdosgames.com%2fplaystation-precisa-de-um-xbox-forte%2f&c=8931041315328485559&mkt=pt-br"
+    },
+    {
+      "t": "PS5, Nintendo Switch e mais: 6 consoles para comprar ainda neste Natal",
+      "d": "Conheça videogames da PlayStation, Xbox e Nintendo com diferentes configurações e faixas de preço para presentear neste fim de ano; modelos custam a partir de R$ 1.740 ...",
+      "link": "https://www.techtudo.com.br/listas/2026/12/ps5-nintendo-switch-e-mais-6-consoles-para-comprar-ainda-neste-natal-edqualcomprarjg.ghtml",
+      "fonte": "Bing Notícias – Games",
+      "data": "2026-12-25T01:00:00.000Z",
+      "c": "Consoles",
+      "img": "https://www.bing.com/th?id=ONUT.HGRwulr2T9JI-pC6ntFrvQ&pid=News",
+      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3551916039460da5f1855610b7ac94&url=https%3a%2f%2fwww.techtudo.com.br%2flistas%2f2026%2f12%2fps5-nintendo-switch-e-mais-6-consoles-para-comprar-ainda-neste-natal-edqualcomprarjg.ghtml&c=5175476491673140886&mkt=pt-br"
+    },
+    {
+      "t": "GTA para PS4: porque o jogo roda no Xbox One, mas não no console da Sony",
+      "d": "Vai ter GTA 6 para PS4? Entenda situação do console, Switch 2 e outros Quais as plataformas confirmadas de GTA 6? Por que GTA 6 sai no Xbox One e não no PlayStation 4? Limitações técnicas do PS4...",
+      "link": "https://www.techtudo.com.br/noticias/2026/12/gta-para-ps4-edjogos.ghtml",
+      "fonte": "Bing Notícias – Games",
+      "data": "2026-12-14T02:38:00.000Z",
+      "c": "Consoles",
+      "img": "https://s2-techtudo.glbimg.com/7qq3RwmXztXFgJ9QXGJvvorK4JQ=/3840x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_08fbf48bc0524877943fe86e43087e7a/internal_photos/bs/2026/r/u/uQQxemQ2uLQMEFN1t7jA/gta6-sem-ps4.png",
+      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3551916039460da5f1855610b7ac94&url=https%3a%2f%2fwww.techtudo.com.br%2fnoticias%2f2026%2f12%2fgta-para-ps4-edjogos.ghtml&c=7370000529798263449&mkt=pt-br"
+    },
+    {
+      "t": "Tietê Plaza recebe exposição inédita do Museu do Videogame",
+      "d": "São Paulo receberá o Museu do Videogame, exposição itinerante do Brasil que resgata a história dos videogames, no Tietê Plaza entre os dias 7 de fevereiro a 1º de março de 2026. Com entrada...",
+      "link": "https://br.ign.com/games/150604/news/tiete-plaza-recebe-exposicao-inedita-do-museu-do-videogame",
+      "fonte": "Bing Notícias – Games",
+      "data": "2026-02-05T05:46:00.000Z",
+      "c": "Geral",
+      "img": "https://sm.ign.com/t/ign_br/screenshot/default/blob_exh2.1200.png",
+      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3551916039460da5f1855610b7ac94&url=https%3a%2f%2fbr.ign.com%2fgames%2f150604%2fnews%2ftiete-plaza-recebe-exposicao-inedita-do-museu-do-videogame&c=17418328602887826805&mkt=pt-br"
     }
   ],
   "videos": [
