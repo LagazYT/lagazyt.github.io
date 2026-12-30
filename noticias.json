@@ -1,12 +1,22 @@
 {
-  "atualizadoEm": "2026-12-30T10:32:49.603Z",
+  "atualizadoEm": "2026-12-30T11:02:57.504Z",
   "noticias": [
+    {
+      "t": "De futebol a fantasia: 5 games brasileiros promissores para 2027 e além",
+      "d": "",
+      "link": "https://veja.abril.com.br/tecnologia/de-futebol-a-fantasia-5-games-brasileiros-promissores-para-2027-e-alem/",
+      "fonte": "VEJA",
+      "data": "2026-12-30T11:00:46.000Z",
+      "c": "Geral",
+      "img": "https://veja.abril.com.br/wp-content/uploads/2026/12/jogos-br-sem-data.jpg?quality=70&strip=info&resize=1200,630&crop=1",
+      "orig": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNX3FIQUx2VHpKQkt1WTZkekVpQTlLa0d0Tng2czQ0LXN2cDNXX0F4VlJ3MDJ1V1ZHTzdBcXdYcUpCMFhLV0FpZjFMdEV6bl9INlE0aWRDOEt0Q2NReEtQa2RPdnp3b3MtV2ZsMG9qTWhZQi1EMFRYWjVUdU5Sd09kMHVpbmpLMTBRM2hPNnZYRVFVbDFYSldfT2t6UWJkNnZES0pSODh5NUYtU0pY?oc=5"
+    },
     {
       "t": "Epic Games: jogo misterioso de quarta-feira (30) pode ter vazado; veja",
       "d": "",
       "link": "https://www.tudocelular.com/rumores/noticias/n270564/epic-games-jogo-misterioso-15-pode-ter-vazado.html",
       "fonte": "TudoCelular.com",
-      "data": "2026-12-30T10:01:33.000Z",
+      "data": "2026-12-30T10:01:08.000Z",
       "c": "Geral",
       "img": "",
       "orig": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSG1tM2NWMmRPd212Y2N4cmFYZnR0OXRXdUk4SVZUeURMU2l1OE54b1dXejhQSjFxbmt5NWRxSDA0WHNIQmJ6OU5CT2htZ0xZMWJGYmp6Wml6N21GZk5tSF9WS09UMkF6bXpjWGktd2pyY1BWd2R1ZG1CY0c0RmJzLVNHYkJNV2tmZ0RjWWFWdk1zSHJ5TDhfYVVZU05VNlNHallXZXF3?oc=5"
@@ -27,7 +37,7 @@
       "fonte": "Nintendo Blast",
       "data": "2026-12-30T09:44:50.000Z",
       "c": "Consoles",
-      "img": "",
+      "img": "https://lh3.googleusercontent.com/-besgwjoObwA/azTO8P7fhAI/AAAAAAABnbc/q4HRYZOq_3UM2AYAHT43jMfEWVlVv8ZlACNcBGAsYHQ/w1200-h630-p-k-no-nu/palm-sugar-a-village-story-lancamento.jpg",
       "orig": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcWtKdU5VZE4wTzhWR1pfQkRaejFLczB0cFdoeHJlX1o2MG0wanlaQzBFVkxaTHpZLXRQZWY5c2o0Q1UyYTk4bnNwS2daVzZTbDFCTGNOX2dnSFlWUUVqMmQzQWFQVUdfN2p3T0pjMUszZ3FzS2c0M2VCUUJ1bFA3Rk1RTWJhdldl?oc=5"
     },
     {
@@ -49,16 +59,6 @@
       "c": "Consoles",
       "img": "https://www.futurebehind.com/wp-content/uploads/2026/12/xbox-lunar-new-year-controller.jpg",
       "orig": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQkJkMDNqTXNqYWVNVTJObU9YS2tDUmRZZTBoRi1MRWlDYl9EWlowSDBkdkd0WHlGUFMtaVFTY3lhaHhrbTJBbC1DWEo4SW9FRE1DVWd3T0ktMkI0R2lqRDg1OVdpZ0NGaGpZNDRGYXluTXpaa2ZmYUI5QUVRczdORlN6Tkc1THMt?oc=5"
-    },
-    {
-      "t": "Jogo famoso da LEGO é retirado da PlayStation Store sem aviso e não pode mais ser comprado no Brasil",
-      "d": "",
-      "link": "https://www.nsctotal.com.br/esportes/jogo-famoso-da-lego-e-retirado-da-playstation-store-sem-aviso-e-nao-pode-mais-ser-comprado-no-brasil",
-      "fonte": "NSC Total",
-      "data": "2026-12-30T08:00:00.000Z",
-      "c": "Consoles",
-      "img": "https://img.nsctotal.com.br/wp-content/uploads/2026/12/Jogo-famoso-da-LEGO-e-retirado-da-PlayStation-Store-sem-aviso-e-nao-pode-mais-ser-comprado-no-Brasil-5.jpg",
-      "orig": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMllYdGxfdXF0V25hc1hSN3hKVGdNWE8zMHZ0UTczT1hJUFRKcXhtbDJRMmhfazBUVnJVVF8wUjVtNXB4OTczb0xoN18xblNUNmN1cTJWZjBjQVF5R1ozVUJiX2dudEJtV0hkT3k2THJITGJCeGxNRDdkWGJBRkdOSUlwTVVQVllfQzFObXhxVUV4c0x3emRjdXI1RVBXTEpUVmtXc0w1cENtYjQ1bXRPMVRHSWVkWm5QVjhIN2dxNE44ZjBERXhiZ2dpVXdHVWRtZTZZ?oc=5"
     },
     {
       "t": "Exclusivo do PS3, Killzone 3 ganha versão não oficial para PC com suporte a 120 FPS",
@@ -97,16 +97,6 @@
       "data": "2026-12-29T20:22:36.000Z",
       "c": "Geral",
       "img": "https://sm.ign.com/ign_br/screenshot/default/re-20261229-170932-0000_9njr.jpg"
-    },
-    {
-      "t": "Xbox Game Pass: estes são os 6 jogos já confirmados para janeiro de 2027",
-      "d": "",
-      "link": "https://4gnews.pt/xbox-game-pass-estes-sao-os-6-jogos-ja-confirmados-para-janeiro-de-2027/",
-      "fonte": "4gnews",
-      "data": "2026-12-29T20:00:02.000Z",
-      "c": "Consoles",
-      "img": "https://cdn.4gnews.pt/imagens/xbox-game-pass-estes-sao-os-6-jogos-ja-confirmados-para-janeiro-de-2027-og.jpg",
-      "orig": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSkt2M0xXM3h0TWhHalV4amRtN0h5bHpUdzJGamtYTHR3eW1neGwxYVNPMVNFN3B5eVFVNjNwLWdKRWU2M3BHZmpJN0ZWbzlsV1FUMGlMZl8xX29iMnZMaEJVNk92RV9RTkxJaGFBZC04MmRLbUNselNCWnhwVk8tdTJxcXNWdnhwQnhfWnhVekpjMkRs?oc=5"
     },
     {
       "t": "Marvel Studios está trabalhando em um \"Mapa do Cânone\" para que roteiristas utilizem durante a criação de novas histórias",
@@ -172,6 +162,16 @@
       "c": "PC",
       "img": "https://www.adrenaline.com.br/wp-content/uploads/2023/07/Remaster-de-Red-Dead-Redemption-pode-ser-anunciado-em-agosto-RUMOR.jpg",
       "orig": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcXc4cWFEWXNiVTlmQXhlQnF3aE52djZvMFpnNVhGNzZ1Y2IzV2hZSGsteVhPV2tiUXRlWFExUlBWMVRJR0x4T0tkQWxWOVF0MzQ4elNfYlNmUkUzSnZJRFpGV2hwbDY5WUhoM0F3VWxhZERpTWxTQ2dUQnpsRkJlRUtDWjdZUzJCYVZNN3RMeGZWcEx1ZzVjN0hKMkV0dGUxbXgyel9GYWhnanBNb3dmZjRMRkFtQQ?oc=5"
+    },
+    {
+      "t": "Epic Games libera o 14º jogo grátis de fim de ano, mas é por pouco tempo; veja como resgatar",
+      "d": "",
+      "link": "https://www.oficinadanet.com.br/games/75277-epic-games-libera-the-survivalists-de-graca",
+      "fonte": "Oficina da Net",
+      "data": "2026-12-29T16:16:43.000Z",
+      "c": "Ofertas",
+      "img": "https://www.oficinadanet.com.br/imagens/post/75277/epic-games-libera-o-14o-jogo-gratis-de-fim-de-ano-mas-e-por-pouco-tempo-veja-como-resgatar.jpg",
+      "orig": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaDBxSnRnRE4yX0I0TnhTbnM2enBWcWZia21aRkJsazJqSDdqS0ZQRkw0ZVVxUnRIWXRsUVAtb2ktQmhQOEItakhxUGkyYThiRzVCWGV3LUUtTnppWi1SZHJobUNSWlZwX05sVWxBX3pIS0NnRzNrRXNlekxMY2tMVXVlVEstUk1Ray1YR2dFLTLSAZYBQVVfeXFMTjI3elltQ3JLVUZ1QUVZN2hIUlNJTVFMOTNsRVYtOVBoTVY1NERyVGdYQ0FCWnF5WTBadlpwcVBQYWZmX183azhRQ3lwMHhxRHYxaVB1M3dUejNTdnJnd0pKZmRkRHV6dC1SSlF1RkNuLXk0bklMM3RYQkFMcnJ3UHF2andSTXMtNGZjQXppVzZjTnVDOURR?oc=5"
     },
     {
       "t": "Epic Games Store libera o seu 13º jogo de Natal grátis",
@@ -262,7 +262,7 @@
       "data": "2026-12-29T09:40:00.000Z",
       "c": "Consoles",
       "img": "https://www.bing.com/th?id=ONUT.VdGa93Cn_0MHiE09uVL98w&pid=News",
-      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b34ddce82af46699b500b46d1648558&url=https%3a%2f%2fmanualdosgames.com%2fplaystation-precisa-de-um-xbox-forte%2f&c=8931041315328485559&mkt=pt-br"
+      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b34e4dd75334dc686da6966569e926c&url=https%3a%2f%2fmanualdosgames.com%2fplaystation-precisa-de-um-xbox-forte%2f&c=8931041315328485559&mkt=pt-br"
     },
     {
       "t": "Polêmica! Médicos querem hospitais mais seguros em GTA 6",
