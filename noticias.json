@@ -1,6 +1,16 @@
 {
-  "atualizadoEm": "2026-12-30T00:20:04.959Z",
+  "atualizadoEm": "2026-12-30T00:50:11.927Z",
   "noticias": [
+    {
+      "t": "Resident Evil Requiem | DLC Ecos de Spencer terá “descobertas e surpresas” para quem terminou o jogo",
+      "d": "",
+      "link": "https://cromossomonerd.com.br/games/resident-evil-requiem-dlc-ecos-de-spencer-descobertas-surpresas/",
+      "fonte": "Cromossomo Nerd",
+      "data": "2026-12-30T00:28:44.000Z",
+      "c": "Geral",
+      "img": "https://cromossomonerd.com.br/wp-content/uploads/2026/12/resident-evil-requiem-ecos-de-spencer-capa-scaled.jpg",
+      "orig": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQS1FJenh5QnhYSXoxTWZZb0dUZTlfdVFQd2huNnRnWGJ5YnNKS3FvY1NlNlBHaGlvNkxoT1NSZldCN2xxVnU5cTl4cTBnSGRVeFp4N1NZcE1heWt4V3VXVi04QUdTYXRUb08yTHNVUFVYdThIaEpaYjZsdFBZdFZFUk1TTWVjLXpxQ1BucUxDUzZTSHA2d1hhNXQ0T04zMHJ2QkE?oc=5"
+    },
     {
       "t": "Erro misterioso impede jogos antigos de PS3 de rodarem mesmo com disco intacto",
       "d": "",
@@ -40,16 +50,6 @@
       "c": "Consoles",
       "img": "https://projectn.com.br/wp-content/uploads/2026/12/Palm-Sugar.jpg",
       "orig": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNXBDcWxJOS1zckZTSWJJVTNlcUJLVzQ5MnVKYTN0bG5FNVFwYXdIbWpqSHBFRkpCaGhES29VeEUwV1p2WGdXUG1qZEFVc3kyNnB2WU5YMVhKZTlRNnpyMFdkbi1TOER1SzZiTmpwbGRENWRTdEg4WmZNNFh5YWwzN1k0N2lwMjB5bjNGbw?oc=5"
-    },
-    {
-      "t": "Jumanji: Mundo Real leva aventura às ruas e aos games do Brasil",
-      "d": "",
-      "link": "https://alternativanerd.com.br/filmes/jumanji-mundo-real-leva-aventura-as-ruas-e-aos-games-do-brasil/",
-      "fonte": "Alternativa Nerd",
-      "data": "2026-12-29T21:11:44.000Z",
-      "c": "Geral",
-      "img": "https://uploads.alternativanerd.com.br/wp-content/uploads/2026/10/AN_Jumanji-Mundo-Real.webp",
-      "orig": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNjNJWjAyTXdCUXgzNXNsb1dpSHlJX05pdUZJQ3EyU2dLZ0Q0WkRJeWJFdzV4bzVLZFBHSXBWNTZQYXY2VHpTUTlMMFhONjk1bzcwYzllQldWOWY5VWtsRlc0Z1czdVRGaHhTaG5OdXNHLUl6cFBDSXBLeUJ2N2RNS2NkWUZoT1otbGt6QTgyYXpGaFIxQ2RuNklfVU51US1nUUM4?oc=5"
     },
     {
       "t": "Novas figuras Funko Pop oficializam vilão de Godzilla x Kong: Supernova",
@@ -271,7 +271,7 @@
       "data": "2026-12-29T09:40:00.000Z",
       "c": "Consoles",
       "img": "https://www.bing.com/th?id=ONUT.VdGa93Cn_0MHiE09uVL98w&pid=News",
-      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b344e31dc5b4f76b65afe1d6521f0e8&url=https%3a%2f%2fmanualdosgames.com%2fplaystation-precisa-de-um-xbox-forte%2f&c=8931041315328485559&mkt=pt-br"
+      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b34553f7b9041e796d5b8ae6a3cf502&url=https%3a%2f%2fmanualdosgames.com%2fplaystation-precisa-de-um-xbox-forte%2f&c=8931041315328485559&mkt=pt-br"
     },
     {
       "t": "Polêmica! Médicos querem hospitais mais seguros em GTA 6",
@@ -4573,7 +4573,7 @@
         "PS5"
       ],
       "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocvjf.jpg",
-      "hype": 79,
+      "hype": 80,
       "link": "https://www.igdb.com/games/until-dawn-2"
     },
     {
