@@ -1,26 +1,6 @@
 {
-  "atualizadoEm": "2026-12-30T02:20:54.317Z",
+  "atualizadoEm": "2026-12-30T02:51:02.712Z",
   "noticias": [
-    {
-      "t": "Jovem aprende inglês com games e ganha bolsa de R$ 2,5 milhões",
-      "d": "",
-      "link": "https://www.proibidoler.com/games/diogo-ferrata-ingles-games-bolsa-estudos/",
-      "fonte": "Proibido Ler",
-      "data": "2026-12-30T02:16:03.000Z",
-      "c": "Geral",
-      "img": "https://www.proibidoler.com/wp-content/uploads/2026/12/diogo-ferrata-northwestern.jpg",
-      "orig": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZXRBVGMyckdjdlVxSzVXNllDcGJ6R1NuNkxOd2Z3dXEzVUdhaGxWTEtSekJybmt1aEFCaHQtVDdzRERCTGFrSzhGQ1hMalZpZkFiWWFWZGlwaHdmMWZiTDEycnM3RXRlVGJ0SHhnVHpaaEVveHU2MVRIc2pKbUl2Zg?oc=5"
-    },
-    {
-      "t": "Ator processa Rockstar Games por uso de imagem em GTA 6",
-      "d": "",
-      "link": "https://tnsul.com/2026/12/29/ator-processa-rockstar-games-por-uso-de-imagem-em-gta-6/",
-      "fonte": "Portal TN Sul",
-      "data": "2026-12-30T02:00:00.000Z",
-      "c": "Geral",
-      "img": "https://tnsul.com/wp-content/uploads/2026/12/rockstar-games.png",
-      "orig": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNTUwQlB4Um9vTUprS2hvMDdKVkFpMkpCWi1zU1dFcGRUdTZQaVBfSlpmX3RnbHltdVJfeE9uRzFXQXl6d0hJMUVuSXV2RTVLQWJ1OTBSU0l6NGVFTjlISHhtZEZqMG5MZERjbDQ1Nl9LLTZnTVBrOGJINVZzaHJxa2t5WVlKdnoxWFNNbnJB?oc=5"
-    },
     {
       "t": "Exclusivo do PS3, Killzone 3 ganha versão não oficial para PC com suporte a 120 FPS",
       "d": "",
@@ -32,26 +12,6 @@
       "orig": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNM0ZZdGtSUkhrdmd1MW9CMmd3MldUalFrU0tfUUptbnFieFVnNHJYWlZEc2V0SVFFa1ZYbnV2d2ZPaVNZUU1UWEVKNk1PS3lzOXg4S2xuak1pQUJpY2NiUkZyOUJPcHZnc0VOYlFJU1VJdjI2bDN6b1lYNWNGV05sZXA2WW81NnA2X2p0WkFSNW1laDlzY1dRbERSU1VBZDlwb2NBOEZiVndoSEtyNVp6S1l2aWRWeFFpazBPS21hZDEwM0pSMUlv?oc=5"
     },
     {
-      "t": "Perfil Sucumba Games faz premiação de jogos; Resident Evil Database, da Moni, é reconhecido",
-      "d": "",
-      "link": "https://dropsdejogos.uai.com.br/noticias/industria/perfil-sucumba-games-faz-premiacao-de-jogos-resident-evil-database-da-moni-e-reconhecido/",
-      "fonte": "Drops de Jogos",
-      "data": "2026-12-30T01:43:10.000Z",
-      "c": "Geral",
-      "img": "https://dropsdejogos.uai.com.br/wp-content/uploads/sites/10/2026/12/sucumba-scaled.jpg",
-      "orig": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOVBYUURKb0ZLdDVWSHFzV2ZDc3BhNUpNYUFZaXN4NXgxeDR2MkM5Uk15WTQwVkRGOEhaQThHYmtGeXdiQXEzbTktRWt1ZFpaYlFDczRhNU5VOW1MQ3J3aEtzQkhya0MweDdzaWE4YTlZZHo0cFAzazRmM3JUU0VWd1B5SVZXS1ZTMFJSTEdnVmptU01pYXZDdFFMb1duZ3ZqdGFncTR6M2txS1pjWldwRWl2bHRfOHRrQ2QzQ3d2NV9hMUotZTZEN3lvZ3B4Zl9oZmtxMXpxbw?oc=5"
-    },
-    {
-      "t": "15º jogo grátis misterioso da Epic Games Store para 30 de dezembro vaza: é um soulslike muito bem avaliado",
-      "d": "",
-      "link": "https://www.notebookcheck.info/15o-jogo-gratis-misterioso-da-Epic-Games-Store-para-30-de-dezembro-vaza-e-um-soulslike-muito-bem-avaliado.1491506.0.html",
-      "fonte": "Notebookcheck.info",
-      "data": "2026-12-30T01:07:00.000Z",
-      "c": "Ofertas",
-      "img": "https://www.notebookcheck.info/fileadmin/Notebooks/News/_nc5/EpicGamesStoreMysteryDecember30th.jpg",
-      "orig": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQSlhSRGNuQ1ZHNF81RGtpUG92QUhJaFlDOVc0aFNoZF9JbHlDazJVZ0Npb1V3UUVuMGloZ1d3QkRJb2pKVWZvLWpWOVEzc0xrWm1SZmVHWXVleHVrNzJDQ0xQS2VEWnZ4TVlQN0M4ZW9oYk51S3JTNmYtRi12TmVXVmFJaXNNb0dpQzRXaVVPRUNENnBjUlE2QWJtSlFaWHNEbUsxaTdzVGZZeU54Z2Y0dThTYXV3UGUxTHBiQS0zWWZMVTV2LWdiRkVQa1NEYjFaVHRRTjhJMzE3NnRVamFrTVBRSU9MZw?oc=5"
-    },
-    {
       "t": "Pokémon TCG até 33% OFF! Nova coleção Reinado Delta aparece com desconto no Mercado Livre",
       "d": "Mega Rayquaza ex é destaque nos blisters de três e quatro pacotes da loja oficial de Pokémon. Compare as opções, escolha a ideal para reforçar sua coleção e seus decks e confira agora o preço...",
       "link": "https://br.ign.com/descontos/158891/pokemon-tcg-ate-33-off-nova-colecao-reinado-delta-aparece-com-desconto-no-mercado-livre",
@@ -61,16 +21,6 @@
       "img": "https://sm.ign.com/ign_br/screenshot/default/ign-25_253c.jpg"
     },
     {
-      "t": "CARAMBA! EVENTÃO BRUTO DO XBOX EM JANEIRO, REVIVERAM O BANJO E SURPRESA DO KOJIMÃO?!",
-      "d": "",
-      "link": "https://xboxers.com.br/caramba-eventao-bruto-do-xbox-em-janeiro-reviveram-o-banjo-e-surpresa-do-kojimao/",
-      "fonte": "Xboxers",
-      "data": "2026-12-30T00:55:46.000Z",
-      "c": "Consoles",
-      "img": "https://i0.wp.com/xboxers.com.br/wp-content/uploads/2026/12/thumbnail-IXIBNIJmiNY.jpg?fit=480%2C360&ssl=1",
-      "orig": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUUZwUkpRcmpWLUhTMm1qeF9XQUNpX3BJWDQ2b1ZLYkc1VkZCVmV3MDRQZ2d6Z3BMR3VVUVNNa19YMnRRckRPbDhiM3JqekRRbUhPeW1GcnhuYUpBRXhFODhQb1gyWk5UT2psVDRjVFZzRjRiNDEwMWtOQUVzVThfZC1abWZuZU9sakR2OE5oNUttZHIxMk1oRlJXQ2V0T3NIV2E0bWtLYw?oc=5"
-    },
-    {
       "t": "Novas figuras Funko Pop oficializam vilão de Godzilla x Kong: Supernova",
       "d": "Um vislumbre fofo do design de SpaceGodzilla A nova coleção Funko Pop de Godzilla x Kong: Supernova revelou o design do temido vilão da novo filme da franquia Legendary e, para a surpresa de...",
       "link": "https://br.ign.com/godzilla-x-kong-supernova/158888/novas-figuras-funko-pop-oficializam-vilao-de-godzilla-x-kong-supernova",
@@ -78,16 +28,6 @@
       "data": "2026-12-29T20:22:36.000Z",
       "c": "Geral",
       "img": "https://sm.ign.com/ign_br/screenshot/default/re-20261229-170932-0000_9njr.jpg"
-    },
-    {
-      "t": "Xbox Game Pass: estes são os 6 jogos já confirmados para janeiro de 2027",
-      "d": "",
-      "link": "https://4gnews.pt/xbox-game-pass-estes-sao-os-6-jogos-ja-confirmados-para-janeiro-de-2027/",
-      "fonte": "4gnews",
-      "data": "2026-12-29T20:00:02.000Z",
-      "c": "Consoles",
-      "img": "https://cdn.4gnews.pt/imagens/xbox-game-pass-estes-sao-os-6-jogos-ja-confirmados-para-janeiro-de-2027-og.jpg",
-      "orig": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSkt2M0xXM3h0TWhHalV4amRtN0h5bHpUdzJGamtYTHR3eW1neGwxYVNPMVNFN3B5eVFVNjNwLWdKRWU2M3BHZmpJN0ZWbzlsV1FUMGlMZl8xX29iMnZMaEJVNk92RV9RTkxJaGFBZC04MmRLbUNselNCWnhwVk8tdTJxcXNWdnhwQnhfWnhVekpjMkRs?oc=5"
     },
     {
       "t": "Marvel Studios está trabalhando em um \"Mapa do Cânone\" para que roteiristas utilizem durante a criação de novas histórias",
@@ -172,6 +112,16 @@
       "data": "2026-12-29T16:14:55.000Z",
       "c": "Ofertas",
       "img": "https://www.youtube.com/embed/YsEmt5qKvVk"
+    },
+    {
+      "t": "Steam libera de graça os últimos 6 jogos de 2026; veja a lista e se roda no seu PC",
+      "d": "",
+      "link": "https://www.oficinadanet.com.br/steam/75275-steam-libera-jogos-gratis-ultimos-2026-lista",
+      "fonte": "Oficina da Net",
+      "data": "2026-12-29T16:07:00.000Z",
+      "c": "Ofertas",
+      "img": "https://www.oficinadanet.com.br/imagens/post/75275/steam-libera-de-graca-os-ultimos-6-jogos-de-2026-veja-a-lista-e-se-roda-no-seu-pc.jpg",
+      "orig": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQ3I1cG0yZ2pIdXp2QnVVdXNTUGVPQkFULVdxNHNyRVVYMmFoWUJ1d2wzVklMcjFEQzBFWWExb0FPVkhfSHp4SzNhRUdWZlJ0UXU5ck5NTGpkckJjZXp5ZzdKRUN1SFZHMnFTQ001QjBmd19QdmJvNVU4eUxhQ2RBQzNEVlZ0d0pla0UxS3gwejZ0d9IBlwFBVV95cUxNYjZEbVpoeGduQVh0eVY4bU42T3ljSWlwemx0NHRfSXlkZWVZbnFWd3YzM3k1ZG1JLXlwT2VkTEFFcGdhc1dqNnBVMkI3YUw1QUdLWkdMc3FzTFBUaHNmUW5WaVB0NmZVbDM1WlVSV0VBOHpvV1FKdXJIVEpjR3dYdnA5YkRVeGNOYl9kd2Zfa2Izb0x1YjVv?oc=5"
     },
     {
       "t": "Epic Games traz 15 jogos GRÁTIS no fim de 2026; veja lista COMPLETA",
@@ -271,7 +221,7 @@
       "data": "2026-12-29T09:40:00.000Z",
       "c": "Consoles",
       "img": "https://www.bing.com/th?id=ONUT.VdGa93Cn_0MHiE09uVL98w&pid=News",
-      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b346a8307c440e2b210108766f1aee7&url=https%3a%2f%2fmanualdosgames.com%2fplaystation-precisa-de-um-xbox-forte%2f&c=8931041315328485559&mkt=pt-br"
+      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b347191437b4273abe525ffade2e25f&url=https%3a%2f%2fmanualdosgames.com%2fplaystation-precisa-de-um-xbox-forte%2f&c=8931041315328485559&mkt=pt-br"
     },
     {
       "t": "Polêmica! Médicos querem hospitais mais seguros em GTA 6",
@@ -281,6 +231,55 @@
       "data": "2026-12-28T19:26:50.000Z",
       "c": "Geral",
       "img": "https://flowgames.gg/wp-content/uploads/2026/11/GTA-6-29.jpg"
+    },
+    {
+      "t": "Saber gostaria de continuar Mass Effect após fim da Bioware",
+      "d": "A Bioware foi fechada e Mass Effect agora está enterrado, mas a Saber pode possivelmente continuar a série",
+      "link": "https://flowgames.gg/saber-gostaria-continuar-mass-effect-apos-fim-bioware/",
+      "fonte": "Flow Games",
+      "data": "2026-12-28T18:49:48.000Z",
+      "c": "Geral",
+      "img": "https://flowgames.gg/wp-content/uploads/2023/08/Mass-Effect-Legendary-Edition-10.jpg"
+    },
+    {
+      "t": "PS5, Nintendo Switch e mais: 6 consoles para comprar ainda neste Natal",
+      "d": "Conheça videogames da PlayStation, Xbox e Nintendo com diferentes configurações e faixas de preço para presentear neste fim de ano; modelos custam a partir de R$ 1.740 ...",
+      "link": "https://www.techtudo.com.br/listas/2026/12/ps5-nintendo-switch-e-mais-6-consoles-para-comprar-ainda-neste-natal-edqualcomprarjg.ghtml",
+      "fonte": "Bing Notícias – Games",
+      "data": "2026-12-25T01:00:00.000Z",
+      "c": "Consoles",
+      "img": "https://www.bing.com/th?id=ONUT.HGRwulr2T9JI-pC6ntFrvQ&pid=News",
+      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b347191437b4273abe525ffade2e25f&url=https%3a%2f%2fwww.techtudo.com.br%2flistas%2f2026%2f12%2fps5-nintendo-switch-e-mais-6-consoles-para-comprar-ainda-neste-natal-edqualcomprarjg.ghtml&c=5175476491673140886&mkt=pt-br"
+    },
+    {
+      "t": "GTA para PS4: porque o jogo roda no Xbox One, mas não no console da Sony",
+      "d": "Vai ter GTA 6 para PS4? Entenda situação do console, Switch 2 e outros Quais as plataformas confirmadas de GTA 6? Por que GTA 6 sai no Xbox One e não no PlayStation 4? Limitações técnicas do PS4...",
+      "link": "https://www.techtudo.com.br/noticias/2026/12/gta-para-ps4-edjogos.ghtml",
+      "fonte": "Bing Notícias – Games",
+      "data": "2026-12-14T02:38:00.000Z",
+      "c": "Consoles",
+      "img": "https://s2-techtudo.glbimg.com/7qq3RwmXztXFgJ9QXGJvvorK4JQ=/3840x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_08fbf48bc0524877943fe86e43087e7a/internal_photos/bs/2026/r/u/uQQxemQ2uLQMEFN1t7jA/gta6-sem-ps4.png",
+      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b347191437b4273abe525ffade2e25f&url=https%3a%2f%2fwww.techtudo.com.br%2fnoticias%2f2026%2f12%2fgta-para-ps4-edjogos.ghtml&c=7370000529798263449&mkt=pt-br"
+    },
+    {
+      "t": "Tietê Plaza recebe exposição inédita do Museu do Videogame",
+      "d": "São Paulo receberá o Museu do Videogame, exposição itinerante do Brasil que resgata a história dos videogames, no Tietê Plaza entre os dias 7 de fevereiro a 1º de março de 2026. Com entrada...",
+      "link": "https://br.ign.com/games/150604/news/tiete-plaza-recebe-exposicao-inedita-do-museu-do-videogame",
+      "fonte": "Bing Notícias – Games",
+      "data": "2026-02-05T05:46:00.000Z",
+      "c": "Geral",
+      "img": "https://sm.ign.com/t/ign_br/screenshot/default/blob_exh2.1200.png",
+      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b347191437b4273abe525ffade2e25f&url=https%3a%2f%2fbr.ign.com%2fgames%2f150604%2fnews%2ftiete-plaza-recebe-exposicao-inedita-do-museu-do-videogame&c=17418328602887826805&mkt=pt-br"
+    },
+    {
+      "t": "Adicione ou remova cidades para acompanhar alertas",
+      "d": "Na ordem natural das coisas, tudo tem seu início, meio e fim. Na indústria gamer não é diferente, já que a evolução das tecnologias fez com que os consoles chegasssem até o nível atual de excelência.",
+      "link": "https://www.otempo.com.br/tecnologia-e-games/2025/6/17/nintendo-playstation-e-xbox-os-videogames-ja-caminham-para-a-nova-geracao",
+      "fonte": "Bing Notícias – Games",
+      "data": "2025-06-19T12:48:00.000Z",
+      "c": "Lançamentos",
+      "img": "",
+      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b347191437b4273abe525ffade2e25f&url=https%3a%2f%2fwww.otempo.com.br%2ftecnologia-e-games%2f2025%2f6%2f17%2fnintendo-playstation-e-xbox-os-videogames-ja-caminham-para-a-nova-geracao&c=15220045915208673651&mkt=pt-br"
     }
   ],
   "videos": [
@@ -448,7 +447,7 @@
       "id": "9L9748hEUTM",
       "t": "PICTO INSANO MUITO ROUBADO FIQUE IMORTAL | EXPEDITION 33",
       "data": "2025-05-15T18:00:09Z",
-      "views": 20905,
+      "views": 20906,
       "img": "https://i.ytimg.com/vi/9L9748hEUTM/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=9L9748hEUTM"
     },
@@ -3549,16 +3548,6 @@
       "link": "https://www.igdb.com/games/lucky-luke-the-lonesome-cowboy-collection"
     },
     {
-      "t": "Guild Wars: Afterlife",
-      "data": "2027-01-13",
-      "plats": [
-        "PC"
-      ],
-      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/codlsy.jpg",
-      "hype": 1,
-      "link": "https://www.igdb.com/games/guild-wars-afterlife"
-    },
-    {
       "t": "Remnants of R'lyeh",
       "data": "2027-01-14",
       "plats": [
@@ -3652,7 +3641,7 @@
         "PS5"
       ],
       "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/codw7e.jpg",
-      "hype": 117,
+      "hype": 118,
       "link": "https://www.igdb.com/games/ananta"
     },
     {
@@ -4035,6 +4024,16 @@
       "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/codcc6.jpg",
       "hype": 1,
       "link": "https://www.igdb.com/games/drain-it-all"
+    },
+    {
+      "t": "Guild Wars: Afterlife",
+      "data": "2027-01-20",
+      "plats": [
+        "PC"
+      ],
+      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/codlsy.jpg",
+      "hype": 1,
+      "link": "https://www.igdb.com/games/guild-wars-afterlife"
     },
     {
       "t": "Panzer Dragoon Zwei: Remake",
