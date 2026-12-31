@@ -1,50 +1,147 @@
 {
-  "atualizadoEm": "2026-12-31T11:50:24.319Z",
+  "atualizadoEm": "2026-12-31T15:27:39.750Z",
   "noticias": [
     {
-      "t": "Férias no shopping terão clássicos dos games e competição de dança",
+      "t": "Retrospectiva 2026: o ano em que o game mais esperado finalmente chegou",
       "d": "",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWDdST1pEbVNNRVVjMWdISENLQVVWbVJRdU1RVTd1cUdhZTJpOUw1T1A2T1ozcmw5S2d6RDVzRlFNejRpM25ZcEJGQkhHMkxfeHZucDlneS1ZaFQ0VzVQeGZwSmFMR3FFeXEwZThpcXBvUWVFNmhxeDJ3QzZRaDNhdDVVTTFyNFJKQmFUUG5zQVRmWG55akxxcm92Z3ZZekc5VXVHdnJ0VzN1NEVHRk5RajlRWS1jVG1o?oc=5",
-      "fonte": "Campo Grande News",
-      "data": "2026-12-31T11:35:00.000Z",
+      "link": "https://fastcompanybrasil.com/games/2026-o-ano-em-que-o-game-mais-esperado-finalmente-chegou/",
+      "fonte": "Fast Company Brasil",
+      "data": "2026-12-31T15:12:57.000Z",
       "c": "Geral",
-      "img": ""
+      "img": "https://fastcompanybrasil.com/wp-content/uploads/2026/12/retrospectiva-2026-games.jpg",
+      "orig": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQ2xfSFRFa1hua2VpaUpocnk2UDY3THpVN0FwWGwwSHFUNXBOQUlub2tQNnBhZGNiUFAtVjhHX0lnbXN5cnRXRURySDVyZlFUWTF0SDN4ZVNIY1o5dTBwcTBSVFpDTEdNbUNLbXQ0b0dyTXJlRmpnMmpYVGp3UTloYVVSS2NhbUpLeGdkUHdiVDdxbHNDTU5COA?oc=5"
     },
     {
-      "t": "Os principais lançamentos de 2027 nos games! Confira calendário completo de estreias",
+      "t": "Games mais comprados na Amazon: PS5, Switch 2, GTA VI, Wolverine e acessórios",
       "d": "",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPOFRVMVFwZm9YWk45aE1qRXRvM1hoaVcxNU5NTEl0ZUg4UDMtVkdUSC1qNGh2WVVmM3V6LWVXTDZHU1Y3ajJReXNfOXdnamR3UlFFcnhOalNnT3JMS3dYX0RqODRmSGpncXNCUE1PVEh0anBIQ2NTODRkd2JhYUxKM0hB?oc=5",
-      "fonte": "Jornal dos Jogos | Substack",
-      "data": "2026-12-31T11:22:21.000Z",
-      "c": "Lançamentos",
-      "img": ""
-    },
-    {
-      "t": "Dual Orb Collection reúne dois RPGs clássicos do Super Nintendo no Nintendo Switch",
-      "d": "",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQV1Z0aWpWaFdwYi1RQUZOTTRRT29Xd2liSGprNDBjYjJwWHVRN0lkQ3lscWxoam5XdWpzWkJuSFBjVGRhY3JjV3g3bUNjbmtxSFZkY0JZNldwSk5rZFhZbmktLWRvbF9yaGZHVlpNcHR4a2xOTDdhNUVCVzR2czVQTDJDSjFhMk9Ed1VDTUR0TjFUNEpTcUVMLUJUdXJ2S2hMZHJHS3lpVGRPY192RVh4R2NDdHlGTXM?oc=5",
-      "fonte": "www.jwave.com.br",
-      "data": "2026-12-31T11:05:54.000Z",
+      "link": "https://naoseinada.com.br/2026/12/31/games-mais-comprados-amazon-ps5-switch-gta-vi/",
+      "fonte": "NãoSeiNada",
+      "data": "2026-12-31T15:00:48.000Z",
       "c": "Consoles",
-      "img": ""
+      "img": "https://i0.wp.com/naoseinada.com.br/wp-content/uploads/2021/11/81245-ps5-console-visual-naoseinada.jpg",
+      "orig": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQaW9ZQWk2X3R2LXF4bl9vSzM4R0E3LTlhTzNEcVNnbEd0ZTZQZDNJTkhLdjd3WExCaFhwanZLd1k0TWFjUnQ5b1poRUI4UEJDZ1IxbGgxV1Zqa21vS205YzdTbXdFWC1zRUNDdHNQRkZtYVkyUjUxaEM0bUVSNk5zc3ZHOExvMmNzUzdJ?oc=5"
+    },
+    {
+      "t": "Com alma de Clair Obscur: Expedition 33 e visual de soulslike, próximo RPG sombrio deve conquistar pelo estilo",
+      "d": "Apesar da temática souls, o game terá combate no estilo JRPG A Tonka Games revelou Dark Petition, um projeto de pequena escala que ainda não tem data de lançamento.",
+      "link": "https://br.ign.com/steam/158918/com-alma-de-clair-obscur-expedition-33-e-visual-de-soulslike-proximo-rpg-sombrio-deve-conquistar-pel",
+      "fonte": "IGN Brasil",
+      "data": "2026-12-31T15:00:31.000Z",
+      "c": "Lançamentos",
+      "img": "https://sm.ign.com/ign_br/screenshot/default/imagem_j99w.jpg"
+    },
+    {
+      "t": "Os filmes que estreiam nos cinemas em janeiro",
+      "d": "Veja a programação de filmes que estreiam em janeiro de 2027 nos cinemas",
+      "link": "https://flowgames.gg/cinemas-no-brasil-os-filmes-que-estreiam-em-janeiro-2/",
+      "fonte": "Flow Games",
+      "data": "2026-12-31T15:00:09.000Z",
+      "c": "Geral",
+      "img": "https://flowgames.gg/wp-content/uploads/2026/12/20261121-chokis-beekeeper-2-sem-perdao.jpg"
+    },
+    {
+      "t": "Comece 2027 com um Nintendo Switch 2: combo com jogo sai por menos de R$ 4 mil",
+      "d": "",
+      "link": "https://br.ign.com/descontos/158930/comece-2027-com-um-nintendo-switch-2-combo-com-jogo-sai-por-menos-de-r-4-mil",
+      "fonte": "IGN Brasil",
+      "data": "2026-12-31T14:51:01.000Z",
+      "c": "Consoles",
+      "img": "https://sm.ign.com/t/ign_br/screenshot/default/nintendo-switch-2-sports-resort-produto-1280x720_7edq.1200.jpg",
+      "orig": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVTdfYm9lS08wbUZKbHJMck91ZjJUYTBfZDNHdFhvSHhYYl9HeC1PUGVGLXJMQk1xTkpEQWJ1MHJBQ09tZW0wYzdPNUhnZFVod0JDc051TFF3QnpTME9iQW9oNUpzRHRsWDIzM3RoTlEtaWhDQlRrS1FKVnFNRXd4Vkg4UFU2bFlLX2hxUDRvdU9qYXA5RFB1RDI2OHZGVGRRTUliMHk3ZFhETm9BUXIwaElR?oc=5"
+    },
+    {
+      "t": "Jogos para Playstation 5 com até 60% de desconto na Amazon",
+      "d": "",
+      "link": "https://www.estadao.com.br/em-alta/tecmundo/guia-de-compras/jogos-para-playstation-5-com-ate-60-de-desconto-na-amazon/",
+      "fonte": "Estadão",
+      "data": "2026-12-31T14:50:17.000Z",
+      "c": "Ofertas",
+      "img": "https://www.estadao.com.br/resizer/v2/B45WN7NVRJHSVKBMJCWEPLGEH4.jpg?quality=80&auth=d3a7768310fc0dbcf76cfcc064a2b81b3fa930ce7ecd5116ace33d298ba8d3dc&width=1200&height=630&smart=true",
+      "orig": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQlgwR2hYTE9HcEQyemRxcG5aT3pQSFk1NDN2a2JKOUxJSXN1QWQwWm0yakFyWkVnazdBYjNQT1djZjc3ZFZoZWpyNUctbEFNUXF3eVFlWmRCTzFzd0F3ZnZkbUoycER3UnFCN3phZ3N3Njl3QjR4c2QyWmtTTlhNeHVuTko5X09kUkZHRTBUalROWnhoakp6WFUzWUg2SUpHcW9QQ2V3MWQ0MzlaQXltaXk2NnhhUVUteEE?oc=5"
+    },
+    {
+      "t": "Análise - Remothered: Red Nun's Legacy encerra trilogia de terror com perseguições de tirar o fôlego",
+      "d": "",
+      "link": "https://www.nintendoblast.com.br/2026/12/analise-remothered-red-nuns-legacy.html",
+      "fonte": "Nintendo Blast",
+      "data": "2026-12-31T14:50:15.000Z",
+      "c": "Geral",
+      "img": "",
+      "orig": "https://news.google.com/rss/articles/CBMihwFBVV95cUxON2JHd3dRbklfb3l5TWxDbE0wekxlenFCckpSUzJQQ3VOSlpsYkJSUi1sd3p5R2R4WVIwdUNEdjZlSXV3U2JsWkJ5MDFpcEV4Nml4VWFLdmVLQkFuRmpvY2lVa1FxMVVQaGJSaWpVNURtWW9Da1ZBZUMtNWU2c1hRVGhyRUZScTA?oc=5"
+    },
+    {
+      "t": "Steam chega ao último dia de 2026 com 4 novos jogos grátis",
+      "d": "",
+      "link": "https://www.tudocelular.com/jogos/noticias/n270682/steam-jogos-gratis-31122026.html",
+      "fonte": "TudoCelular.com",
+      "data": "2026-12-31T14:28:05.000Z",
+      "c": "Ofertas",
+      "img": "",
+      "orig": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbmdkX0YzWGhrcW9OeHhjYmk0ZHp6eEFGOTh5MEdLc3d3UFJJT3dRMmZYZmlXTlp1Y1NyWFpmTU1pY1ZLZDJZMURDMGh0RjNmRUFhdk9jTVJGbjlXSGhuYy0tdGNPOXg3QWFYTGhfZ1hqc0w5N1VyS2EwUWp6UXl5bHlpMEJoOTY3TVQ4?oc=5"
+    },
+    {
+      "t": "A história de como o dinheiro da Nintendo foi parar em um jogo de PlayStation feito para competir com o PC",
+      "d": "O projeto ambicioso acabou sendo cancelado antes mesmo de ter um nome Um dos maiores marcos técnicos do console da Sony quase se concretizou.",
+      "link": "https://br.ign.com/playstation/158890/a-historia-de-como-o-dinheiro-da-nintendo-foi-parar-em-um-jogo-de-playstation-feito-para-competir-co",
+      "fonte": "IGN Brasil",
+      "data": "2026-12-31T14:00:29.000Z",
+      "c": "PC",
+      "img": "https://sm.ign.com/ign_br/screenshot/default/dhritiman-barman-4x4udompfjs-unsplash_tsg2.jpg"
+    },
+    {
+      "t": "HyperX Cloud Jet em oferta: headset sem fio para PC e PS5 com mais de 30% OFF na Amazon",
+      "d": "Com drivers de 40 mm, Cloud Jet pode se conectar por USB ou Bluetooth",
+      "link": "https://br.ign.com/descontos/158929/hyperx-cloud-jet-em-oferta-headset-sem-fio-para-pc-e-ps5-com-mais-de-30-off-na-amazon",
+      "fonte": "IGN Brasil",
+      "data": "2026-12-31T13:17:35.000Z",
+      "c": "Ofertas",
+      "img": "https://sm.ign.com/ign_br/screenshot/default/headset_n9sr.jpg"
+    },
+    {
+      "t": "Jogos da SEGA em oferta na Nuuvem com até 85% de desconto",
+      "d": "",
+      "link": "https://www.adrenaline.com.br/games/pc-games/jogos-da-sega-em-oferta-na-nuuvem-com-ate-85-de-desconto-4/",
+      "fonte": "Adrenaline",
+      "data": "2026-12-31T13:10:00.000Z",
+      "c": "Ofertas",
+      "img": "https://www.adrenaline.com.br/wp-content/uploads/2024/10/Metaphor-refantazio-vendeu-1-milhao-de-unidades.jpg",
+      "orig": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcGNyOS1XT2N0XzlLX2V1QXNFMzJ2RFhlNy1pRFlDMFV2b3laZ25obFR4eDR0NUltSE5QWDNmcHdlTE1XU3hXSXJ2V044NXBZQ0ZReHdHdGVub1hMV1VNM0Y3T09zWFduS2lZTnZSSzNPdGdCM1pwVTlrUDRMS0NBZ25pazA0ampGSmptaUtXWEl6Y0FnaERBNmZGWU1kMVh5d3RoeDdJRQ?oc=5"
+    },
+    {
+      "t": "\"Eu sou o estúdio agora\": diretor de Kingdom Come Deliverance 2 trabalha sozinho em RPG de mundo aberto usando IA",
+      "d": "Daniel Vávra disse que a IA foi um dos motivos da saída dele da Warhorse O diretor de Kingdom Come: Deliverance demonstra o quanto se pode alcançar hoje em dia sem uma grande equipe de...",
+      "link": "https://br.ign.com/kingdom-come-deliverance-ii/158920/eu-sou-o-estudio-agora-diretor-de-kingdom-come-deliverance-2-trabalha-sozinho-em-rpg-de-mundo-aberto",
+      "fonte": "IGN Brasil",
+      "data": "2026-12-31T13:00:31.000Z",
+      "c": "Geral",
+      "img": "https://sm.ign.com/ign_br/screenshot/default/imagem_khwc.jpg"
+    },
+    {
+      "t": "Os 10 melhores animes de 2026",
+      "d": "Confira uma lista de recomendações com 10 animes para você ver nas férias",
+      "link": "https://flowgames.gg/animes-10-melhores-do-ano-lista-flow-games/",
+      "fonte": "Flow Games",
+      "data": "2026-12-31T13:00:17.000Z",
+      "c": "Geral",
+      "img": "https://www.youtube.com/embed/qSlNL85JRuQ"
+    },
+    {
+      "t": "\"Ser o original é uma responsabilidade\": game criador do gênero agulha no palheiro ganha data de lançamento",
+      "d": "O jogo foi clonado tantas vezes que eles tiveram que criar um novo modo Nas Nakarus alcançou 50 milhões de visualizações, criou um gênero e ainda não viu um centavo por conta de tantos clones.",
+      "link": "https://br.ign.com/steam/158889/ser-o-original-e-uma-responsabilidade-game-criador-do-genero-agulha-no-palheiro-ganha-data-de-lancam",
+      "fonte": "IGN Brasil",
+      "data": "2026-12-31T12:00:26.000Z",
+      "c": "Lançamentos",
+      "img": "https://sm.ign.com/ign_br/screenshot/default/imagem_4fz9.jpg"
     },
     {
       "t": "\"Tem gráficos melhores que metade dos jogos do Steam\": criadores do ChatGPT produziram dois jogos gratuitos em tempo recorde",
-      "d": "",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOa3RfMVlsNE9nNUx6NFk4bGFJX2s0VndSdmRLWmZVdkhBRGhwRXItZlVpT213Ym51blBjaDdSWS1mU05NblZXRnBFZ3pRUjZqdTZUTVh5OUNTSE4wRnVhZmE2UlNzN2xTWU5jbThpN0c2VEEtQ3JYSnQ2T2ttX1N1VUFONm5oMmFVQXEtVmxxTllVM0JlT3hPZGhLcl9YVDBXVzZuNXdWWTVsSC1wcVQ2NkVHMC1QUVhpdG9KaUtycmpuQjBhakpFeEQwLUw?oc=5",
+      "d": "Para eles, já é um marco na indústria de games A OpenAI afirma que o GPT-Ada precisou de apenas cerca de uma hora para transformar uma ideia em um projeto jogável na Unreal Engine.",
+      "link": "https://br.ign.com/games/158885/tem-graficos-melhores-que-metade-dos-jogos-do-steam-criadores-do-chatgpt-produziram-dois-jogos-gratu",
       "fonte": "IGN Brasil",
-      "data": "2026-12-31T11:01:03.000Z",
+      "data": "2026-12-31T11:00:31.000Z",
       "c": "Ofertas",
-      "img": ""
-    },
-    {
-      "t": "PlayStation revela os jogos mensais do PlayStation Plus para janeiro",
-      "d": "",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOejU0RzdDTGpJS1JYV2ljR1dTY2ozd283RUJGRHFfYW9GRzBQSU9ESEZVMnpJVFlYa1hVMDMzV3dsY1pVN19yU29raV9iXzZacU9SRGN0c3haWXl0ZEd6NXFRRDZkckxVaDVTQTh5MEd1QVRtZzZ4WEIzNHRwMGJPU0h4Y25vM2F5T3lTaEcwLVlwYnNSR0JJckxUUXZOVkFWSzM40gGoAUFVX3lxTE5oY05aMW5IbDZkUmNQNGZFSlVCMDB6VXZPRUlBRURScF9ORm1WejdFcy1QdWs3WDl1dkFKMnVTbDRpbnJYQ2gzWG5CN0VybnpCQU9xYmZxX1REOXZiTTQzMTZZdERBQVVSWUVJMDFPYWtuRjVtS09ydXlLR2hPdHp0T1l0OUlOYWVhY0JjZ2NPSTF0d1VsblJkWmhuaEtKa1lyQ2xrMzJkcw?oc=5",
-      "fonte": "Esporte News Mundo",
-      "data": "2026-12-31T10:55:50.000Z",
-      "c": "Consoles",
-      "img": ""
+      "img": "https://sm.ign.com/ign_br/screenshot/default/imagem_d5ws.jpg"
     },
     {
       "t": "Jogador se arrisca ao comprar PC montado com 32 GB de RAM, mas acaba descobrindo que fez um excelente negócio ao ligá-lo",
@@ -74,24 +171,6 @@
       "img": "https://sm.ign.com/ign_br/screenshot/default/ign-31_b9fj.jpg"
     },
     {
-      "t": "Marbles on Stream Screenshots",
-      "d": "",
-      "link": "https://br.ign.com/marbles-on-stream/158925/marbles-on-stream-screenshots",
-      "fonte": "IGN Brasil",
-      "data": "2026-12-30T19:52:07.000Z",
-      "c": "Geral",
-      "img": "https://sm.ign.com/ign_br/gallery/m/marbles-on/marbles-on-stream-screenshots_vrje.jpg"
-    },
-    {
-      "t": "Desenvolvedor de Marbles on Stream mantém postura firme diante das críticas ao uso de IA",
-      "d": "O criador decidiu ir às redes sociais para defender o uso da ferramenta",
-      "link": "https://br.ign.com/marbles-on-stream/158924/desenvolvedor-de-marbles-on-stream-mantem-postura-firme-diante-das-criticas-ao-uso-de-ia",
-      "fonte": "IGN Brasil",
-      "data": "2026-12-30T19:52:07.000Z",
-      "c": "Geral",
-      "img": "https://sm.ign.com/ign_br/news/m/marbles-on/marbles-on-stream-dev-defiant-in-the-face-of-ai-backlash_fqpy.jpg"
-    },
-    {
       "t": "Novo termo do PS5 permite Sony coletar dados para treinar IA",
       "d": "Os termos do PS5 mudaram e trazem trecho que permite Sony coletar dados dos jogadores para treinar IA",
       "link": "https://flowgames.gg/novo-termo-ps5-permite-sony-coletar-dados-treinar-ia/",
@@ -101,15 +180,6 @@
       "img": "https://flowgames.gg/wp-content/uploads/2026/02/Captura-de-Tela-2026-02-06-às-13.38.38.jpg"
     },
     {
-      "t": "Ghost of Yotei Legends, Party Animals e mais: primeiros jogos do PlayStation Plus para 2027 são confirmados",
-      "d": "Novo ano, novos jogos",
-      "link": "https://br.ign.com/playstation-plus-1/158922/ghost-of-yotei-legends-party-animals-e-mais-primeiros-jogos-do-playstation-plus-para-2027-sao-confir",
-      "fonte": "IGN Brasil",
-      "data": "2026-12-30T19:19:48.000Z",
-      "c": "Consoles",
-      "img": "https://sm.ign.com/ign_br/news/f/first-play/first-playstation-plus-games-for-2027-confirmed_ec4r.jpg"
-    },
-    {
       "t": "PS Plus de janeiro traz Kena, Ghost of Yotei Legends e mais!",
       "d": "Confira os jogos que serão liberados para download na PS Plus Essencial em janeiro de 2027",
       "link": "https://flowgames.gg/ps-plus-de-janeiro-2027-traz-kena-mais-jogos/",
@@ -117,33 +187,6 @@
       "data": "2026-12-30T18:48:19.000Z",
       "c": "Geral",
       "img": "https://flowgames.gg/wp-content/uploads/2025/04/psplus_black.jpg"
-    },
-    {
-      "t": "YouTuber viaja para Key Lento e encontra personagens secundários de GTA 6 ao visitar locais icônicos do jogo",
-      "d": "O YouTuber The Scenic Gamer foi a Key Largo, na Flórida, local que serviu de inspiração para Key Lento",
-      "link": "https://br.ign.com/grand-theft-auto-vi/158919/youtuber-viaja-para-key-lento-e-encontra-personagens-secundarios-de-gta-6-ao-visitar-locais-iconicos",
-      "fonte": "IGN Brasil",
-      "data": "2026-12-30T18:25:31.000Z",
-      "c": "Geral",
-      "img": "https://sm.ign.com/ign_br/news/y/youtuber-t/youtuber-travels-to-real-key-lento-and-meets-gta-6-npcs-whil_e61w.jpg"
-    },
-    {
-      "t": "Vencedor do GOTY 2024, Astro Bot está com mais de 30% de desconto na Amazon",
-      "d": "Edição física sai R$ 120 mais barata que a digital na PS Store",
-      "link": "https://br.ign.com/descontos/158911/vencedor-do-goty-2024-astro-bot-esta-com-mais-de-30-de-desconto-na-amazon",
-      "fonte": "IGN Brasil",
-      "data": "2026-12-30T17:38:13.000Z",
-      "c": "Ofertas",
-      "img": "https://sm.ign.com/ign_br/screenshot/default/blob_fx2t.jpg"
-    },
-    {
-      "t": "Últimas unidades: Wo Long: Fallen Dynasty para PS5 em oferta na Amazon",
-      "d": "Soulslike dos criadores de Nioh está com preço promocional, mas restam poucas unidades em estoque",
-      "link": "https://br.ign.com/descontos/158904/ultimas-unidades-wo-long-fallen-dynasty-para-ps5-em-oferta-na-amazon",
-      "fonte": "IGN Brasil",
-      "data": "2026-12-30T16:53:50.000Z",
-      "c": "Ofertas",
-      "img": "https://sm.ign.com/ign_br/review/w/wo-long-fa/wo-long-fallen-dynasty-review_qrjc.jpg"
     },
     {
       "t": "Epic Games libera o 15º jogo grátis de fim de ano, mas por apenas 24 horas; veja como resgatar",
@@ -212,23 +255,13 @@
       "img": "https://flowgames.gg/wp-content/uploads/2026/06/VINTAGE_VICE_CITY_PACK_EXCLUSIVE_LOOKS_01.jpg"
     },
     {
-      "t": "Valheim supera GTA 6 em lista dos melhores jogos de 2026; veja o top 10",
+      "t": "Resident Evil Requiem e mais jogos da Steam com até 91% OFF na Nuuvem; confira",
       "d": "",
-      "link": "https://espacodopovo.com.br/melhores-jogos-2026/",
-      "fonte": "Espaço do Povo",
-      "data": "2026-12-30T14:53:12.000Z",
-      "c": "Geral",
-      "img": "https://espacodopovo.com.br/wp-content/uploads/2026/12/capa-valheim-deep-north.jpg",
-      "orig": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE85c3FaTG9YM01LWXVwR2lIQXlDR0xFLXZKMEc5WU5RNU80VUhKTWVOOE1GMmQ0dDFWc3FUR0VsQTBkRko0V3RjV0J3d1Z3UHBqNHNIM2xGdVlVeE9S?oc=5"
-    },
-    {
-      "t": "Galactic Civilizations II | Dublagem em português deixa universo com falas em PT-BR via mod",
-      "d": "",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRkNydVVQOXBYZEFIMWFsUnpJUFFleHMycEoxQkl6WV95VEdBTGNjWER4VmhLeWo3dTZnMzBwdDlMek5WZnlScUd3V19qTWpnR2tJdnV0RE51NlUwM05hSklRcnROVlN3MkFJTkE4SUg4SEtPaU8xWEFCbTc4dDlienh6eU50VkVC?oc=5",
-      "fonte": "Nerd Maldito",
-      "data": "2026-12-30T13:25:00.000Z",
-      "c": "Geral",
-      "img": ""
+      "link": "https://www.estadao.com.br/tecmundo/voxel/resident-evil-requiem-e-mais-jogos-da-steam-com-ate-91-off-na-nuuvem-confira/",
+      "fonte": "TecMundo",
+      "data": "2026-12-29T22:30:00.000Z",
+      "c": "PC",
+      "img": "https://www.estadao.com.br/resizer/v2/AA3RWYCBHRFRZNLYCMM34IJYPA.png?quality=80&auth=07e74e952addfbec749ac3b1c51bd54b65d145b42f7886da83c711e0649cbcfb&width=710"
     },
     {
       "t": "17 jogos fod@s que você deixou passar em 2026",
@@ -247,34 +280,6 @@
       "data": "2026-12-29T18:41:51.000Z",
       "c": "Geral",
       "img": "https://www.youtube.com/embed/qw57fR-zatE"
-    },
-    {
-      "t": "Eita! Final Fantasy Tactics terá novidades em 2027",
-      "d": "Embora o remaster de Final Fantasy Tactics tenha saído em 2025, teremos novo conteúdo para 2027",
-      "link": "https://flowgames.gg/eita-final-fantasy-tactics-tera-novidades-em-2027/",
-      "fonte": "Flow Games",
-      "data": "2026-12-29T17:46:38.000Z",
-      "c": "Geral",
-      "img": "https://flowgames.gg/wp-content/uploads/2025/06/image-9-1-1044x520.jpg"
-    },
-    {
-      "t": "Epic Games Store libera o seu 13º jogo de Natal grátis",
-      "d": "Veja qual é o novo jogo gratuito liberado pela Epic Games Store no final de ano de 2026",
-      "link": "https://flowgames.gg/epic-games-store-libera-o-seu-13o-jogo-natal-gratis/",
-      "fonte": "Flow Games",
-      "data": "2026-12-29T16:14:55.000Z",
-      "c": "Ofertas",
-      "img": "https://www.youtube.com/embed/YsEmt5qKvVk"
-    },
-    {
-      "t": "PlayStation 5 e Nintendo Switch 2 ficaram mais caros em 2026; confira os preços no Brasil",
-      "d": "Comprar um videogame ficou mais caro no Brasil em 2026. Sony e Nintendo reajustaram os preços sugeridos de seus principais consoles ao longo do ano, impactando o orçamento dos consumidores. A Sony...",
-      "link": "https://www.tuaradio.com.br/noticias/entretenimento/30-12-2026/playstation-5-e-nintendo-switch-2-ficaram-mais-caros-em-2026-confira-os-precos-no-brasil",
-      "fonte": "Bing Notícias – Games",
-      "data": "2026-12-29T16:00:00.000Z",
-      "c": "Consoles",
-      "img": "https://www.bing.com/th?id=ONUT.5FX_EVoXuzXxgZDSBlwd8w&pid=News",
-      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36417ddc914661ba3341e4f60dcd44&url=https%3a%2f%2fwww.tuaradio.com.br%2fnoticias%2fentretenimento%2f30-12-2026%2fplaystation-5-e-nintendo-switch-2-ficaram-mais-caros-em-2026-confira-os-precos-no-brasil&c=9213876710579139987&mkt=pt-br"
     }
   ],
   "videos": [
@@ -290,7 +295,7 @@
       "id": "xbr8w0tzNIQ",
       "t": "UBISOFT CONNECT SEM CONEXÃO COM A INTERNET | VEJA COMO RESOLVER!",
       "data": "2025-10-28T21:13:29Z",
-      "views": 8782,
+      "views": 8783,
       "img": "https://i.ytimg.com/vi/xbr8w0tzNIQ/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=xbr8w0tzNIQ"
     },
@@ -402,7 +407,7 @@
       "id": "TXFvKvFD53M",
       "t": "PICTO INSANO CAUSE ATÉ 200% DE DANO NO INIMIGO | EXPEDITION 33",
       "data": "2025-05-19T14:00:46Z",
-      "views": 2996,
+      "views": 2997,
       "img": "https://i.ytimg.com/vi/TXFvKvFD53M/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=TXFvKvFD53M"
     },
@@ -442,7 +447,7 @@
       "id": "9L9748hEUTM",
       "t": "PICTO INSANO MUITO ROUBADO FIQUE IMORTAL | EXPEDITION 33",
       "data": "2025-05-15T18:00:09Z",
-      "views": 20914,
+      "views": 20918,
       "img": "https://i.ytimg.com/vi/9L9748hEUTM/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=9L9748hEUTM"
     },
@@ -458,7 +463,7 @@
       "id": "ugGDjTdbvpU",
       "t": "MELHOR ARMA PARA MAELLE APÓS O NERF | EXPEDITION 33!",
       "data": "2025-05-13T17:30:14Z",
-      "views": 5600,
+      "views": 5602,
       "img": "https://i.ytimg.com/vi/ugGDjTdbvpU/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=ugGDjTdbvpU"
     },
