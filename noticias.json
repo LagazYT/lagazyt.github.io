@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-31T23:27:24.141Z",
+  "atualizadoEm": "2026-12-31T23:57:29.404Z",
   "noticias": [
     {
       "t": "Gamers Club anuncia retorno da Games Academy",
@@ -253,7 +253,7 @@
       "data": "2026-12-31T02:00:00.000Z",
       "c": "PC",
       "img": "https://www.bing.com/th?id=ONUT.uUwfvNQ5haVpbzrBXlCS4w&pid=News",
-      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36e4d8b8994a9593288e48900c57f4&url=https%3a%2f%2fwww.techtudo.com.br%2flistas%2f2026%2f12%2fvideogame-portatil-6-opcoes-excelentes-para-voce-comprar-nas-ferias-edqualcomprarjg.ghtml&c=8455626936200519785&mkt=pt-br"
+      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36ebe7fe984891aa7c4b90d398b28f&url=https%3a%2f%2fwww.techtudo.com.br%2flistas%2f2026%2f12%2fvideogame-portatil-6-opcoes-excelentes-para-voce-comprar-nas-ferias-edqualcomprarjg.ghtml&c=8455626936200519785&mkt=pt-br"
     },
     {
       "t": "Novo termo do PS5 permite Sony coletar dados para treinar IA",
@@ -3042,6 +3042,16 @@
       "link": "https://www.igdb.com/games/resident-evil-requiem-echoes-of-spencer"
     },
     {
+      "t": "Skyblivion",
+      "data": "2027-03-20",
+      "plats": [
+        "PC"
+      ],
+      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9jzd.jpg",
+      "hype": 10,
+      "link": "https://www.igdb.com/games/skyblivion"
+    },
+    {
       "t": "Rex Summons a Meteor",
       "data": "2027-03-22",
       "plats": [
@@ -4833,16 +4843,6 @@
       "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9xv7.jpg",
       "hype": 1,
       "link": "https://www.igdb.com/games/clawsome"
-    },
-    {
-      "t": "Hats and Guns",
-      "data": "2027-06-30",
-      "plats": [
-        "PC"
-      ],
-      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coagyw.jpg",
-      "hype": 1,
-      "link": "https://www.igdb.com/games/hats-and-guns"
     }
   ],
   "musicas": []
