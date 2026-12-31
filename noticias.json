@@ -1,6 +1,16 @@
 {
-  "atualizadoEm": "2026-12-31T01:16:24.593Z",
+  "atualizadoEm": "2026-12-31T01:46:30.851Z",
   "noticias": [
+    {
+      "t": "OLOCO! A ROCKSTAR MUDOU ISSO NO GTA VI DO XBOX SEM AVISAR NINGUÉM!",
+      "d": "",
+      "link": "https://xboxers.com.br/oloco-a-rockstar-mudou-isso-no-gta-vi-do-xbox-sem-avisar-ninguem/",
+      "fonte": "Xboxers",
+      "data": "2026-12-31T01:16:15.000Z",
+      "c": "Consoles",
+      "img": "https://i0.wp.com/xboxers.com.br/wp-content/uploads/2026/12/thumbnail-OcMjvQcICSQ.jpg?fit=480%2C360&ssl=1",
+      "orig": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNckMxazFJYVpTM3BYV1dQSDVrYThyQ3FGYi01eXZHVlFYVnhuSFViRzF0bVJ0b2xDa2QxQ3VOOXYwYVdGOW5IM3diSjFlSGstWldiZV9UVldwTTllY0xPWndDUE5lTC1NTW5hRi1EWmZoZFFHbnltQkVBZWhHanl1VlgxZlJuT3EtOUJndWZGeDhHUQ?oc=5"
+    },
     {
       "t": "PS Plus de janeiro de 2027: os quatro jogos do mês e o prazo para resgatar",
       "d": "",
@@ -40,16 +50,6 @@
       "c": "Consoles",
       "img": "https://www.notebookcheck.info/fileadmin/Notebooks/News/_nc5/ps-portal-android-15.jpg",
       "orig": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMjRuUDJLRmZDSVluSko0YWswMzlpYWVyaS1iVWNtTHVNTzJmYjNMYUcwNi1GX1ZvM0dMYTRYRDdWVnh3clpJWXozdlJkN0loVkRqaXE3QXM5dm8zcGdCVWVGeXk5ZGJJTHlWejdrS1pya29kZ05Fa212blVOZmxyMlVIbE9VbGZkRzBVbFczYmVZSmNQeDAyZ09MZTd5TTZRQm1JY0dnbHlDeTNXTXJUZDVVUEc3dm9FNGdrTWdrdlI1SEV0QWZqXw?oc=5"
-    },
-    {
-      "t": "PlayStation Plus: jogos de janeiro de 2027",
-      "d": "",
-      "link": "https://www.portale7.com.br/2026/12/playstation-plus-jogos-de-janeiro-de-2027.html",
-      "fonte": "Portal E7",
-      "data": "2026-12-30T23:20:34.000Z",
-      "c": "Consoles",
-      "img": "https://www.portale7.com.br/wp-content/uploads/2024/08/20240828-playstation-plus.jpg",
-      "orig": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZ1YtZm5oQUxaMUFjdTVKeGxOblVmVkVfdVo3NGpfVC1RM3RJdURmcThVaUtOLWF1bFIxdC1LdEVSa2hDM2NvVS1BZTh2cE5WYUp0MDh5SVVab2FBTzJFdng4dFExVWtpU01kSDJkNDl5UUFBQmIwM1RNOXJSeENrbVJ5eXBfcEtVU2c?oc=5"
     },
     {
       "t": "Marbles on Stream Screenshots",
@@ -2804,7 +2804,7 @@
         "PS5"
       ],
       "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc6ls.jpg",
-      "hype": 29,
+      "hype": 30,
       "link": "https://www.igdb.com/games/gundam-rogue-orbit"
     },
     {
