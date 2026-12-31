@@ -1,6 +1,24 @@
 {
-  "atualizadoEm": "2026-12-31T09:49:59.380Z",
+  "atualizadoEm": "2026-12-31T10:20:04.679Z",
   "noticias": [
+    {
+      "t": "Jogador se arrisca ao comprar PC montado com 32 GB de RAM, mas acaba descobrindo que fez um excelente negócio ao ligá-lo",
+      "d": "Você provavelmente nem saiba que esses pentes de memória existem Em tempos em que um pente de memória RAM pode custar a entrada de um carro zero e o avanço desenfreado da avanço da inteligência...",
+      "link": "https://br.ign.com/pc/158915/jogador-se-arrisca-ao-comprar-pc-montado-com-32-gb-de-ram-mas-acaba-descobrindo-que-fez-um-excelente",
+      "fonte": "IGN Brasil",
+      "data": "2026-12-31T10:00:29.000Z",
+      "c": "PC",
+      "img": "https://sm.ign.com/ign_br/screenshot/default/48-gb-ram-im-pc-korrekt-bild-phw-xf98_gsyp.jpg"
+    },
+    {
+      "t": "Publicação viral afirma que Satoshi minerou o Bitcoin com um PlayStation 3. Isso é verdade?",
+      "d": "",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBqZUUta09jQkFQazRxOWVpVHdCWjJ5eHpKeEF5ZGs4RXRqTGc4cGlBZXZGaFU5aEh4aTNSQW5TZi0zTllNZnVNdnNJRGdFdGtJdE9QNDdlaEt5UkpaWHU0LTFsMkw2VGk0TFVKTTFFTTJPR2pJ?oc=5",
+      "fonte": "BeInCrypto",
+      "data": "2026-12-31T09:22:24.000Z",
+      "c": "Consoles",
+      "img": ""
+    },
     {
       "t": "\"É um exemplo perfeito do que se perdeu no mundo dos games\": designer de Metroid Prime 2 e 3 é só elogios ao Ocarina of Time de 98",
       "d": "",
@@ -42,16 +60,6 @@
       "orig": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNaTVlcmxKQW9ndDI5dXZobUEwd2lrWXRaMjEtM2hqOUlld0tkOEdWR3VNZGlhSFY3QWlyT290Y2NqYTNmTzludHJSVHlWREJrY1YtUnlUWkdDWjl3Y0NFV3owVFc1XzhEaHBjTnF2MU0zX0s5aGlqbjVzLUF0eEl6MGhwZjFRSzk2MW1sTnBIQWJaNzdraXpVNVRoMXlPSlhSVVEtNjZn?oc=5"
     },
     {
-      "t": "Xbox encerra a Breaker Series com controle dourado de Ano Novo Lunar",
-      "d": "",
-      "link": "https://hypebeast.com/pt/2026/12/xbox-controller-lunar-new-year-edition-release-info",
-      "fonte": "Hypebeast",
-      "data": "2026-12-31T05:10:50.000Z",
-      "c": "Consoles",
-      "img": "",
-      "orig": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQWNfS0NZM01KT3dKVTNxMWRGSVpIdlp0UkwtYVNOOGxhdldsbm9iSGNzNWxmSWhTdmRmVDYtSGdEOUtjX2VTeU9HY2o3SmNQX0xRYllIdklrcl9JcGNtbFdzVkVLM1E4MGRHTktfc3NqejhGaVhYVlM0d0JQVHY4TEZQX2NUMXhibWlTeg?oc=5"
-    },
-    {
       "t": "Edição de colecionador! Box de Death Stranding traz artbooks da criação do jogo e a mente criativa de Hideo Kojima",
       "d": "Centenas de artes conceituais mostram como personagens, cenários e criaturas ganharam forma, com o traço de Yoji Shinkawa. São dois volumes em português, em capa dura, para explorar os bastidores...",
       "link": "https://br.ign.com/descontos/158928/edicao-de-colecionador-box-de-death-stranding-traz-artbooks-da-criacao-do-jogo-e-a-mente-criativa-de",
@@ -61,15 +69,6 @@
       "img": "https://sm.ign.com/ign_br/screenshot/default/ign-31_b9fj.jpg"
     },
     {
-      "t": "Desenvolvedor de Marbles on Stream mantém postura firme diante das críticas ao uso de IA",
-      "d": "O criador decidiu ir às redes sociais para defender o uso da ferramenta",
-      "link": "https://br.ign.com/marbles-on-stream/158924/desenvolvedor-de-marbles-on-stream-mantem-postura-firme-diante-das-criticas-ao-uso-de-ia",
-      "fonte": "IGN Brasil",
-      "data": "2026-12-30T19:52:07.000Z",
-      "c": "Geral",
-      "img": "https://sm.ign.com/ign_br/news/m/marbles-on/marbles-on-stream-dev-defiant-in-the-face-of-ai-backlash_fqpy.jpg"
-    },
-    {
       "t": "Marbles on Stream Screenshots",
       "d": "",
       "link": "https://br.ign.com/marbles-on-stream/158925/marbles-on-stream-screenshots",
@@ -77,6 +76,15 @@
       "data": "2026-12-30T19:52:07.000Z",
       "c": "Geral",
       "img": "https://sm.ign.com/ign_br/gallery/m/marbles-on/marbles-on-stream-screenshots_vrje.jpg"
+    },
+    {
+      "t": "Desenvolvedor de Marbles on Stream mantém postura firme diante das críticas ao uso de IA",
+      "d": "O criador decidiu ir às redes sociais para defender o uso da ferramenta",
+      "link": "https://br.ign.com/marbles-on-stream/158924/desenvolvedor-de-marbles-on-stream-mantem-postura-firme-diante-das-criticas-ao-uso-de-ia",
+      "fonte": "IGN Brasil",
+      "data": "2026-12-30T19:52:07.000Z",
+      "c": "Geral",
+      "img": "https://sm.ign.com/ign_br/news/m/marbles-on/marbles-on-stream-dev-defiant-in-the-face-of-ai-backlash_fqpy.jpg"
     },
     {
       "t": "Novo termo do PS5 permite Sony coletar dados para treinar IA",
@@ -140,15 +148,6 @@
       "data": "2026-12-30T16:39:51.000Z",
       "c": "Geral",
       "img": "https://sm.ign.com/ign_br/news/g/gta-6-play/gta-6-players-are-making-maps-and-studying-cut-content-to-pr_3z2r.jpg"
-    },
-    {
-      "t": "Uma boa resolução de ano novo gamer: engenheiro aeroespacial transformou sonho em realidade convertendo seu PC gamer em um computador de mesa totalmente funcional",
-      "d": "Senhoras e senhores, apresento-lhes: a mesa gamer O início de um sonho: você está prestes a montar seu computador gamer, o que não é tarefa nada fácil, muito menos barata no panorama tecnológico...",
-      "link": "https://br.ign.com/pc/158903/uma-boa-resolucao-de-ano-novo-gamer-engenheiro-aeroespacial-transformou-sonho-em-realidade-converten",
-      "fonte": "IGN Brasil",
-      "data": "2026-12-30T16:25:34.000Z",
-      "c": "PC",
-      "img": "https://sm.ign.com/ign_br/screenshot/default/blob_j796.png"
     },
     {
       "t": "Epic Games libera o 15º jogo grátis de fim de ano, mas por apenas 24 horas; veja como resgatar",
@@ -229,12 +228,11 @@
     {
       "t": "Galactic Civilizations II | Dublagem em português deixa universo com falas em PT-BR via mod",
       "d": "",
-      "link": "http://www.nerdmaldito.com/2026/12/galactic-civilizations-2-dublado-em-ptbr.html",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRkNydVVQOXBYZEFIMWFsUnpJUFFleHMycEoxQkl6WV95VEdBTGNjWER4VmhLeWo3dTZnMzBwdDlMek5WZnlScUd3V19qTWpnR2tJdnV0RE51NlUwM05hSklRcnROVlN3MkFJTkE4SUg4SEtPaU8xWEFCbTc4dDlienh6eU50VkVC?oc=5",
       "fonte": "Nerd Maldito",
       "data": "2026-12-30T13:25:00.000Z",
       "c": "Geral",
-      "img": "",
-      "orig": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUzhIQVhIclNFRTF4YU9DTUZXZExDY2xiVk4tbk16NmJNZHNPUG1QcUhpbU1CNVZRcmRsV2xQcFp0OVk1NmZUSmZoNThxcWNQaWJVakJaaFk2bVN1NGFoUzlWNGU1YS1XSXpGb1JIVVBhXzRYRndsVEM5dVBjVTcyeU9HV2lPSWM?oc=5"
+      "img": ""
     },
     {
       "t": "17 jogos fod@s que você deixou passar em 2026",
@@ -280,7 +278,7 @@
       "data": "2026-12-29T16:00:00.000Z",
       "c": "Consoles",
       "img": "https://www.bing.com/th?id=ONUT.5FX_EVoXuzXxgZDSBlwd8w&pid=News",
-      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b362544cbf34af09c5bc99ba9ecef74&url=https%3a%2f%2fwww.tuaradio.com.br%2fnoticias%2fentretenimento%2f30-12-2026%2fplaystation-5-e-nintendo-switch-2-ficaram-mais-caros-em-2026-confira-os-precos-no-brasil&c=9213876710579139987&mkt=pt-br"
+      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b362c51518240f2994cb8ea1421c3c7&url=https%3a%2f%2fwww.tuaradio.com.br%2fnoticias%2fentretenimento%2f30-12-2026%2fplaystation-5-e-nintendo-switch-2-ficaram-mais-caros-em-2026-confira-os-precos-no-brasil&c=9213876710579139987&mkt=pt-br"
     }
   ],
   "videos": [
@@ -448,7 +446,7 @@
       "id": "9L9748hEUTM",
       "t": "PICTO INSANO MUITO ROUBADO FIQUE IMORTAL | EXPEDITION 33",
       "data": "2025-05-15T18:00:09Z",
-      "views": 20911,
+      "views": 20914,
       "img": "https://i.ytimg.com/vi/9L9748hEUTM/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=9L9748hEUTM"
     },
