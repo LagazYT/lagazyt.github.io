@@ -1,6 +1,16 @@
 {
-  "atualizadoEm": "2026-12-31T22:27:11.635Z",
+  "atualizadoEm": "2026-12-31T22:57:17.745Z",
   "noticias": [
+    {
+      "t": "007 First Light e mais games de PS5 e PS4 com até 95% OFF",
+      "d": "",
+      "link": "https://www.estadao.com.br/em-alta/tecmundo/voxel/007-first-light-e-mais-games-de-ps5-e-ps4-com-ate-95-off/",
+      "fonte": "Estadão",
+      "data": "2026-12-31T22:34:35.000Z",
+      "c": "Consoles",
+      "img": "https://www.estadao.com.br/resizer/v2/VQLTWEGEGJH5PMJLM5NKOVOFZE.jpg?quality=80&auth=81544fdcc09fdeade9b0a5779a0cf122797dd33804e73162a1de34813e9efd66&width=1200&height=630&smart=true",
+      "orig": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbnNVclZEa0h1M2lvRF9sRDRBbG1QQ1gtd0pPSHFlRThkRWxPWURUWW0zcnZWSHJ3cGVyVG5zNHNUdExLTU1xUXJDbUpSNmVFa3NBT08xQ0VQRC1aQlNjTmpWRURlWm9wLTBISHdjazNVOUJVTENidDJ2SGhkeGhObEY3THhUX1dIeC1aSWVyN2lmek9MWTg3azdrZ1BxNm1pb3RIOC1RR3NIMDA?oc=5"
+    },
     {
       "t": "Dead Island 2 recebe classificação indicativa para Nintendo Switch 2",
       "d": "",
@@ -39,16 +49,6 @@
       "c": "Geral",
       "img": "https://www.futurebehind.com/wp-content/uploads/2026/12/legacy-games-fecha-hoje.jpg",
       "orig": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1hNkVLMDNrUEptYk9iSEFvUEJ3ZjZEc1JrRXc1WGRiVEJkckFvenlWeTBkQU9tZS12aWV1UndhNjgzZTNybWlrTHQ5UkwxeFFWbXY0T2dTelNZWW94ZWZuV20yQy1nc016LVhwN1VoNA?oc=5"
-    },
-    {
-      "t": "PAYDAY 3 grátis na Epic Games Store: resgate até 7 de janeiro e fique com o jogo",
-      "d": "",
-      "link": "https://estacaonerd.com/payday-3-gratis-epic-games-store-resgate/",
-      "fonte": "Estação Nerd",
-      "data": "2026-12-31T20:00:00.000Z",
-      "c": "Ofertas",
-      "img": "https://i0.wp.com/cloud.estacaonerd.com/wp-content/uploads/2026/12/31143946/payday-3-epic-capa.webp?fit=1920%2C1080&ssl=1",
-      "orig": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9sNUwtLUJqUFFmQkdKQ0s4NkZfdy1rMHlEUWFhV2VSWktHQUdRVXZTT3ZDR1dwQkozemFEWl85RWlSbWZqLVA0MWJfdWI4MDdsVWhfeHBWNUlrLVF0OUY1ZGFWZlV4SzJVOExua0xyMm5kWFk?oc=5"
     },
     {
       "t": "Montagem do PC Supremo de 2026: testamos o máximo de hardware do ano contra um \"PC baratinho\"",
@@ -243,7 +243,7 @@
       "data": "2026-12-31T02:00:00.000Z",
       "c": "PC",
       "img": "https://www.bing.com/th?id=ONUT.uUwfvNQ5haVpbzrBXlCS4w&pid=News",
-      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36d6bd1b9647fba2297bb0099d6746&url=https%3a%2f%2fwww.techtudo.com.br%2flistas%2f2026%2f12%2fvideogame-portatil-6-opcoes-excelentes-para-voce-comprar-nas-ferias-edqualcomprarjg.ghtml&c=8455626936200519785&mkt=pt-br"
+      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36ddcb8d7b4e0ea0525f5e29e05e68&url=https%3a%2f%2fwww.techtudo.com.br%2flistas%2f2026%2f12%2fvideogame-portatil-6-opcoes-excelentes-para-voce-comprar-nas-ferias-edqualcomprarjg.ghtml&c=8455626936200519785&mkt=pt-br"
     },
     {
       "t": "Novo termo do PS5 permite Sony coletar dados para treinar IA",
@@ -612,6 +612,16 @@
       "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/codz66.jpg",
       "hype": 1,
       "link": "https://www.igdb.com/games/melisa"
+    },
+    {
+      "t": "Pebble Piper",
+      "data": "2027-01-01",
+      "plats": [
+        "PC"
+      ],
+      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe44w.jpg",
+      "hype": 1,
+      "link": "https://www.igdb.com/games/pebble-piper"
     },
     {
       "t": "Online Obsession",
@@ -4832,16 +4842,6 @@
       "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coagyw.jpg",
       "hype": 1,
       "link": "https://www.igdb.com/games/hats-and-guns"
-    },
-    {
-      "t": "Sacrata",
-      "data": "2027-06-30",
-      "plats": [
-        "PC"
-      ],
-      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocypk.jpg",
-      "hype": 2,
-      "link": "https://www.igdb.com/games/sacrata"
     }
   ],
   "musicas": []
