@@ -1,18 +1,48 @@
 {
-  "atualizadoEm": "2027-01-01T12:26:01.865Z",
+  "atualizadoEm": "2027-01-01T12:56:09.706Z",
   "noticias": [
     {
-      "t": "Ithaca é confirmado para o Nintendo Switch 2",
+      "t": "Jogos antigos dominam lista dos maiores sucessos da Steam em 2026",
+      "d": "",
+      "link": "https://www.metropoles.com/colunas/metropoles-games/jogos-antigos-dominam-lista-dos-maiores-sucessos-da-steam-em-2026",
+      "fonte": "Metrópoles",
+      "data": "2027-01-01T12:43:00.000Z",
+      "c": "PC",
+      "img": "https://i.metroimg.com/bxmuC_eF6dNiGYRPNRBZWmVMtK4gEl2-Zic-bduztio/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2027/01/Counter-Strike-2.jpeg",
+      "orig": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNnJiM2p2cTBLVElRUkhyTUxwQUJWajJlaW9sMG5TWnFnbDVJTXBOUmtjZEdoTUpKbVZvYmxTZ09kbWJtY1hYUnRPOEFBcXd0VkROS0JvcjRsRlhOeVROX0NjVUQyRXY4SWFxUWQ1UkVpVUQxT2NPc2NoN3F1cmR3cnJJMVN3cHVaZmRHQnR0TjNrZkM2S0RhclV4WXNXd1RFeWdLeWsyUVlocGpqQUxjaXB5ejhYY1Na?oc=5"
+    },
+    {
+      "t": "Valve revela os jogos mais jogados no Steam Deck em dezembro; veja o ranking",
+      "d": "",
+      "link": "https://www.adrenaline.com.br/games/pc-games/valve-revela-os-jogos-mais-jogados-no-steam-deck-em-dezembro-veja-o-ranking/",
+      "fonte": "Adrenaline",
+      "data": "2027-01-01T12:40:00.000Z",
+      "c": "PC",
+      "img": "https://www.adrenaline.com.br/wp-content/uploads/2023/07/steam-deck.jpg",
+      "orig": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWHBtbk9xOXZ4WTFLNm40Y0pSNFUxaU9BR3I0OGpjZURWQlNCLWZOMEQ4RG8yeTdNa040QVRUYW15QnpQWGh2WlcwamZjaUctWjhOekxGVUZEVENvOVRpeGRRXzIyRjBMSDVMbWp6M0cwSGpiRGo4cDRMTERFMmxLQkRnalRJd2FsNGRmRDl2Q2x1ZXBfMktBbFY4RlhjWVpHZ1d4Y3pYeHZ3UUc4QlBycTRPNlF1S2xXTUg2cWRn?oc=5"
+    },
+    {
+      "t": "HellHeart Breaker é anunciado para Nintendo Switch",
+      "d": "",
+      "link": "https://www.nintendoblast.com.br/2027/01/hellheart-breaker-anunciado-switch.html",
+      "fonte": "Nintendo Blast",
+      "data": "2027-01-01T12:35:45.000Z",
+      "c": "Consoles",
+      "img": "",
+      "orig": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMGNaSkllZGw1U3NSUU5SVXBKVHlXamZjQmRKckNOUnhZNXp5Qi16SDJMTlBBVlRHLVdsTFhPYmtKOWV1emkzSzNZUEZTWVdnalNZcG5FRkRxeEMzZnZtcWFvWTluYWJXNDFmMG40X0N1eU9ocHhmbkNHREpQMzNJbVlNTmZockU?oc=5"
+    },
+    {
+      "t": "Ithaca, RPG de viagem de carro com um refém no porta-malas, é confirmado para o Switch 2",
       "d": "",
       "link": "https://projectn.com.br/ithaca-nintendo-switch-2-rpg-narrativo-the-pixel-hunt/",
-      "fonte": "projectn.com.br",
-      "data": "2027-01-01T12:13:14.000Z",
+      "fonte": "Project N",
+      "data": "2027-01-01T12:14:03.000Z",
       "c": "Consoles",
       "img": "https://projectn.com.br/wp-content/uploads/2027/01/Ithaca.jpg",
       "orig": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOb09HMG1DRm82RklURTJUR1YtLUpCS1dYT3RXT21ib2RFSGkzbWNFRGJWUXhZd0c1dWZTZXZ4ZXdqOXphRGI3Zm1odlN5eTJuRVVfR05QYWJNSzJrbEZBTmRnemNRWmNtU2pwbl90U2FnWnpzY3BvNUIyaTZOMW9KVTUxSm8?oc=5"
     },
     {
-      "t": "HellHeart Breaker é anunciado para o Nintendo Switch",
+      "t": "HellHeart Breaker, mistura de ação e simulador de namoro, é anunciado para o Switch",
       "d": "",
       "link": "https://projectn.com.br/hellheart-breaker-nintendo-switch-roguelite-simulador-de-namoro/",
       "fonte": "Project N",
@@ -20,16 +50,6 @@
       "c": "Consoles",
       "img": "https://projectn.com.br/wp-content/uploads/2027/01/HellHeart-Breaker.jpg",
       "orig": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOX252ZDBtNHBTTkppUVBVU3FRTmNMRG5SMFdWLW5kYnFxdld0NEJUUm5CZlc2eDNjWjl3WjVVYjJYTUFIOVA5UlFnVVRuME4wSkdqbEJMWUNtX1JKY0hEOHNBNjYxR2VDQkR0YkdQYzhHZ2NncVdXTkVEcUxOUUIxOS1xSW5pRkpOQ0tPQjU1b3lHdw?oc=5"
-    },
-    {
-      "t": "10 melhores jogos de PlayStation que chegam em 2027; confira indicações",
-      "d": "",
-      "link": "https://www.estadao.com.br/em-alta/tecmundo/voxel/10-melhores-jogos-de-playstation-que-chegam-em-2027-confira-indicacoes/",
-      "fonte": "Estadão",
-      "data": "2027-01-01T12:06:21.000Z",
-      "c": "Consoles",
-      "img": "https://www.estadao.com.br/resizer/v2/6CRWDOEILNC2XH5322IRUXDHJM.jpg?quality=80&auth=4b5aa3c8a11d577f5db77b0a0a6ec240807eb2a7def25749d2190be0504500f6&width=1200&height=630&smart=true",
-      "orig": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOOEZpWHBFYmpUX3AzNHAwam5jc0NOTkRGdzA2dE1iT1FuRkFvSGVETVdvRTBaZW9LN2ZWbmxpaVBLX2F4SW1qQ2FSV04tQzJoMzVTRlpwYlQ5RjJUSFZWaFhZbmhiSGhRdHMyUHRucTVtSDh2YThmUm5JNnpxQlM5TElTaVdaei1FdGQwby1XRGwxa1dzRDVJMHZ1b2VpcTU4QVdyX2hvSXdRdkJ4a0lOcXJpSWQyNWtCV19YVHpR?oc=5"
     },
     {
       "t": "OpenAI divulga relatório completo sobre seus agentes de IA rebeldes, incluindo imagens do “casamento” deles em um videogame",
@@ -57,26 +77,6 @@
       "data": "2027-01-01T12:03:21.000Z",
       "c": "Geral",
       "img": "https://sm.ign.com/ign_br/gallery/o/openais-vi/openais-video-game-wedding_db6c.jpg"
-    },
-    {
-      "t": "Principais lançamentos de janeiro nos games! Veja lista de jogos do mês",
-      "d": "",
-      "link": "https://newsletter.jornaldosjogos.com.br/p/principais-lancamentos-de-janeiro",
-      "fonte": "Jornal dos Jogos | Substack",
-      "data": "2027-01-01T12:02:14.000Z",
-      "c": "Lançamentos",
-      "img": "https://substackcdn.com/image/fetch/$s_!azCN!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fadee7f1d-651c-4263-baa1-0604b678a140_1920x1080.jpeg",
-      "orig": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOV2ZyZm8yVnpCX3o0a0hNRHBCZGpNZ3ZuRmJyVldXTnhtekN0TGtuRE1vTW94X3ZtVHRZX3hmbDhYLWhZR2lmcWY1SXJzYlMxUXVGV1JoZFprQUMwQVctcGNIN1Q2SkY4RTEwTV9HS2EyVnVrWUVXaExaN1gxS3VoS3Rn?oc=5"
-    },
-    {
-      "t": "Chwalinska vence nove games seguidos para superar Bencic na United Cup",
-      "d": "",
-      "link": "https://tenisbrasil.uol.com.br/chwalinska-vence-nove-games-seguidos-para-superar-bencic-na-united-cup.html",
-      "fonte": "TenisBrasil",
-      "data": "2027-01-01T12:00:00.000Z",
-      "c": "Geral",
-      "img": "https://tenisbrasil.uol.com.br/wp-content/uploads/2027/01/maja_unitedcup_fore.jpg",
-      "orig": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcWt4OVBIblJLM242a0RnQ2pBUGVwdURCZ2dfWmx4LVVEMEs4aXlxNUxWWDVfaVdXQW92dm9CWUl6cGRPa1l6Zll0cmpJQng4ZEE2YmQxMzhuVWdMZXhBVE0wd1NiRWFaT2RxeG9qTW9ITzY2M1RGVlgxY04zWVczRGZZSmNJekt2SHpNaWpVRkxGQWdzYnExd3V0cTlQYy1MZ3JuZVk5d0hJZw?oc=5"
     },
     {
       "t": "Jogos da Capcom em oferta na Nuuvem; até 88% de desconto",
@@ -164,16 +164,6 @@
       "img": "https://sm.ign.com/ign_br/screenshot/default/odyssey-g5-32-capa-1280x720_d9wx.jpg"
     },
     {
-      "t": "Jogos de vídeo: o que vamos jogar em janeiro de 2026? Veja a nossa seleção de lançamentos de jogos!",
-      "d": "",
-      "link": "https://www.sortiraparis.com/pt/o-que-fazer-em-paris/jogos-gaming/guides/239440-lancamentos-de-jogos-de-janeiro-de-2027-calendario-das-novidades-para-pc-e-consoles",
-      "fonte": "Sortir à Paris",
-      "data": "2026-12-31T18:19:25.000Z",
-      "c": "Lançamentos",
-      "img": "https://cdn.sortiraparis.com/images/80/111694/1213210-paris-games-week-2025.jpg",
-      "orig": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQQ3A5c0hwYlZQQWtLRGwzMEpDWDh3R09aQXRBMXVydTFJVS1oUGR4M1pmckwwVWszRzJmYzNVR0VjV2o1TzhacXRxcjhwMGdBYTVLbmZ1cWdsMHRqeE5UT2JuQnJxM25lRFJDcWNCMmhnNXNMU3RqbF9mR0NsSGl3RWl1ZFR1Mld2eW4tNThkWlI4ZkhPbURMTDZJQnFMeWVTVDNOS3k0MXA1TzVQd25ZcEJXZHZLRWNibEFPalhXb0V1NVNGS19IVjFMbjlkQm9qRXY1aTd1bkpYelVaYTFPeHcyX1VXYy10amtxTDhYbG1NbVdvMUE?oc=5"
-    },
-    {
       "t": "\"Nunca haverá nada igual\": GTA 6 pode muito bem marcar o fim de uma era na indústria dos games",
       "d": "O primeiro e último jogo bilionário desenvolvido por milhares de pessoas ao longo de uma década Para muitos desenvolvedores, GTA 6 é o auge e o canto do cisne de uma forma de criar jogos que se...",
       "link": "https://br.ign.com/grand-theft-auto-vi/158927/nunca-havera-nada-igual-gta-6-pode-muito-bem-marcar-o-fim-de-uma-era-na-industria-dos-games",
@@ -253,7 +243,7 @@
       "data": "2026-12-31T02:00:00.000Z",
       "c": "PC",
       "img": "https://www.bing.com/th?id=ONUT.uUwfvNQ5haVpbzrBXlCS4w&pid=News",
-      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b379b5513ae4cde8635b2a25821e4f2&url=https%3a%2f%2fwww.techtudo.com.br%2flistas%2f2026%2f12%2fvideogame-portatil-6-opcoes-excelentes-para-voce-comprar-nas-ferias-edqualcomprarjg.ghtml&c=8455626936200519785&mkt=pt-br"
+      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b37a266dab34868a829508e8819d361&url=https%3a%2f%2fwww.techtudo.com.br%2flistas%2f2026%2f12%2fvideogame-portatil-6-opcoes-excelentes-para-voce-comprar-nas-ferias-edqualcomprarjg.ghtml&c=8455626936200519785&mkt=pt-br"
     },
     {
       "t": "Novo termo do PS5 permite Sony coletar dados para treinar IA",
@@ -281,6 +271,15 @@
       "data": "2026-12-30T16:14:26.000Z",
       "c": "Ofertas",
       "img": "https://www.youtube.com/embed/Qi4WtfIvj7Q"
+    },
+    {
+      "t": "Final Fantasy Tactics Advance vai ganhar versão HD-2D por fã",
+      "d": "Que tal repaginar a arte em pixel de Final Fantasy Tactics Advance em 3D e elementos modernos? Confira",
+      "link": "https://flowgames.gg/final-fantasy-tactics-advance-ganhar-versao-hd-2d-fa/",
+      "fonte": "Flow Games",
+      "data": "2026-12-30T15:42:27.000Z",
+      "c": "Geral",
+      "img": "https://flowgames.gg/wp-content/uploads/2026/12/image-9.jpg"
     }
   ],
   "videos": [
