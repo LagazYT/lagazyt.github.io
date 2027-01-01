@@ -1,6 +1,16 @@
 {
-  "atualizadoEm": "2027-01-01T20:32:39.491Z",
+  "atualizadoEm": "2027-01-01T21:02:46.272Z",
   "noticias": [
+    {
+      "t": "Após conquistar 12 medalhas nos X Games, Letícia Bufoni, aos 33 anos, amplia carreira para os negócios e o automobilismo após fazer história no skate mundial",
+      "d": "",
+      "link": "https://www.gazetasp.com.br/esportes/apos-conquistar-12-medalhas-nos-x-games-leticia-bufoni-aos-33-anos-amplia-carreira-para-os-negocios-e-o-automobilismo-apos-fazer-historia-no-skate-mundial/",
+      "fonte": "Gazeta de São Paulo",
+      "data": "2027-01-01T20:45:00.000Z",
+      "c": "Geral",
+      "img": "https://cdn.gazetasp.com.br/uploads/2026/12/leticia-bufoni.jpg",
+      "orig": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQYlltdkRDLUlsRHNPV1pGZm5RZXlIaFM0d3M2S3hFZl9xbnZLME9rS05UQTF0SFItSmZ2LVZIQ0dQUkVUU0NLMktuTDZxb3JBektOSHZFc0pTQXBRRTM1cHk3RnVXWko4YmxJSk81anprdlZEX0Qtdnl1MG9XWUdsMHV6dHhYNVBoOXNhSVkxY09WbTFuSzZ4NEdkaWFnYVI2WXFSZ29mdVVicVBQRmNCWE5mVXJDU3JhQy1YYVhoRWhSeVloblJMRzVrcjRuRFc1dzRfdUE2OWI0SmdBT0JtM0MtSVNLTEM0bnRIdkJQTVpleDVkc0VnV0dQamtZUFl5dkhSUGFLR2l4bFdtc3BONTZnb0RBejB4LXRjOQ?oc=5"
+    },
     {
       "t": "Tomb Raider, Final Fantasy: Os games e trends da indústria de jogos para ficar de olho em 2027",
       "d": "",
@@ -261,7 +271,7 @@
       "data": "2026-12-31T02:00:00.000Z",
       "c": "PC",
       "img": "https://www.bing.com/th?id=ONUT.uUwfvNQ5haVpbzrBXlCS4w&pid=News",
-      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b380d6317484373a638d03bee12b7df&url=https%3a%2f%2fwww.techtudo.com.br%2flistas%2f2026%2f12%2fvideogame-portatil-6-opcoes-excelentes-para-voce-comprar-nas-ferias-edqualcomprarjg.ghtml&c=8455626936200519785&mkt=pt-br"
+      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b381472678646ffac220f7e9872cefd&url=https%3a%2f%2fwww.techtudo.com.br%2flistas%2f2026%2f12%2fvideogame-portatil-6-opcoes-excelentes-para-voce-comprar-nas-ferias-edqualcomprarjg.ghtml&c=8455626936200519785&mkt=pt-br"
     },
     {
       "t": "Novo termo do PS5 permite Sony coletar dados para treinar IA",
@@ -271,15 +281,6 @@
       "data": "2026-12-30T19:33:34.000Z",
       "c": "Consoles",
       "img": "https://flowgames.gg/wp-content/uploads/2026/02/Captura-de-Tela-2026-02-06-às-13.38.38.jpg"
-    },
-    {
-      "t": "PS Plus de janeiro traz Kena, Ghost of Yotei Legends e mais!",
-      "d": "Confira os jogos que serão liberados para download na PS Plus Essencial em janeiro de 2027",
-      "link": "https://flowgames.gg/ps-plus-de-janeiro-2027-traz-kena-mais-jogos/",
-      "fonte": "Flow Games",
-      "data": "2026-12-30T18:48:19.000Z",
-      "c": "Geral",
-      "img": "https://flowgames.gg/wp-content/uploads/2025/04/psplus_black.jpg"
     }
   ],
   "videos": [
@@ -295,7 +296,7 @@
       "id": "xbr8w0tzNIQ",
       "t": "UBISOFT CONNECT SEM CONEXÃO COM A INTERNET | VEJA COMO RESOLVER!",
       "data": "2025-10-28T21:13:29Z",
-      "views": 8793,
+      "views": 8794,
       "img": "https://i.ytimg.com/vi/xbr8w0tzNIQ/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=xbr8w0tzNIQ"
     },
@@ -487,7 +488,7 @@
       "id": "ItfN9mTJiJY",
       "t": "ELDEN RING - COMO PEGAR A ALGEMA DE MOHG | ATUALIZADO 2025!",
       "data": "2024-07-16T15:30:04Z",
-      "views": 3955,
+      "views": 3956,
       "img": "https://i.ytimg.com/vi/ItfN9mTJiJY/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=ItfN9mTJiJY"
     }
@@ -3279,7 +3280,7 @@
       "plats": [
         "PC"
       ],
-      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocwyt.jpg",
+      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe4b5.jpg",
       "hype": 2,
       "link": "https://www.igdb.com/games/broken-relic"
     },
