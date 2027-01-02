@@ -1,6 +1,15 @@
 {
-  "atualizadoEm": "2027-01-02T08:50:58.126Z",
+  "atualizadoEm": "2027-01-02T09:21:03.754Z",
   "noticias": [
+    {
+      "t": "Um homem de 71 anos joga Zelda: Breath of the Wild pela primeira vez e escreve uma mensagem carinhosa para o filho após uma das melhores missões",
+      "d": "Nunca é tarde The Legend of Zelda: Breath of the Wild é uma obra-prima absoluta e continua sendo um excelente exemplo de design excepcional de mundo aberto. Essa história encantadora mostra que a...",
+      "link": "https://br.ign.com/the-legend-of-zelda-breath-of-the-wild-1/158907/um-homem-de-71-anos-joga-zelda-breath-of-the-wild-pela-primeira-vez-e-escreve-uma-mensagem-carinhosa",
+      "fonte": "IGN Brasil",
+      "data": "2027-01-02T09:02:28.000Z",
+      "c": "Geral",
+      "img": "https://sm.ign.com/ign_br/screenshot/default/zelda-botw-link-6413196_dub8.jpg"
+    },
     {
       "t": "2027 chegou: como filmes, livros e video games imaginaram o novo ano décadas atrás",
       "d": "",
@@ -201,15 +210,6 @@
       "img": "https://sm.ign.com/ign_br/news/t/the-explan/the-explanation-for-doctor-dooms-overpowered-magic-in-avenge_zmnz.jpg"
     },
     {
-      "t": "Será que Final Fantasy 7: Revelation fará jus à excelente história original?",
-      "d": "Sabemos como isso termina… ou será que sabemos? “Sete segundos até o fim”, diz Sephiroth a Cloud no final de Final Fantasy 7 Remake, enfatizando a destruição iminente causada pelo Meteor que se...",
-      "link": "https://br.ign.com/final-fantasy-vii-revelation/158835/sera-que-final-fantasy-7-revelation-fara-jus-a-excelente-historia-original",
-      "fonte": "IGN Brasil",
-      "data": "2027-01-01T10:03:19.000Z",
-      "c": "Lançamentos",
-      "img": "https://sm.ign.com/ign_br/feature/c/can-final-/can-final-fantasy-7-revelation-do-the-great-original-story-j_t159.jpg"
-    },
-    {
       "t": "12 jogos indies de 2026 que você precisa conhecer",
       "d": "O Flow Games preparou uma lista com 12 jogos indies incríveis que foram lançados em 2026. Confira!",
       "link": "https://flowgames.gg/12-jogos-indies-de-2026-que-voce-precisa-conhecer/",
@@ -271,7 +271,7 @@
       "data": "2026-12-31T02:00:00.000Z",
       "c": "PC",
       "img": "https://www.bing.com/th?id=ONUT.uUwfvNQ5haVpbzrBXlCS4w&pid=News",
-      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b38ba6f39c046c3adf63cb81e30edad&url=https%3a%2f%2fwww.techtudo.com.br%2flistas%2f2026%2f12%2fvideogame-portatil-6-opcoes-excelentes-para-voce-comprar-nas-ferias-edqualcomprarjg.ghtml&c=8455626936200519785&mkt=pt-br"
+      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b38c17dcd7045d493bf96740a3880f8&url=https%3a%2f%2fwww.techtudo.com.br%2flistas%2f2026%2f12%2fvideogame-portatil-6-opcoes-excelentes-para-voce-comprar-nas-ferias-edqualcomprarjg.ghtml&c=8455626936200519785&mkt=pt-br"
     },
     {
       "t": "Novo termo do PS5 permite Sony coletar dados para treinar IA",
@@ -860,7 +860,7 @@
         "PS5"
       ],
       "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/codw7e.jpg",
-      "hype": 120,
+      "hype": 121,
       "link": "https://www.igdb.com/games/ananta"
     },
     {
