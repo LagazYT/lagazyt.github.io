@@ -1,11 +1,11 @@
 {
-  "atualizadoEm": "2027-01-02T11:21:39.006Z",
+  "atualizadoEm": "2027-01-02T11:51:45.199Z",
   "noticias": [
     {
-      "t": "Rumor: próxima Nintendo Direct pode ser em fevereiro",
+      "t": "[Rumor] Próxima Nintendo Direct pode acontecer em fevereiro, diz Nash Weedle",
       "d": "",
       "link": "https://projectn.com.br/rumor-nintendo-direct-fevereiro-2027-nash-weedle/",
-      "fonte": "projectn.com.br",
+      "fonte": "Project N",
       "data": "2027-01-02T11:13:56.000Z",
       "c": "Consoles",
       "img": "https://projectn.com.br/wp-content/uploads/2027/01/Nintendo-Direct-1600.jpg",
@@ -47,7 +47,7 @@
       "fonte": "Nintendo Blast",
       "data": "2027-01-02T10:10:12.000Z",
       "c": "Consoles",
-      "img": "",
+      "img": "https://lh3.googleusercontent.com/-uqvS9-5EB10/azjHDf5bNUI/AAAAAAABneQ/X7yDUL68_JcCg3zUdGPQUxyiOA4pnMUfQCNcBGAsYHQ/w1200-h630-p-k-no-nu/cards-after-midnight-anunciado-switch.jpg",
       "orig": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPd1FoSmg2Q3VLWlpZUWhZNU1MeW9ZdE9mOVlmSy1TX0N3elh0NUVqYXhSSFRBN3JWaHBfLXVKdnVEamVRQ0pXYXRhTzFZN2ZiNHdjNEsxU2tUOHU3MlFZQ3BPU1VUT2ZtekJPWlo4bmE4Y3BocGktc2lDYV9hY3BCYUNfMy0wQU5TeDVV?oc=5"
     },
     {
@@ -271,7 +271,7 @@
       "data": "2026-12-31T02:00:00.000Z",
       "c": "PC",
       "img": "https://www.bing.com/th?id=ONUT.uUwfvNQ5haVpbzrBXlCS4w&pid=News",
-      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b38ddbf8b6f44d1b99dc17dd42ee3ba&url=https%3a%2f%2fwww.techtudo.com.br%2flistas%2f2026%2f12%2fvideogame-portatil-6-opcoes-excelentes-para-voce-comprar-nas-ferias-edqualcomprarjg.ghtml&c=8455626936200519785&mkt=pt-br"
+      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b38e4ce80974f71b096362b5616e5ef&url=https%3a%2f%2fwww.techtudo.com.br%2flistas%2f2026%2f12%2fvideogame-portatil-6-opcoes-excelentes-para-voce-comprar-nas-ferias-edqualcomprarjg.ghtml&c=8455626936200519785&mkt=pt-br"
     },
     {
       "t": "Novo termo do PS5 permite Sony coletar dados para treinar IA",
@@ -1122,6 +1122,16 @@
       "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocrcz.jpg",
       "hype": 4,
       "link": "https://www.igdb.com/games/teach-my-little-sister-how-to-drive"
+    },
+    {
+      "t": "Party Tycoon: Nightlife Empire",
+      "data": "2027-01-19",
+      "plats": [
+        "PC"
+      ],
+      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe4nu.jpg",
+      "hype": 1,
+      "link": "https://www.igdb.com/games/party-tycoon-nightlife-empire"
     },
     {
       "t": "Ragnarok Zero: Americas",
@@ -4844,19 +4854,6 @@
       "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaeai.jpg",
       "hype": 2,
       "link": "https://www.igdb.com/games/eona"
-    },
-    {
-      "t": "Wilderings: The Lost Spring",
-      "data": "2027-06-30",
-      "plats": [
-        "Xbox",
-        "PC",
-        "PS5",
-        "Switch"
-      ],
-      "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc5fb.jpg",
-      "hype": 4,
-      "link": "https://www.igdb.com/games/wilderings-the-lost-spring"
     }
   ],
   "musicas": []
