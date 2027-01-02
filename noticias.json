@@ -1,86 +1,6 @@
 {
-  "atualizadoEm": "2027-01-02T20:30:32.478Z",
+  "atualizadoEm": "2027-01-02T20:53:19.364Z",
   "noticias": [
-    {
-      "t": "Veja os lançamentos da PlayStation Store entre 3 e 9 de janeiro de 2027",
-      "d": "",
-      "link": "https://psxbrasil.com.br/veja-os-lancamentos-da-playstation-store-entre-3-e-9-de-janeiro-de-2027/",
-      "fonte": "PSX Brasil",
-      "data": "2027-01-02T18:45:10.000Z",
-      "c": "Consoles",
-      "img": "https://psxbrasil.com.br/wp-content/uploads/2027/01/PlayStation-Store-Lancamentos-Janeiro-2027-Comeco.jpg",
-      "orig": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOVpUNldabUozOXhuVGpCNllEbWpjZFBlMlEwNkU0SEFaUnM1cXoxa2FLQ3B4MGhRZXdpRXNXUWdEazBJOTRZS1FyN3I2dXNFNHZkN1FtVVQ4YXNacDVMN014WnJnWkxZVlpHdU5oekx0eDRqZEtiWGhpVnNGcWRiZGpjdHhDTG1mckpiUDVSMG1OcDh1S2htQkFLUGxVZw?oc=5"
-    },
-    {
-      "t": "Jogos de Ação para PlayStation em oferta; até 90% de desconto",
-      "d": "",
-      "link": "https://www.adrenaline.com.br/games/playstation/jogos-de-acao-para-playstation-em-oferta-ate-90-de-desconto-2/",
-      "fonte": "Adrenaline",
-      "data": "2027-01-02T18:11:00.000Z",
-      "c": "Ofertas",
-      "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/05/007-First-Light-Gameplay-60-FPS.jpg",
-      "orig": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcEJUOXNuYkJ4Y2liZVBrbVYtdmJXRzRjZXJicDZManpDYUpNaGdjZGtvelhlU21LbnQ3X3VBMlhmblIxcTVzV1h3TjM5OG0ydDByRWkwZXN4V0JBMGt0R0Q2ZVNnYUM0T19CNlliV19GeWt3VzBuZzhfLW9raVQ2bjg1c3czMWtkNFF3LURkWXBkdlFIVGlIRVc5VW9RWlhlck9qUHFDTGlhUE93aFVj?oc=5"
-    },
-    {
-      "t": "Seis jogos deixam o Xbox Game Pass em 15 de janeiro",
-      "d": "",
-      "link": "https://criticalhits.com.br/games/seis-jogos-deixam-o-xbox-game-pass-em-15-de-janeiro/",
-      "fonte": "Critical Hits",
-      "data": "2027-01-02T17:25:51.000Z",
-      "c": "Consoles",
-      "img": "https://criticalhits.com.br/wp-content/uploads/2027/01/seis-jogos-deixam-o-xbox-game-pass-em-15-de-janeiro-featured.webp",
-      "orig": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQckZITFVjaGNNa2hoMnNrQXJvWHMzSFNJRWh5MGU2T3RncGRzbmtOZW5hTEFmbUVXMlpwY0xPNzJENVRLTTk1Rk9tcm0zREgyalpTN0ljUndCdlhRRUxPU3dBV2JsZHd1by1sYm1yYlVOamhZTkZaLWxzdDhkVzEtVnNyNXdua000LVd0dFh2RQ?oc=5"
-    },
-    {
-      "t": "Second Stone ganha novo trailer de gameplay dedicado às suas inspirações",
-      "d": "",
-      "link": "https://universonintendo.com/second-stone-ganha-novo-trailer-de-gameplay-dedicado-as-suas-inspiracoes/",
-      "fonte": "Universo Nintendo",
-      "data": "2027-01-02T17:25:20.000Z",
-      "c": "Lançamentos",
-      "img": "https://universonintendo.com/wp-content/uploads/2026/12/Second-Stone-KEYART.jpg",
-      "orig": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRkRvU1phYThXYjl4M0dtNWEyYW5MZUZRQndsZGNQR0dzTWp3S2J2RVJZM1BXREg4TURXM3Bxb0hKZmx5VENOYzlmMU5YX3pZLXMtbE9tUk96OG9jNmwxYTd5UkZGbzRGXzZNLXJNQW1oQmFVNzhVRnNMbENXTUtoUkZ6TW9oZ2FMclBzaHZCOEgxUUcxcWUzaXduMm1nMlZCUmFxOQ?oc=5"
-    },
-    {
-      "t": "Sonic: produtor quer se inspirar em Nova Iorque para futuros jogos",
-      "d": "",
-      "link": "https://www.nintendoblast.com.br/2027/01/sonic-produtor-quer-se-inspirar-em-nova-iorque-para-futuros-jogos.html",
-      "fonte": "Nintendo Blast",
-      "data": "2027-01-02T17:20:48.000Z",
-      "c": "Geral",
-      "img": "",
-      "orig": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOX2htR2ROLUY5TXNCWktqcjNnRHpTVGxzX0NVNDFTT19QdG5IbnZHTkhZM3IzZG41SlVsV2ZZdEg3TWFRQ2JMbHhvdWdfZVpYbVdWY3NNS0VmWjhqX3o4cFBNOVJ3TUR4OHNObmtZVl9CV2w5S1d0ZEJLNVZGVXUyRTlnTWhaamt0WjVDUXFTQXBHbTh4cElRZnMwMHQxWlR6QVAzVUFFNlZYeGdWUk1hdQ?oc=5"
-    },
-    {
-      "t": "Os 25 jogos mais esperados de 2027",
-      "d": "",
-      "link": "https://www.adrenaline.com.br/games/jogos-mais-esperados-2027/",
-      "fonte": "Adrenaline",
-      "data": "2027-01-02T15:33:00.000Z",
-      "c": "Geral",
-      "img": "https://www.adrenaline.com.br/wp-content/uploads/2027/01/jogos-mais-esperados-2027-26.jpg",
-      "orig": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5mbmtzLVV3VnR0Skk0ZWdaMGRlb3FmZmZ2ZlJhWm9ScjJhOXdBcEl1Z295WjRlSmM4akpIQTlHczBCaHNST1RrOVBtckNxOHpDQUUyRHNrUzFvUVEwOWsxR2hCa1l4Rldvb2ZDbTRQWQ?oc=5"
-    },
-    {
-      "t": "Até impressora 3D roda GTA: Vice City atinge quase 45 FPS sem precisar de um PC",
-      "d": "",
-      "link": "https://www.adrenaline.com.br/games/impressora-3d-roda-gta-vice-city-snapmaker-u1/",
-      "fonte": "Adrenaline",
-      "data": "2027-01-02T15:04:00.000Z",
-      "c": "PC",
-      "img": "https://www.adrenaline.com.br/wp-content/uploads/2027/01/impressora-3d-roda-gta-vice-city-snapmaker-u1.jpg",
-      "orig": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNLUxvYlgxMGl3amV0djN1ekktdERxUnpBMExVMmk5d3ljVnI3Qnd1S0xwWTExSjRra3lDdnFaLWtPX1RrVkYwMkttMlQxcjlTUXFMd09QMGhPS3pBNWJVQWhZNGctV2VMdHNUQXRhdDVjSEZZRGp5U0hONTFjSzhKeURKbnNTdmppekE?oc=5"
-    },
-    {
-      "t": "Ferramenta gratuita transforma um PC gamer em dois – com apenas uma placa de vídeo",
-      "d": "",
-      "link": "https://www.notebookcheck.info/Ferramenta-gratuita-transforma-um-PC-gamer-em-dois-com-apenas-uma-placa-de-video.1494753.0.html",
-      "fonte": "Notebookcheck.info",
-      "data": "2027-01-02T14:21:00.000Z",
-      "c": "PC",
-      "img": "https://www.notebookcheck.info/fileadmin/Notebooks/News/_nc5/Second-Seat.jpg",
-      "orig": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSWk2NkNfWGUzdmJOWUNPdUJkYTdRc2NleU9XM1c0ZS13OXhTd25vdnV1R240VmtVSkFQSU5xVnNaR0xWUjlPSHktdXNFNWYyaHJBRDhzS1dlSnVaVDNkU2NGWEJmZ2pUQ2llaFhiZjRMZDdoZmJMQy1jcUJDQjB2WmVqOTJRTWFXWkc5ZGtvNXNBWHVWQ0NhVUpSbE11ekJYQWFzWlpUcXNkcXRHTk5MWktVVnQwMzNSQ3Q5MEhUSC1QRV9p?oc=5"
-    },
     {
       "t": "Meio milhão de avaliações no Steam ajudam a explicar por que usar IA gera tanta reação negativa nos jogos",
       "d": "Os jogadores nem sempre rejeitam a tecnologia em si, mas sim a forma como ela é utilizada Pesquisadores da Northeastern University desenvolveram um estudo sobre a recepção dos jogadores em relação...",
@@ -109,16 +29,6 @@
       "img": "https://sm.ign.com/ign_br/photo/default/blob_v4y1.jpg"
     },
     {
-      "t": "PC gamer ideal e barato para rodar tudo em 2027",
-      "d": "",
-      "link": "https://canaltech.com.br/hardware/pc-gamer-ideal-barato-para-rodar-tudo-em-2027/",
-      "fonte": "Canaltech",
-      "data": "2027-01-02T12:00:00.000Z",
-      "c": "PC",
-      "img": "https://tl.ctcdn.com.br/aRpsI49iDOWx4iSwTHonejVKIU4=/1200x675/smart/filters:format(webp):quality(85)/494a0d13-a12b-4e5c-aed9-04e56e96648e.png",
-      "orig": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNmZZRlN3cFhNNWxwRExCWnlUSENUTmtCdGRFaGZhTmtYUkJFYnhCR3VsRmhxZnF3TzdDWnhxQUlUV09SbWV2ZFFuNWhyb05mVlpzQW80cHltbl9MR1VXMk1HZ2NycGJYNVVybkxzdm1tYmhTVlZPQ3BJUVVNZEZpY0dlV3JqMXM?oc=5"
-    },
-    {
       "t": "Ex-desenvolvedor do GTA 5 acredita que Rockstar já vem trabalhando EM Red Dead Redemption 3 há algum tempo, mas alerta para uma grande mudança",
       "d": "Joe Rubino acredita que a IA permitirá que os tempos de desenvolvimento de videogames como GTA 6 sejam reduzidos pela metade Já se passaram oito anos desde que a Rockstar nos cativou com a...",
       "link": "https://br.ign.com/red-dead-redemption-2/158910/ex-desenvolvedor-do-gta-5-acredita-que-rockstar-ja-vem-trabalhando-em-red-dead-redemption-3-ha-algum",
@@ -144,16 +54,6 @@
       "data": "2027-01-02T09:02:28.000Z",
       "c": "Geral",
       "img": "https://sm.ign.com/ign_br/screenshot/default/zelda-botw-link-6413196_dub8.jpg"
-    },
-    {
-      "t": "Lançamentos de jogos em janeiro de 2027 - veja lista!",
-      "d": "",
-      "link": "https://www.adrenaline.com.br/games/lancamentos-de-jogos-em-janeiro-de-2027-veja-lista/",
-      "fonte": "Adrenaline",
-      "data": "2027-01-01T21:10:00.000Z",
-      "c": "Lançamentos",
-      "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/metroid-ravenous.webp",
-      "orig": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTGJHWDlkY2NKcXBnMGdGTTRhc04yYjVHWVRFTG91Q1pxRGk3QkJFXzVaWVdVQzBlU1F6UlAxRkF4bWh6bW8tby0wN2VJdGVzcGhBMnJNRGpKMERhaFhpODdiS2ZpSW1ZaUxLQV9veERqYVRBSkNJbEdmSjllVkxkTjRBcHpCQlphSHRhRUNfMWg?oc=5"
     },
     {
       "t": "Zelda Ocarina of Time: por 28 anos, todos entraram no castelo da mesma maneira, mas existe outro caminho",
@@ -280,7 +180,76 @@
       "data": "2026-12-31T02:00:00.000Z",
       "c": "PC",
       "img": "https://www.bing.com/th?id=ONUT.uUwfvNQ5haVpbzrBXlCS4w&pid=News",
-      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b395e651875492ebf8231af22d36ca5&url=https%3a%2f%2fwww.techtudo.com.br%2flistas%2f2026%2f12%2fvideogame-portatil-6-opcoes-excelentes-para-voce-comprar-nas-ferias-edqualcomprarjg.ghtml&c=8455626936200519785&mkt=pt-br"
+      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3963acc1e942b88acc3c78f1533315&url=https%3a%2f%2fwww.techtudo.com.br%2flistas%2f2026%2f12%2fvideogame-portatil-6-opcoes-excelentes-para-voce-comprar-nas-ferias-edqualcomprarjg.ghtml&c=8455626936200519785&mkt=pt-br"
+    },
+    {
+      "t": "Novo termo do PS5 permite Sony coletar dados para treinar IA",
+      "d": "Os termos do PS5 mudaram e trazem trecho que permite Sony coletar dados dos jogadores para treinar IA",
+      "link": "https://flowgames.gg/novo-termo-ps5-permite-sony-coletar-dados-treinar-ia/",
+      "fonte": "Flow Games",
+      "data": "2026-12-30T19:33:34.000Z",
+      "c": "Consoles",
+      "img": "https://flowgames.gg/wp-content/uploads/2026/02/Captura-de-Tela-2026-02-06-às-13.38.38.jpg"
+    },
+    {
+      "t": "PlayStation 5 e Nintendo Switch 2 ficaram mais caros em 2026; confira os preços no Brasil",
+      "d": "Comprar um videogame ficou mais caro no Brasil em 2026. Sony e Nintendo reajustaram os preços sugeridos de seus principais consoles ao longo do ano, impactando o orçamento dos consumidores. A Sony...",
+      "link": "https://www.tuaradio.com.br/noticias/entretenimento/30-12-2026/playstation-5-e-nintendo-switch-2-ficaram-mais-caros-em-2026-confira-os-precos-no-brasil",
+      "fonte": "Bing Notícias – Games",
+      "data": "2026-12-29T16:00:00.000Z",
+      "c": "Consoles",
+      "img": "https://www.bing.com/th?id=ONUT.5FX_EVoXuzXxgZDSBlwd8w&pid=News",
+      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3963acc1e942b88acc3c78f1533315&url=https%3a%2f%2fwww.tuaradio.com.br%2fnoticias%2fentretenimento%2f30-12-2026%2fplaystation-5-e-nintendo-switch-2-ficaram-mais-caros-em-2026-confira-os-precos-no-brasil&c=9213876710579139987&mkt=pt-br"
+    },
+    {
+      "t": "PlayStation precisa de um Xbox forte, afirma ex-chefe da marca",
+      "d": "PlayStation e Xbox precisam de uma concorrência saudável, segundo Shawn Layden, ex-chefe da divisão de games da Sony.",
+      "link": "https://manualdosgames.com/playstation-precisa-de-um-xbox-forte/",
+      "fonte": "Bing Notícias – Games",
+      "data": "2026-12-29T09:40:00.000Z",
+      "c": "Consoles",
+      "img": "https://www.bing.com/th?id=ONUT.VdGa93Cn_0MHiE09uVL98w&pid=News",
+      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3963acc1e942b88acc3c78f1533315&url=https%3a%2f%2fmanualdosgames.com%2fplaystation-precisa-de-um-xbox-forte%2f&c=8931041315328485559&mkt=pt-br"
+    },
+    {
+      "t": "GTA para PS4: porque o jogo roda no Xbox One, mas não no console da Sony",
+      "d": "Vai ter GTA 6 para PS4? Entenda situação do console, Switch 2 e outros Quais as plataformas confirmadas de GTA 6? Por que GTA 6 sai no Xbox One e não no PlayStation 4? Limitações técnicas do PS4...",
+      "link": "https://www.techtudo.com.br/noticias/2026/12/gta-para-ps4-edjogos.ghtml",
+      "fonte": "Bing Notícias – Games",
+      "data": "2026-12-14T02:38:00.000Z",
+      "c": "Consoles",
+      "img": "https://s2-techtudo.glbimg.com/7qq3RwmXztXFgJ9QXGJvvorK4JQ=/3840x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_08fbf48bc0524877943fe86e43087e7a/internal_photos/bs/2026/r/u/uQQxemQ2uLQMEFN1t7jA/gta6-sem-ps4.png",
+      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3963acc1e942b88acc3c78f1533315&url=https%3a%2f%2fwww.techtudo.com.br%2fnoticias%2f2026%2f12%2fgta-para-ps4-edjogos.ghtml&c=7370000529798263449&mkt=pt-br"
+    },
+    {
+      "t": "Tietê Plaza recebe exposição inédita do Museu do Videogame",
+      "d": "São Paulo receberá o Museu do Videogame, exposição itinerante do Brasil que resgata a história dos videogames, no Tietê Plaza entre os dias 7 de fevereiro a 1º de março de 2026. Com entrada...",
+      "link": "https://br.ign.com/games/150604/news/tiete-plaza-recebe-exposicao-inedita-do-museu-do-videogame",
+      "fonte": "Bing Notícias – Games",
+      "data": "2026-02-05T05:46:00.000Z",
+      "c": "Geral",
+      "img": "https://sm.ign.com/t/ign_br/screenshot/default/blob_exh2.1200.png",
+      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3963acc1e942b88acc3c78f1533315&url=https%3a%2f%2fbr.ign.com%2fgames%2f150604%2fnews%2ftiete-plaza-recebe-exposicao-inedita-do-museu-do-videogame&c=17418328602887826805&mkt=pt-br"
+    },
+    {
+      "t": "Adicione ou remova cidades para acompanhar alertas",
+      "d": "Na ordem natural das coisas, tudo tem seu início, meio e fim. Na indústria gamer não é diferente, já que a evolução das tecnologias fez com que os consoles chegasssem até o nível atual de excelência.",
+      "link": "https://www.otempo.com.br/tecnologia-e-games/2025/6/17/nintendo-playstation-e-xbox-os-videogames-ja-caminham-para-a-nova-geracao",
+      "fonte": "Bing Notícias – Games",
+      "data": "2025-06-19T12:48:00.000Z",
+      "c": "Lançamentos",
+      "img": "",
+      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3963acc1e942b88acc3c78f1533315&url=https%3a%2f%2fwww.otempo.com.br%2ftecnologia-e-games%2f2025%2f6%2f17%2fnintendo-playstation-e-xbox-os-videogames-ja-caminham-para-a-nova-geracao&c=15220045915208673651&mkt=pt-br"
+    },
+    {
+      "t": "Nintendo, Xbox e PlayStation: veja quais são os jogos exclusivos de cada videogame",
+      "d": "Ao longo de sua história, a indústria dos jogos eletrônicos sempre contou com uma grande variedade de empresas fornecendo produtos e serviços. Entretanto, com o passar dos anos, a quantidade se ...",
+      "link": "https://www.otempo.com.br/tecnologia-e-games/2025/1/29/nintendo-xbox-e-playstation-veja-quais-sao-os-jogos-exclusivos-de-cada-videogame",
+      "fonte": "Bing Notícias – Games",
+      "data": "2025-01-29T03:00:00.000Z",
+      "c": "Consoles",
+      "img": "",
+      "orig": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3963acc1e942b88acc3c78f1533315&url=https%3a%2f%2fwww.otempo.com.br%2ftecnologia-e-games%2f2025%2f1%2f29%2fnintendo-xbox-e-playstation-veja-quais-sao-os-jogos-exclusivos-de-cada-videogame&c=2348274847134431533&mkt=pt-br"
     }
   ],
   "videos": [
@@ -296,7 +265,7 @@
       "id": "xbr8w0tzNIQ",
       "t": "UBISOFT CONNECT SEM CONEXÃO COM A INTERNET | VEJA COMO RESOLVER!",
       "data": "2025-10-28T21:13:29Z",
-      "views": 8807,
+      "views": 8809,
       "img": "https://i.ytimg.com/vi/xbr8w0tzNIQ/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=xbr8w0tzNIQ"
     },
@@ -320,7 +289,7 @@
       "id": "-4zg_Y74HoA",
       "t": "KUSARIGAMA LENDARIA FLOR DA MORTE é MUITO DANO | ASSASSINS CREED SHADOWS!",
       "data": "2025-06-19T20:00:00Z",
-      "views": 282,
+      "views": 283,
       "img": "https://i.ytimg.com/vi/-4zg_Y74HoA/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=-4zg_Y74HoA"
     },
@@ -408,7 +377,7 @@
       "id": "TXFvKvFD53M",
       "t": "PICTO INSANO CAUSE ATÉ 200% DE DANO NO INIMIGO | EXPEDITION 33",
       "data": "2025-05-19T14:00:46Z",
-      "views": 3003,
+      "views": 3005,
       "img": "https://i.ytimg.com/vi/TXFvKvFD53M/hqdefault.jpg",
       "link": "https://www.youtube.com/watch?v=TXFvKvFD53M"
     },
